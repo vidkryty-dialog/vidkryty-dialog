@@ -3165,12 +3165,17 @@
     "status": "not_checked_this_pass",
     "previous_files": [],
     "files": [
-      "reconciliation-15.10.html"
+      "reconciliation-15.10.html",
+      "research-library.html"
     ],
     "collection": "",
     "topics": [
       "peace"
-    ]
+    ],
+    "pmid": "30192087",
+    "cite": "Yehuda & Lehrner · 2018",
+    "paper": "Intergenerational transmission of trauma effects: Putative role of epigenetic mechanisms",
+    "pubmed": "https://pubmed.ncbi.nlm.nih.gov/30192087/"
   },
   {
     "id": "S179",
@@ -3541,12 +3546,17 @@
     "status": "not_checked_this_pass",
     "previous_files": [],
     "files": [
-      "propaganda-12-04.html"
+      "propaganda-12-04.html",
+      "research-library.html"
     ],
     "collection": "",
     "topics": [
       "media"
-    ]
+    ],
+    "pmid": "",
+    "cite": "Jennings, Stoker & Bowers · 2009",
+    "paper": "Politics across generations: Family transmission reexamined",
+    "pubmed": ""
   },
   {
     "id": "S199",
@@ -3838,12 +3848,17 @@
     "status": "not_checked_this_pass",
     "previous_files": [],
     "files": [
-      "reconciliation-15.12.html"
+      "reconciliation-15.12.html",
+      "research-library.html"
     ],
     "collection": "",
     "topics": [
       "peace"
-    ]
+    ],
+    "pmid": "16737372",
+    "cite": "Pettigrew & Tropp · 2006",
+    "paper": "A meta-analytic test of intergroup contact theory",
+    "pubmed": "https://pubmed.ncbi.nlm.nih.gov/16737372/"
   },
   {
     "id": "S215",
@@ -3856,12 +3871,17 @@
     "status": "not_checked_this_pass",
     "previous_files": [],
     "files": [
-      "reconciliation-15.4.html"
+      "reconciliation-15.4.html",
+      "research-library.html"
     ],
     "collection": "",
     "topics": [
       "peace"
-    ]
+    ],
+    "pmid": "17014294",
+    "cite": "Roccas, Klar & Liviatan · 2006",
+    "paper": "The paradox of group-based guilt: Modes of national identification, conflict vehemence, and reactions to the in-group’s moral violations",
+    "pubmed": "https://pubmed.ncbi.nlm.nih.gov/17014294/"
   },
   {
     "id": "S216",
@@ -5148,12 +5168,17 @@
     "status": "not_checked_this_pass",
     "previous_files": [],
     "files": [
-      "reconciliation-15.9.html"
+      "reconciliation-15.9.html",
+      "research-library.html"
     ],
     "collection": "",
     "topics": [
       "peace"
-    ]
+    ],
+    "pmid": "27174981",
+    "cite": "Cilliers, Dube & Siddiqi · 2016",
+    "paper": "Reconciling after civil conflict increases social capital but decreases individual well-being",
+    "pubmed": "https://pubmed.ncbi.nlm.nih.gov/27174981/"
   },
   {
     "id": "S282",
@@ -5427,12 +5452,17 @@
     "previous_files": [],
     "files": [
       "reconciliation-15.11.html",
-      "reconciliation-15.20.html"
+      "reconciliation-15.20.html",
+      "research-library.html"
     ],
     "collection": "",
     "topics": [
       "peace"
-    ]
+    ],
+    "pmid": "18340033",
+    "cite": "Philpot & Hornsey · 2008",
+    "paper": "What happens when groups say sorry: The effect of intergroup apologies on their recipients",
+    "pubmed": "https://pubmed.ncbi.nlm.nih.gov/18340033/"
   },
   {
     "id": "S297",
@@ -5445,12 +5475,17 @@
     "status": "not_checked_this_pass",
     "previous_files": [],
     "files": [
-      "reconciliation-15.12.html"
+      "reconciliation-15.12.html",
+      "research-library.html"
     ],
     "collection": "",
     "topics": [
       "peace"
-    ]
+    ],
+    "pmid": "22941796",
+    "cite": "Barlow et al. · 2012",
+    "paper": "The contact caveat: Negative contact predicts increased prejudice more than positive contact predicts reduced prejudice",
+    "pubmed": "https://pubmed.ncbi.nlm.nih.gov/22941796/"
   },
   {
     "id": "S298",
@@ -5914,12 +5949,17 @@
     "status": "not_checked_this_pass",
     "previous_files": [],
     "files": [
-      "reconciliation-15.18.html"
+      "reconciliation-15.18.html",
+      "research-library.html"
     ],
     "collection": "",
     "topics": [
       "peace"
-    ]
+    ],
+    "pmid": "",
+    "cite": "Schuman & Scott · 1989",
+    "paper": "Generations and collective memories",
+    "pubmed": ""
   },
   {
     "id": "S323",
@@ -5970,12 +6010,17 @@
     "status": "not_checked_this_pass",
     "previous_files": [],
     "files": [
-      "reconciliation-15.10.html"
+      "reconciliation-15.10.html",
+      "research-library.html"
     ],
     "collection": "",
     "topics": [
       "peace"
-    ]
+    ],
+    "pmid": "30147669",
+    "cite": "Hirschberger · 2018",
+    "paper": "Collective trauma and the social construction of meaning",
+    "pubmed": "https://pubmed.ncbi.nlm.nih.gov/30147669/"
   },
   {
     "id": "S326",
@@ -7080,7 +7125,8 @@
     "files": [
       "academic/identity-02-en.html",
       "academic/identity-02-ru.html",
-      "academic/identity-02-uk.html"
+      "academic/identity-02-uk.html",
+      "research-library.html"
     ],
     "collection": ""
   },
@@ -9258,6 +9304,96 @@
   {
     "id": "S525",
     "url": "https://pubmed.ncbi.nlm.nih.gov/36001675/",
+    "host": "pubmed.ncbi.nlm.nih.gov",
+    "type": "academic",
+    "classification_basis": "PubMed record",
+    "availability": "not_checked",
+    "claim_verification": "not_checked",
+    "status": "indexed",
+    "files": [
+      "research-library.html"
+    ],
+    "previous_files": [],
+    "collection": ""
+  },
+  {
+    "id": "S526",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/17014294/",
+    "host": "pubmed.ncbi.nlm.nih.gov",
+    "type": "academic",
+    "classification_basis": "PubMed record",
+    "availability": "not_checked",
+    "claim_verification": "not_checked",
+    "status": "indexed",
+    "files": [
+      "research-library.html"
+    ],
+    "previous_files": [],
+    "collection": ""
+  },
+  {
+    "id": "S527",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/18340033/",
+    "host": "pubmed.ncbi.nlm.nih.gov",
+    "type": "academic",
+    "classification_basis": "PubMed record",
+    "availability": "not_checked",
+    "claim_verification": "not_checked",
+    "status": "indexed",
+    "files": [
+      "research-library.html"
+    ],
+    "previous_files": [],
+    "collection": ""
+  },
+  {
+    "id": "S528",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22941796/",
+    "host": "pubmed.ncbi.nlm.nih.gov",
+    "type": "academic",
+    "classification_basis": "PubMed record",
+    "availability": "not_checked",
+    "claim_verification": "not_checked",
+    "status": "indexed",
+    "files": [
+      "research-library.html"
+    ],
+    "previous_files": [],
+    "collection": ""
+  },
+  {
+    "id": "S529",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27174981/",
+    "host": "pubmed.ncbi.nlm.nih.gov",
+    "type": "academic",
+    "classification_basis": "PubMed record",
+    "availability": "not_checked",
+    "claim_verification": "not_checked",
+    "status": "indexed",
+    "files": [
+      "research-library.html"
+    ],
+    "previous_files": [],
+    "collection": ""
+  },
+  {
+    "id": "S530",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30147669/",
+    "host": "pubmed.ncbi.nlm.nih.gov",
+    "type": "academic",
+    "classification_basis": "PubMed record",
+    "availability": "not_checked",
+    "claim_verification": "not_checked",
+    "status": "indexed",
+    "files": [
+      "research-library.html"
+    ],
+    "previous_files": [],
+    "collection": ""
+  },
+  {
+    "id": "S531",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30192087/",
     "host": "pubmed.ncbi.nlm.nih.gov",
     "type": "academic",
     "classification_basis": "PubMed record",
