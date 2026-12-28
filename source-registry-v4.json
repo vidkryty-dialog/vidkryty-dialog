@@ -700,7 +700,8 @@
     "files": [
       "academic/identity-01-en.html",
       "academic/identity-01-ru.html",
-      "academic/identity-01-uk.html"
+      "academic/identity-01-uk.html",
+      "research-library.html"
     ],
     "status": "not_checked_this_pass",
     "type": "academic",
@@ -728,7 +729,11 @@
     "collection": "",
     "topics": [
       "identity"
-    ]
+    ],
+    "pmid": "22642548",
+    "cite": "Swann et al. · 2012",
+    "paper": "When group membership gets personal: A theory of identity fusion",
+    "pubmed": "https://pubmed.ncbi.nlm.nih.gov/22642548/"
   },
   {
     "id": "S036",
@@ -987,7 +992,8 @@
       "academic/media-07-ru.html",
       "academic/media-07-uk.html",
       "moral-disengagement.html",
-      "reconciliation-15.6.html"
+      "reconciliation-15.6.html",
+      "research-library.html"
     ],
     "status": "not_checked_this_pass",
     "type": "academic",
@@ -1013,7 +1019,11 @@
       "media",
       "identity",
       "peace"
-    ]
+    ],
+    "pmid": "16859440",
+    "cite": "Haslam · 2006",
+    "paper": "Dehumanization: An integrative review",
+    "pubmed": "https://pubmed.ncbi.nlm.nih.gov/16859440/"
   },
   {
     "id": "S044",
@@ -3060,12 +3070,17 @@
     "status": "not_checked_this_pass",
     "previous_files": [],
     "files": [
-      "moral-disengagement.html"
+      "moral-disengagement.html",
+      "research-library.html"
     ],
     "collection": "",
     "topics": [
       "identity"
-    ]
+    ],
+    "pmid": "24037754",
+    "cite": "Gini, Pozzoli & Hymel · 2014",
+    "paper": "Moral disengagement among children and youth: A meta-analytic review of links to aggressive behavior",
+    "pubmed": "https://pubmed.ncbi.nlm.nih.gov/24037754/"
   },
   {
     "id": "S174",
@@ -3260,12 +3275,17 @@
     "status": "not_checked_this_pass",
     "previous_files": [],
     "files": [
-      "moral-disengagement.html"
+      "moral-disengagement.html",
+      "research-library.html"
     ],
     "collection": "",
     "topics": [
       "identity"
-    ]
+    ],
+    "pmid": "",
+    "cite": "Bandura, Underwood & Fromson · 1975",
+    "paper": "Disinhibition of aggression through diffusion of responsibility and dehumanization of victims",
+    "pubmed": ""
   },
   {
     "id": "S185",
@@ -3905,12 +3925,17 @@
     "status": "not_checked_this_pass",
     "previous_files": [],
     "files": [
-      "conformity.html"
+      "conformity.html",
+      "research-library.html"
     ],
     "collection": "",
     "topics": [
       "identity"
-    ]
+    ],
+    "pmid": "",
+    "cite": "Bond & Smith · 1996",
+    "paper": "Culture and conformity: A meta-analysis of studies using Asch’s (1952b, 1956) line judgment task",
+    "pubmed": ""
   },
   {
     "id": "S220",
@@ -9043,6 +9068,86 @@
   {
     "id": "S515",
     "url": "https://pubmed.ncbi.nlm.nih.gov/7455683/",
+    "host": "pubmed.ncbi.nlm.nih.gov",
+    "type": "academic",
+    "classification_basis": "PubMed record",
+    "availability": "not_checked",
+    "claim_verification": "not_checked",
+    "status": "indexed",
+    "files": [
+      "research-library.html"
+    ],
+    "previous_files": [],
+    "collection": ""
+  },
+  {
+    "id": "S516",
+    "url": "https://doi.org/10.1177/0146167214524256",
+    "host": "doi.org",
+    "type": "academic",
+    "classification_basis": "PubMed record",
+    "availability": "not_checked",
+    "claim_verification": "not_checked",
+    "status": "indexed",
+    "files": [
+      "research-library.html"
+    ],
+    "previous_files": [],
+    "collection": "",
+    "topics": [],
+    "pmid": "24570118",
+    "cite": "Onraet, Dhont & Van Hiel · 2014",
+    "paper": "The relationships between internal and external threats and right-wing attitudes: A three-wave longitudinal study",
+    "pubmed": "https://pubmed.ncbi.nlm.nih.gov/24570118/"
+  },
+  {
+    "id": "S517",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16859440/",
+    "host": "pubmed.ncbi.nlm.nih.gov",
+    "type": "academic",
+    "classification_basis": "PubMed record",
+    "availability": "not_checked",
+    "claim_verification": "not_checked",
+    "status": "indexed",
+    "files": [
+      "research-library.html"
+    ],
+    "previous_files": [],
+    "collection": ""
+  },
+  {
+    "id": "S518",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22642548/",
+    "host": "pubmed.ncbi.nlm.nih.gov",
+    "type": "academic",
+    "classification_basis": "PubMed record",
+    "availability": "not_checked",
+    "claim_verification": "not_checked",
+    "status": "indexed",
+    "files": [
+      "research-library.html"
+    ],
+    "previous_files": [],
+    "collection": ""
+  },
+  {
+    "id": "S519",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24037754/",
+    "host": "pubmed.ncbi.nlm.nih.gov",
+    "type": "academic",
+    "classification_basis": "PubMed record",
+    "availability": "not_checked",
+    "claim_verification": "not_checked",
+    "status": "indexed",
+    "files": [
+      "research-library.html"
+    ],
+    "previous_files": [],
+    "collection": ""
+  },
+  {
+    "id": "S520",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24570118/",
     "host": "pubmed.ncbi.nlm.nih.gov",
     "type": "academic",
     "classification_basis": "PubMed record",
