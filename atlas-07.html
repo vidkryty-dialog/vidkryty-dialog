@@ -73,7 +73,7 @@ function show(i){
  set('osm','Сучасна мапа · OpenStreetMap ↗|Современная карта · OpenStreetMap ↗|Modern map · OpenStreetMap ↗');
  el('era').textContent='';labels.slice(1,6).forEach((x,j)=>node(el('era'),'option',tr(x)).value=j-1);el('era').value=era;
  for(let [id,t] of [['era',labels[1]],['slide','Подія|Событие|Event'],['chart',labels[0]],['back','Назад|Назад|Previous'],['next','Далі|Далее|Next']])el(id).setAttribute('aria-label',tr(t));
- let f=el('navlinks');f.textContent='';node(f,'a',tr('Першоджерела|Первоисточники|Sources'),'sources-11.html#'+l);node(f,'a',tr('Документи|Документы|Documents'),'document-library.html#'+l);node(f,'a',tr('Історико-документальний атлас →|Историко-документальный атлас →|Historical documentary atlas →'),'war-documentary-atlas.html');
+ let f=el('navlinks');f.textContent='';node(f,'a',tr('Першоджерела|Первоисточники|Sources'),'sources-11.html#'+l);node(f,'a',tr('Документи|Документы|Documents'),'document-library.html#'+l);node(f,'a',tr('Історико-документальний атлас →|Историко-документальный атлас →|Historical documentary atlas →'),'war-documentary-atlas.html#'+l);
  list();quizRender()
 }
 el('era').onchange=e=>{era=Number(e.target.value);list()};

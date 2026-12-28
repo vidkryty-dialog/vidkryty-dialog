@@ -24,9 +24,11 @@
     "url": "https://api.icj-cij.org/sites/default/files/case-related/182/182-20240202-sum-01-00-en.pdf",
     "host": "api.icj-cij.org",
     "files": [
+      "atlas-documents-134.html",
       "document-library.html",
       "sources-11.html",
-      "war-chronology-v4.html"
+      "war-chronology-v4.html",
+      "war-documentary-atlas.html"
     ],
     "status": "not_checked_this_pass",
     "type": "legal",
@@ -179,10 +181,12 @@
     "url": "https://digitallibrary.un.org/record/3965290",
     "host": "digitallibrary.un.org",
     "files": [
+      "atlas-documents-134.html",
       "document-library.html",
       "documentary-chronology.html",
       "sources-11.html",
-      "war-2022-144.html"
+      "war-2022-144.html",
+      "war-documentary-atlas.html"
     ],
     "status": "not_checked_this_pass",
     "type": "institutional",
@@ -228,10 +232,12 @@
     "url": "https://digitallibrary.un.org/record/3990673",
     "host": "digitallibrary.un.org",
     "files": [
+      "atlas-documents-134.html",
       "document-library.html",
       "documentary-chronology.html",
       "sources-11.html",
       "war-chronology-v4.html",
+      "war-documentary-atlas.html",
       "war-evidence-14.html"
     ],
     "status": "not_checked_this_pass",
@@ -307,9 +313,11 @@
     "url": "https://digitallibrary.un.org/record/767883",
     "host": "digitallibrary.un.org",
     "files": [
+      "atlas-documents-134.html",
       "document-library.html",
       "documentary-chronology.html",
-      "sources-11.html"
+      "sources-11.html",
+      "war-documentary-atlas.html"
     ],
     "status": "not_checked_this_pass",
     "type": "institutional",
@@ -340,9 +348,11 @@
     "url": "https://digitallibrary.un.org/record/787968",
     "host": "digitallibrary.un.org",
     "files": [
+      "atlas-documents-134.html",
       "document-library.html",
       "minsk-143.html",
-      "sources-11.html"
+      "sources-11.html",
+      "war-documentary-atlas.html"
     ],
     "status": "not_checked_this_pass",
     "type": "institutional",
@@ -357,10 +367,12 @@
     "url": "https://docs.un.org/A/HRC/52/62",
     "host": "docs.un.org",
     "files": [
+      "atlas-documents-134.html",
       "document-library.html",
       "documentary-chronology.html",
       "sources-11.html",
-      "war-chronology-v4.html"
+      "war-chronology-v4.html",
+      "war-documentary-atlas.html"
     ],
     "status": "reviewed_2026-12-28",
     "type": "legal",
@@ -378,6 +390,7 @@
     "host": "docs.un.org",
     "files": [
       "atlas-07.html",
+      "atlas-documents-134.html",
       "document-library.html",
       "sources-11.html",
       "war-documentary-atlas.html"
@@ -397,6 +410,7 @@
     "url": "https://docs.un.org/A/RES/ES-11/1",
     "host": "docs.un.org",
     "files": [
+      "atlas-documents-134.html",
       "document-library.html",
       "sources-11.html",
       "war-documentary-atlas.html"
@@ -416,8 +430,10 @@
     "url": "https://docs.un.org/A/RES/ES-11/4",
     "host": "docs.un.org",
     "files": [
+      "atlas-documents-134.html",
       "document-library.html",
-      "sources-11.html"
+      "sources-11.html",
+      "war-documentary-atlas.html"
     ],
     "status": "reviewed_2026-12-28",
     "type": "legal",
@@ -434,6 +450,7 @@
     "url": "https://docs.un.org/S/RES/2202(2015)",
     "host": "docs.un.org",
     "files": [
+      "atlas-documents-134.html",
       "document-library.html",
       "documentary-chronology.html",
       "sources-11.html",
@@ -1128,9 +1145,11 @@
     "url": "https://hudoc.echr.coe.int/?i=001-244292",
     "host": "hudoc.echr.coe.int",
     "files": [
+      "atlas-documents-134.html",
       "document-library.html",
       "sources-11.html",
-      "war-2014-142.html"
+      "war-2014-142.html",
+      "war-documentary-atlas.html"
     ],
     "status": "official_record_located",
     "type": "legal",
@@ -1789,7 +1808,6 @@
       "academic/history-01-en.html",
       "academic/history-01-ru.html",
       "academic/history-01-uk.html",
-      "atlas-documents-134.html",
       "document-library.html",
       "sources-11.html"
     ],
@@ -1806,9 +1824,11 @@
     "url": "https://www.icc-cpi.int/news/situation-ukraine-icc-judges-issue-arrest-warrants-against-vladimir-vladimirovich-putin-and?lang=English",
     "host": "www.icc-cpi.int",
     "files": [
+      "atlas-documents-134.html",
       "document-library.html",
       "sources-11.html",
-      "war-chronology-v4.html"
+      "war-chronology-v4.html",
+      "war-documentary-atlas.html"
     ],
     "status": "official_record_located",
     "type": "legal",
@@ -1873,8 +1893,10 @@
       "academic/law-04-en.html",
       "academic/law-04-ru.html",
       "academic/law-04-uk.html",
+      "atlas-documents-134.html",
       "document-library.html",
-      "sources-11.html"
+      "sources-11.html",
+      "war-documentary-atlas.html"
     ],
     "status": "reviewed_2026-12-28",
     "type": "institutional",
@@ -2086,15 +2108,15 @@
     "id": "S114",
     "url": "https://www.un.org/en/about-us/un-charter",
     "host": "www.un.org",
-    "files": [
-      "atlas-documents-134.html"
-    ],
+    "files": [],
     "status": "not_checked_this_pass",
     "type": "legal",
     "classification_basis": "URL pattern and local context; provisional",
     "availability": "not_checked",
     "claim_verification": "not_checked",
-    "previous_files": [],
+    "previous_files": [
+      "atlas-documents-134.html"
+    ],
     "collection": ""
   },
   {
@@ -2126,6 +2148,7 @@
       "academic/history-10-en.html",
       "academic/history-10-ru.html",
       "academic/history-10-uk.html",
+      "atlas-documents-134.html",
       "document-library.html",
       "sources-11.html"
     ],
@@ -2213,9 +2236,11 @@
       "academic/history-09-en.html",
       "academic/history-09-ru.html",
       "academic/history-09-uk.html",
+      "atlas-documents-134.html",
       "document-library.html",
       "sources-11.html",
-      "war-chronology-v4.html"
+      "war-chronology-v4.html",
+      "war-documentary-atlas.html"
     ],
     "status": "not_checked_this_pass",
     "type": "institutional",
@@ -2260,6 +2285,7 @@
     "url": "https://zakon.rada.gov.ua/laws/show/254к/96-вр#Text",
     "host": "zakon.rada.gov.ua",
     "files": [
+      "atlas-documents-134.html",
       "document-library.html",
       "sources-11.html"
     ],
@@ -2321,6 +2347,7 @@
     "status": "reviewed_2026-12-28",
     "previous_files": [],
     "files": [
+      "atlas-documents-134.html",
       "document-library.html",
       "sources-11.html"
     ],
@@ -2339,8 +2366,10 @@
     "status": "reviewed_2026-12-28",
     "previous_files": [],
     "files": [
+      "atlas-documents-134.html",
       "document-library.html",
-      "sources-11.html"
+      "sources-11.html",
+      "war-documentary-atlas.html"
     ],
     "collection": "Принципи справедливого й тривалого миру в Україні|Принципы справедливого и прочного мира на Украине|Principles for a just and lasting peace in Ukraine",
     "check": "unconfirmed",
@@ -2802,9 +2831,11 @@
     "status": "official_record_located",
     "previous_files": [],
     "files": [
+      "atlas-documents-134.html",
       "document-library.html",
       "reconciliation-15.16.html",
-      "sources-11.html"
+      "sources-11.html",
+      "war-documentary-atlas.html"
     ],
     "collection": "Відшкодування шкоди від агресії проти України|Возмещение ущерба от агрессии против Украины|Reparation for aggression against Ukraine",
     "check": "official",
@@ -2821,9 +2852,11 @@
     "status": "not_checked_this_pass",
     "previous_files": [],
     "files": [
+      "atlas-documents-134.html",
       "document-library.html",
       "reconciliation-15.8.html",
-      "sources-11.html"
+      "sources-11.html",
+      "war-documentary-atlas.html"
     ],
     "collection": ""
   },
@@ -2936,6 +2969,7 @@
       "academic/history-07-en.html",
       "academic/history-07-ru.html",
       "academic/history-07-uk.html",
+      "atlas-documents-134.html",
       "document-library.html",
       "sources-11.html"
     ],
@@ -3047,8 +3081,10 @@
       "academic/history-09-en.html",
       "academic/history-09-ru.html",
       "academic/history-09-uk.html",
+      "atlas-documents-134.html",
       "document-library.html",
-      "sources-11.html"
+      "sources-11.html",
+      "war-documentary-atlas.html"
     ],
     "collection": "RDNA5 · оцінка шкоди та потреб відновлення України|RDNA5 · оценка ущерба и потребностей восстановления Украины|RDNA5 · Ukraine damage and recovery needs assessment",
     "check": "read",
@@ -8033,8 +8069,10 @@
       "academic/history-09-en.html",
       "academic/history-09-ru.html",
       "academic/history-09-uk.html",
+      "atlas-documents-134.html",
       "document-library.html",
-      "sources-11.html"
+      "sources-11.html",
+      "war-documentary-atlas.html"
     ],
     "collection": ""
   },
@@ -8751,6 +8789,7 @@
       "academic/identity-01-en.html",
       "academic/identity-01-ru.html",
       "academic/identity-01-uk.html",
+      "atlas-documents-134.html",
       "document-library.html",
       "reconciliation-15.17.html",
       "reconciliation-15.20.html",
@@ -8981,6 +9020,7 @@
       "academic/history-06-en.html",
       "academic/history-06-ru.html",
       "academic/history-06-uk.html",
+      "atlas-documents-134.html",
       "document-library.html",
       "sources-11.html"
     ],
@@ -9019,8 +9059,10 @@
     "symbol": "A/HRC/55/66",
     "previous_files": [],
     "files": [
+      "atlas-documents-134.html",
       "document-library.html",
-      "sources-11.html"
+      "sources-11.html",
+      "war-documentary-atlas.html"
     ],
     "collection": "Комісія ООН з розслідування порушень в Україні · доповідь 2024 року|Комиссия ООН по расследованию нарушений в Украине · доклад 2024 года|UN Commission of Inquiry on Ukraine · 2024 report"
   },
@@ -9037,8 +9079,10 @@
     "symbol": "A/RES/ES-11/7",
     "previous_files": [],
     "files": [
+      "atlas-documents-134.html",
       "document-library.html",
-      "sources-11.html"
+      "sources-11.html",
+      "war-documentary-atlas.html"
     ],
     "collection": "Резолюція Генасамблеї ООН про справедливий і тривалий мир в Україні|Резолюция Генассамблеи ООН о справедливом и прочном мире в Украине|General Assembly resolution on a just and lasting peace in Ukraine"
   },
@@ -9053,6 +9097,7 @@
     "status": "not_checked_this_pass",
     "previous_files": [],
     "files": [
+      "atlas-documents-134.html",
       "document-library.html",
       "sources-11.html"
     ],
@@ -9069,8 +9114,10 @@
     "status": "not_checked_this_pass",
     "previous_files": [],
     "files": [
+      "atlas-documents-134.html",
       "document-library.html",
-      "sources-11.html"
+      "sources-11.html",
+      "war-documentary-atlas.html"
     ],
     "collection": ""
   },
@@ -9085,8 +9132,10 @@
     "status": "not_checked_this_pass",
     "previous_files": [],
     "files": [
+      "atlas-documents-134.html",
       "document-library.html",
-      "sources-11.html"
+      "sources-11.html",
+      "war-documentary-atlas.html"
     ],
     "collection": ""
   },
@@ -9101,6 +9150,7 @@
     "status": "not_checked_this_pass",
     "previous_files": [],
     "files": [
+      "atlas-documents-134.html",
       "document-library.html",
       "sources-11.html"
     ],
@@ -9436,8 +9486,10 @@
     "claim_verification": "not_checked",
     "status": "official_record_located",
     "files": [
+      "atlas-documents-134.html",
       "document-library.html",
-      "sources-11.html"
+      "sources-11.html",
+      "war-documentary-atlas.html"
     ],
     "previous_files": [],
     "collection": "Права людини в Криму та Севастополі · доступ спостерігачів|Права человека в Крыму и Севастополе · доступ наблюдателей|Human rights in Crimea and Sevastopol · access for observers",
@@ -9454,8 +9506,10 @@
     "claim_verification": "not_checked",
     "status": "indexed",
     "files": [
+      "atlas-documents-134.html",
       "document-library.html",
-      "sources-11.html"
+      "sources-11.html",
+      "war-documentary-atlas.html"
     ],
     "previous_files": [],
     "collection": ""
@@ -9470,8 +9524,10 @@
     "claim_verification": "not_checked",
     "status": "official_record_located",
     "files": [
+      "atlas-documents-134.html",
       "document-library.html",
-      "sources-11.html"
+      "sources-11.html",
+      "war-documentary-atlas.html"
     ],
     "previous_files": [],
     "collection": "Крим · запровадження російського законодавства|Крым · введение российского законодательства|Crimea · imposition of Russian law",
@@ -9488,8 +9544,10 @@
     "claim_verification": "not_checked",
     "status": "indexed",
     "files": [
+      "atlas-documents-134.html",
       "document-library.html",
-      "sources-11.html"
+      "sources-11.html",
+      "war-documentary-atlas.html"
     ],
     "previous_files": [],
     "collection": ""
@@ -9504,8 +9562,10 @@
     "claim_verification": "not_checked",
     "status": "official_record_located",
     "files": [
+      "atlas-documents-134.html",
       "document-library.html",
-      "sources-11.html"
+      "sources-11.html",
+      "war-documentary-atlas.html"
     ],
     "previous_files": [],
     "collection": "Мілітаризація Криму, частин Чорного й Азовського морів|Милитаризация Крыма, частей Чёрного и Азовского морей|Militarization of Crimea and parts of the Black Sea and the Sea of Azov",
@@ -9522,8 +9582,10 @@
     "claim_verification": "not_checked",
     "status": "indexed",
     "files": [
+      "atlas-documents-134.html",
       "document-library.html",
-      "sources-11.html"
+      "sources-11.html",
+      "war-documentary-atlas.html"
     ],
     "previous_files": [],
     "collection": ""
@@ -9538,8 +9600,10 @@
     "claim_verification": "not_checked",
     "status": "official_record_located",
     "files": [
+      "atlas-documents-134.html",
       "document-library.html",
-      "sources-11.html"
+      "sources-11.html",
+      "war-documentary-atlas.html"
     ],
     "previous_files": [],
     "collection": "Мілітаризація Криму · повторний розгляд Генасамблеєю ООН|Милитаризация Крыма · повторное рассмотрение Генассамблеей ООН|Militarization of Crimea · UN General Assembly follow-up",
@@ -9556,8 +9620,10 @@
     "claim_verification": "not_checked",
     "status": "indexed",
     "files": [
+      "atlas-documents-134.html",
       "document-library.html",
-      "sources-11.html"
+      "sources-11.html",
+      "war-documentary-atlas.html"
     ],
     "previous_files": [],
     "collection": ""
@@ -9572,8 +9638,10 @@
     "claim_verification": "not_checked",
     "status": "official_record_located",
     "files": [
+      "atlas-documents-134.html",
       "document-library.html",
-      "sources-11.html"
+      "sources-11.html",
+      "war-documentary-atlas.html"
     ],
     "previous_files": [],
     "collection": "Права людини в Криму · як датувати резолюцію|Права человека в Крыму · как датировать резолюцию|Human rights in Crimea · dating a resolution",
@@ -9590,8 +9658,10 @@
     "claim_verification": "not_checked",
     "status": "indexed",
     "files": [
+      "atlas-documents-134.html",
       "document-library.html",
-      "sources-11.html"
+      "sources-11.html",
+      "war-documentary-atlas.html"
     ],
     "previous_files": [],
     "collection": ""
@@ -9606,8 +9676,10 @@
     "claim_verification": "not_checked",
     "status": "official_record_located",
     "files": [
+      "atlas-documents-134.html",
       "document-library.html",
-      "sources-11.html"
+      "sources-11.html",
+      "war-documentary-atlas.html"
     ],
     "previous_files": [],
     "collection": "Тимчасово окупований Крим · незаконно утримувані громадяни|Временно оккупированный Крым · незаконно удерживаемые граждане|Temporarily occupied Crimea · unlawfully detained citizens",
@@ -9624,8 +9696,10 @@
     "claim_verification": "not_checked",
     "status": "indexed",
     "files": [
+      "atlas-documents-134.html",
       "document-library.html",
-      "sources-11.html"
+      "sources-11.html",
+      "war-documentary-atlas.html"
     ],
     "previous_files": [],
     "collection": ""
@@ -9640,8 +9714,10 @@
     "claim_verification": "not_checked",
     "status": "indexed",
     "files": [
+      "atlas-documents-134.html",
       "document-library.html",
-      "sources-11.html"
+      "sources-11.html",
+      "war-documentary-atlas.html"
     ],
     "previous_files": [],
     "collection": ""
@@ -9656,8 +9732,10 @@
     "claim_verification": "not_checked",
     "status": "official_record_located",
     "files": [
+      "atlas-documents-134.html",
       "document-library.html",
-      "sources-11.html"
+      "sources-11.html",
+      "war-documentary-atlas.html"
     ],
     "previous_files": [],
     "collection": "Міжнародний суд ООН · попередні заперечення у справі № 182|Международный суд ООН · предварительные возражения по делу № 182|International Court of Justice · preliminary objections in case 182",
@@ -9674,8 +9752,10 @@
     "claim_verification": "not_checked",
     "status": "official_record_located",
     "files": [
+      "atlas-documents-134.html",
       "document-library.html",
-      "sources-11.html"
+      "sources-11.html",
+      "war-documentary-atlas.html"
     ],
     "previous_files": [],
     "collection": "Підтримка тривалого миру в Україні|Поддержка прочного мира в Украине|Support for lasting peace in Ukraine",
@@ -9692,8 +9772,10 @@
     "claim_verification": "not_checked",
     "status": "indexed",
     "files": [
+      "atlas-documents-134.html",
       "document-library.html",
-      "sources-11.html"
+      "sources-11.html",
+      "war-documentary-atlas.html"
     ],
     "previous_files": [],
     "collection": ""
@@ -9708,6 +9790,7 @@
     "claim_verification": "not_checked",
     "status": "record_reviewed",
     "files": [
+      "atlas-documents-134.html",
       "document-library.html",
       "sources-11.html"
     ],
@@ -9727,6 +9810,7 @@
     "claim_verification": "not_checked",
     "status": "record_reviewed",
     "files": [
+      "atlas-documents-134.html",
       "document-library.html",
       "sources-11.html"
     ],
@@ -9746,6 +9830,7 @@
     "claim_verification": "not_checked",
     "status": "indexed",
     "files": [
+      "atlas-documents-134.html",
       "document-library.html",
       "sources-11.html"
     ],
@@ -9762,6 +9847,7 @@
     "claim_verification": "not_checked",
     "status": "record_reviewed",
     "files": [
+      "atlas-documents-134.html",
       "document-library.html",
       "sources-11.html"
     ],
@@ -9781,6 +9867,7 @@
     "claim_verification": "not_checked",
     "status": "record_reviewed",
     "files": [
+      "atlas-documents-134.html",
       "document-library.html",
       "sources-11.html"
     ],
@@ -9800,6 +9887,7 @@
     "claim_verification": "not_checked",
     "status": "record_reviewed",
     "files": [
+      "atlas-documents-134.html",
       "document-library.html",
       "sources-11.html"
     ],
@@ -9819,6 +9907,7 @@
     "claim_verification": "not_checked",
     "status": "record_reviewed",
     "files": [
+      "atlas-documents-134.html",
       "document-library.html",
       "sources-11.html"
     ],
@@ -9838,6 +9927,7 @@
     "claim_verification": "not_checked",
     "status": "record_reviewed",
     "files": [
+      "atlas-documents-134.html",
       "document-library.html",
       "sources-11.html"
     ],
@@ -9857,6 +9947,7 @@
     "claim_verification": "not_checked",
     "status": "record_reviewed",
     "files": [
+      "atlas-documents-134.html",
       "document-library.html",
       "sources-11.html"
     ],
@@ -9876,6 +9967,7 @@
     "claim_verification": "not_checked",
     "status": "indexed",
     "files": [
+      "atlas-documents-134.html",
       "document-library.html",
       "sources-11.html"
     ],
@@ -9892,6 +9984,7 @@
     "claim_verification": "not_checked",
     "status": "record_reviewed",
     "files": [
+      "atlas-documents-134.html",
       "document-library.html",
       "sources-11.html"
     ],
@@ -9911,6 +10004,7 @@
     "claim_verification": "not_checked",
     "status": "indexed",
     "files": [
+      "atlas-documents-134.html",
       "document-library.html",
       "sources-11.html"
     ],
