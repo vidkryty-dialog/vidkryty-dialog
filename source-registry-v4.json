@@ -3239,12 +3239,17 @@
     "status": "not_checked_this_pass",
     "previous_files": [],
     "files": [
-      "propaganda-12-11.html"
+      "propaganda-12-11.html",
+      "research-library.html"
     ],
     "collection": "",
     "topics": [
       "media"
-    ]
+    ],
+    "pmid": "",
+    "cite": "Wood & Porter · 2019",
+    "paper": "The elusive backfire effect: Mass attitudes’ steadfast factual adherence",
+    "pubmed": ""
   },
   {
     "id": "S183",
@@ -3986,12 +3991,17 @@
     "files": [
       "propaganda-12-02.html",
       "propaganda-12-11.html",
-      "propaganda-12-18.html"
+      "propaganda-12-18.html",
+      "research-library.html"
     ],
     "collection": "",
     "topics": [
       "media"
-    ]
+    ],
+    "pmid": "",
+    "cite": "Johnson & Seifert · 1994",
+    "paper": "Sources of the continued influence effect: When misinformation in memory affects later inferences",
+    "pubmed": ""
   },
   {
     "id": "S223",
@@ -4292,12 +4302,17 @@
       "academic/media-04-en.html",
       "academic/media-04-ru.html",
       "academic/media-04-uk.html",
-      "propaganda-12-16.html"
+      "propaganda-12-16.html",
+      "research-library.html"
     ],
     "collection": "",
     "topics": [
       "media"
-    ]
+    ],
+    "pmid": "30247057",
+    "cite": "Pennycook, Cannon & Rand · 2018",
+    "paper": "Prior exposure increases perceived accuracy of fake news",
+    "pubmed": "https://pubmed.ncbi.nlm.nih.gov/30247057/"
   },
   {
     "id": "S239",
@@ -4330,12 +4345,17 @@
     "files": [
       "propaganda-12-02.html",
       "propaganda-12-16.html",
-      "propaganda-12-20.html"
+      "propaganda-12-20.html",
+      "research-library.html"
     ],
     "collection": "",
     "topics": [
       "media"
-    ]
+    ],
+    "pmid": "35484277",
+    "cite": "Pennycook & Rand · 2022",
+    "paper": "Accuracy prompts are a replicable and generalizable approach for reducing the spread of misinformation",
+    "pubmed": "https://pubmed.ncbi.nlm.nih.gov/35484277/"
   },
   {
     "id": "S241",
@@ -4623,12 +4643,17 @@
     "previous_files": [],
     "files": [
       "media-lab-10.html",
-      "propaganda-12-16.html"
+      "propaganda-12-16.html",
+      "research-library.html"
     ],
     "collection": "",
     "topics": [
       "media"
-    ]
+    ],
+    "pmid": "32571950",
+    "cite": "Guess et al. · 2020",
+    "paper": "A digital media literacy intervention increases discernment between mainstream and false news in the United States and India",
+    "pubmed": "https://pubmed.ncbi.nlm.nih.gov/32571950/"
   },
   {
     "id": "S256",
@@ -4659,12 +4684,17 @@
     "status": "not_checked_this_pass",
     "previous_files": [],
     "files": [
-      "propaganda-12-11.html"
+      "propaganda-12-11.html",
+      "research-library.html"
     ],
     "collection": "",
     "topics": [
       "media"
-    ]
+    ],
+    "pmid": "34507996",
+    "cite": "Porter & Wood · 2021",
+    "paper": "The global effectiveness of fact-checking: Evidence from simultaneous experiments in Argentina, Nigeria, South Africa, and the United Kingdom",
+    "pubmed": "https://pubmed.ncbi.nlm.nih.gov/34507996/"
   },
   {
     "id": "S258",
@@ -5057,12 +5087,17 @@
     "previous_files": [],
     "files": [
       "propaganda-12-05.html",
-      "propaganda-12-06.html"
+      "propaganda-12-06.html",
+      "research-library.html"
     ],
     "collection": "",
     "topics": [
       "media"
-    ]
+    ],
+    "pmid": "36001675",
+    "cite": "Roozenbeek et al. · 2022",
+    "paper": "Psychological inoculation improves resilience against misinformation on social media",
+    "pubmed": "https://pubmed.ncbi.nlm.nih.gov/36001675/"
   },
   {
     "id": "S279",
@@ -9148,6 +9183,81 @@
   {
     "id": "S520",
     "url": "https://pubmed.ncbi.nlm.nih.gov/24570118/",
+    "host": "pubmed.ncbi.nlm.nih.gov",
+    "type": "academic",
+    "classification_basis": "PubMed record",
+    "availability": "not_checked",
+    "claim_verification": "not_checked",
+    "status": "indexed",
+    "files": [
+      "research-library.html"
+    ],
+    "previous_files": [],
+    "collection": ""
+  },
+  {
+    "id": "S521",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30247057/",
+    "host": "pubmed.ncbi.nlm.nih.gov",
+    "type": "academic",
+    "classification_basis": "PubMed record",
+    "availability": "not_checked",
+    "claim_verification": "not_checked",
+    "status": "indexed",
+    "files": [
+      "research-library.html"
+    ],
+    "previous_files": [],
+    "collection": ""
+  },
+  {
+    "id": "S522",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32571950/",
+    "host": "pubmed.ncbi.nlm.nih.gov",
+    "type": "academic",
+    "classification_basis": "PubMed record",
+    "availability": "not_checked",
+    "claim_verification": "not_checked",
+    "status": "indexed",
+    "files": [
+      "research-library.html"
+    ],
+    "previous_files": [],
+    "collection": ""
+  },
+  {
+    "id": "S523",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34507996/",
+    "host": "pubmed.ncbi.nlm.nih.gov",
+    "type": "academic",
+    "classification_basis": "PubMed record",
+    "availability": "not_checked",
+    "claim_verification": "not_checked",
+    "status": "indexed",
+    "files": [
+      "research-library.html"
+    ],
+    "previous_files": [],
+    "collection": ""
+  },
+  {
+    "id": "S524",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35484277/",
+    "host": "pubmed.ncbi.nlm.nih.gov",
+    "type": "academic",
+    "classification_basis": "PubMed record",
+    "availability": "not_checked",
+    "claim_verification": "not_checked",
+    "status": "indexed",
+    "files": [
+      "research-library.html"
+    ],
+    "previous_files": [],
+    "collection": ""
+  },
+  {
+    "id": "S525",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36001675/",
     "host": "pubmed.ncbi.nlm.nih.gov",
     "type": "academic",
     "classification_basis": "PubMed record",
