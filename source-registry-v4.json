@@ -177,7 +177,9 @@
     "url": "https://digitallibrary.un.org/record/3965290",
     "host": "digitallibrary.un.org",
     "files": [
+      "document-library.html",
       "documentary-chronology.html",
+      "sources-11.html",
       "war-2022-144.html"
     ],
     "status": "not_checked_this_pass",
@@ -224,7 +226,9 @@
     "url": "https://digitallibrary.un.org/record/3990673",
     "host": "digitallibrary.un.org",
     "files": [
+      "document-library.html",
       "documentary-chronology.html",
+      "sources-11.html",
       "war-chronology-v4.html",
       "war-evidence-14.html"
     ],
@@ -301,7 +305,9 @@
     "url": "https://digitallibrary.un.org/record/767883",
     "host": "digitallibrary.un.org",
     "files": [
-      "documentary-chronology.html"
+      "document-library.html",
+      "documentary-chronology.html",
+      "sources-11.html"
     ],
     "status": "not_checked_this_pass",
     "type": "institutional",
@@ -332,7 +338,9 @@
     "url": "https://digitallibrary.un.org/record/787968",
     "host": "digitallibrary.un.org",
     "files": [
-      "minsk-143.html"
+      "document-library.html",
+      "minsk-143.html",
+      "sources-11.html"
     ],
     "status": "not_checked_this_pass",
     "type": "institutional",
@@ -352,13 +360,15 @@
       "sources-11.html",
       "war-chronology-v4.html"
     ],
-    "status": "not_checked_this_pass",
+    "status": "reviewed_2026-12-28",
     "type": "legal",
     "classification_basis": "URL pattern and local context; provisional",
-    "availability": "not_checked",
+    "availability": "unconfirmed",
     "claim_verification": "not_checked",
     "previous_files": [],
-    "collection": "Доповідь Незалежної міжнародної комісії з розслідування порушень в Україні|Доклад Независимой международной комиссии по расследованию нарушений на Украине|Report of the Independent International Commission of Inquiry on Ukraine"
+    "collection": "Доповідь Незалежної міжнародної комісії з розслідування порушень в Україні|Доклад Независимой международной комиссии по расследованию нарушений на Украине|Report of the Independent International Commission of Inquiry on Ukraine",
+    "check": "unconfirmed",
+    "symbol": "A/HRC/52/62"
   },
   {
     "id": "S024",
@@ -370,13 +380,15 @@
       "sources-11.html",
       "war-documentary-atlas.html"
     ],
-    "status": "not_checked_this_pass",
+    "status": "reviewed_2026-12-28",
     "type": "legal",
     "classification_basis": "URL pattern and local context; provisional",
-    "availability": "not_checked",
+    "availability": "unconfirmed",
     "claim_verification": "not_checked",
     "previous_files": [],
-    "collection": "Територіальна цілісність України|Территориальная целостность Украины|Territorial integrity of Ukraine"
+    "collection": "Територіальна цілісність України|Территориальная целостность Украины|Territorial integrity of Ukraine",
+    "check": "unconfirmed",
+    "symbol": "A/RES/68/262"
   },
   {
     "id": "S025",
@@ -387,28 +399,33 @@
       "sources-11.html",
       "war-documentary-atlas.html"
     ],
-    "status": "not_checked_this_pass",
+    "status": "reviewed_2026-12-28",
     "type": "legal",
     "classification_basis": "URL pattern and local context; provisional",
-    "availability": "not_checked",
+    "availability": "unconfirmed",
     "claim_verification": "not_checked",
     "previous_files": [],
-    "collection": "Агресія проти України|Агрессия против Украины|Aggression against Ukraine"
+    "collection": "Агресія проти України|Агрессия против Украины|Aggression against Ukraine",
+    "check": "unconfirmed",
+    "symbol": "A/RES/ES-11/1"
   },
   {
     "id": "S026",
     "url": "https://docs.un.org/A/RES/ES-11/4",
     "host": "docs.un.org",
-    "files": [],
-    "status": "not_checked_this_pass",
+    "files": [
+      "document-library.html",
+      "sources-11.html"
+    ],
+    "status": "reviewed_2026-12-28",
     "type": "legal",
     "classification_basis": "URL pattern and local context; provisional",
-    "availability": "not_checked",
+    "availability": "unconfirmed",
     "claim_verification": "not_checked",
-    "previous_files": [
-      "international-law-lab.html"
-    ],
-    "collection": ""
+    "previous_files": [],
+    "collection": "Територіальна цілісність України та принципи Статуту ООН|Территориальная целостность Украины и принципы Устава ООН|Territorial integrity of Ukraine and UN Charter principles",
+    "check": "unconfirmed",
+    "symbol": "A/RES/ES-11/4"
   },
   {
     "id": "S027",
@@ -420,13 +437,15 @@
       "sources-11.html",
       "war-documentary-atlas.html"
     ],
-    "status": "suspected_truncated_extraction",
+    "status": "reviewed_2026-12-28",
     "type": "legal",
     "classification_basis": "URL pattern and local context; provisional",
-    "availability": "not_checked",
+    "availability": "unconfirmed",
     "claim_verification": "not_checked",
     "previous_files": [],
-    "collection": "Резолюція Ради Безпеки ООН 2202|Резолюция Совета Безопасности ООН 2202|UN Security Council resolution 2202"
+    "collection": "Резолюція Ради Безпеки ООН 2202|Резолюция Совета Безопасности ООН 2202|UN Security Council resolution 2202",
+    "check": "unconfirmed",
+    "symbol": "S/RES/2202(2015)"
   },
   {
     "id": "S028",
@@ -478,7 +497,15 @@
     "metadata_verification": "confirmed",
     "related_id": "S030",
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "cite": "Hirst, Yamashiro & Coman · 2018",
+    "paper": "Collective Memory from a Psychological Perspective",
+    "pmid": "29678236",
+    "pubmed": "https://pubmed.ncbi.nlm.nih.gov/29678236/",
+    "topics": [
+      "identity",
+      "mind"
+    ]
   },
   {
     "id": "S030",
@@ -511,7 +538,8 @@
     "previous_files": [
       "collective-memory.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": []
   },
   {
     "id": "S031",
@@ -547,7 +575,16 @@
     },
     "metadata_verification": "confirmed",
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "cite": "Kunda · 1990",
+    "paper": "The case for motivated reasoning",
+    "pmid": "2270237",
+    "pubmed": "https://pubmed.ncbi.nlm.nih.gov/2270237/",
+    "topics": [
+      "identity",
+      "peace",
+      "mind"
+    ]
   },
   {
     "id": "S032",
@@ -577,7 +614,10 @@
     },
     "metadata_verification": "confirmed",
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "mind"
+    ]
   },
   {
     "id": "S033",
@@ -606,7 +646,10 @@
     },
     "metadata_verification": "confirmed",
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "mind"
+    ]
   },
   {
     "id": "S034",
@@ -638,7 +681,14 @@
     },
     "metadata_verification": "confirmed",
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "cite": "Burger · 2009",
+    "paper": "Replicating Milgram: Would people still obey today?",
+    "pmid": "19209958",
+    "pubmed": "https://pubmed.ncbi.nlm.nih.gov/19209958/",
+    "topics": [
+      "identity"
+    ]
   },
   {
     "id": "S035",
@@ -672,7 +722,10 @@
     },
     "metadata_verification": "confirmed",
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "identity"
+    ]
   },
   {
     "id": "S036",
@@ -705,7 +758,10 @@
     },
     "metadata_verification": "confirmed",
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "identity"
+    ]
   },
   {
     "id": "S037",
@@ -720,7 +776,10 @@
     "availability": "not_checked",
     "claim_verification": "not_checked",
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "identity"
+    ]
   },
   {
     "id": "S038",
@@ -758,7 +817,15 @@
     },
     "metadata_verification": "confirmed",
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "cite": "Fazio et al. · 2015",
+    "paper": "Knowledge does not protect against illusory truth",
+    "pmid": "26301795",
+    "pubmed": "https://pubmed.ncbi.nlm.nih.gov/26301795/",
+    "topics": [
+      "media",
+      "mind"
+    ]
   },
   {
     "id": "S039",
@@ -775,7 +842,10 @@
     "availability": "not_checked",
     "claim_verification": "not_checked",
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "identity"
+    ]
   },
   {
     "id": "S040",
@@ -810,7 +880,15 @@
     },
     "metadata_verification": "confirmed",
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "cite": "Tversky & Kahneman · 1981",
+    "paper": "The framing of decisions and the psychology of choice",
+    "pmid": "7455683",
+    "pubmed": "https://pubmed.ncbi.nlm.nih.gov/7455683/",
+    "topics": [
+      "media",
+      "mind"
+    ]
   },
   {
     "id": "S041",
@@ -842,7 +920,10 @@
     },
     "metadata_verification": "confirmed",
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "mind"
+    ]
   },
   {
     "id": "S042",
@@ -877,7 +958,16 @@
     },
     "metadata_verification": "confirmed",
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "cite": "Bandura · 1999",
+    "paper": "Moral disengagement in the perpetration of inhumanities",
+    "pmid": "15661671",
+    "pubmed": "https://pubmed.ncbi.nlm.nih.gov/15661671/",
+    "topics": [
+      "identity",
+      "peace",
+      "mind"
+    ]
   },
   {
     "id": "S043",
@@ -912,7 +1002,12 @@
     },
     "metadata_verification": "confirmed",
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "media",
+      "identity",
+      "peace"
+    ]
   },
   {
     "id": "S044",
@@ -940,7 +1035,10 @@
     },
     "metadata_verification": "confirmed",
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "peace"
+    ]
   },
   {
     "id": "S045",
@@ -971,7 +1069,11 @@
     },
     "metadata_verification": "confirmed",
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "media",
+      "identity"
+    ]
   },
   {
     "id": "S046",
@@ -1124,7 +1226,8 @@
       "authoritarianism-v4.html",
       "institutions-148.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": []
   },
   {
     "id": "S056",
@@ -1139,7 +1242,8 @@
     "previous_files": [
       "institutions-148.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": []
   },
   {
     "id": "S057",
@@ -1593,7 +1697,8 @@
     "previous_files": [
       "identity-147.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": []
   },
   {
     "id": "S087",
@@ -1747,13 +1852,15 @@
       "document-library.html",
       "sources-11.html"
     ],
-    "status": "not_checked_this_pass",
+    "status": "reviewed_2026-12-28",
     "type": "institutional",
     "classification_basis": "URL pattern and local context; provisional",
-    "availability": "not_checked",
+    "availability": "unconfirmed",
     "claim_verification": "not_checked",
     "previous_files": [],
-    "collection": "Міжнародний суд ООН · справа № 182|Международный суд ООН · дело № 182|International Court of Justice · case 182"
+    "collection": "Міжнародний суд ООН · справа № 182|Международный суд ООН · дело № 182|International Court of Justice · case 182",
+    "check": "unconfirmed",
+    "symbol": "ICJ 182"
   },
   {
     "id": "S097",
@@ -1998,13 +2105,15 @@
       "document-library.html",
       "sources-11.html"
     ],
-    "status": "not_checked_this_pass",
+    "status": "reviewed_2026-12-28",
     "type": "legal",
     "classification_basis": "URL pattern and local context; provisional",
-    "availability": "not_checked",
+    "availability": "unconfirmed",
     "claim_verification": "not_checked",
     "previous_files": [],
-    "collection": "Статут ООН|Устав ООН|UN Charter"
+    "collection": "Статут ООН|Устав ООН|UN Charter",
+    "check": "unconfirmed",
+    "symbol": ""
   },
   {
     "id": "S117",
@@ -2080,6 +2189,8 @@
       "academic/history-09-en.html",
       "academic/history-09-ru.html",
       "academic/history-09-uk.html",
+      "document-library.html",
+      "sources-11.html",
       "war-chronology-v4.html"
     ],
     "status": "not_checked_this_pass",
@@ -2110,13 +2221,15 @@
       "documentary-chronology.html",
       "sources-11.html"
     ],
-    "status": "not_checked_this_pass",
+    "status": "reviewed_2026-12-28",
     "type": "legal",
     "classification_basis": "URL pattern and local context; provisional",
-    "availability": "not_checked",
+    "availability": "browser_challenge",
     "claim_verification": "not_checked",
     "previous_files": [],
-    "collection": "Акт проголошення незалежності України|Акт провозглашения независимости Украины|Act of Declaration of Independence of Ukraine"
+    "collection": "Акт проголошення незалежності України|Акт провозглашения независимости Украины|Act of Declaration of Independence of Ukraine",
+    "check": "browser",
+    "symbol": "1427-12"
   },
   {
     "id": "S126",
@@ -2126,13 +2239,15 @@
       "document-library.html",
       "sources-11.html"
     ],
-    "status": "not_checked_this_pass",
+    "status": "reviewed_2026-12-28",
     "type": "legal",
     "classification_basis": "URL pattern and local context; provisional",
-    "availability": "not_checked",
+    "availability": "browser_challenge",
     "claim_verification": "not_checked",
     "previous_files": [],
-    "collection": "Конституція України|Конституция Украины|Constitution of Ukraine"
+    "collection": "Конституція України|Конституция Украины|Constitution of Ukraine",
+    "check": "browser",
+    "symbol": "254к/96-ВР"
   },
   {
     "id": "S127",
@@ -2177,15 +2292,17 @@
     "host": "unr.uinp.gov.ua",
     "type": "institutional",
     "classification_basis": "Local catalogue or URL pattern",
-    "availability": "not_checked",
+    "availability": "opened",
     "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "status": "reviewed_2026-12-28",
     "previous_files": [],
     "files": [
       "document-library.html",
       "sources-11.html"
     ],
-    "collection": "IV Універсал Української Центральної Ради|IV Универсал Украинской Центральной рады|Fourth Universal of the Ukrainian Central Rada"
+    "collection": "IV Універсал Української Центральної Ради|IV Универсал Украинской Центральной рады|Fourth Universal of the Ukrainian Central Rada",
+    "check": "read",
+    "symbol": ""
   },
   {
     "id": "S130",
@@ -2193,15 +2310,17 @@
     "host": "digitallibrary.un.org",
     "type": "legal",
     "classification_basis": "Local catalogue or URL pattern",
-    "availability": "not_checked",
+    "availability": "unconfirmed",
     "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "status": "reviewed_2026-12-28",
     "previous_files": [],
     "files": [
       "document-library.html",
       "sources-11.html"
     ],
-    "collection": "Принципи справедливого й тривалого миру в Україні|Принципы справедливого и прочного мира на Украине|Principles for a just and lasting peace in Ukraine"
+    "collection": "Принципи справедливого й тривалого миру в Україні|Принципы справедливого и прочного мира на Украине|Principles for a just and lasting peace in Ukraine",
+    "check": "unconfirmed",
+    "symbol": "A/RES/ES-11/6"
   },
   {
     "id": "S131",
@@ -2674,7 +2793,9 @@
     "status": "not_checked_this_pass",
     "previous_files": [],
     "files": [
-      "reconciliation-15.8.html"
+      "document-library.html",
+      "reconciliation-15.8.html",
+      "sources-11.html"
     ],
     "collection": ""
   },
@@ -2779,16 +2900,20 @@
     "host": "docs.un.org",
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
-    "availability": "not_checked",
+    "availability": "unconfirmed",
     "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "status": "reviewed_2026-12-28",
     "previous_files": [],
     "files": [
       "academic/history-07-en.html",
       "academic/history-07-ru.html",
-      "academic/history-07-uk.html"
+      "academic/history-07-uk.html",
+      "document-library.html",
+      "sources-11.html"
     ],
-    "collection": ""
+    "collection": "Будапештський меморандум|Будапештский меморандум|Budapest Memorandum",
+    "check": "unconfirmed",
+    "symbol": "A/49/765"
   },
   {
     "id": "S166",
@@ -2883,9 +3008,9 @@
     "host": "documents1.worldbank.org",
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
-    "availability": "not_checked",
+    "availability": "opened",
     "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "status": "reviewed_2026-12-28",
     "previous_files": [],
     "files": [
       "academic/economy-01-en.html",
@@ -2893,9 +3018,13 @@
       "academic/economy-01-uk.html",
       "academic/history-09-en.html",
       "academic/history-09-ru.html",
-      "academic/history-09-uk.html"
+      "academic/history-09-uk.html",
+      "document-library.html",
+      "sources-11.html"
     ],
-    "collection": ""
+    "collection": "RDNA5 · оцінка шкоди та потреб відновлення України|RDNA5 · оценка ущерба и потребностей восстановления Украины|RDNA5 · Ukraine damage and recovery needs assessment",
+    "check": "read",
+    "symbol": "RDNA5"
   },
   {
     "id": "S172",
@@ -2910,7 +3039,10 @@
     "files": [
       "reconciliation-15.10.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "peace"
+    ]
   },
   {
     "id": "S173",
@@ -2925,7 +3057,10 @@
     "files": [
       "moral-disengagement.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "identity"
+    ]
   },
   {
     "id": "S174",
@@ -2940,7 +3075,10 @@
     "files": [
       "cognitive-mechanisms-atlas.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "mind"
+    ]
   },
   {
     "id": "S175",
@@ -2957,7 +3095,10 @@
       "academic/identity-01-ru.html",
       "academic/identity-01-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "identity"
+    ]
   },
   {
     "id": "S176",
@@ -2972,7 +3113,8 @@
     "files": [
       "war-justification-v4.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": []
   },
   {
     "id": "S177",
@@ -2987,7 +3129,10 @@
     "files": [
       "reconciliation-15.12.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "peace"
+    ]
   },
   {
     "id": "S178",
@@ -3002,7 +3147,10 @@
     "files": [
       "reconciliation-15.10.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "peace"
+    ]
   },
   {
     "id": "S179",
@@ -3019,7 +3167,10 @@
       "academic/media-05-ru.html",
       "academic/media-05-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "media"
+    ]
   },
   {
     "id": "S180",
@@ -3034,7 +3185,10 @@
     "files": [
       "reconciliation-15.11.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "peace"
+    ]
   },
   {
     "id": "S181",
@@ -3049,7 +3203,10 @@
     "files": [
       "propaganda-12-04.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "media"
+    ]
   },
   {
     "id": "S182",
@@ -3064,7 +3221,10 @@
     "files": [
       "propaganda-12-11.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "media"
+    ]
   },
   {
     "id": "S183",
@@ -3079,7 +3239,10 @@
     "files": [
       "cognitive-lab.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "mind"
+    ]
   },
   {
     "id": "S184",
@@ -3094,7 +3257,10 @@
     "files": [
       "moral-disengagement.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "identity"
+    ]
   },
   {
     "id": "S185",
@@ -3111,7 +3277,10 @@
       "academic/media-04-ru.html",
       "academic/media-04-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "media"
+    ]
   },
   {
     "id": "S186",
@@ -3126,7 +3295,10 @@
     "files": [
       "propaganda-12-05.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "media"
+    ]
   },
   {
     "id": "S187",
@@ -3143,7 +3315,10 @@
       "academic/media-08-ru.html",
       "academic/media-08-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "media"
+    ]
   },
   {
     "id": "S188",
@@ -3158,7 +3333,10 @@
     "files": [
       "propaganda-12-10.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "media"
+    ]
   },
   {
     "id": "S189",
@@ -3173,7 +3351,10 @@
     "files": [
       "reconciliation-15.14.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "peace"
+    ]
   },
   {
     "id": "S190",
@@ -3188,7 +3369,10 @@
     "files": [
       "reconciliation-15.6.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "peace"
+    ]
   },
   {
     "id": "S191",
@@ -3203,7 +3387,10 @@
     "files": [
       "reconciliation-15.9.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "peace"
+    ]
   },
   {
     "id": "S192",
@@ -3218,7 +3405,10 @@
     "files": [
       "propaganda-12-19.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "media"
+    ]
   },
   {
     "id": "S193",
@@ -3233,7 +3423,10 @@
     "files": [
       "reconciliation-15.16.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "peace"
+    ]
   },
   {
     "id": "S194",
@@ -3248,7 +3441,10 @@
     "files": [
       "propaganda-12-04.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "media"
+    ]
   },
   {
     "id": "S195",
@@ -3263,7 +3459,10 @@
     "files": [
       "propaganda-12-04.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "media"
+    ]
   },
   {
     "id": "S196",
@@ -3278,7 +3477,10 @@
     "files": [
       "propaganda-12-15.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "media"
+    ]
   },
   {
     "id": "S197",
@@ -3293,7 +3495,10 @@
     "files": [
       "reconciliation-15.13.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "peace"
+    ]
   },
   {
     "id": "S198",
@@ -3308,7 +3513,10 @@
     "files": [
       "propaganda-12-04.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "media"
+    ]
   },
   {
     "id": "S199",
@@ -3323,7 +3531,10 @@
     "files": [
       "reconciliation-15.12.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "peace"
+    ]
   },
   {
     "id": "S200",
@@ -3338,7 +3549,10 @@
     "files": [
       "reconciliation-15.14.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "peace"
+    ]
   },
   {
     "id": "S201",
@@ -3353,7 +3567,10 @@
     "files": [
       "reconciliation-15.10.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "peace"
+    ]
   },
   {
     "id": "S202",
@@ -3368,7 +3585,10 @@
     "files": [
       "reconciliation-15.9.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "peace"
+    ]
   },
   {
     "id": "S203",
@@ -3384,7 +3604,11 @@
       "propaganda-12-14.html",
       "visual-lab-133.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "media",
+      "mind"
+    ]
   },
   {
     "id": "S204",
@@ -3400,7 +3624,10 @@
       "cognition-149.html",
       "motivated-reasoning.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "mind"
+    ]
   },
   {
     "id": "S205",
@@ -3416,7 +3643,11 @@
       "cognitive-autonomy.html",
       "propaganda-12-17.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "media",
+      "mind"
+    ]
   },
   {
     "id": "S206",
@@ -3431,7 +3662,10 @@
     "files": [
       "reconciliation-15.7.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "peace"
+    ]
   },
   {
     "id": "S207",
@@ -3446,7 +3680,10 @@
     "files": [
       "reconciliation-15.8.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "peace"
+    ]
   },
   {
     "id": "S208",
@@ -3461,7 +3698,10 @@
     "files": [
       "reconciliation-15.14.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "peace"
+    ]
   },
   {
     "id": "S209",
@@ -3478,7 +3718,10 @@
       "academic/media-03-ru.html",
       "academic/media-03-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "media"
+    ]
   },
   {
     "id": "S210",
@@ -3493,7 +3736,10 @@
     "files": [
       "reconciliation-15.5.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "peace"
+    ]
   },
   {
     "id": "S211",
@@ -3508,7 +3754,10 @@
     "files": [
       "reconciliation-15.11.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "peace"
+    ]
   },
   {
     "id": "S212",
@@ -3523,7 +3772,10 @@
     "files": [
       "reconciliation-15.7.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "peace"
+    ]
   },
   {
     "id": "S213",
@@ -3540,7 +3792,10 @@
       "academic/media-06-ru.html",
       "academic/media-06-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "media"
+    ]
   },
   {
     "id": "S214",
@@ -3555,7 +3810,10 @@
     "files": [
       "reconciliation-15.12.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "peace"
+    ]
   },
   {
     "id": "S215",
@@ -3570,7 +3828,10 @@
     "files": [
       "reconciliation-15.4.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "peace"
+    ]
   },
   {
     "id": "S216",
@@ -3585,7 +3846,10 @@
     "files": [
       "visual-data-lab.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "mind"
+    ]
   },
   {
     "id": "S217",
@@ -3600,7 +3864,10 @@
     "files": [
       "reconciliation-15.8.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "peace"
+    ]
   },
   {
     "id": "S218",
@@ -3616,7 +3883,11 @@
       "collective-memory.html",
       "propaganda-12-02.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "media",
+      "identity"
+    ]
   },
   {
     "id": "S219",
@@ -3631,7 +3902,10 @@
     "files": [
       "conformity.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "identity"
+    ]
   },
   {
     "id": "S220",
@@ -3646,7 +3920,10 @@
     "files": [
       "propaganda-12-17.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "media"
+    ]
   },
   {
     "id": "S221",
@@ -3661,7 +3938,10 @@
     "files": [
       "cognition-149.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "mind"
+    ]
   },
   {
     "id": "S222",
@@ -3678,7 +3958,10 @@
       "propaganda-12-11.html",
       "propaganda-12-18.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "media"
+    ]
   },
   {
     "id": "S223",
@@ -3693,7 +3976,10 @@
     "files": [
       "propaganda-12-03.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "media"
+    ]
   },
   {
     "id": "S224",
@@ -3710,7 +3996,10 @@
       "academic/identity-02-ru.html",
       "academic/identity-02-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "identity"
+    ]
   },
   {
     "id": "S225",
@@ -3726,7 +4015,10 @@
       "cognition-149.html",
       "motivated-reasoning.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "mind"
+    ]
   },
   {
     "id": "S226",
@@ -3744,7 +4036,11 @@
       "academic/identity-01-uk.html",
       "reconciliation-15.7.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "identity",
+      "peace"
+    ]
   },
   {
     "id": "S227",
@@ -3760,7 +4056,10 @@
       "propaganda-12-16.html",
       "propaganda-12-20.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "media"
+    ]
   },
   {
     "id": "S228",
@@ -3775,7 +4074,10 @@
     "files": [
       "motivated-reasoning.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "mind"
+    ]
   },
   {
     "id": "S229",
@@ -3790,7 +4092,10 @@
     "files": [
       "reconciliation-15.8.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "peace"
+    ]
   },
   {
     "id": "S230",
@@ -3806,7 +4111,11 @@
       "cognitive-mechanisms-atlas.html",
       "conformity.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "identity",
+      "mind"
+    ]
   },
   {
     "id": "S231",
@@ -3821,7 +4130,10 @@
     "files": [
       "reconciliation-15.5.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "peace"
+    ]
   },
   {
     "id": "S232",
@@ -3836,7 +4148,10 @@
     "files": [
       "reconciliation-15.6.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "peace"
+    ]
   },
   {
     "id": "S233",
@@ -3851,7 +4166,10 @@
     "files": [
       "propaganda-12-19.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "media"
+    ]
   },
   {
     "id": "S234",
@@ -3868,7 +4186,10 @@
       "academic/identity-02-ru.html",
       "academic/identity-02-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "identity"
+    ]
   },
   {
     "id": "S235",
@@ -3883,7 +4204,10 @@
     "files": [
       "reconciliation-15.16.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "peace"
+    ]
   },
   {
     "id": "S236",
@@ -3901,7 +4225,10 @@
       "academic/media-01-uk.html",
       "media-lab-10.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "media"
+    ]
   },
   {
     "id": "S237",
@@ -3916,7 +4243,10 @@
     "files": [
       "reconciliation-15.14.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "peace"
+    ]
   },
   {
     "id": "S238",
@@ -3934,7 +4264,10 @@
       "academic/media-04-uk.html",
       "propaganda-12-16.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "media"
+    ]
   },
   {
     "id": "S239",
@@ -3949,7 +4282,10 @@
     "files": [
       "reconciliation-15.14.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "peace"
+    ]
   },
   {
     "id": "S240",
@@ -3966,7 +4302,10 @@
       "propaganda-12-16.html",
       "propaganda-12-20.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "media"
+    ]
   },
   {
     "id": "S241",
@@ -3981,7 +4320,10 @@
     "files": [
       "propaganda-12-05.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "media"
+    ]
   },
   {
     "id": "S242",
@@ -3998,7 +4340,10 @@
       "academic/media-04-ru.html",
       "academic/media-04-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "media"
+    ]
   },
   {
     "id": "S243",
@@ -4015,7 +4360,10 @@
       "academic/media-07-ru.html",
       "academic/media-07-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "media"
+    ]
   },
   {
     "id": "S244",
@@ -4030,7 +4378,10 @@
     "files": [
       "cognitive-autonomy.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "mind"
+    ]
   },
   {
     "id": "S245",
@@ -4047,7 +4398,10 @@
       "academic/media-10-ru.html",
       "academic/media-10-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "media"
+    ]
   },
   {
     "id": "S246",
@@ -4064,7 +4418,10 @@
       "academic/media-10-ru.html",
       "academic/media-10-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "media"
+    ]
   },
   {
     "id": "S247",
@@ -4083,7 +4440,10 @@
       "propaganda-12-18.html",
       "propaganda-12-20.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "media"
+    ]
   },
   {
     "id": "S248",
@@ -4098,7 +4458,10 @@
     "files": [
       "reconciliation-15.10.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "peace"
+    ]
   },
   {
     "id": "S249",
@@ -4113,7 +4476,10 @@
     "files": [
       "cognitive-mechanisms-atlas.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "mind"
+    ]
   },
   {
     "id": "S250",
@@ -4128,7 +4494,10 @@
     "files": [
       "reconciliation-15.8.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "peace"
+    ]
   },
   {
     "id": "S251",
@@ -4143,7 +4512,10 @@
     "files": [
       "collective-memory.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "identity"
+    ]
   },
   {
     "id": "S252",
@@ -4160,7 +4532,10 @@
       "academic/media-06-ru.html",
       "academic/media-06-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "media"
+    ]
   },
   {
     "id": "S253",
@@ -4178,7 +4553,11 @@
       "academic/media-07-uk.html",
       "moral-disengagement.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "media",
+      "identity"
+    ]
   },
   {
     "id": "S254",
@@ -4196,7 +4575,11 @@
       "academic/media-08-uk.html",
       "collective-memory.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "media",
+      "identity"
+    ]
   },
   {
     "id": "S255",
@@ -4212,7 +4595,10 @@
       "media-lab-10.html",
       "propaganda-12-16.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "media"
+    ]
   },
   {
     "id": "S256",
@@ -4227,7 +4613,10 @@
     "files": [
       "propaganda-12-17.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "media"
+    ]
   },
   {
     "id": "S257",
@@ -4242,7 +4631,10 @@
     "files": [
       "propaganda-12-11.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "media"
+    ]
   },
   {
     "id": "S258",
@@ -4257,7 +4649,10 @@
     "files": [
       "propaganda-12-04.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "media"
+    ]
   },
   {
     "id": "S259",
@@ -4273,7 +4668,11 @@
       "propaganda-12-04.html",
       "reconciliation-15.18.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "media",
+      "peace"
+    ]
   },
   {
     "id": "S260",
@@ -4288,7 +4687,10 @@
     "files": [
       "propaganda-12-05.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "media"
+    ]
   },
   {
     "id": "S261",
@@ -4305,7 +4707,10 @@
       "academic/media-05-ru.html",
       "academic/media-05-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "media"
+    ]
   },
   {
     "id": "S262",
@@ -4320,7 +4725,10 @@
     "files": [
       "cognition-149.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "mind"
+    ]
   },
   {
     "id": "S263",
@@ -4335,7 +4743,10 @@
     "files": [
       "propaganda-12-06.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "media"
+    ]
   },
   {
     "id": "S264",
@@ -4350,7 +4761,10 @@
     "files": [
       "propaganda-12-03.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "media"
+    ]
   },
   {
     "id": "S265",
@@ -4367,7 +4781,10 @@
       "academic/media-02-ru.html",
       "academic/media-02-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "media"
+    ]
   },
   {
     "id": "S266",
@@ -4384,7 +4801,10 @@
       "academic/media-05-ru.html",
       "academic/media-05-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "media"
+    ]
   },
   {
     "id": "S267",
@@ -4399,7 +4819,10 @@
     "files": [
       "reconciliation-15.19.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "peace"
+    ]
   },
   {
     "id": "S268",
@@ -4416,7 +4839,10 @@
       "academic/identity-01-ru.html",
       "academic/identity-01-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "identity"
+    ]
   },
   {
     "id": "S269",
@@ -4431,7 +4857,10 @@
     "files": [
       "reconciliation-15.17.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "peace"
+    ]
   },
   {
     "id": "S270",
@@ -4448,7 +4877,10 @@
       "academic/identity-01-ru.html",
       "academic/identity-01-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "identity"
+    ]
   },
   {
     "id": "S271",
@@ -4463,7 +4895,10 @@
     "files": [
       "propaganda-12-01.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "media"
+    ]
   },
   {
     "id": "S272",
@@ -4478,7 +4913,10 @@
     "files": [
       "propaganda-12-03.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "media"
+    ]
   },
   {
     "id": "S273",
@@ -4496,7 +4934,10 @@
       "academic/media-01-uk.html",
       "propaganda-12-01.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "media"
+    ]
   },
   {
     "id": "S274",
@@ -4513,7 +4954,10 @@
       "academic/media-08-ru.html",
       "academic/media-08-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "media"
+    ]
   },
   {
     "id": "S275",
@@ -4528,7 +4972,10 @@
     "files": [
       "reconciliation-15.6.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "peace"
+    ]
   },
   {
     "id": "S276",
@@ -4545,7 +4992,10 @@
       "academic/media-09-ru.html",
       "academic/media-09-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "media"
+    ]
   },
   {
     "id": "S277",
@@ -4560,7 +5010,10 @@
     "files": [
       "reconciliation-15.11.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "peace"
+    ]
   },
   {
     "id": "S278",
@@ -4576,7 +5029,10 @@
       "propaganda-12-05.html",
       "propaganda-12-06.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "media"
+    ]
   },
   {
     "id": "S279",
@@ -4591,7 +5047,10 @@
     "files": [
       "reconciliation-15.6.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "peace"
+    ]
   },
   {
     "id": "S280",
@@ -4608,7 +5067,10 @@
       "academic/media-10-ru.html",
       "academic/media-10-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "media"
+    ]
   },
   {
     "id": "S281",
@@ -4623,7 +5085,10 @@
     "files": [
       "reconciliation-15.9.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "peace"
+    ]
   },
   {
     "id": "S282",
@@ -4640,7 +5105,10 @@
       "academic/media-10-ru.html",
       "academic/media-10-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "media"
+    ]
   },
   {
     "id": "S283",
@@ -4657,7 +5125,10 @@
       "academic/media-06-ru.html",
       "academic/media-06-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "media"
+    ]
   },
   {
     "id": "S284",
@@ -4672,7 +5143,10 @@
     "files": [
       "visual-data-lab.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "mind"
+    ]
   },
   {
     "id": "S285",
@@ -4687,7 +5161,10 @@
     "files": [
       "reconciliation-15.5.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "peace"
+    ]
   },
   {
     "id": "S286",
@@ -4704,7 +5181,10 @@
       "academic/media-02-ru.html",
       "academic/media-02-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "media"
+    ]
   },
   {
     "id": "S287",
@@ -4719,7 +5199,10 @@
     "files": [
       "reconciliation-15.15.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "peace"
+    ]
   },
   {
     "id": "S288",
@@ -4734,7 +5217,10 @@
     "files": [
       "reconciliation-15.13.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "peace"
+    ]
   },
   {
     "id": "S289",
@@ -4749,7 +5235,10 @@
     "files": [
       "reconciliation-15.17.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "peace"
+    ]
   },
   {
     "id": "S290",
@@ -4764,7 +5253,8 @@
     "files": [
       "war-justification-v4.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": []
   },
   {
     "id": "S291",
@@ -4779,7 +5269,10 @@
     "files": [
       "reconciliation-15.15.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "peace"
+    ]
   },
   {
     "id": "S292",
@@ -4796,7 +5289,10 @@
       "reconciliation-15.20.html",
       "reconciliation-15.8.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "peace"
+    ]
   },
   {
     "id": "S293",
@@ -4811,7 +5307,10 @@
     "files": [
       "reconciliation-15.8.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "peace"
+    ]
   },
   {
     "id": "S294",
@@ -4826,7 +5325,10 @@
     "files": [
       "propaganda-12-03.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "media"
+    ]
   },
   {
     "id": "S295",
@@ -4843,7 +5345,10 @@
       "academic/media-03-ru.html",
       "academic/media-03-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "media"
+    ]
   },
   {
     "id": "S296",
@@ -4859,7 +5364,10 @@
       "reconciliation-15.11.html",
       "reconciliation-15.20.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "peace"
+    ]
   },
   {
     "id": "S297",
@@ -4874,7 +5382,10 @@
     "files": [
       "reconciliation-15.12.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "peace"
+    ]
   },
   {
     "id": "S298",
@@ -4891,7 +5402,11 @@
       "media-lab-10.html",
       "propaganda-12-12.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "media",
+      "mind"
+    ]
   },
   {
     "id": "S299",
@@ -4908,7 +5423,10 @@
       "academic/identity-01-ru.html",
       "academic/identity-01-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "identity"
+    ]
   },
   {
     "id": "S300",
@@ -4923,7 +5441,10 @@
     "files": [
       "cognitive-autonomy.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "mind"
+    ]
   },
   {
     "id": "S301",
@@ -4942,7 +5463,10 @@
       "propaganda-12-15.html",
       "war-justification-v4.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "media"
+    ]
   },
   {
     "id": "S302",
@@ -4957,7 +5481,10 @@
     "files": [
       "propaganda-12-13.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "media"
+    ]
   },
   {
     "id": "S303",
@@ -4974,7 +5501,10 @@
       "academic/media-04-ru.html",
       "academic/media-04-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "media"
+    ]
   },
   {
     "id": "S304",
@@ -4991,7 +5521,10 @@
       "academic/media-06-ru.html",
       "academic/media-06-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "media"
+    ]
   },
   {
     "id": "S305",
@@ -5006,7 +5539,10 @@
     "files": [
       "reconciliation-15.6.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "peace"
+    ]
   },
   {
     "id": "S306",
@@ -5021,7 +5557,10 @@
     "files": [
       "reconciliation-15.12.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "peace"
+    ]
   },
   {
     "id": "S307",
@@ -5036,7 +5575,10 @@
     "files": [
       "reconciliation-15.7.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "peace"
+    ]
   },
   {
     "id": "S308",
@@ -5051,7 +5593,10 @@
     "files": [
       "reconciliation-15.18.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "peace"
+    ]
   },
   {
     "id": "S309",
@@ -5066,7 +5611,10 @@
     "files": [
       "propaganda-12-03.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "media"
+    ]
   },
   {
     "id": "S310",
@@ -5081,7 +5629,10 @@
     "files": [
       "reconciliation-15.19.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "peace"
+    ]
   },
   {
     "id": "S311",
@@ -5098,7 +5649,10 @@
       "academic/media-03-ru.html",
       "academic/media-03-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "media"
+    ]
   },
   {
     "id": "S312",
@@ -5115,7 +5669,10 @@
       "academic/media-09-ru.html",
       "academic/media-09-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "media"
+    ]
   },
   {
     "id": "S313",
@@ -5130,7 +5687,10 @@
     "files": [
       "reconciliation-15.18.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "peace"
+    ]
   },
   {
     "id": "S314",
@@ -5145,7 +5705,10 @@
     "files": [
       "propaganda-12-09.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "media"
+    ]
   },
   {
     "id": "S315",
@@ -5160,7 +5723,10 @@
     "files": [
       "reconciliation-15.10.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "peace"
+    ]
   },
   {
     "id": "S316",
@@ -5175,7 +5741,10 @@
     "files": [
       "propaganda-12-06.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "media"
+    ]
   },
   {
     "id": "S317",
@@ -5190,7 +5759,10 @@
     "files": [
       "propaganda-12-06.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "media"
+    ]
   },
   {
     "id": "S318",
@@ -5207,7 +5779,10 @@
       "academic/media-05-ru.html",
       "academic/media-05-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "media"
+    ]
   },
   {
     "id": "S319",
@@ -5222,7 +5797,10 @@
     "files": [
       "propaganda-12-05.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "media"
+    ]
   },
   {
     "id": "S320",
@@ -5237,7 +5815,10 @@
     "files": [
       "reconciliation-15.17.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "peace"
+    ]
   },
   {
     "id": "S321",
@@ -5252,7 +5833,10 @@
     "files": [
       "reconciliation-15.4.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "peace"
+    ]
   },
   {
     "id": "S322",
@@ -5267,7 +5851,10 @@
     "files": [
       "reconciliation-15.18.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "peace"
+    ]
   },
   {
     "id": "S323",
@@ -5282,7 +5869,10 @@
     "files": [
       "reconciliation-15.19.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "peace"
+    ]
   },
   {
     "id": "S324",
@@ -5298,7 +5888,11 @@
       "cognitive-autonomy.html",
       "propaganda-12-17.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "media",
+      "mind"
+    ]
   },
   {
     "id": "S325",
@@ -5313,7 +5907,10 @@
     "files": [
       "reconciliation-15.10.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "peace"
+    ]
   },
   {
     "id": "S326",
@@ -5328,7 +5925,10 @@
     "files": [
       "propaganda-12-02.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "media"
+    ]
   },
   {
     "id": "S327",
@@ -5343,7 +5943,10 @@
     "files": [
       "reconciliation-15.9.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "peace"
+    ]
   },
   {
     "id": "S328",
@@ -5358,7 +5961,10 @@
     "files": [
       "reconciliation-15.9.html"
     ],
-    "collection": ""
+    "collection": "",
+    "topics": [
+      "peace"
+    ]
   },
   {
     "id": "S329",
@@ -8019,8 +8625,10 @@
       "academic/identity-01-en.html",
       "academic/identity-01-ru.html",
       "academic/identity-01-uk.html",
+      "document-library.html",
       "reconciliation-15.17.html",
-      "reconciliation-15.20.html"
+      "reconciliation-15.20.html",
+      "sources-11.html"
     ],
     "collection": ""
   },
@@ -8264,6 +8872,106 @@
       "academic/history-07-en.html",
       "academic/history-07-ru.html",
       "academic/history-07-uk.html"
+    ],
+    "collection": ""
+  },
+  {
+    "id": "S505",
+    "url": "https://digitallibrary.un.org/record/4048787?ln=en&v=pdf",
+    "host": "digitallibrary.un.org",
+    "type": "institutional",
+    "classification_basis": "Local catalogue or URL pattern",
+    "availability": "indexed_only",
+    "claim_verification": "not_checked",
+    "status": "reviewed_2026-12-28",
+    "check": "index",
+    "symbol": "A/HRC/55/66",
+    "previous_files": [],
+    "files": [
+      "document-library.html",
+      "sources-11.html"
+    ],
+    "collection": "Комісія ООН з розслідування порушень в Україні · доповідь 2024 року|Комиссия ООН по расследованию нарушений в Украине · доклад 2024 года|UN Commission of Inquiry on Ukraine · 2024 report"
+  },
+  {
+    "id": "S506",
+    "url": "https://digitallibrary.un.org/record/4076916/files/A_RES_ES-11_7-EN.pdf?ln=en",
+    "host": "digitallibrary.un.org",
+    "type": "legal",
+    "classification_basis": "Local catalogue or URL pattern",
+    "availability": "indexed_only",
+    "claim_verification": "not_checked",
+    "status": "reviewed_2026-12-28",
+    "check": "index",
+    "symbol": "A/RES/ES-11/7",
+    "previous_files": [],
+    "files": [
+      "document-library.html",
+      "sources-11.html"
+    ],
+    "collection": "Резолюція Генасамблеї ООН про справедливий і тривалий мир в Україні|Резолюция Генассамблеи ООН о справедливом и прочном мире в Украине|General Assembly resolution on a just and lasting peace in Ukraine"
+  },
+  {
+    "id": "S507",
+    "url": "https://digitallibrary.un.org/record/169471/files/A_49_765_S_1994_1399-EN.pdf",
+    "host": "digitallibrary.un.org",
+    "type": "other",
+    "classification_basis": "Local catalogue or URL pattern",
+    "availability": "not_checked",
+    "claim_verification": "not_checked",
+    "status": "not_checked_this_pass",
+    "previous_files": [],
+    "files": [
+      "document-library.html",
+      "sources-11.html"
+    ],
+    "collection": ""
+  },
+  {
+    "id": "S508",
+    "url": "https://digitallibrary.un.org/record/4027584?ln=en",
+    "host": "digitallibrary.un.org",
+    "type": "other",
+    "classification_basis": "Local catalogue or URL pattern",
+    "availability": "not_checked",
+    "claim_verification": "not_checked",
+    "status": "not_checked_this_pass",
+    "previous_files": [],
+    "files": [
+      "document-library.html",
+      "sources-11.html"
+    ],
+    "collection": ""
+  },
+  {
+    "id": "S509",
+    "url": "https://documents.un.org/doc/undoc/gen/n23/235/33/pdf/n2323533.pdf#page=43",
+    "host": "documents.un.org",
+    "type": "other",
+    "classification_basis": "Local catalogue or URL pattern",
+    "availability": "not_checked",
+    "claim_verification": "not_checked",
+    "status": "not_checked_this_pass",
+    "previous_files": [],
+    "files": [
+      "document-library.html",
+      "sources-11.html"
+    ],
+    "collection": ""
+  },
+  {
+    "id": "S510",
+    "url": "https://www.president.gov.ua/ua/documents/constitution/konstituciya-ukrayini-rozdil-i",
+    "host": "www.president.gov.ua",
+    "type": "other",
+    "classification_basis": "Local catalogue or URL pattern",
+    "availability": "not_checked",
+    "claim_verification": "not_checked",
+    "status": "not_checked_this_pass",
+    "previous_files": [],
+    "files": [
+      "document-library.html",
+      "sources-11.html"
     ],
     "collection": ""
   }
