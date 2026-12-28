@@ -471,7 +471,8 @@
       "academic/identity-01-ru.html",
       "academic/identity-01-uk.html",
       "cognitive-lab.html",
-      "collective-memory.html"
+      "collective-memory.html",
+      "research-library.html"
     ],
     "status": "not_checked_this_pass",
     "type": "academic",
@@ -552,6 +553,7 @@
       "cognitive-mechanisms-atlas.html",
       "motivated-reasoning.html",
       "reconciliation-15.4.html",
+      "research-library.html",
       "scientific-foundations.html"
     ],
     "status": "not_checked_this_pass",
@@ -658,7 +660,8 @@
     "files": [
       "academic/identity-02-en.html",
       "academic/identity-02-ru.html",
-      "academic/identity-02-uk.html"
+      "academic/identity-02-uk.html",
+      "research-library.html"
     ],
     "status": "not_checked_this_pass",
     "type": "academic",
@@ -791,6 +794,7 @@
       "academic/media-04-uk.html",
       "cognitive-lab.html",
       "propaganda-12-02.html",
+      "research-library.html",
       "scientific-foundations.html"
     ],
     "status": "not_checked_this_pass",
@@ -856,6 +860,7 @@
       "academic/media-01-ru.html",
       "academic/media-01-uk.html",
       "cognitive-visual-lab.html",
+      "research-library.html",
       "scientific-foundations.html"
     ],
     "status": "not_checked_this_pass",
@@ -935,7 +940,8 @@
       "academic/identity-02-uk.html",
       "cognitive-mechanisms-atlas.html",
       "moral-disengagement.html",
-      "reconciliation-15.4.html"
+      "reconciliation-15.4.html",
+      "research-library.html"
     ],
     "status": "not_checked_this_pass",
     "type": "academic",
@@ -1216,16 +1222,15 @@
     "id": "S055",
     "url": "https://pubmed.ncbi.nlm.nih.gov/19209958/",
     "host": "pubmed.ncbi.nlm.nih.gov",
-    "files": [],
+    "files": [
+      "research-library.html"
+    ],
     "status": "not_checked_this_pass",
     "type": "academic",
     "classification_basis": "URL pattern and local context; provisional",
     "availability": "not_checked",
     "claim_verification": "not_checked",
-    "previous_files": [
-      "authoritarianism-v4.html",
-      "institutions-148.html"
-    ],
+    "previous_files": [],
     "collection": "",
     "topics": []
   },
@@ -8973,6 +8978,81 @@
       "document-library.html",
       "sources-11.html"
     ],
+    "collection": ""
+  },
+  {
+    "id": "S511",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/15661671/",
+    "host": "pubmed.ncbi.nlm.nih.gov",
+    "type": "academic",
+    "classification_basis": "PubMed record",
+    "availability": "not_checked",
+    "claim_verification": "not_checked",
+    "status": "indexed",
+    "files": [
+      "research-library.html"
+    ],
+    "previous_files": [],
+    "collection": ""
+  },
+  {
+    "id": "S512",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/2270237/",
+    "host": "pubmed.ncbi.nlm.nih.gov",
+    "type": "academic",
+    "classification_basis": "PubMed record",
+    "availability": "not_checked",
+    "claim_verification": "not_checked",
+    "status": "indexed",
+    "files": [
+      "research-library.html"
+    ],
+    "previous_files": [],
+    "collection": ""
+  },
+  {
+    "id": "S513",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26301795/",
+    "host": "pubmed.ncbi.nlm.nih.gov",
+    "type": "academic",
+    "classification_basis": "PubMed record",
+    "availability": "not_checked",
+    "claim_verification": "not_checked",
+    "status": "indexed",
+    "files": [
+      "research-library.html"
+    ],
+    "previous_files": [],
+    "collection": ""
+  },
+  {
+    "id": "S514",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29678236/",
+    "host": "pubmed.ncbi.nlm.nih.gov",
+    "type": "academic",
+    "classification_basis": "PubMed record",
+    "availability": "not_checked",
+    "claim_verification": "not_checked",
+    "status": "indexed",
+    "files": [
+      "research-library.html"
+    ],
+    "previous_files": [],
+    "collection": ""
+  },
+  {
+    "id": "S515",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/7455683/",
+    "host": "pubmed.ncbi.nlm.nih.gov",
+    "type": "academic",
+    "classification_basis": "PubMed record",
+    "availability": "not_checked",
+    "claim_verification": "not_checked",
+    "status": "indexed",
+    "files": [
+      "research-library.html"
+    ],
+    "previous_files": [],
     "collection": ""
   }
 ]
