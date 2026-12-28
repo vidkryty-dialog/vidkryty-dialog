@@ -1285,15 +1285,15 @@
     "id": "S058",
     "url": "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
     "host": "tile.openstreetmap.org",
-    "files": [
-      "atlas-07.html"
-    ],
+    "files": [],
     "status": "template",
     "type": "template",
     "classification_basis": "URL pattern and local context; provisional",
     "availability": "not_checked",
     "claim_verification": "not_checked",
-    "previous_files": [],
+    "previous_files": [
+      "atlas-07.html"
+    ],
     "collection": ""
   },
   {
@@ -1664,30 +1664,30 @@
     "id": "S083",
     "url": "https://unpkg.com/leaflet@1.9.4/dist/leaflet.css",
     "host": "unpkg.com",
-    "files": [
-      "atlas-07.html"
-    ],
+    "files": [],
     "status": "not_checked_this_pass",
     "type": "technical",
     "classification_basis": "URL pattern and local context; provisional",
     "availability": "not_checked",
     "claim_verification": "not_checked",
-    "previous_files": [],
+    "previous_files": [
+      "atlas-07.html"
+    ],
     "collection": ""
   },
   {
     "id": "S084",
     "url": "https://unpkg.com/leaflet@1.9.4/dist/leaflet.js",
     "host": "unpkg.com",
-    "files": [
-      "atlas-07.html"
-    ],
+    "files": [],
     "status": "not_checked_this_pass",
     "type": "technical",
     "classification_basis": "URL pattern and local context; provisional",
     "availability": "not_checked",
     "claim_verification": "not_checked",
-    "previous_files": [],
+    "previous_files": [
+      "atlas-07.html"
+    ],
     "collection": ""
   },
   {
@@ -1789,7 +1789,6 @@
       "academic/history-01-en.html",
       "academic/history-01-ru.html",
       "academic/history-01-uk.html",
-      "atlas-07.html",
       "atlas-documents-134.html",
       "document-library.html",
       "sources-11.html"
@@ -9914,6 +9913,186 @@
     "files": [
       "document-library.html",
       "sources-11.html"
+    ],
+    "previous_files": [],
+    "collection": ""
+  },
+  {
+    "id": "S560",
+    "url": "https://old.archives.gov.ua/Sections/Orlyk_konst/index_p.php",
+    "host": "old.archives.gov.ua",
+    "type": "reference",
+    "classification_basis": "Historical atlas",
+    "availability": "not_checked",
+    "claim_verification": "not_checked",
+    "status": "indexed",
+    "files": [
+      "atlas-07.html"
+    ],
+    "previous_files": [],
+    "collection": ""
+  },
+  {
+    "id": "S561",
+    "url": "https://uinp.gov.ua/index.php/istorychnyy-kalendar/sichen/22/1919-progoloshennya-akta-zluky",
+    "host": "uinp.gov.ua",
+    "type": "reference",
+    "classification_basis": "Historical atlas",
+    "availability": "not_checked",
+    "claim_verification": "not_checked",
+    "status": "indexed",
+    "files": [
+      "atlas-07.html"
+    ],
+    "previous_files": [],
+    "collection": ""
+  },
+  {
+    "id": "S562",
+    "url": "https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CC%5CH%5CChyhyryn.htm",
+    "host": "www.encyclopediaofukraine.com",
+    "type": "reference",
+    "classification_basis": "Historical atlas",
+    "availability": "not_checked",
+    "claim_verification": "not_checked",
+    "status": "indexed",
+    "files": [
+      "atlas-07.html"
+    ],
+    "previous_files": [],
+    "collection": ""
+  },
+  {
+    "id": "S563",
+    "url": "https://www.encyclopediaofukraine.com/pages%5CH%5CI%5CHistoryofUkraine.htm",
+    "host": "www.encyclopediaofukraine.com",
+    "type": "reference",
+    "classification_basis": "Historical atlas",
+    "availability": "not_checked",
+    "claim_verification": "not_checked",
+    "status": "indexed",
+    "files": [
+      "atlas-07.html"
+    ],
+    "previous_files": [],
+    "collection": ""
+  },
+  {
+    "id": "S564",
+    "url": "https://www.encyclopediaofukraine.com/pages%5CK%5CH%5CKharkiv.htm",
+    "host": "www.encyclopediaofukraine.com",
+    "type": "reference",
+    "classification_basis": "Historical atlas",
+    "availability": "not_checked",
+    "claim_verification": "not_checked",
+    "status": "indexed",
+    "files": [
+      "atlas-07.html"
+    ],
+    "previous_files": [],
+    "collection": ""
+  },
+  {
+    "id": "S565",
+    "url": "https://www.openstreetmap.org/#map=10/44.95/34.1",
+    "host": "www.openstreetmap.org",
+    "type": "reference",
+    "classification_basis": "Historical atlas",
+    "availability": "not_checked",
+    "claim_verification": "not_checked",
+    "status": "indexed",
+    "files": [
+      "atlas-07.html"
+    ],
+    "previous_files": [],
+    "collection": ""
+  },
+  {
+    "id": "S566",
+    "url": "https://www.openstreetmap.org/#map=10/46.83/29.48",
+    "host": "www.openstreetmap.org",
+    "type": "reference",
+    "classification_basis": "Historical atlas",
+    "availability": "not_checked",
+    "claim_verification": "not_checked",
+    "status": "indexed",
+    "files": [
+      "atlas-07.html"
+    ],
+    "previous_files": [],
+    "collection": ""
+  },
+  {
+    "id": "S567",
+    "url": "https://www.openstreetmap.org/#map=10/49.08/32.67",
+    "host": "www.openstreetmap.org",
+    "type": "reference",
+    "classification_basis": "Historical atlas",
+    "availability": "not_checked",
+    "claim_verification": "not_checked",
+    "status": "indexed",
+    "files": [
+      "atlas-07.html"
+    ],
+    "previous_files": [],
+    "collection": ""
+  },
+  {
+    "id": "S568",
+    "url": "https://www.openstreetmap.org/#map=10/49.99/36.23",
+    "host": "www.openstreetmap.org",
+    "type": "reference",
+    "classification_basis": "Historical atlas",
+    "availability": "not_checked",
+    "claim_verification": "not_checked",
+    "status": "indexed",
+    "files": [
+      "atlas-07.html"
+    ],
+    "previous_files": [],
+    "collection": ""
+  },
+  {
+    "id": "S569",
+    "url": "https://www.openstreetmap.org/#map=10/50.45/30.52",
+    "host": "www.openstreetmap.org",
+    "type": "reference",
+    "classification_basis": "Historical atlas",
+    "availability": "not_checked",
+    "claim_verification": "not_checked",
+    "status": "indexed",
+    "files": [
+      "atlas-07.html"
+    ],
+    "previous_files": [],
+    "collection": ""
+  },
+  {
+    "id": "S570",
+    "url": "https://www.openstreetmap.org/#map=10/52.4/23.0",
+    "host": "www.openstreetmap.org",
+    "type": "reference",
+    "classification_basis": "Historical atlas",
+    "availability": "not_checked",
+    "claim_verification": "not_checked",
+    "status": "indexed",
+    "files": [
+      "atlas-07.html"
+    ],
+    "previous_files": [],
+    "collection": ""
+  },
+  {
+    "id": "S571",
+    "url": "https://www.uinp.gov.ua/istorychnyy-kalendar/lyutyy/24/2022-pochatok-povnomasshtabnogo-vtorgnennya-rf-v-ukrayinu",
+    "host": "www.uinp.gov.ua",
+    "type": "reference",
+    "classification_basis": "Historical atlas",
+    "availability": "not_checked",
+    "claim_verification": "not_checked",
+    "status": "indexed",
+    "files": [
+      "atlas-07.html"
     ],
     "previous_files": [],
     "collection": ""
