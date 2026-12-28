@@ -8976,14 +8976,19 @@
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
     "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "status": "record_reviewed",
     "previous_files": [],
     "files": [
       "academic/history-06-en.html",
       "academic/history-06-ru.html",
-      "academic/history-06-uk.html"
+      "academic/history-06-uk.html",
+      "document-library.html",
+      "sources-11.html"
     ],
-    "collection": ""
+    "collection": "Декларація про державний суверенітет України|Декларация о государственном суверенитете Украины|Declaration of State Sovereignty of Ukraine",
+    "symbol": "55-XII",
+    "check": "unconfirmed",
+    "form": "Офіційний текст · Верховна Рада|Официальный текст · Верховная Рада|Official text · Verkhovna Rada"
   },
   {
     "id": "S504",
@@ -9684,6 +9689,225 @@
     "host": "docs.un.org",
     "type": "legal",
     "classification_basis": "Official document or catalogue",
+    "availability": "not_checked",
+    "claim_verification": "not_checked",
+    "status": "indexed",
+    "files": [
+      "document-library.html",
+      "sources-11.html"
+    ],
+    "previous_files": [],
+    "collection": ""
+  },
+  {
+    "id": "S548",
+    "url": "https://litopys.org.ua/litop/lit08.htm",
+    "host": "litopys.org.ua",
+    "type": "reference",
+    "classification_basis": "Historical edition or archival collection",
+    "availability": "not_checked",
+    "claim_verification": "not_checked",
+    "status": "record_reviewed",
+    "files": [
+      "document-library.html",
+      "sources-11.html"
+    ],
+    "previous_files": [],
+    "collection": "Київська Русь · Ярослав і книжна справа|Киевская Русь · Ярослав и книжное дело|Kyivan Rus · Yaroslav and books",
+    "symbol": "",
+    "check": "record",
+    "form": "Літописний переклад|Перевод летописи|Chronicle in translation"
+  },
+  {
+    "id": "S549",
+    "url": "https://litopys.org.ua/litop/lit24.htm",
+    "host": "litopys.org.ua",
+    "type": "reference",
+    "classification_basis": "Historical edition or archival collection",
+    "availability": "not_checked",
+    "claim_verification": "not_checked",
+    "status": "record_reviewed",
+    "files": [
+      "document-library.html",
+      "sources-11.html"
+    ],
+    "previous_files": [],
+    "collection": "Галицько-Волинська держава · коронація Данила|Галицко-Волынское государство · коронация Даниила|Galicia–Volhynia · Danylo’s coronation",
+    "symbol": "",
+    "check": "record",
+    "form": "Літописний переклад|Перевод летописи|Chronicle in translation"
+  },
+  {
+    "id": "S550",
+    "url": "https://www.uinp.gov.ua/istorychnyy-kalendar/zhovten/7/1253-koronaciya-knyazya-danyla",
+    "host": "www.uinp.gov.ua",
+    "type": "reference",
+    "classification_basis": "Historical edition or archival collection",
+    "availability": "not_checked",
+    "claim_verification": "not_checked",
+    "status": "indexed",
+    "files": [
+      "document-library.html",
+      "sources-11.html"
+    ],
+    "previous_files": [],
+    "collection": ""
+  },
+  {
+    "id": "S551",
+    "url": "https://cdiak.archives.gov.ua/v_do_Dnya_Konstytucii_2022.php",
+    "host": "cdiak.archives.gov.ua",
+    "type": "reference",
+    "classification_basis": "Historical edition or archival collection",
+    "availability": "not_checked",
+    "claim_verification": "not_checked",
+    "status": "record_reviewed",
+    "files": [
+      "document-library.html",
+      "sources-11.html"
+    ],
+    "previous_files": [],
+    "collection": "Пилип Орлик і Військо Запорозьке · договірні статті|Филипп Орлик и Войско Запорожское · договорные статьи|Pylyp Orlyk and the Zaporozhian Host · articles of agreement",
+    "symbol": "",
+    "check": "record",
+    "form": "Архівна виставка · копії|Архивная выставка · копии|Archival exhibition · copies"
+  },
+  {
+    "id": "S552",
+    "url": "https://irbis-nbuv.gov.ua/dlib/item/0000038",
+    "host": "irbis-nbuv.gov.ua",
+    "type": "reference",
+    "classification_basis": "Historical edition or archival collection",
+    "availability": "not_checked",
+    "claim_verification": "not_checked",
+    "status": "record_reviewed",
+    "files": [
+      "document-library.html",
+      "sources-11.html"
+    ],
+    "previous_files": [],
+    "collection": "Перше видання «Кобзаря» Тараса Шевченка|Первое издание «Кобзаря» Тараса Шевченко|First edition of Taras Shevchenko’s Kobzar",
+    "symbol": "",
+    "check": "record",
+    "form": "Цифрова копія видання|Цифровая копия издания|Digitised edition"
+  },
+  {
+    "id": "S553",
+    "url": "https://cdiak.archives.gov.ua/v_do_dnia_ukrainskoi_movy.php",
+    "host": "cdiak.archives.gov.ua",
+    "type": "reference",
+    "classification_basis": "Historical edition or archival collection",
+    "availability": "not_checked",
+    "claim_verification": "not_checked",
+    "status": "record_reviewed",
+    "files": [
+      "document-library.html",
+      "sources-11.html"
+    ],
+    "previous_files": [],
+    "collection": "Валуєвський циркуляр і обмеження українського друку|Валуевский циркуляр и ограничения украинской печати|The Valuev Circular and restrictions on Ukrainian publishing",
+    "symbol": "",
+    "check": "record",
+    "form": "Архівна виставка · історичний контекст|Архивная выставка · исторический контекст|Archival exhibition · historical context"
+  },
+  {
+    "id": "S554",
+    "url": "https://unr.uinp.gov.ua/documents/listivka-iii-universal-ukrainskoi-tsentralnoi-radi-pro-progoloshennya-ukrainskoi-narodnoi-respubliki-20-listopada-1917-r",
+    "host": "unr.uinp.gov.ua",
+    "type": "reference",
+    "classification_basis": "Historical edition or archival collection",
+    "availability": "not_checked",
+    "claim_verification": "not_checked",
+    "status": "record_reviewed",
+    "files": [
+      "document-library.html",
+      "sources-11.html"
+    ],
+    "previous_files": [],
+    "collection": "III Універсал Української Центральної Ради|III Универсал Украинской Центральной рады|Third Universal of the Ukrainian Central Rada",
+    "symbol": "",
+    "check": "record",
+    "form": "Листівка · цифрова копія|Листовка · цифровая копия|Leaflet · digital copy"
+  },
+  {
+    "id": "S555",
+    "url": "https://cdiak.archives.gov.ua/v_do_Dnya_Derzhavnosti.php",
+    "host": "cdiak.archives.gov.ua",
+    "type": "reference",
+    "classification_basis": "Historical edition or archival collection",
+    "availability": "not_checked",
+    "claim_verification": "not_checked",
+    "status": "record_reviewed",
+    "files": [
+      "document-library.html",
+      "sources-11.html"
+    ],
+    "previous_files": [],
+    "collection": "Акт Злуки УНР і ЗУНР|Акт объединения УНР и ЗУНР|Unification of the two Ukrainian republics",
+    "symbol": "ЦДАВО · 1429/1/5",
+    "check": "record",
+    "form": "Архівна виставка · Універсал|Архивная выставка · Универсал|Archival exhibition · Universal"
+  },
+  {
+    "id": "S556",
+    "url": "https://dn.archives.gov.ua/vystavka-onlajn-do-90-yi-richnyczi-golodomoru-1932-1933-rr-genoczydu-ukrayinskogo-narodu/",
+    "host": "dn.archives.gov.ua",
+    "type": "reference",
+    "classification_basis": "Historical edition or archival collection",
+    "availability": "not_checked",
+    "claim_verification": "not_checked",
+    "status": "record_reviewed",
+    "files": [
+      "document-library.html",
+      "sources-11.html"
+    ],
+    "previous_files": [],
+    "collection": "Голодомор · постанова № 22 про «чорну дошку»|Голодомор · постановление № 22 о «чёрной доске»|Holodomor · regional decision No. 22 on blacklisting",
+    "symbol": "№ 22",
+    "check": "record",
+    "form": "Регіональна постанова · архівна виставка|Региональное постановление · архивная выставка|Regional decision · archival exhibition"
+  },
+  {
+    "id": "S557",
+    "url": "https://osvita.rada.gov.ua/news/main_news/73877.html",
+    "host": "osvita.rada.gov.ua",
+    "type": "reference",
+    "classification_basis": "Historical edition or archival collection",
+    "availability": "not_checked",
+    "claim_verification": "not_checked",
+    "status": "indexed",
+    "files": [
+      "document-library.html",
+      "sources-11.html"
+    ],
+    "previous_files": [],
+    "collection": ""
+  },
+  {
+    "id": "S558",
+    "url": "https://old.archives.gov.ua/Sections/28_Nez/",
+    "host": "old.archives.gov.ua",
+    "type": "reference",
+    "classification_basis": "Historical edition or archival collection",
+    "availability": "not_checked",
+    "claim_verification": "not_checked",
+    "status": "record_reviewed",
+    "files": [
+      "document-library.html",
+      "sources-11.html"
+    ],
+    "previous_files": [],
+    "collection": "Всеукраїнський референдум про незалежність|Всеукраинский референдум о независимости|Ukraine’s independence referendum",
+    "symbol": "",
+    "check": "record",
+    "form": "Протокол ЦВК · архівна виставка|Протокол ЦИК · архивная выставка|Central Election Commission protocol · archival exhibition"
+  },
+  {
+    "id": "S559",
+    "url": "https://www.cvk.gov.ua/wp-content/uploads/2020/06/2012_3_Visnik_Cvk.pdf#page=77",
+    "host": "www.cvk.gov.ua",
+    "type": "reference",
+    "classification_basis": "Historical edition or archival collection",
     "availability": "not_checked",
     "claim_verification": "not_checked",
     "status": "indexed",
