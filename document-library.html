@@ -41,6 +41,7 @@ function render(){
  if(r.alt)node(f,'a',r.altName?t(r.altName)+' ↗':r.symbol==='ICJ 182'&&r.id!=='S096'?t('Резюме суду ↗|Резюме суда ↗|Court summary ↗'):r.id==='S048'?t('Пресреліз ↗|Пресс-релиз ↗|Press release ↗'):r.id==='S092'?t('Досьє МКС ↗|Досье МУС ↗|ICC situation ↗'):r.id==='S096'?t('Звіт суду ↗|Отчёт суда ↗|Court report ↗'):r.id==='S171'?t('Пресреліз ↗|Пресс-релиз ↗|Press release ↗'):t('Інше офіційне посилання ↗|Другая официальная ссылка ↗|Other official link ↗'),r.alt);
  if(mode&&r.mod!==names[0])node(f,'a',t('Контрольне запитання|Контрольный вопрос|Study question'),url(0,r.id));node(f,'a',mode?t('До заняття|К занятию|Related lesson'):t('У хронології|В хронологии|In timeline'),mode&&r.mod!==names[0]?r.mod.replace('-uk.html','-'+code()+'.html'):url(1-mode,r.id));
  if(r.form)node(f,'a',t('1.10 · Перевірка міфів|1.10 · Проверка мифов|1.10 · Checking myths'),'academic/history-10-'+code()+'.html');
+ if(r.date>='1990')node(f,'a',t('Хронологія дат|Хронология дат|Timeline'),'documentary-chronology.html#'+code()+'-'+r.id);
  if(r.date>='2014')node(f,'a',t('Показати на мапах|Показать на картах|View on maps'),'war-documentary-atlas.html#'+code()+'-'+r.id);
  node(f,'a',t('Порівняти|Сравнить|Compare'),'atlas-documents-134.html#'+code()+'-'+r.id);node(f,'a',t('Реєстр|Реестр|Registry')+' · '+r.id,url(2,r.id))
  }}

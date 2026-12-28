@@ -26,6 +26,7 @@
     "files": [
       "atlas-documents-134.html",
       "document-library.html",
+      "documentary-chronology.html",
       "sources-11.html",
       "war-chronology-v4.html",
       "war-documentary-atlas.html"
@@ -87,15 +88,15 @@
     "id": "S006",
     "url": "https://commons.wikimedia.org/wiki/File:",
     "host": "commons.wikimedia.org",
-    "files": [
-      "documentary-photo-catalog.html"
-    ],
+    "files": [],
     "status": "template",
     "type": "template",
     "classification_basis": "URL pattern and local context; provisional",
     "availability": "not_checked",
     "claim_verification": "not_checked",
-    "previous_files": [],
+    "previous_files": [
+      "documentary-photo-catalog.html"
+    ],
     "collection": ""
   },
   {
@@ -350,6 +351,7 @@
     "files": [
       "atlas-documents-134.html",
       "document-library.html",
+      "documentary-chronology.html",
       "minsk-143.html",
       "sources-11.html",
       "war-documentary-atlas.html"
@@ -392,6 +394,7 @@
       "atlas-07.html",
       "atlas-documents-134.html",
       "document-library.html",
+      "documentary-chronology.html",
       "sources-11.html",
       "war-documentary-atlas.html"
     ],
@@ -412,6 +415,7 @@
     "files": [
       "atlas-documents-134.html",
       "document-library.html",
+      "documentary-chronology.html",
       "sources-11.html",
       "war-documentary-atlas.html"
     ],
@@ -432,6 +436,7 @@
     "files": [
       "atlas-documents-134.html",
       "document-library.html",
+      "documentary-chronology.html",
       "sources-11.html",
       "war-documentary-atlas.html"
     ],
@@ -1147,6 +1152,7 @@
     "files": [
       "atlas-documents-134.html",
       "document-library.html",
+      "documentary-chronology.html",
       "sources-11.html",
       "war-2014-142.html",
       "war-documentary-atlas.html"
@@ -1809,6 +1815,7 @@
       "academic/history-01-ru.html",
       "academic/history-01-uk.html",
       "document-library.html",
+      "documentary-chronology.html",
       "sources-11.html"
     ],
     "status": "not_checked_this_pass",
@@ -1826,6 +1833,7 @@
     "files": [
       "atlas-documents-134.html",
       "document-library.html",
+      "documentary-chronology.html",
       "sources-11.html",
       "war-chronology-v4.html",
       "war-documentary-atlas.html"
@@ -1895,6 +1903,7 @@
       "academic/law-04-uk.html",
       "atlas-documents-134.html",
       "document-library.html",
+      "documentary-chronology.html",
       "sources-11.html",
       "war-documentary-atlas.html"
     ],
@@ -2238,6 +2247,7 @@
       "academic/history-09-uk.html",
       "atlas-documents-134.html",
       "document-library.html",
+      "documentary-chronology.html",
       "sources-11.html",
       "war-chronology-v4.html",
       "war-documentary-atlas.html"
@@ -2287,6 +2297,7 @@
     "files": [
       "atlas-documents-134.html",
       "document-library.html",
+      "documentary-chronology.html",
       "sources-11.html"
     ],
     "status": "reviewed_2026-12-28",
@@ -2368,6 +2379,7 @@
     "files": [
       "atlas-documents-134.html",
       "document-library.html",
+      "documentary-chronology.html",
       "sources-11.html",
       "war-documentary-atlas.html"
     ],
@@ -2833,6 +2845,7 @@
     "files": [
       "atlas-documents-134.html",
       "document-library.html",
+      "documentary-chronology.html",
       "reconciliation-15.16.html",
       "sources-11.html",
       "war-documentary-atlas.html"
@@ -2854,6 +2867,7 @@
     "files": [
       "atlas-documents-134.html",
       "document-library.html",
+      "documentary-chronology.html",
       "reconciliation-15.8.html",
       "sources-11.html",
       "war-documentary-atlas.html"
@@ -2971,6 +2985,7 @@
       "academic/history-07-uk.html",
       "atlas-documents-134.html",
       "document-library.html",
+      "documentary-chronology.html",
       "sources-11.html"
     ],
     "collection": "Будапештський меморандум|Будапештский меморандум|Budapest Memorandum",
@@ -3083,6 +3098,7 @@
       "academic/history-09-uk.html",
       "atlas-documents-134.html",
       "document-library.html",
+      "documentary-chronology.html",
       "sources-11.html",
       "war-documentary-atlas.html"
     ],
@@ -8071,6 +8087,7 @@
       "academic/history-09-uk.html",
       "atlas-documents-134.html",
       "document-library.html",
+      "documentary-chronology.html",
       "sources-11.html",
       "war-documentary-atlas.html"
     ],
@@ -9022,6 +9039,7 @@
       "academic/history-06-uk.html",
       "atlas-documents-134.html",
       "document-library.html",
+      "documentary-chronology.html",
       "sources-11.html"
     ],
     "collection": "Декларація про державний суверенітет України|Декларация о государственном суверенитете Украины|Declaration of State Sovereignty of Ukraine",
@@ -9061,6 +9079,7 @@
     "files": [
       "atlas-documents-134.html",
       "document-library.html",
+      "documentary-chronology.html",
       "sources-11.html",
       "war-documentary-atlas.html"
     ],
@@ -9081,6 +9100,7 @@
     "files": [
       "atlas-documents-134.html",
       "document-library.html",
+      "documentary-chronology.html",
       "sources-11.html",
       "war-documentary-atlas.html"
     ],
@@ -9099,6 +9119,7 @@
     "files": [
       "atlas-documents-134.html",
       "document-library.html",
+      "documentary-chronology.html",
       "sources-11.html"
     ],
     "collection": ""
@@ -9116,6 +9137,7 @@
     "files": [
       "atlas-documents-134.html",
       "document-library.html",
+      "documentary-chronology.html",
       "sources-11.html",
       "war-documentary-atlas.html"
     ],
@@ -9134,6 +9156,7 @@
     "files": [
       "atlas-documents-134.html",
       "document-library.html",
+      "documentary-chronology.html",
       "sources-11.html",
       "war-documentary-atlas.html"
     ],
@@ -9152,6 +9175,7 @@
     "files": [
       "atlas-documents-134.html",
       "document-library.html",
+      "documentary-chronology.html",
       "sources-11.html"
     ],
     "collection": ""
@@ -9488,6 +9512,7 @@
     "files": [
       "atlas-documents-134.html",
       "document-library.html",
+      "documentary-chronology.html",
       "sources-11.html",
       "war-documentary-atlas.html"
     ],
@@ -9508,6 +9533,7 @@
     "files": [
       "atlas-documents-134.html",
       "document-library.html",
+      "documentary-chronology.html",
       "sources-11.html",
       "war-documentary-atlas.html"
     ],
@@ -9526,6 +9552,7 @@
     "files": [
       "atlas-documents-134.html",
       "document-library.html",
+      "documentary-chronology.html",
       "sources-11.html",
       "war-documentary-atlas.html"
     ],
@@ -9546,6 +9573,7 @@
     "files": [
       "atlas-documents-134.html",
       "document-library.html",
+      "documentary-chronology.html",
       "sources-11.html",
       "war-documentary-atlas.html"
     ],
@@ -9564,6 +9592,7 @@
     "files": [
       "atlas-documents-134.html",
       "document-library.html",
+      "documentary-chronology.html",
       "sources-11.html",
       "war-documentary-atlas.html"
     ],
@@ -9584,6 +9613,7 @@
     "files": [
       "atlas-documents-134.html",
       "document-library.html",
+      "documentary-chronology.html",
       "sources-11.html",
       "war-documentary-atlas.html"
     ],
@@ -9602,6 +9632,7 @@
     "files": [
       "atlas-documents-134.html",
       "document-library.html",
+      "documentary-chronology.html",
       "sources-11.html",
       "war-documentary-atlas.html"
     ],
@@ -9622,6 +9653,7 @@
     "files": [
       "atlas-documents-134.html",
       "document-library.html",
+      "documentary-chronology.html",
       "sources-11.html",
       "war-documentary-atlas.html"
     ],
@@ -9640,6 +9672,7 @@
     "files": [
       "atlas-documents-134.html",
       "document-library.html",
+      "documentary-chronology.html",
       "sources-11.html",
       "war-documentary-atlas.html"
     ],
@@ -9660,6 +9693,7 @@
     "files": [
       "atlas-documents-134.html",
       "document-library.html",
+      "documentary-chronology.html",
       "sources-11.html",
       "war-documentary-atlas.html"
     ],
@@ -9678,6 +9712,7 @@
     "files": [
       "atlas-documents-134.html",
       "document-library.html",
+      "documentary-chronology.html",
       "sources-11.html",
       "war-documentary-atlas.html"
     ],
@@ -9698,6 +9733,7 @@
     "files": [
       "atlas-documents-134.html",
       "document-library.html",
+      "documentary-chronology.html",
       "sources-11.html",
       "war-documentary-atlas.html"
     ],
@@ -9716,6 +9752,7 @@
     "files": [
       "atlas-documents-134.html",
       "document-library.html",
+      "documentary-chronology.html",
       "sources-11.html",
       "war-documentary-atlas.html"
     ],
@@ -9734,6 +9771,7 @@
     "files": [
       "atlas-documents-134.html",
       "document-library.html",
+      "documentary-chronology.html",
       "sources-11.html",
       "war-documentary-atlas.html"
     ],
@@ -9754,6 +9792,7 @@
     "files": [
       "atlas-documents-134.html",
       "document-library.html",
+      "documentary-chronology.html",
       "sources-11.html",
       "war-documentary-atlas.html"
     ],
@@ -9774,6 +9813,7 @@
     "files": [
       "atlas-documents-134.html",
       "document-library.html",
+      "documentary-chronology.html",
       "sources-11.html",
       "war-documentary-atlas.html"
     ],
@@ -9969,6 +10009,7 @@
     "files": [
       "atlas-documents-134.html",
       "document-library.html",
+      "documentary-chronology.html",
       "sources-11.html"
     ],
     "previous_files": [],
@@ -9986,6 +10027,7 @@
     "files": [
       "atlas-documents-134.html",
       "document-library.html",
+      "documentary-chronology.html",
       "sources-11.html"
     ],
     "previous_files": [],
@@ -10006,6 +10048,7 @@
     "files": [
       "atlas-documents-134.html",
       "document-library.html",
+      "documentary-chronology.html",
       "sources-11.html"
     ],
     "previous_files": [],
@@ -10187,6 +10230,126 @@
     "status": "indexed",
     "files": [
       "atlas-07.html"
+    ],
+    "previous_files": [],
+    "collection": ""
+  },
+  {
+    "id": "S572",
+    "url": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%BE%D0%B1%D0%B7%D0%B0%D1%80_%281840%29.djvu",
+    "host": "commons.wikimedia.org",
+    "type": "reference",
+    "classification_basis": "Wikimedia Commons file description",
+    "availability": "not_checked",
+    "claim_verification": "not_checked",
+    "status": "indexed",
+    "files": [
+      "documentary-photo-catalog.html"
+    ],
+    "previous_files": [],
+    "collection": ""
+  },
+  {
+    "id": "S573",
+    "url": "https://commons.wikimedia.org/wiki/File:IV_%D0%A3%D0%BD%D1%96%D0%B2%D0%B5%D1%80%D1%81%D0%B0%D0%BB_%D0%A3%D0%A6%D0%A0.jpg",
+    "host": "commons.wikimedia.org",
+    "type": "reference",
+    "classification_basis": "Wikimedia Commons file description",
+    "availability": "not_checked",
+    "claim_verification": "not_checked",
+    "status": "indexed",
+    "files": [
+      "documentary-photo-catalog.html"
+    ],
+    "previous_files": [],
+    "collection": ""
+  },
+  {
+    "id": "S574",
+    "url": "https://commons.wikimedia.org/wiki/File:Act_Zluky.jpg",
+    "host": "commons.wikimedia.org",
+    "type": "reference",
+    "classification_basis": "Wikimedia Commons file description",
+    "availability": "not_checked",
+    "claim_verification": "not_checked",
+    "status": "indexed",
+    "files": [
+      "documentary-photo-catalog.html"
+    ],
+    "previous_files": [],
+    "collection": ""
+  },
+  {
+    "id": "S575",
+    "url": "https://commons.wikimedia.org/wiki/File:Signing_of_the_Act_Zluky_on_January_22_1919._%D0%A3%D1%80%D0%BE%D1%87%D0%B8%D1%81%D1%82%D0%B5_%D0%BE%D0%B3%D0%BE%D0%BB%D0%BE%D1%88%D0%B5%D0%BD%D0%BD%D1%8F_%D0%90%D0%BA%D1%82%D1%83_%D0%97%D0%BB%D1%83%D0%BA%D0%B8_22_%D1%81%D1%96%D1%87%D0%BD%D1%8F_1919.jpg",
+    "host": "commons.wikimedia.org",
+    "type": "reference",
+    "classification_basis": "Wikimedia Commons file description",
+    "availability": "not_checked",
+    "claim_verification": "not_checked",
+    "status": "indexed",
+    "files": [
+      "documentary-photo-catalog.html"
+    ],
+    "previous_files": [],
+    "collection": ""
+  },
+  {
+    "id": "S576",
+    "url": "https://commons.wikimedia.org/wiki/File:Declaration_of_Independence_of_Ukraine,_1991.jpg",
+    "host": "commons.wikimedia.org",
+    "type": "reference",
+    "classification_basis": "Wikimedia Commons file description",
+    "availability": "not_checked",
+    "claim_verification": "not_checked",
+    "status": "indexed",
+    "files": [
+      "documentary-photo-catalog.html"
+    ],
+    "previous_files": [],
+    "collection": ""
+  },
+  {
+    "id": "S577",
+    "url": "https://commons.wikimedia.org/wiki/File:17th_school_of_Kharkiv_after_shelling,_2_March_2022_(1).jpg",
+    "host": "commons.wikimedia.org",
+    "type": "reference",
+    "classification_basis": "Wikimedia Commons file description",
+    "availability": "not_checked",
+    "claim_verification": "not_checked",
+    "status": "indexed",
+    "files": [
+      "documentary-photo-catalog.html"
+    ],
+    "previous_files": [],
+    "collection": ""
+  },
+  {
+    "id": "S578",
+    "url": "https://commons.wikimedia.org/wiki/File:A_destroyed_school_building_in_Kyiv_oblast_after_the_invasion_of_Russian_troops_p1.jpg",
+    "host": "commons.wikimedia.org",
+    "type": "reference",
+    "classification_basis": "Wikimedia Commons file description",
+    "availability": "not_checked",
+    "claim_verification": "not_checked",
+    "status": "indexed",
+    "files": [
+      "documentary-photo-catalog.html"
+    ],
+    "previous_files": [],
+    "collection": ""
+  },
+  {
+    "id": "S579",
+    "url": "https://commons.wikimedia.org/wiki/File:Construction_of_an_underground_school-shelter_in_Kharkiv_Oblast%2C_2024-01-26.jpg",
+    "host": "commons.wikimedia.org",
+    "type": "reference",
+    "classification_basis": "Wikimedia Commons file description",
+    "availability": "not_checked",
+    "claim_verification": "not_checked",
+    "status": "indexed",
+    "files": [
+      "documentary-photo-catalog.html"
     ],
     "previous_files": [],
     "collection": ""

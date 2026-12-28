@@ -63,7 +63,7 @@ function show(i){
  for(let r of data.filter(r=>r.cat===k))add(g,'option',r.date+' · '+t(r.title)+' · '+r.id).value=r.id
  }}
  put('how','Як читати мапи|Как читать карты|Reading the maps');put('method','Позначка міста може стосуватися події, установи або місця видання. Сітка через 4° довготи та 2° широти. Масштаб залежить від широти. Історичних кордонів не показано.|Метка города может относиться к событию, учреждению или месту издания. Сетка через 4° долготы и 2° широты. Масштаб зависит от широты. Исторические границы не показаны.|A city may locate an event, institution or place of publication. Grid spacing is 4° longitude and 2° latitude. Scale varies by latitude. Historical borders are omitted.');el('method').textContent+=' Natural Earth 1:10m · QGIS.';
- let nav=el('navlinks');nav.textContent='';for(let [link,label] of [['atlas-07.html#'+l,'Історичний атлас|Исторический атлас|Historical atlas'],['war-documentary-atlas.html#'+l,'Атлас війни|Атлас войны|War atlas'],['document-library.html#'+l,'Хронологія|Хронология|Timeline'],['sources-11.html#'+l,'Першоджерела|Первоисточники|Sources'],['documentary-photo-catalog.html','Фотодокументи →|Фотодокументы →|Photo records →']])add(nav,'a',t(label),link);
+ let nav=el('navlinks');nav.textContent='';for(let [link,label] of [['atlas-07.html#'+l,'Історичний атлас|Исторический атлас|Historical atlas'],['war-documentary-atlas.html#'+l,'Атлас війни|Атлас войны|War atlas'],['document-library.html#'+l,'Хронологія|Хронология|Timeline'],['sources-11.html#'+l,'Першоджерела|Первоисточники|Sources'],['documentary-photo-catalog.html#'+l,'Фотодокументи →|Фотодокументы →|Photo records →']])add(nav,'a',t(label),link);
  draw()
 }
 el('preset').onchange=e=>{pair=pairs[+e.target.value][0].slice();update()};
