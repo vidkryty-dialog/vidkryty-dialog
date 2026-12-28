@@ -24,6 +24,8 @@
     "url": "https://api.icj-cij.org/sites/default/files/case-related/182/182-20240202-sum-01-00-en.pdf",
     "host": "api.icj-cij.org",
     "files": [
+      "document-library.html",
+      "sources-11.html",
       "war-chronology-v4.html"
     ],
     "status": "not_checked_this_pass",
@@ -1126,15 +1128,19 @@
     "url": "https://hudoc.echr.coe.int/?i=001-244292",
     "host": "hudoc.echr.coe.int",
     "files": [
+      "document-library.html",
+      "sources-11.html",
       "war-2014-142.html"
     ],
-    "status": "not_checked_this_pass",
+    "status": "official_record_located",
     "type": "legal",
     "classification_basis": "URL pattern and local context; provisional",
-    "availability": "not_checked",
+    "availability": "indexed_only",
     "claim_verification": "not_checked",
     "previous_files": [],
-    "collection": ""
+    "collection": "ЄСПЛ · Україна та Нідерланди проти Росії|ЕСПЧ · Украина и Нидерланды против России|ECtHR · Ukraine and the Netherlands v. Russia",
+    "check": "official",
+    "symbol": "ECHR 8019/16"
   },
   {
     "id": "S049",
@@ -1801,15 +1807,19 @@
     "url": "https://www.icc-cpi.int/news/situation-ukraine-icc-judges-issue-arrest-warrants-against-vladimir-vladimirovich-putin-and?lang=English",
     "host": "www.icc-cpi.int",
     "files": [
+      "document-library.html",
+      "sources-11.html",
       "war-chronology-v4.html"
     ],
-    "status": "not_checked_this_pass",
-    "type": "institutional",
+    "status": "official_record_located",
+    "type": "legal",
     "classification_basis": "URL pattern and local context; provisional",
-    "availability": "not_checked",
+    "availability": "indexed_only",
     "claim_verification": "not_checked",
     "previous_files": [],
-    "collection": ""
+    "collection": "МКС · повідомлення про ордери на арешт Володимира Путіна й Марії Львової-Бєлової|МУС · сообщение об ордерах на арест Владимира Путина и Марии Львовой-Беловой|ICC · announcement of warrants for Vladimir Putin and Maria Lvova-Belova",
+    "check": "official",
+    "symbol": "ICC Ukraine"
   },
   {
     "id": "S093",
@@ -2786,16 +2796,20 @@
     "id": "S157",
     "url": "https://digitallibrary.un.org/record/3994481/files/A_RES_ES-11_5-EN.pdf?ln=en",
     "host": "digitallibrary.un.org",
-    "type": "other",
+    "type": "legal",
     "classification_basis": "Local catalogue or URL pattern",
-    "availability": "not_checked",
+    "availability": "indexed_only",
     "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "status": "official_record_located",
     "previous_files": [],
     "files": [
-      "reconciliation-15.16.html"
+      "document-library.html",
+      "reconciliation-15.16.html",
+      "sources-11.html"
     ],
-    "collection": ""
+    "collection": "Відшкодування шкоди від агресії проти України|Возмещение ущерба от агрессии против Украины|Reparation for aggression against Ukraine",
+    "check": "official",
+    "symbol": "A/RES/ES-11/5"
   },
   {
     "id": "S158",
@@ -8019,7 +8033,9 @@
     "files": [
       "academic/history-09-en.html",
       "academic/history-09-ru.html",
-      "academic/history-09-uk.html"
+      "academic/history-09-uk.html",
+      "document-library.html",
+      "sources-11.html"
     ],
     "collection": ""
   },
@@ -9402,6 +9418,278 @@
     "status": "indexed",
     "files": [
       "research-library.html"
+    ],
+    "previous_files": [],
+    "collection": ""
+  },
+  {
+    "id": "S532",
+    "url": "https://digitallibrary.un.org/record/858544",
+    "host": "digitallibrary.un.org",
+    "type": "legal",
+    "classification_basis": "Official document or catalogue",
+    "availability": "indexed_only",
+    "claim_verification": "not_checked",
+    "status": "official_record_located",
+    "files": [
+      "document-library.html",
+      "sources-11.html"
+    ],
+    "previous_files": [],
+    "collection": "Права людини в Криму та Севастополі · доступ спостерігачів|Права человека в Крыму и Севастополе · доступ наблюдателей|Human rights in Crimea and Sevastopol · access for observers",
+    "check": "official",
+    "symbol": "A/RES/71/205"
+  },
+  {
+    "id": "S533",
+    "url": "https://docs.un.org/A/RES/71/205",
+    "host": "docs.un.org",
+    "type": "legal",
+    "classification_basis": "Official document or catalogue",
+    "availability": "not_checked",
+    "claim_verification": "not_checked",
+    "status": "indexed",
+    "files": [
+      "document-library.html",
+      "sources-11.html"
+    ],
+    "previous_files": [],
+    "collection": ""
+  },
+  {
+    "id": "S534",
+    "url": "https://digitallibrary.un.org/record/1469977",
+    "host": "digitallibrary.un.org",
+    "type": "legal",
+    "classification_basis": "Official document or catalogue",
+    "availability": "indexed_only",
+    "claim_verification": "not_checked",
+    "status": "official_record_located",
+    "files": [
+      "document-library.html",
+      "sources-11.html"
+    ],
+    "previous_files": [],
+    "collection": "Крим · запровадження російського законодавства|Крым · введение российского законодательства|Crimea · imposition of Russian law",
+    "check": "official",
+    "symbol": "A/RES/72/190"
+  },
+  {
+    "id": "S535",
+    "url": "https://docs.un.org/A/RES/72/190",
+    "host": "docs.un.org",
+    "type": "legal",
+    "classification_basis": "Official document or catalogue",
+    "availability": "not_checked",
+    "claim_verification": "not_checked",
+    "status": "indexed",
+    "files": [
+      "document-library.html",
+      "sources-11.html"
+    ],
+    "previous_files": [],
+    "collection": ""
+  },
+  {
+    "id": "S536",
+    "url": "https://digitallibrary.un.org/record/1661591",
+    "host": "digitallibrary.un.org",
+    "type": "legal",
+    "classification_basis": "Official document or catalogue",
+    "availability": "indexed_only",
+    "claim_verification": "not_checked",
+    "status": "official_record_located",
+    "files": [
+      "document-library.html",
+      "sources-11.html"
+    ],
+    "previous_files": [],
+    "collection": "Мілітаризація Криму, частин Чорного й Азовського морів|Милитаризация Крыма, частей Чёрного и Азовского морей|Militarization of Crimea and parts of the Black Sea and the Sea of Azov",
+    "check": "official",
+    "symbol": "A/RES/73/194"
+  },
+  {
+    "id": "S537",
+    "url": "https://docs.un.org/A/RES/73/194",
+    "host": "docs.un.org",
+    "type": "legal",
+    "classification_basis": "Official document or catalogue",
+    "availability": "not_checked",
+    "claim_verification": "not_checked",
+    "status": "indexed",
+    "files": [
+      "document-library.html",
+      "sources-11.html"
+    ],
+    "previous_files": [],
+    "collection": ""
+  },
+  {
+    "id": "S538",
+    "url": "https://digitallibrary.un.org/record/3841716",
+    "host": "digitallibrary.un.org",
+    "type": "legal",
+    "classification_basis": "Official document or catalogue",
+    "availability": "indexed_only",
+    "claim_verification": "not_checked",
+    "status": "official_record_located",
+    "files": [
+      "document-library.html",
+      "sources-11.html"
+    ],
+    "previous_files": [],
+    "collection": "Мілітаризація Криму · повторний розгляд Генасамблеєю ООН|Милитаризация Крыма · повторное рассмотрение Генассамблеей ООН|Militarization of Crimea · UN General Assembly follow-up",
+    "check": "official",
+    "symbol": "A/RES/74/17"
+  },
+  {
+    "id": "S539",
+    "url": "https://docs.un.org/A/RES/74/17",
+    "host": "docs.un.org",
+    "type": "legal",
+    "classification_basis": "Official document or catalogue",
+    "availability": "not_checked",
+    "claim_verification": "not_checked",
+    "status": "indexed",
+    "files": [
+      "document-library.html",
+      "sources-11.html"
+    ],
+    "previous_files": [],
+    "collection": ""
+  },
+  {
+    "id": "S540",
+    "url": "https://digitallibrary.un.org/record/3896447",
+    "host": "digitallibrary.un.org",
+    "type": "legal",
+    "classification_basis": "Official document or catalogue",
+    "availability": "indexed_only",
+    "claim_verification": "not_checked",
+    "status": "official_record_located",
+    "files": [
+      "document-library.html",
+      "sources-11.html"
+    ],
+    "previous_files": [],
+    "collection": "Права людини в Криму · як датувати резолюцію|Права человека в Крыму · как датировать резолюцию|Human rights in Crimea · dating a resolution",
+    "check": "official",
+    "symbol": "A/RES/75/192"
+  },
+  {
+    "id": "S541",
+    "url": "https://docs.un.org/A/RES/75/192",
+    "host": "docs.un.org",
+    "type": "legal",
+    "classification_basis": "Official document or catalogue",
+    "availability": "not_checked",
+    "claim_verification": "not_checked",
+    "status": "indexed",
+    "files": [
+      "document-library.html",
+      "sources-11.html"
+    ],
+    "previous_files": [],
+    "collection": ""
+  },
+  {
+    "id": "S542",
+    "url": "https://digitallibrary.un.org/record/3954787",
+    "host": "digitallibrary.un.org",
+    "type": "legal",
+    "classification_basis": "Official document or catalogue",
+    "availability": "indexed_only",
+    "claim_verification": "not_checked",
+    "status": "official_record_located",
+    "files": [
+      "document-library.html",
+      "sources-11.html"
+    ],
+    "previous_files": [],
+    "collection": "Тимчасово окупований Крим · незаконно утримувані громадяни|Временно оккупированный Крым · незаконно удерживаемые граждане|Temporarily occupied Crimea · unlawfully detained citizens",
+    "check": "official",
+    "symbol": "A/RES/76/179"
+  },
+  {
+    "id": "S543",
+    "url": "https://docs.un.org/A/RES/76/179",
+    "host": "docs.un.org",
+    "type": "legal",
+    "classification_basis": "Official document or catalogue",
+    "availability": "not_checked",
+    "claim_verification": "not_checked",
+    "status": "indexed",
+    "files": [
+      "document-library.html",
+      "sources-11.html"
+    ],
+    "previous_files": [],
+    "collection": ""
+  },
+  {
+    "id": "S544",
+    "url": "https://docs.un.org/A/RES/ES-11/5",
+    "host": "docs.un.org",
+    "type": "legal",
+    "classification_basis": "Official document or catalogue",
+    "availability": "not_checked",
+    "claim_verification": "not_checked",
+    "status": "indexed",
+    "files": [
+      "document-library.html",
+      "sources-11.html"
+    ],
+    "previous_files": [],
+    "collection": ""
+  },
+  {
+    "id": "S545",
+    "url": "https://api.icj-cij.org/sites/default/files/case-related/182/182-20240202-jud-01-00-en.pdf",
+    "host": "api.icj-cij.org",
+    "type": "legal",
+    "classification_basis": "Official document or catalogue",
+    "availability": "indexed_only",
+    "claim_verification": "not_checked",
+    "status": "official_record_located",
+    "files": [
+      "document-library.html",
+      "sources-11.html"
+    ],
+    "previous_files": [],
+    "collection": "Міжнародний суд ООН · попередні заперечення у справі № 182|Международный суд ООН · предварительные возражения по делу № 182|International Court of Justice · preliminary objections in case 182",
+    "check": "official",
+    "symbol": "ICJ 182"
+  },
+  {
+    "id": "S546",
+    "url": "https://digitallibrary.un.org/record/4103750",
+    "host": "digitallibrary.un.org",
+    "type": "legal",
+    "classification_basis": "Official document or catalogue",
+    "availability": "indexed_only",
+    "claim_verification": "not_checked",
+    "status": "official_record_located",
+    "files": [
+      "document-library.html",
+      "sources-11.html"
+    ],
+    "previous_files": [],
+    "collection": "Підтримка тривалого миру в Україні|Поддержка прочного мира в Украине|Support for lasting peace in Ukraine",
+    "check": "official",
+    "symbol": "A/RES/ES-11/10"
+  },
+  {
+    "id": "S547",
+    "url": "https://docs.un.org/A/RES/ES-11/10",
+    "host": "docs.un.org",
+    "type": "legal",
+    "classification_basis": "Official document or catalogue",
+    "availability": "not_checked",
+    "claim_verification": "not_checked",
+    "status": "indexed",
+    "files": [
+      "document-library.html",
+      "sources-11.html"
     ],
     "previous_files": [],
     "collection": ""
