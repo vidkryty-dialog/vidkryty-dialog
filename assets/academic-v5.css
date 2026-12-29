@@ -14,3 +14,5 @@ main nav{gap:.5rem 1rem}h2{scroll-margin-top:1rem}
 .toc summary{cursor:pointer;padding:.65em 1em;font-weight:650;color:inherit}
 .toc nav{display:block}.toc ol{padding:0 1em 0 2.7em;margin-top:0;font-size:.94em}
 .toc li{margin:.3em 0}.toc a{display:block;text-underline-offset:.2em}
+
+.evidence21{margin:1em 0;border-left:4px solid #237069;background:#e6f0ec;color:#183d40;padding:.8em 1em;font-size:.94em;overflow-wrap:anywhere}.evidence21 summary{cursor:pointer;font-weight:650}.evidence21 a{display:inline-block;padding:.35em 0;color:#164f6a}.evidence21 summary:focus-visible{outline:2px solid currentColor;outline-offset:4px}@media print{.evidence21>*{display:block!important}}
