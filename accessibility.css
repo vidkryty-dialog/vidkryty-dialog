@@ -1,0 +1,1 @@
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #f0c66c;outline-offset:4px}video,img,svg{max-width:100%} @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:0.01ms!important;transition-duration:0.01ms!important;scroll-behavior:auto!important}}
