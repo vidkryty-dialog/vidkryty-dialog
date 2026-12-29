@@ -504,7 +504,7 @@
     "type": "academic",
     "classification_basis": "URL pattern and local context; provisional",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
+    "claim_verification": "selected_finding_only",
     "bibliography": {
       "title": "Collective Memory from a Psychological Perspective",
       "authors": [
@@ -521,7 +521,7 @@
       "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/29678236/",
       "metadata_checked": "2026-12-19"
     },
-    "metadata_verification": "confirmed",
+    "metadata_verification": "title_doi_year",
     "related_id": "S030",
     "previous_files": [],
     "collection": "",
@@ -532,7 +532,11 @@
     "topics": [
       "identity",
       "mind"
-    ]
+    ],
+    "audit_note": "Огляд розрізняє формування пам’яті через інституції та через повсякденну взаємодію людей.|Обзор различает формирование памяти через институты и через повседневное общение людей.|The review considers both institutional and bottom-up processes in collective memory.",
+    "audit_date": "2026-12-29",
+    "audit_basis": "bibliographic_record_and_abstract_or_excerpt",
+    "citation": "Hirst, W., Yamashiro, J. K., & Coman, A. (2018). Trends in Cognitive Sciences, 22(5), 438–451."
   },
   {
     "id": "S030",
@@ -586,7 +590,7 @@
     "type": "academic",
     "classification_basis": "URL pattern and local context; provisional",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
+    "claim_verification": "selected_finding_only",
     "bibliography": {
       "title": "The case for motivated reasoning",
       "authors": [
@@ -601,7 +605,7 @@
       "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/2270237/",
       "metadata_checked": "2026-12-19"
     },
-    "metadata_verification": "confirmed",
+    "metadata_verification": "title_doi_year",
     "previous_files": [],
     "collection": "",
     "cite": "Kunda · 1990",
@@ -612,7 +616,11 @@
       "identity",
       "peace",
       "mind"
-    ]
+    ],
+    "audit_note": "Огляд пояснює, як бажаний висновок може впливати на добір та оцінку аргументів.|Обзор объясняет, как желаемый вывод может влиять на отбор и оценку аргументов.|The review describes how a desired conclusion can shape the selection and evaluation of arguments.",
+    "audit_date": "2026-12-29",
+    "audit_basis": "bibliographic_record_and_abstract_or_excerpt",
+    "citation": "Kunda, Z. (1990). Psychological Bulletin, 108(3), 480–498."
   },
   {
     "id": "S032",
@@ -693,7 +701,7 @@
     "type": "academic",
     "classification_basis": "URL pattern and local context; provisional",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
+    "claim_verification": "selected_finding_only",
     "bibliography": {
       "title": "Replicating Milgram: Would people still obey today?",
       "authors": [
@@ -708,7 +716,7 @@
       "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/19209958/",
       "metadata_checked": "2026-12-19"
     },
-    "metadata_verification": "confirmed",
+    "metadata_verification": "title_doi_year",
     "previous_files": [],
     "collection": "",
     "cite": "Burger · 2009",
@@ -717,7 +725,11 @@
     "pubmed": "https://pubmed.ncbi.nlm.nih.gov/19209958/",
     "topics": [
       "identity"
-    ]
+    ],
+    "audit_note": "У частковому повторенні досліду взяли участь 70 дорослих. Процедуру зупиняли на позначці 150 В.|В частичном повторении опыта участвовали 70 взрослых. Процедуру останавливали на отметке 150 В.|The partial replication involved 70 adults and stopped at the 150 V mark.",
+    "audit_date": "2026-12-29",
+    "audit_basis": "bibliographic_record_and_abstract_or_excerpt",
+    "citation": "Burger, J. M. (2009). American Psychologist, 64(1), 1–11."
   },
   {
     "id": "S035",
@@ -733,7 +745,7 @@
     "type": "academic",
     "classification_basis": "URL pattern and local context; provisional",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
+    "claim_verification": "selected_finding_only",
     "bibliography": {
       "title": "When group membership gets personal: A theory of identity fusion",
       "authors": [
@@ -750,7 +762,7 @@
       "evidence_url": "https://www.tandfonline.com/servlet/linkout?type=Scholix&url=https%3A%2F%2Fdx.doi.org%2F10.1037%252Fa0028589",
       "metadata_checked": "2026-12-19"
     },
-    "metadata_verification": "confirmed",
+    "metadata_verification": "title_doi_year",
     "previous_files": [],
     "collection": "",
     "topics": [
@@ -759,7 +771,11 @@
     "pmid": "22642548",
     "cite": "Swann et al. · 2012",
     "paper": "When group membership gets personal: A theory of identity fusion",
-    "pubmed": "https://pubmed.ncbi.nlm.nih.gov/22642548/"
+    "pubmed": "https://pubmed.ncbi.nlm.nih.gov/22642548/",
+    "audit_note": "За цією теорією злиття ідентичностей може спрямувати особисту ініціативу на користь групи.|Согласно теории, слияние идентичностей может направить личную инициативу на благо группы.|This theory proposes that identity fusion can channel personal agency into action for the group.",
+    "audit_date": "2026-12-29",
+    "audit_basis": "bibliographic_record_and_abstract_or_excerpt",
+    "citation": "Swann, W. B., Jr., Jetten, J., Gómez, Á., Whitehouse, H., & Bastian, B. (2012). Psychological Review, 119(3), 441–456."
   },
   {
     "id": "S036",
@@ -832,7 +848,7 @@
     "type": "academic",
     "classification_basis": "URL pattern and local context; provisional",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
+    "claim_verification": "selected_finding_only",
     "bibliography": {
       "title": "Knowledge does not protect against illusory truth",
       "authors": [
@@ -850,7 +866,7 @@
       "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/26301795/",
       "metadata_checked": "2026-12-19"
     },
-    "metadata_verification": "confirmed",
+    "metadata_verification": "title_doi_year",
     "previous_files": [],
     "collection": "",
     "cite": "Fazio et al. · 2015",
@@ -860,7 +876,11 @@
     "topics": [
       "media",
       "mind"
-    ]
+    ],
+    "audit_note": "Повторення підвищувало правдоподібність навіть тих хибних тверджень, для яких учасники знали правильну відповідь.|Повторение повышало правдоподобие ложных утверждений даже при знании верного ответа.|Repetition increased perceived truth even when participants knew the correct answer.",
+    "audit_date": "2026-12-29",
+    "audit_basis": "bibliographic_record_and_abstract_or_excerpt",
+    "citation": "Fazio, L. K., Brashier, N. M., Payne, B. K., & Marsh, E. J. (2015). Journal of Experimental Psychology: General, 144(5), 993–1002."
   },
   {
     "id": "S039",
@@ -898,7 +918,7 @@
     "type": "academic",
     "classification_basis": "URL pattern and local context; provisional",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
+    "claim_verification": "selected_finding_only",
     "bibliography": {
       "title": "The framing of decisions and the psychology of choice",
       "authors": [
@@ -914,7 +934,7 @@
       "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/7455683/",
       "metadata_checked": "2026-12-19"
     },
-    "metadata_verification": "confirmed",
+    "metadata_verification": "title_doi_year",
     "previous_files": [],
     "collection": "",
     "cite": "Tversky & Kahneman · 1981",
@@ -924,7 +944,11 @@
     "topics": [
       "media",
       "mind"
-    ]
+    ],
+    "audit_note": "Зміна формулювання тієї самої дилеми могла змінити вибір учасників.|При другой формулировке той же дилеммы выбор участников мог измениться.|Reframing the same dilemma could shift participants’ preferences.",
+    "audit_date": "2026-12-29",
+    "audit_basis": "bibliographic_record_and_abstract_or_excerpt",
+    "citation": "Tversky, A., & Kahneman, D. (1981). Science, 211(4481), 453–458."
   },
   {
     "id": "S041",
@@ -978,7 +1002,7 @@
     "type": "academic",
     "classification_basis": "URL pattern and local context; provisional",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
+    "claim_verification": "selected_finding_only",
     "bibliography": {
       "title": "Moral disengagement in the perpetration of inhumanities",
       "authors": [
@@ -993,7 +1017,7 @@
       "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/15661671/",
       "metadata_checked": "2026-12-19"
     },
-    "metadata_verification": "confirmed",
+    "metadata_verification": "title_doi_year",
     "previous_files": [],
     "collection": "",
     "cite": "Bandura · 1999",
@@ -1004,7 +1028,11 @@
       "identity",
       "peace",
       "mind"
-    ]
+    ],
+    "audit_note": "Автор розрізняє перекладання відповідальності на керівника та її розпорошення між учасниками.|Автор различает перенос ответственности на руководителя и её распыление между участниками.|The author distinguishes displacement of responsibility onto an authority from diffusion across participants.",
+    "audit_date": "2026-12-29",
+    "audit_basis": "bibliographic_record_and_abstract_or_excerpt",
+    "citation": "Bandura, A. (1999). Personality and Social Psychology Review, 3(3), 193–209."
   },
   {
     "id": "S043",
@@ -1025,7 +1053,7 @@
     "type": "academic",
     "classification_basis": "URL pattern and local context; provisional",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
+    "claim_verification": "selected_finding_only",
     "bibliography": {
       "title": "Dehumanization: an integrative review",
       "authors": [
@@ -1038,7 +1066,7 @@
       "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/16859440/",
       "metadata_checked": "2026-12-19"
     },
-    "metadata_verification": "confirmed",
+    "metadata_verification": "title_doi_year",
     "previous_files": [],
     "collection": "",
     "topics": [
@@ -1049,7 +1077,11 @@
     "pmid": "16859440",
     "cite": "Haslam · 2006",
     "paper": "Dehumanization: An integrative review",
-    "pubmed": "https://pubmed.ncbi.nlm.nih.gov/16859440/"
+    "pubmed": "https://pubmed.ncbi.nlm.nih.gov/16859440/",
+    "audit_note": "Огляд розрізняє два способи дегуманізації — уподібнення людини тварині або предмету.|Обзор различает два способа дегуманизации — уподобление человека животному или предмету.|The review distinguishes animalistic from mechanistic dehumanization.",
+    "audit_date": "2026-12-29",
+    "audit_basis": "bibliographic_record_and_abstract_or_excerpt",
+    "citation": "Haslam, N. (2006). Personality and Social Psychology Review, 10(3), 252–264."
   },
   {
     "id": "S044",
@@ -3149,7 +3181,7 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
+    "claim_verification": "selected_finding_only",
     "status": "not_checked_this_pass",
     "previous_files": [],
     "files": [
@@ -3163,7 +3195,12 @@
     "pmid": "24037754",
     "cite": "Gini, Pozzoli & Hymel · 2014",
     "paper": "Moral disengagement among children and youth: A meta-analytic review of links to aggressive behavior",
-    "pubmed": "https://pubmed.ncbi.nlm.nih.gov/24037754/"
+    "pubmed": "https://pubmed.ncbi.nlm.nih.gov/24037754/",
+    "audit_note": "У 27 незалежних вибірках дітей і підлітків зв’язок морального відсторонення з агресією був додатним (r = 0,28).|В 27 независимых выборках детей и подростков связь морального отстранения с агрессией была положительной (r = 0,28).|Across 27 independent youth samples, moral disengagement correlated positively with aggression (r = .28).",
+    "audit_date": "2026-12-29",
+    "metadata_verification": "title_doi_year",
+    "audit_basis": "bibliographic_record_and_abstract_or_excerpt",
+    "citation": "Gini, G., Pozzoli, T., & Hymel, S. (2014). Aggressive Behavior, 40(1), 56–68."
   },
   {
     "id": "S174",
@@ -3244,7 +3281,7 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
+    "claim_verification": "selected_finding_only",
     "status": "not_checked_this_pass",
     "previous_files": [],
     "files": [
@@ -3258,7 +3295,12 @@
     "pmid": "30192087",
     "cite": "Yehuda & Lehrner · 2018",
     "paper": "Intergenerational transmission of trauma effects: Putative role of epigenetic mechanisms",
-    "pubmed": "https://pubmed.ncbi.nlm.nih.gov/30192087/"
+    "pubmed": "https://pubmed.ncbi.nlm.nih.gov/30192087/",
+    "audit_note": "Даних про людей недостатньо, щоб установити епігенетичне успадкування наслідків травми.|Данных о людях недостаточно для вывода об эпигенетическом наследовании последствий травмы.|Human evidence is insufficient to establish epigenetic inheritance of trauma effects.",
+    "audit_date": "2026-12-29",
+    "metadata_verification": "title_doi_year",
+    "audit_basis": "bibliographic_record_and_abstract_or_excerpt",
+    "citation": "Yehuda, R., & Lehrner, A. (2018). World Psychiatry, 17(3), 243–257."
   },
   {
     "id": "S179",
@@ -3323,7 +3365,7 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
+    "claim_verification": "selected_finding_only",
     "status": "not_checked_this_pass",
     "previous_files": [],
     "files": [
@@ -3337,7 +3379,12 @@
     "pmid": "",
     "cite": "Wood & Porter · 2019",
     "paper": "The elusive backfire effect: Mass attitudes’ steadfast factual adherence",
-    "pubmed": ""
+    "pubmed": "",
+    "audit_note": "У п’яти експериментах із 52 темами автори не знайшли переконливих ознак зворотного ефекту.|В пяти экспериментах по 52 темам авторы не обнаружили убедительных признаков обратного эффекта.|Five experiments covering 52 issues yielded little evidence of a backfire effect.",
+    "audit_date": "2026-12-29",
+    "metadata_verification": "title_doi_year",
+    "audit_basis": "bibliographic_record_and_abstract_or_excerpt",
+    "citation": "Wood, T., & Porter, E. (2019). Political Behavior, 41(1), 135–163."
   },
   {
     "id": "S183",
@@ -3364,7 +3411,7 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
+    "claim_verification": "selected_finding_only",
     "status": "not_checked_this_pass",
     "previous_files": [],
     "files": [
@@ -3378,7 +3425,12 @@
     "pmid": "",
     "cite": "Bandura, Underwood & Fromson · 1975",
     "paper": "Disinhibition of aggression through diffusion of responsibility and dehumanization of victims",
-    "pubmed": ""
+    "pubmed": "",
+    "audit_note": "У досліді і знеособлення жертв, і розпорошення відповідальності посилювали каральну поведінку.|В опыте и дегуманизация жертв, и распыление ответственности усиливали карательное поведение.|Both dehumanization and diffusion of responsibility increased punitive behavior in the experiment.",
+    "audit_date": "2026-12-29",
+    "metadata_verification": "title_doi_year",
+    "audit_basis": "bibliographic_record_and_abstract_or_excerpt",
+    "citation": "Bandura, A., Underwood, B., & Fromson, M. E. (1975). Journal of Research in Personality, 9(4), 253–269."
   },
   {
     "id": "S185",
@@ -3625,7 +3677,7 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
+    "claim_verification": "selected_finding_only",
     "status": "not_checked_this_pass",
     "previous_files": [],
     "files": [
@@ -3639,7 +3691,12 @@
     "pmid": "",
     "cite": "Jennings, Stoker & Bowers · 2009",
     "paper": "Politics across generations: Family transmission reexamined",
-    "pubmed": ""
+    "pubmed": "",
+    "audit_note": "Передача поглядів була виразнішою в політично активних сім’ях із послідовними позиціями батьків.|Передача взглядов была заметнее в политически активных семьях с последовательными позициями родителей.|Transmission was stronger in politicized families with consistent parental cues.",
+    "audit_date": "2026-12-29",
+    "metadata_verification": "title_doi_year",
+    "audit_basis": "bibliographic_record_and_abstract_or_excerpt",
+    "citation": "Jennings, M. K., Stoker, L., & Bowers, J. (2009). The Journal of Politics, 71(3), 782–799."
   },
   {
     "id": "S199",
@@ -3927,7 +3984,7 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
+    "claim_verification": "selected_finding_only",
     "status": "not_checked_this_pass",
     "previous_files": [],
     "files": [
@@ -3941,7 +3998,12 @@
     "pmid": "16737372",
     "cite": "Pettigrew & Tropp · 2006",
     "paper": "A meta-analytic test of intergroup contact theory",
-    "pubmed": "https://pubmed.ncbi.nlm.nih.gov/16737372/"
+    "pubmed": "https://pubmed.ncbi.nlm.nih.gov/16737372/",
+    "audit_note": "У 713 незалежних вибірках із 515 досліджень міжгруповий контакт у середньому був пов’язаний зі слабшими упередженнями.|В 713 независимых выборках из 515 исследований межгрупповой контакт в среднем был связан с меньшей предубеждённостью.|Across 713 independent samples from 515 studies, intergroup contact was associated with less prejudice on average.",
+    "audit_date": "2026-12-29",
+    "metadata_verification": "title_doi_year",
+    "audit_basis": "bibliographic_record_and_abstract_or_excerpt",
+    "citation": "Pettigrew, T. F., & Tropp, L. R. (2006). Journal of Personality and Social Psychology, 90(5), 751–783."
   },
   {
     "id": "S215",
@@ -3950,7 +4012,7 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
+    "claim_verification": "selected_finding_only",
     "status": "not_checked_this_pass",
     "previous_files": [],
     "files": [
@@ -3964,7 +4026,12 @@
     "pmid": "17014294",
     "cite": "Roccas, Klar & Liviatan · 2006",
     "paper": "The paradox of group-based guilt: Modes of national identification, conflict vehemence, and reactions to the in-group’s moral violations",
-    "pubmed": "https://pubmed.ncbi.nlm.nih.gov/17014294/"
+    "pubmed": "https://pubmed.ncbi.nlm.nih.gov/17014294/",
+    "audit_note": "У спільній моделі прихильність до групи та її звеличення мали протилежні зв’язки з почуттям групової провини.|В общей модели привязанность к группе и её возвеличивание имели противоположные связи с чувством групповой вины.|When modeled together, attachment and glorification had opposite associations with group-based guilt.",
+    "audit_date": "2026-12-29",
+    "metadata_verification": "title_doi_year",
+    "audit_basis": "bibliographic_record_and_abstract_or_excerpt",
+    "citation": "Roccas, S., Klar, Y., & Liviatan, I. (2006). Journal of Personality and Social Psychology, 91(4), 698–711."
   },
   {
     "id": "S216",
@@ -4029,7 +4096,7 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
+    "claim_verification": "selected_finding_only",
     "status": "not_checked_this_pass",
     "previous_files": [],
     "files": [
@@ -4043,7 +4110,12 @@
     "pmid": "",
     "cite": "Bond & Smith · 1996",
     "paper": "Culture and conformity: A meta-analysis of studies using Asch’s (1952b, 1956) line judgment task",
-    "pubmed": ""
+    "pubmed": "",
+    "audit_note": "Метааналіз охопив 133 дослідження з 17 країн із завданням на порівняння відрізків.|Метаанализ охватил 133 исследования из 17 стран с заданием на сравнение отрезков.|The meta-analysis covered 133 studies of line judgments across 17 countries.",
+    "audit_date": "2026-12-29",
+    "metadata_verification": "title_doi_year",
+    "audit_basis": "bibliographic_record_and_abstract_or_excerpt",
+    "citation": "Bond, R., & Smith, P. B. (1996). Psychological Bulletin, 119(1), 111–137."
   },
   {
     "id": "S220",
@@ -4088,7 +4160,7 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
+    "claim_verification": "selected_finding_only",
     "status": "not_checked_this_pass",
     "previous_files": [],
     "files": [
@@ -4104,7 +4176,12 @@
     "pmid": "",
     "cite": "Johnson & Seifert · 1994",
     "paper": "Sources of the continued influence effect: When misinformation in memory affects later inferences",
-    "pubmed": ""
+    "pubmed": "",
+    "audit_note": "Правдоподібне альтернативне пояснення послаблювало вплив спростованої версії подій.|Правдоподобное альтернативное объяснение ослабляло влияние опровергнутой версии событий.|A plausible alternative explanation reduced the influence of the retracted account.",
+    "audit_date": "2026-12-29",
+    "metadata_verification": "title_doi_year",
+    "audit_basis": "bibliographic_record_and_abstract_or_excerpt",
+    "citation": "Johnson, H. M., & Seifert, C. M. (1994). Journal of Experimental Psychology: Learning, Memory, and Cognition, 20(6), 1420–1436."
   },
   {
     "id": "S223",
@@ -4398,7 +4475,7 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
+    "claim_verification": "selected_finding_only",
     "status": "not_checked_this_pass",
     "previous_files": [],
     "files": [
@@ -4415,7 +4492,12 @@
     "pmid": "30247057",
     "cite": "Pennycook, Cannon & Rand · 2018",
     "paper": "Prior exposure increases perceived accuracy of fake news",
-    "pubmed": "https://pubmed.ncbi.nlm.nih.gov/30247057/"
+    "pubmed": "https://pubmed.ncbi.nlm.nih.gov/30247057/",
+    "audit_note": "Навіть за тиждень раніше бачені неправдиві заголовки здавалися точнішими.|Даже через неделю ранее виденные ложные заголовки казались точнее.|Previously seen false headlines were rated as more accurate even a week later.",
+    "audit_date": "2026-12-29",
+    "metadata_verification": "title_doi_year",
+    "audit_basis": "bibliographic_record_and_abstract_or_excerpt",
+    "citation": "Pennycook, G., Cannon, T. D., & Rand, D. G. (2018). Journal of Experimental Psychology: General, 147(12), 1865–1880."
   },
   {
     "id": "S239",
@@ -4442,7 +4524,7 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
+    "claim_verification": "selected_finding_only",
     "status": "not_checked_this_pass",
     "previous_files": [],
     "files": [
@@ -4458,7 +4540,12 @@
     "pmid": "35484277",
     "cite": "Pennycook & Rand · 2022",
     "paper": "Accuracy prompts are a replicable and generalizable approach for reducing the spread of misinformation",
-    "pubmed": "https://pubmed.ncbi.nlm.nih.gov/35484277/"
+    "pubmed": "https://pubmed.ncbi.nlm.nih.gov/35484277/",
+    "audit_note": "У 20 експериментах ефект переважно полягав у слабшому намірі поширювати неправдиві заголовки.|В 20 экспериментах эффект в основном выражался в снижении намерения делиться ложными заголовками.|Across 20 experiments, the effect mainly reflected lower intentions to share false headlines.",
+    "audit_date": "2026-12-29",
+    "metadata_verification": "title_doi_year",
+    "audit_basis": "bibliographic_record_and_abstract_or_excerpt",
+    "citation": "Pennycook, G., & Rand, D. G. (2022). Nature Communications, 13, 2333."
   },
   {
     "id": "S241",
@@ -4741,7 +4828,7 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
+    "claim_verification": "selected_finding_only",
     "status": "not_checked_this_pass",
     "previous_files": [],
     "files": [
@@ -4756,7 +4843,12 @@
     "pmid": "32571950",
     "cite": "Guess et al. · 2020",
     "paper": "A digital media literacy intervention increases discernment between mainstream and false news in the United States and India",
-    "pubmed": "https://pubmed.ncbi.nlm.nih.gov/32571950/"
+    "pubmed": "https://pubmed.ncbi.nlm.nih.gov/32571950/",
+    "audit_note": "В індійській онлайн-вибірці учасники краще розрізняли новини за достовірністю. У переважно сільській вибірці півночі Індії ефекту не виявили.|В индийской онлайн-выборке участники лучше различали новости по достоверности. В преимущественно сельской выборке севера Индии эффекта не обнаружили.|Discernment improved in the Indian online sample. No effect was detected in the largely rural northern Indian sample.",
+    "audit_date": "2026-12-29",
+    "metadata_verification": "title_doi_year",
+    "audit_basis": "bibliographic_record_and_abstract_or_excerpt",
+    "citation": "Guess, A. M., Lerner, M., Lyons, B., Montgomery, J. M., Nyhan, B., Reifler, J., & Sircar, N. (2020). Proceedings of the National Academy of Sciences, 117(27), 15536–15545."
   },
   {
     "id": "S256",
@@ -4783,7 +4875,7 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
+    "claim_verification": "selected_finding_only",
     "status": "not_checked_this_pass",
     "previous_files": [],
     "files": [
@@ -4797,7 +4889,12 @@
     "pmid": "34507996",
     "cite": "Porter & Wood · 2021",
     "paper": "The global effectiveness of fact-checking: Evidence from simultaneous experiments in Argentina, Nigeria, South Africa, and the United Kingdom",
-    "pubmed": "https://pubmed.ncbi.nlm.nih.gov/34507996/"
+    "pubmed": "https://pubmed.ncbi.nlm.nih.gov/34507996/",
+    "audit_note": "Перевірка фактів зменшувала хибні переконання в Аргентині, Нігерії, ПАР і Великій Британії.|Проверка фактов уменьшала ложные убеждения в Аргентине, Нигерии, ЮАР и Великобритании.|Fact-checking reduced false beliefs in Argentina, Nigeria, South Africa and the UK.",
+    "audit_date": "2026-12-29",
+    "metadata_verification": "title_doi_year",
+    "audit_basis": "bibliographic_record_and_abstract_or_excerpt",
+    "citation": "Porter, E., & Wood, T. J. (2021). Proceedings of the National Academy of Sciences, 118(37), e2104235118."
   },
   {
     "id": "S258",
@@ -5185,7 +5282,7 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
+    "claim_verification": "selected_finding_only",
     "status": "not_checked_this_pass",
     "previous_files": [],
     "files": [
@@ -5200,7 +5297,12 @@
     "pmid": "36001675",
     "cite": "Roozenbeek et al. · 2022",
     "paper": "Psychological inoculation improves resilience against misinformation on social media",
-    "pubmed": "https://pubmed.ncbi.nlm.nih.gov/36001675/"
+    "pubmed": "https://pubmed.ncbi.nlm.nih.gov/36001675/",
+    "audit_note": "Автори перевіряли розпізнавання маніпуляцій у шести рандомізованих дослідах та одному польовому експерименті.|Авторы проверяли распознавание манипуляций в шести рандомизированных опытах и одном полевом эксперименте.|Six randomized trials and one field experiment examined recognition of manipulation techniques.",
+    "audit_date": "2026-12-29",
+    "metadata_verification": "title_doi_year",
+    "audit_basis": "bibliographic_record_and_abstract_or_excerpt",
+    "citation": "Roozenbeek, J., van der Linden, S., Goldberg, B., Rathje, S., & Lewandowsky, S. (2022). Science Advances, 8(34), eabo6254."
   },
   {
     "id": "S279",
@@ -5247,7 +5349,7 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
+    "claim_verification": "selected_finding_only",
     "status": "not_checked_this_pass",
     "previous_files": [],
     "files": [
@@ -5261,7 +5363,12 @@
     "pmid": "27174981",
     "cite": "Cilliers, Dube & Siddiqi · 2016",
     "paper": "Reconciling after civil conflict increases social capital but decreases individual well-being",
-    "pubmed": "https://pubmed.ncbi.nlm.nih.gov/27174981/"
+    "pubmed": "https://pubmed.ncbi.nlm.nih.gov/27174981/",
+    "audit_note": "У 200 селах Сьєрра-Леоне дослідники виявили і соціальні переваги програми, і погіршення психологічного стану.|В 200 сёлах Сьерра-Леоне исследователи выявили и социальные преимущества программы, и ухудшение психологического состояния.|Across 200 villages in Sierra Leone, the program showed social benefits alongside worse psychological outcomes.",
+    "audit_date": "2026-12-29",
+    "metadata_verification": "title_doi_year",
+    "audit_basis": "bibliographic_record_and_abstract_or_excerpt",
+    "citation": "Cilliers, J., Dube, O., & Siddiqi, B. (2016). Science, 352(6287), 787–794."
   },
   {
     "id": "S282",
@@ -5530,7 +5637,7 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
+    "claim_verification": "selected_finding_only",
     "status": "not_checked_this_pass",
     "previous_files": [],
     "files": [
@@ -5545,7 +5652,12 @@
     "pmid": "18340033",
     "cite": "Philpot & Hornsey · 2008",
     "paper": "What happens when groups say sorry: The effect of intergroup apologies on their recipients",
-    "pubmed": "https://pubmed.ncbi.nlm.nih.gov/18340033/"
+    "pubmed": "https://pubmed.ncbi.nlm.nih.gov/18340033/",
+    "audit_note": "Вибачення підвищували задоволеність відповіддю іншої групи. Зростання готовності пробачити не виявили.|Извинения повышали удовлетворённость ответом другой группы. Роста готовности простить не обнаружили.|Apologies increased satisfaction with the response but did not increase intergroup forgiveness.",
+    "audit_date": "2026-12-29",
+    "metadata_verification": "title_doi_year",
+    "audit_basis": "bibliographic_record_and_abstract_or_excerpt",
+    "citation": "Philpot, C. R., & Hornsey, M. J. (2008). Personality and Social Psychology Bulletin, 34(4), 474–487."
   },
   {
     "id": "S297",
@@ -5554,7 +5666,7 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
+    "claim_verification": "selected_finding_only",
     "status": "not_checked_this_pass",
     "previous_files": [],
     "files": [
@@ -5568,7 +5680,12 @@
     "pmid": "22941796",
     "cite": "Barlow et al. · 2012",
     "paper": "The contact caveat: Negative contact predicts increased prejudice more than positive contact predicts reduced prejudice",
-    "pubmed": "https://pubmed.ncbi.nlm.nih.gov/22941796/"
+    "pubmed": "https://pubmed.ncbi.nlm.nih.gov/22941796/",
+    "audit_note": "Негативний контакт мав сильніший зв’язок з упередженнями, ніж позитивний.|Негативный контакт был сильнее связан с предубеждениями, чем позитивный.|Negative contact was more strongly associated with prejudice than positive contact.",
+    "audit_date": "2026-12-29",
+    "metadata_verification": "title_doi_year",
+    "audit_basis": "bibliographic_record_and_abstract_or_excerpt",
+    "citation": "Barlow, F. K., Paolini, S., Pedersen, A., Hornsey, M. J., Radke, H. R. M., Harwood, J., Rubin, M., & Sibley, C. G. (2012). Personality and Social Psychology Bulletin, 38(12), 1629–1643."
   },
   {
     "id": "S298",
@@ -6028,7 +6145,7 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
+    "claim_verification": "selected_finding_only",
     "status": "not_checked_this_pass",
     "previous_files": [],
     "files": [
@@ -6042,7 +6159,12 @@
     "pmid": "",
     "cite": "Schuman & Scott · 1989",
     "paper": "Generations and collective memories",
-    "pubmed": ""
+    "pubmed": "",
+    "audit_note": "Опитані у США часто згадували події своєї юності й ранньої дорослості.|Опрошенные в США часто вспоминали события юности и ранней взрослости.|US respondents often recalled events from adolescence and early adulthood.",
+    "audit_date": "2026-12-29",
+    "metadata_verification": "title_doi_year",
+    "audit_basis": "bibliographic_record_and_abstract_or_excerpt",
+    "citation": "Schuman, H., & Scott, J. (1989). American Sociological Review, 54(3), 359–381."
   },
   {
     "id": "S323",
@@ -6089,7 +6211,7 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
+    "claim_verification": "selected_finding_only",
     "status": "not_checked_this_pass",
     "previous_files": [],
     "files": [
@@ -6103,7 +6225,12 @@
     "pmid": "30147669",
     "cite": "Hirschberger · 2018",
     "paper": "Collective trauma and the social construction of meaning",
-    "pubmed": "https://pubmed.ncbi.nlm.nih.gov/30147669/"
+    "pubmed": "https://pubmed.ncbi.nlm.nih.gov/30147669/",
+    "audit_note": "Автор теоретично пояснює, як спільнота надає сенсу пережитій трагедії та пов’язує її з ідентичністю.|Автор теоретически объясняет, как сообщество осмысляет пережитую трагедию и связывает её с идентичностью.|The paper offers a theoretical account of meaning-making and identity after collective trauma.",
+    "audit_date": "2026-12-29",
+    "metadata_verification": "title_doi_year",
+    "audit_basis": "bibliographic_record_and_abstract_or_excerpt",
+    "citation": "Hirschberger, G. (2018). Frontiers in Psychology, 9, 1441."
   },
   {
     "id": "S326",
@@ -9289,18 +9416,26 @@
     "type": "academic",
     "classification_basis": "PubMed record",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
+    "claim_verification": "selected_finding_only",
     "status": "indexed",
     "files": [
+      "conformity.html",
       "research-library.html"
     ],
     "previous_files": [],
     "collection": "",
-    "topics": [],
+    "topics": [
+      "identity"
+    ],
     "pmid": "24570118",
     "cite": "Onraet, Dhont & Van Hiel · 2014",
     "paper": "The relationships between internal and external threats and right-wing attitudes: A three-wave longitudinal study",
-    "pubmed": "https://pubmed.ncbi.nlm.nih.gov/24570118/"
+    "pubmed": "https://pubmed.ncbi.nlm.nih.gov/24570118/",
+    "audit_note": "Три хвилі опитування 800 осіб дали змогу перевірити обидва напрямки зв’язку.|Три волны опроса 800 человек позволили проверить оба направления связи.|Three waves of data from 800 people allowed researchers to examine both directions of association.",
+    "audit_date": "2026-12-29",
+    "metadata_verification": "title_doi_year",
+    "audit_basis": "bibliographic_record_and_abstract_or_excerpt",
+    "citation": "Onraet, E., Dhont, K., & Van Hiel, A. (2014). Personality and Social Psychology Bulletin, 40(6), 712–725."
   },
   {
     "id": "S517",
