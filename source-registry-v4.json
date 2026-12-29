@@ -7936,7 +7936,8 @@
       "academic/history-08-uk.html",
       "academic/history-09-en.html",
       "academic/history-09-ru.html",
-      "academic/history-09-uk.html"
+      "academic/history-09-uk.html",
+      "war-chronology-v4.html"
     ],
     "collection": ""
   },
@@ -10476,6 +10477,126 @@
     "id": "S587",
     "url": "https://www.osce.org/chairmanship/509006",
     "host": "www.osce.org",
+    "type": "institutional",
+    "classification_basis": "Institutional publication",
+    "availability": "not_checked",
+    "claim_verification": "not_checked",
+    "status": "indexed",
+    "files": [
+      "war-chronology-v4.html"
+    ],
+    "previous_files": [],
+    "collection": ""
+  },
+  {
+    "id": "S588",
+    "url": "https://www.rechtspraak.nl/english/high-profile-cases/flight-mh17-trial/2022/summary-17-november-2022",
+    "host": "www.rechtspraak.nl",
+    "type": "institutional",
+    "classification_basis": "Institutional publication",
+    "availability": "not_checked",
+    "claim_verification": "not_checked",
+    "status": "indexed",
+    "files": [
+      "war-chronology-v4.html"
+    ],
+    "previous_files": [],
+    "collection": ""
+  },
+  {
+    "id": "S589",
+    "url": "https://www.prosecutionservice.nl/topics/m/mh17-plane-crash/criminal-investigation-jit-mh17",
+    "host": "www.prosecutionservice.nl",
+    "type": "institutional",
+    "classification_basis": "Institutional publication",
+    "availability": "not_checked",
+    "claim_verification": "not_checked",
+    "status": "indexed",
+    "files": [
+      "war-chronology-v4.html"
+    ],
+    "previous_files": [],
+    "collection": ""
+  },
+  {
+    "id": "S590",
+    "url": "https://www.icao.int/news/icao-council-vote-flight-mh17-case",
+    "host": "www.icao.int",
+    "type": "institutional",
+    "classification_basis": "Institutional publication",
+    "availability": "not_checked",
+    "claim_verification": "not_checked",
+    "status": "indexed",
+    "files": [
+      "war-chronology-v4.html"
+    ],
+    "previous_files": [],
+    "collection": ""
+  },
+  {
+    "id": "S591",
+    "url": "https://www.ohchr.org/sites/default/files/2022-12/2022-12-07-OHCHR-Thematic-Report-Killings-EN.pdf#page=11",
+    "host": "www.ohchr.org",
+    "type": "institutional",
+    "classification_basis": "Institutional publication",
+    "availability": "not_checked",
+    "claim_verification": "not_checked",
+    "status": "indexed",
+    "files": [
+      "war-chronology-v4.html"
+    ],
+    "previous_files": [],
+    "collection": ""
+  },
+  {
+    "id": "S592",
+    "url": "https://ukraine.un.org/sites/default/files/2025-07/2022-12-07%20OHCHR%20Thematic%20Report%20Killings%20-%20ENG.pdf#page=13",
+    "host": "ukraine.un.org",
+    "type": "institutional",
+    "classification_basis": "Institutional publication",
+    "availability": "not_checked",
+    "claim_verification": "not_checked",
+    "status": "indexed",
+    "files": [
+      "war-chronology-v4.html"
+    ],
+    "previous_files": [],
+    "collection": ""
+  },
+  {
+    "id": "S593",
+    "url": "https://www.who.int/europe/news-room/13-06-2023-who-steps-up-its-humanitarian-response-in-southern-ukraine-following-the-destruction-of-the-kakhovka-dam",
+    "host": "www.who.int",
+    "type": "institutional",
+    "classification_basis": "Institutional publication",
+    "availability": "not_checked",
+    "claim_verification": "not_checked",
+    "status": "indexed",
+    "files": [
+      "war-chronology-v4.html"
+    ],
+    "previous_files": [],
+    "collection": ""
+  },
+  {
+    "id": "S594",
+    "url": "https://ukraine.un.org/en/237063-aid-cannot-be-denied-people-who-need-it",
+    "host": "ukraine.un.org",
+    "type": "institutional",
+    "classification_basis": "Institutional publication",
+    "availability": "not_checked",
+    "claim_verification": "not_checked",
+    "status": "indexed",
+    "files": [
+      "war-chronology-v4.html"
+    ],
+    "previous_files": [],
+    "collection": ""
+  },
+  {
+    "id": "S595",
+    "url": "https://iris.who.int/bitstream/handle/10665/375957/WHO-EURO-2024-9276-49048-73118-eng.pdf?sequence=1#page=14",
+    "host": "iris.who.int",
     "type": "institutional",
     "classification_basis": "Institutional publication",
     "availability": "not_checked",
