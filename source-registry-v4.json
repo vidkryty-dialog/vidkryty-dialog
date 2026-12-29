@@ -396,6 +396,7 @@
       "document-library.html",
       "documentary-chronology.html",
       "sources-11.html",
+      "war-chronology-v4.html",
       "war-documentary-atlas.html"
     ],
     "status": "reviewed_2026-12-28",
@@ -459,6 +460,7 @@
       "document-library.html",
       "documentary-chronology.html",
       "sources-11.html",
+      "war-chronology-v4.html",
       "war-documentary-atlas.html"
     ],
     "status": "reviewed_2026-12-28",
@@ -2042,7 +2044,8 @@
     "url": "https://www.osce.org/cio/140156",
     "host": "www.osce.org",
     "files": [
-      "minsk-143.html"
+      "minsk-143.html",
+      "war-chronology-v4.html"
     ],
     "status": "not_checked_this_pass",
     "type": "institutional",
@@ -2381,6 +2384,7 @@
       "document-library.html",
       "documentary-chronology.html",
       "sources-11.html",
+      "war-chronology-v4.html",
       "war-documentary-atlas.html"
     ],
     "collection": "Принципи справедливого й тривалого миру в Україні|Принципы справедливого и прочного мира на Украине|Principles for a just and lasting peace in Ukraine",
@@ -8660,7 +8664,8 @@
     "status": "not_checked_this_pass",
     "previous_files": [],
     "files": [
-      "propaganda-12-18.html"
+      "propaganda-12-18.html",
+      "war-chronology-v4.html"
     ],
     "collection": ""
   },
@@ -9102,6 +9107,7 @@
       "document-library.html",
       "documentary-chronology.html",
       "sources-11.html",
+      "war-chronology-v4.html",
       "war-documentary-atlas.html"
     ],
     "collection": "Резолюція Генасамблеї ООН про справедливий і тривалий мир в Україні|Резолюция Генассамблеи ООН о справедливом и прочном мире в Украине|General Assembly resolution on a just and lasting peace in Ukraine"
@@ -9514,6 +9520,7 @@
       "document-library.html",
       "documentary-chronology.html",
       "sources-11.html",
+      "war-chronology-v4.html",
       "war-documentary-atlas.html"
     ],
     "previous_files": [],
@@ -9554,6 +9561,7 @@
       "document-library.html",
       "documentary-chronology.html",
       "sources-11.html",
+      "war-chronology-v4.html",
       "war-documentary-atlas.html"
     ],
     "previous_files": [],
@@ -9594,6 +9602,7 @@
       "document-library.html",
       "documentary-chronology.html",
       "sources-11.html",
+      "war-chronology-v4.html",
       "war-documentary-atlas.html"
     ],
     "previous_files": [],
@@ -9634,6 +9643,7 @@
       "document-library.html",
       "documentary-chronology.html",
       "sources-11.html",
+      "war-chronology-v4.html",
       "war-documentary-atlas.html"
     ],
     "previous_files": [],
@@ -9674,6 +9684,7 @@
       "document-library.html",
       "documentary-chronology.html",
       "sources-11.html",
+      "war-chronology-v4.html",
       "war-documentary-atlas.html"
     ],
     "previous_files": [],
@@ -9714,6 +9725,7 @@
       "document-library.html",
       "documentary-chronology.html",
       "sources-11.html",
+      "war-chronology-v4.html",
       "war-documentary-atlas.html"
     ],
     "previous_files": [],
@@ -9794,6 +9806,7 @@
       "document-library.html",
       "documentary-chronology.html",
       "sources-11.html",
+      "war-chronology-v4.html",
       "war-documentary-atlas.html"
     ],
     "previous_files": [],
@@ -10350,6 +10363,126 @@
     "status": "indexed",
     "files": [
       "documentary-photo-catalog.html"
+    ],
+    "previous_files": [],
+    "collection": ""
+  },
+  {
+    "id": "S580",
+    "url": "https://hudoc.echr.coe.int/app/conversion/pdf/?filename=Grand+Chamber+decision+Ukraine+v.+Russia+%28re+Crimea%29+-+complaints+concerning+pattern+of+human-rights+violations+partly+admissible.pdf&id=003-6904972-9271650&library=ECHR#page=4",
+    "host": "hudoc.echr.coe.int",
+    "type": "institutional",
+    "classification_basis": "Institutional publication",
+    "availability": "not_checked",
+    "claim_verification": "not_checked",
+    "status": "indexed",
+    "files": [
+      "war-chronology-v4.html"
+    ],
+    "previous_files": [],
+    "collection": ""
+  },
+  {
+    "id": "S581",
+    "url": "https://documents.un.org/doc/undoc/gen/n14/477/28/pdf/n1447728.pdf#page=1",
+    "host": "documents.un.org",
+    "type": "institutional",
+    "classification_basis": "Institutional publication",
+    "availability": "not_checked",
+    "claim_verification": "not_checked",
+    "status": "indexed",
+    "files": [
+      "war-chronology-v4.html"
+    ],
+    "previous_files": [],
+    "collection": ""
+  },
+  {
+    "id": "S582",
+    "url": "https://www.osce.org/cio/123245",
+    "host": "www.osce.org",
+    "type": "institutional",
+    "classification_basis": "Institutional publication",
+    "availability": "not_checked",
+    "claim_verification": "not_checked",
+    "status": "indexed",
+    "files": [
+      "war-chronology-v4.html"
+    ],
+    "previous_files": [],
+    "collection": ""
+  },
+  {
+    "id": "S583",
+    "url": "https://www.osce.org/cio/266331",
+    "host": "www.osce.org",
+    "type": "institutional",
+    "classification_basis": "Institutional publication",
+    "availability": "not_checked",
+    "claim_verification": "not_checked",
+    "status": "indexed",
+    "files": [
+      "war-chronology-v4.html"
+    ],
+    "previous_files": [],
+    "collection": ""
+  },
+  {
+    "id": "S584",
+    "url": "https://www.osce.org/special-monitoring-mission-to-ukraine/364296",
+    "host": "www.osce.org",
+    "type": "institutional",
+    "classification_basis": "Institutional publication",
+    "availability": "not_checked",
+    "claim_verification": "not_checked",
+    "status": "indexed",
+    "files": [
+      "war-chronology-v4.html"
+    ],
+    "previous_files": [],
+    "collection": ""
+  },
+  {
+    "id": "S585",
+    "url": "https://cdn.osce.org/sites/default/files/f/documents/b/3/440654.pdf#page=1",
+    "host": "cdn.osce.org",
+    "type": "institutional",
+    "classification_basis": "Institutional publication",
+    "availability": "not_checked",
+    "claim_verification": "not_checked",
+    "status": "indexed",
+    "files": [
+      "war-chronology-v4.html"
+    ],
+    "previous_files": [],
+    "collection": ""
+  },
+  {
+    "id": "S586",
+    "url": "https://www.osce.org/chairmanship/457885",
+    "host": "www.osce.org",
+    "type": "institutional",
+    "classification_basis": "Institutional publication",
+    "availability": "not_checked",
+    "claim_verification": "not_checked",
+    "status": "indexed",
+    "files": [
+      "war-chronology-v4.html"
+    ],
+    "previous_files": [],
+    "collection": ""
+  },
+  {
+    "id": "S587",
+    "url": "https://www.osce.org/chairmanship/509006",
+    "host": "www.osce.org",
+    "type": "institutional",
+    "classification_basis": "Institutional publication",
+    "availability": "not_checked",
+    "claim_verification": "not_checked",
+    "status": "indexed",
+    "files": [
+      "war-chronology-v4.html"
     ],
     "previous_files": [],
     "collection": ""
