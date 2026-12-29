@@ -396,6 +396,9 @@
     "url": "https://docs.un.org/A/RES/68/262",
     "host": "docs.un.org",
     "files": [
+      "academic/history-08-en.html",
+      "academic/history-08-ru.html",
+      "academic/history-08-uk.html",
       "atlas-07.html",
       "atlas-documents-134.html",
       "document-library.html",
@@ -473,6 +476,9 @@
     "url": "https://docs.un.org/S/RES/2202(2015)",
     "host": "docs.un.org",
     "files": [
+      "academic/history-08-en.html",
+      "academic/history-08-ru.html",
+      "academic/history-08-uk.html",
       "atlas-documents-134.html",
       "document-library.html",
       "documentary-chronology.html",
@@ -857,6 +863,9 @@
     "url": "https://doi.org/10.1037/xge0000098",
     "host": "doi.org",
     "files": [
+      "academic/history-10-en.html",
+      "academic/history-10-ru.html",
+      "academic/history-10-uk.html",
       "academic/media-04-en.html",
       "academic/media-04-ru.html",
       "academic/media-04-uk.html",
@@ -2447,6 +2456,9 @@
     "status": "reviewed_2026-12-28",
     "previous_files": [],
     "files": [
+      "academic/history-04-en.html",
+      "academic/history-04-ru.html",
+      "academic/history-04-uk.html",
       "atlas-documents-134.html",
       "document-library.html",
       "sources-11.html"
@@ -7593,6 +7605,9 @@
     "status": "not_checked_this_pass",
     "previous_files": [],
     "files": [
+      "academic/history-06-en.html",
+      "academic/history-06-ru.html",
+      "academic/history-06-uk.html",
       "academic/history-10-en.html",
       "academic/history-10-ru.html",
       "academic/history-10-uk.html",
@@ -10247,6 +10262,9 @@
     "claim_verification": "not_checked",
     "status": "record_reviewed",
     "files": [
+      "academic/history-04-en.html",
+      "academic/history-04-ru.html",
+      "academic/history-04-uk.html",
       "atlas-documents-134.html",
       "document-library.html",
       "sources-11.html"
@@ -10270,6 +10288,9 @@
     "claim_verification": "not_checked",
     "status": "record_reviewed",
     "files": [
+      "academic/history-04-en.html",
+      "academic/history-04-ru.html",
+      "academic/history-04-uk.html",
       "atlas-documents-134.html",
       "document-library.html",
       "sources-11.html"
@@ -10293,6 +10314,9 @@
     "claim_verification": "not_checked",
     "status": "record_reviewed",
     "files": [
+      "academic/history-05-en.html",
+      "academic/history-05-ru.html",
+      "academic/history-05-uk.html",
       "atlas-documents-134.html",
       "document-library.html",
       "sources-11.html"
@@ -10334,6 +10358,9 @@
     "claim_verification": "not_checked",
     "status": "record_reviewed",
     "files": [
+      "academic/history-06-en.html",
+      "academic/history-06-ru.html",
+      "academic/history-06-uk.html",
       "atlas-documents-134.html",
       "document-library.html",
       "documentary-chronology.html",
@@ -11792,6 +11819,9 @@
     "claim_verification": "not_checked",
     "status": "indexed",
     "files": [
+      "academic/history-01-en.html",
+      "academic/history-01-ru.html",
+      "academic/history-01-uk.html",
       "document-library.html",
       "sources-11.html"
     ],
@@ -11810,6 +11840,9 @@
     "claim_verification": "not_checked",
     "status": "indexed",
     "files": [
+      "academic/history-02-en.html",
+      "academic/history-02-ru.html",
+      "academic/history-02-uk.html",
       "document-library.html",
       "sources-11.html"
     ],
@@ -11828,6 +11861,9 @@
     "claim_verification": "not_checked",
     "status": "indexed",
     "files": [
+      "academic/history-06-en.html",
+      "academic/history-06-ru.html",
+      "academic/history-06-uk.html",
       "document-library.html",
       "sources-11.html"
     ],
@@ -11864,6 +11900,9 @@
     "claim_verification": "not_checked",
     "status": "indexed",
     "files": [
+      "academic/history-07-en.html",
+      "academic/history-07-ru.html",
+      "academic/history-07-uk.html",
       "document-library.html",
       "sources-11.html"
     ],
@@ -11936,6 +11975,9 @@
     "claim_verification": "not_checked",
     "status": "indexed",
     "files": [
+      "academic/history-09-en.html",
+      "academic/history-09-ru.html",
+      "academic/history-09-uk.html",
       "document-library.html",
       "sources-11.html"
     ],
@@ -11979,5 +12021,43 @@
     "collection": "",
     "topics": [],
     "supports": "S545"
+  },
+  {
+    "id": "S660",
+    "url": "https://mybook.dniprorada.gov.ua/uploads/74f765a4a5214cb1a02efed91c42aa56istoriyaukrainydlyaznzzpoglyblenymvyvchennyamistoriipidruchnykdlya9klasuznzgisemovmartynyukoo.pdf#page=133",
+    "title": "Валуєвський циркуляр · уривок у перекладі|Валуевский циркуляр · отрывок в переводе|Valuev Circular · translated excerpt",
+    "host": "mybook.dniprorada.gov.ua",
+    "type": "reference",
+    "classification_basis": "Historical lesson reference",
+    "availability": "not_checked",
+    "claim_verification": "selected_finding_only",
+    "status": "indexed",
+    "files": [
+      "academic/history-03-en.html",
+      "academic/history-03-ru.html",
+      "academic/history-03-uk.html"
+    ],
+    "previous_files": [],
+    "collection": "",
+    "topics": []
+  },
+  {
+    "id": "S661",
+    "url": "https://shevchenko.org/wp-content/uploads/2017/09/Demography-of-a-man-made-human-catastrophe.pdf#page=1",
+    "title": "Рудницький та співавтори · демографічні втрати|Рудницкий и соавторы · демографические потери|Rudnytskyi et al. · demographic losses",
+    "host": "shevchenko.org",
+    "type": "academic",
+    "classification_basis": "Historical lesson reference",
+    "availability": "not_checked",
+    "claim_verification": "selected_finding_only",
+    "status": "indexed",
+    "files": [
+      "academic/history-05-en.html",
+      "academic/history-05-ru.html",
+      "academic/history-05-uk.html"
+    ],
+    "previous_files": [],
+    "collection": "",
+    "topics": []
   }
 ]
