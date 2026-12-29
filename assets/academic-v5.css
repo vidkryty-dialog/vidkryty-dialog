@@ -16,3 +16,15 @@ main nav{gap:.5rem 1rem}h2{scroll-margin-top:1rem}
 .toc li{margin:.3em 0}.toc a{display:block;text-underline-offset:.2em}
 
 .evidence21{margin:1em 0;border-left:4px solid #237069;background:#e6f0ec;color:#183d40;padding:.8em 1em;font-size:.94em;overflow-wrap:anywhere}.evidence21 summary{cursor:pointer;font-weight:650}.evidence21 a{display:inline-block;padding:.35em 0;color:#164f6a}.evidence21 summary:focus-visible{outline:2px solid currentColor;outline-offset:4px}@media print{.evidence21>*{display:block!important}}
+.law-check{margin:1.5rem 0 .5rem;padding:1rem;border-radius:.6rem;background:#e6efed;color:#173d45;overflow-wrap:anywhere}
+.law-check small{font-weight:700;color:#315e66}
+.law-check fieldset{border:none;margin:.4rem 0;padding:0;min-inline-size:0}
+.law-check legend{font-weight:650;line-height:1.45;padding:0;margin-bottom:.4rem;width:100%}
+.law-check button{display:block;width:100%;text-align:left;white-space:normal;font:inherit;line-height:1.45;padding:.7rem .8rem;min-height:44px;background:#fff;border:1px solid #74908b;border-radius:.35rem;color:#173d45;cursor:pointer;margin:.4rem 0}
+.law-check button.chosen{color:white;background:#185360}
+.law-check :focus-visible{outline:3px solid #925300;outline-offset:2px}
+.law-check output{font-weight:700;display:block}
+.law-check .right{color:#145737}.law-check .retry{color:#853915}
+.law-check details{margin:.65rem 0;background:#fff;color:#193842;padding:.65rem .85rem;border:0}
+.law-check summary{cursor:pointer;font-weight:600}
+.law-check a{display:inline-block;padding:.4rem 0;color:#1c5273;font-size:.92em}
