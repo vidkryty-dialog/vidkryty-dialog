@@ -383,8 +383,13 @@
     "claim_verification": "not_checked",
     "previous_files": [],
     "collection": "Доповідь Незалежної міжнародної комісії з розслідування порушень в Україні|Доклад Независимой международной комиссии по расследованию нарушений на Украине|Report of the Independent International Commission of Inquiry on Ukraine",
-    "check": "unconfirmed",
-    "symbol": "A/HRC/52/62"
+    "check": "official",
+    "symbol": "A/HRC/52/62",
+    "locator": "Сторінка 2, пункт 4 · Комісія провела 610 інтерв’ю з 595 людьми. Для відповіді на запитання «Скільки людей опитали?» виберіть друге число. Знайдіть також перелік оглянутих місць.|Страница 2, пункт 4 · Комиссия провела 610 интервью с 595 людьми. Для ответа на вопрос «Сколько человек опросили?» выберите второе число. Найдите также перечень осмотренных мест.|Page 2, paragraph 4 · The Commission conducted 610 interviews with 595 people. Use the second figure when counting people. Also locate the list of sites inspected.",
+    "locator_basis": "Фрагмент звіту|Фрагмент отчёта|Report excerpt",
+    "locator_date": "2026-12-29",
+    "guide_group": "report",
+    "locator_url": "https://documents.un.org/api/symbol/access?l=en&s=A%2FHRC%2F52%2F62&t=pdf#page=2"
   },
   {
     "id": "S024",
@@ -406,8 +411,12 @@
     "claim_verification": "not_checked",
     "previous_files": [],
     "collection": "Територіальна цілісність України|Территориальная целостность Украины|Territorial integrity of Ukraine",
-    "check": "unconfirmed",
-    "symbol": "A/RES/68/262"
+    "check": "official",
+    "symbol": "A/RES/68/262",
+    "locator": "Пункт 5 пояснює, чому референдум 16 березня 2014 року не може бути підставою для зміни статусу Криму й Севастополя. У пункті 6 знайдіть адресатів заклику не визнавати таку зміну.|Пункт 5 объясняет, почему референдум 16 марта 2014 года не может служить основанием для изменения статуса Крыма и Севастополя. В пункте 6 найдите адресатов призыва не признавать такое изменение.|Paragraph 5 explains why the referendum of 16 March 2014 cannot justify changing the status of Crimea and Sevastopol. Who is asked to withhold recognition in paragraph 6?",
+    "locator_basis": "Фрагмент резолюції ООН|Фрагмент резолюции ООН|UN resolution excerpt",
+    "locator_date": "2026-12-29",
+    "guide_group": "un"
   },
   {
     "id": "S025",
@@ -427,8 +436,12 @@
     "claim_verification": "not_checked",
     "previous_files": [],
     "collection": "Агресія проти України|Агрессия против Украины|Aggression against Ukraine",
-    "check": "unconfirmed",
-    "symbol": "A/RES/ES-11/1"
+    "check": "official",
+    "symbol": "A/RES/ES-11/1",
+    "locator": "Пункти 2–4 · Розділіть оцінку агресії та дві вимоги до РФ. Яка з них стосується припинення застосування сили, а яка — виведення військ?|Пункты 2–4 · Отделите оценку агрессии от двух требований к РФ. Какое касается прекращения применения силы, а какое — вывода войск?|Paragraphs 2–4 · Separate the assessment of aggression from the two demands addressed to Russia. Which concerns ending the use of force and which concerns withdrawing troops?",
+    "locator_basis": "Фрагмент резолюції ООН|Фрагмент резолюции ООН|UN resolution excerpt",
+    "locator_date": "2026-12-29",
+    "guide_group": "un"
   },
   {
     "id": "S026",
@@ -448,8 +461,12 @@
     "claim_verification": "not_checked",
     "previous_files": [],
     "collection": "Територіальна цілісність України та принципи Статуту ООН|Территориальная целостность Украины и принципы Устава ООН|Territorial integrity of Ukraine and UN Charter principles",
-    "check": "unconfirmed",
-    "symbol": "A/RES/ES-11/4"
+    "check": "official",
+    "symbol": "A/RES/ES-11/4",
+    "locator": "Знайдіть дати 23–27 вересня 2022 року. У цьому фрагменті йдеться про частини Донецької, Херсонської, Луганської та Запорізької областей. Чому слово «частини» важливе для точного переказу?|Найдите даты 23–27 сентября 2022 года. Речь идёт о частях Донецкой, Херсонской, Луганской и Запорожской областей. Почему слово «части» важно для точного пересказа?|Find 23–27 September 2022. The passage refers to parts of the Donetsk, Kherson, Luhansk and Zaporizhzhia regions. Why does “parts of” matter when summarizing the text?",
+    "locator_basis": "Фрагмент резолюції ООН|Фрагмент резолюции ООН|UN resolution excerpt",
+    "locator_date": "2026-12-29",
+    "guide_group": "un"
   },
   {
     "id": "S027",
@@ -470,8 +487,12 @@
     "claim_verification": "not_checked",
     "previous_files": [],
     "collection": "Резолюція Ради Безпеки ООН 2202|Резолюция Совета Безопасности ООН 2202|UN Security Council resolution 2202",
-    "check": "unconfirmed",
-    "symbol": "S/RES/2202(2015)"
+    "check": "official",
+    "symbol": "S/RES/2202(2015)",
+    "locator": "Пункт 1 · Рада Безпеки схвалила Комплекс заходів 17 лютого 2015 року. У додатку I перевірте дату підписання самого Комплексу — 12 лютого.|Пункт 1 · Совет Безопасности одобрил Комплекс мер 17 февраля 2015 года. В приложении I проверьте дату подписания самого Комплекса — 12 февраля.|Paragraph 1 · The Security Council endorsed the package on 17 February 2015. Check annex I for the date the package was signed, 12 February.",
+    "locator_basis": "Фрагмент резолюції ООН|Фрагмент резолюции ООН|UN resolution excerpt",
+    "locator_date": "2026-12-29",
+    "guide_group": "un"
   },
   {
     "id": "S028",
@@ -1199,7 +1220,11 @@
     "previous_files": [],
     "collection": "ЄСПЛ · Україна та Нідерланди проти Росії|ЕСПЧ · Украина и Нидерланды против России|ECtHR · Ukraine and the Netherlands v. Russia",
     "check": "official",
-    "symbol": "ECHR 8019/16"
+    "symbol": "ECHR 8019/16",
+    "locator": "У тексті рішення шукайте «MH17» і «17 July 2014». Відокремте виклад подій від висновків Суду в кінці рішення. Дата 9 липня 2025 року стосується рішення Великої палати.|В тексте решения найдите «MH17» и «17 July 2014». Отделите описание событий от выводов Суда в конце решения. Дата 9 июля 2025 года относится к решению Большой палаты.|Search the judgment for “MH17” and “17 July 2014”. Separate the account of events from the Court’s conclusions at the end. The Grand Chamber judgment is dated 9 July 2025.",
+    "locator_basis": "Фрагмент рішення|Фрагмент решения|Judgment excerpt",
+    "locator_date": "2026-12-29",
+    "guide_group": "judgment"
   },
   {
     "id": "S049",
@@ -1882,7 +1907,11 @@
     "previous_files": [],
     "collection": "МКС · повідомлення про ордери на арешт Володимира Путіна й Марії Львової-Бєлової|МУС · сообщение об ордерах на арест Владимира Путина и Марии Львовой-Беловой|ICC · announcement of warrants for Vladimir Putin and Maria Lvova-Belova",
     "check": "official",
-    "symbol": "ICC Ukraine"
+    "symbol": "ICC Ukraine",
+    "locator": "У повідомленні МКС від 17 березня 2023 року знайдіть окремі абзаци про Володимира Путіна й Марію Львову-Бєлову. Випишіть, які дії щодо дітей розглядають як імовірні злочини та на якій підставі видано ордери.|В сообщении МУС от 17 марта 2023 года найдите отдельные абзацы о Владимире Путине и Марии Львовой-Беловой. Какие действия в отношении детей рассматриваются как предполагаемые преступления и на каком основании выданы ордера?|In the ICC announcement of 17 March 2023, locate the separate paragraphs on Vladimir Putin and Maria Lvova-Belova. Identify the alleged crimes involving children and the stated grounds for issuing the warrants.",
+    "locator_basis": "Повідомлення суду|Сообщение суда|Court announcement",
+    "locator_date": "2026-12-29",
+    "guide_group": "press"
   },
   {
     "id": "S093",
@@ -1950,8 +1979,13 @@
     "claim_verification": "not_checked",
     "previous_files": [],
     "collection": "Міжнародний суд ООН · справа № 182|Международный суд ООН · дело № 182|International Court of Justice · case 182",
-    "check": "unconfirmed",
-    "symbol": "ICJ 182"
+    "check": "official",
+    "symbol": "ICJ 182",
+    "locator": "Наказ від 16 березня 2022 року · У пункті 86 (1) Суд зобов’язав РФ негайно зупинити воєнні операції, розпочаті 24 лютого на території України. Перевірте назву стадії розгляду — тимчасові заходи.|Приказ от 16 марта 2022 года · В пункте 86 (1) Суд обязал РФ немедленно приостановить военные операции, начатые 24 февраля на территории Украины. Проверьте стадию разбирательства — временные меры.|Order of 16 March 2022 · In paragraph 86 (1) the Court directed Russia to immediately suspend the military operations launched in Ukraine on 24 February. Check the procedural stage — provisional measures.",
+    "locator_basis": "Резюме Суду|Резюме Суда|Court summary",
+    "locator_date": "2026-12-29",
+    "guide_group": "summary",
+    "locator_url": "https://api.icj-cij.org/sites/default/files/case-related/182/182-20220316-SUM-01-00-EN.pdf#page=8"
   },
   {
     "id": "S097",
@@ -2443,8 +2477,12 @@
       "war-documentary-atlas.html"
     ],
     "collection": "Принципи справедливого й тривалого миру в Україні|Принципы справедливого и прочного мира на Украине|Principles for a just and lasting peace in Ukraine",
-    "check": "unconfirmed",
-    "symbol": "A/RES/ES-11/6"
+    "check": "official",
+    "symbol": "A/RES/ES-11/6",
+    "locator": "Пункт 4 · Знайдіть формулювання про територіальну цілісність України в міжнародно визнаних кордонах. Як воно пов’язане із загальним принципом статті 2 (4) Статуту ООН?|Пункт 4 · Найдите положение о территориальной целостности Украины в международно признанных границах. Как оно связано с общим принципом статьи 2 (4) Устава ООН?|Paragraph 4 · Find the reference to Ukraine’s territorial integrity within its internationally recognized borders. How does it relate to the general principle in Article 2 (4) of the UN Charter?",
+    "locator_basis": "Фрагмент резолюції ООН|Фрагмент резолюции ООН|UN resolution excerpt",
+    "locator_date": "2026-12-29",
+    "guide_group": "un"
   },
   {
     "id": "S131",
@@ -2911,7 +2949,11 @@
     ],
     "collection": "Відшкодування шкоди від агресії проти України|Возмещение ущерба от агрессии против Украины|Reparation for aggression against Ukraine",
     "check": "official",
-    "symbol": "A/RES/ES-11/5"
+    "symbol": "A/RES/ES-11/5",
+    "locator": "Пункт 3 · Генасамблея визнає потребу в механізмі відшкодування. Пункт 4 · Вона рекомендує створити реєстр шкоди для обліку доказів та інформації про вимоги. Яку з цих функцій виконує реєстр?|В пункте 3 Генассамблея признаёт необходимость механизма возмещения. В пункте 4 рекомендует создать реестр ущерба для учёта доказательств и сведений о требованиях. Какова функция реестра?|Paragraph 3 recognizes the need for a reparation mechanism. Paragraph 4 recommends a register of damage to record evidence and claims information. What is the register’s specific function?",
+    "locator_basis": "Фрагмент резолюції ООН|Фрагмент резолюции ООН|UN resolution excerpt",
+    "locator_date": "2026-12-29",
+    "guide_group": "un"
   },
   {
     "id": "S158",
@@ -3173,7 +3215,12 @@
     ],
     "collection": "RDNA5 · оцінка шкоди та потреб відновлення України|RDNA5 · оценка ущерба и потребностей восстановления Украины|RDNA5 · Ukraine damage and recovery needs assessment",
     "check": "read",
-    "symbol": "RDNA5"
+    "symbol": "RDNA5",
+    "locator": "«RDNA5 at a glance», с. 13 · На порівняльній діаграмі для RDNA5 пряма шкода становить 195,1 млрд дол. США, втрати — 666,7 млрд, потреби — 587,7 млрд. Потреби оцінюють окремо. Додавання трьох чисел не дає загальної вартості відновлення.|«RDNA5 at a glance», с. 13 · На сравнительной диаграмме для RDNA5 прямой ущерб составляет 195,1 млрд долл. США, потери — 666,7 млрд, потребности — 587,7 млрд. Потребности оценивают отдельно. Сумма трёх чисел не даёт стоимость восстановления.|“RDNA5 at a glance”, p. 13 · The comparison chart shows US$195.1 billion in damage, US$666.7 billion in losses and US$587.7 billion in needs. Needs are estimated separately. Adding all three figures does not give the cost of recovery.",
+    "locator_basis": "Фрагмент звіту|Фрагмент отчёта|Report excerpt",
+    "locator_date": "2026-12-29",
+    "guide_group": "report",
+    "locator_url": "https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P51449922f93f3a-4278-42bc-b907-db9553d12069.pdf#page=15"
   },
   {
     "id": "S172",
@@ -9251,7 +9298,7 @@
     "availability": "indexed_only",
     "claim_verification": "not_checked",
     "status": "reviewed_2026-12-28",
-    "check": "index",
+    "check": "official",
     "symbol": "A/HRC/55/66",
     "previous_files": [],
     "files": [
@@ -9261,7 +9308,12 @@
       "sources-11.html",
       "war-documentary-atlas.html"
     ],
-    "collection": "Комісія ООН з розслідування порушень в Україні · доповідь 2024 року|Комиссия ООН по расследованию нарушений в Украине · доклад 2024 года|UN Commission of Inquiry on Ukraine · 2024 report"
+    "collection": "Комісія ООН з розслідування порушень в Україні · доповідь 2024 року|Комиссия ООН по расследованию нарушений в Украине · доклад 2024 года|UN Commission of Inquiry on Ukraine · 2024 report",
+    "locator": "Пункт 4 · За другий мандат комісія відвідала 34 населені пункти, за два мандати разом — 90. Перевірте різницю за пунктом 4 доповіді 2023 року. Чому до 90 не можна ще раз додавати 34?|Пункт 4 · За второй мандат комиссия посетила 34 населённых пункта, за два мандата вместе — 90. Проверьте разницу по пункту 4 доклада 2023 года. Почему нельзя ещё раз прибавлять 34 к 90?|Paragraph 4 · The Commission visited 34 settlements during its second mandate and 90 across both mandates. Check the difference against paragraph 4 of the 2023 report. Why would adding 34 to 90 double-count visits?",
+    "locator_basis": "Фрагмент звіту|Фрагмент отчёта|Report excerpt",
+    "locator_date": "2026-12-29",
+    "guide_group": "report",
+    "locator_url": "https://documents.un.org/api/symbol/access?l=en&s=A%2FHRC%2F55%2F66&t=pdf#page=3"
   },
   {
     "id": "S506",
@@ -9272,7 +9324,7 @@
     "availability": "indexed_only",
     "claim_verification": "not_checked",
     "status": "reviewed_2026-12-28",
-    "check": "index",
+    "check": "official",
     "symbol": "A/RES/ES-11/7",
     "previous_files": [],
     "files": [
@@ -9283,7 +9335,11 @@
       "war-chronology-v4.html",
       "war-documentary-atlas.html"
     ],
-    "collection": "Резолюція Генасамблеї ООН про справедливий і тривалий мир в Україні|Резолюция Генассамблеи ООН о справедливом и прочном мире в Украине|General Assembly resolution on a just and lasting peace in Ukraine"
+    "collection": "Резолюція Генасамблеї ООН про справедливий і тривалий мир в Україні|Резолюция Генассамблеи ООН о справедливом и прочном мире в Украине|General Assembly resolution on a just and lasting peace in Ukraine",
+    "locator": "На першій сторінці в преамбулі знайдіть статтю 2 Статуту ООН. Позначте дві складові — утримання від погрози силою або її застосування та мирне вирішення спорів.|На первой странице в преамбуле найдите статью 2 Устава ООН. Отметьте две составляющие — воздержание от угрозы силой или её применения и мирное разрешение споров.|On the first page, locate Article 2 of the UN Charter in the preamble. Mark the references to refraining from the threat or use of force and to settling disputes peacefully.",
+    "locator_basis": "Фрагмент резолюції ООН|Фрагмент резолюции ООН|UN resolution excerpt",
+    "locator_date": "2026-12-29",
+    "guide_group": "un"
   },
   {
     "id": "S507",
@@ -9707,7 +9763,11 @@
     "previous_files": [],
     "collection": "Права людини в Криму та Севастополі · доступ спостерігачів|Права человека в Крыму и Севастополе · доступ наблюдателей|Human rights in Crimea and Sevastopol · access for observers",
     "check": "official",
-    "symbol": "A/RES/71/205"
+    "symbol": "A/RES/71/205",
+    "locator": "Пункт 4 · Випишіть дві групи, яким Росія має забезпечити безперешкодний доступ до Криму — міжнародні моніторингові місії та правозахисні неурядові організації.|Пункт 4 · Найдите две группы, которым Россия должна обеспечить беспрепятственный доступ в Крым — международные наблюдательные миссии и правозащитные неправительственные организации.|Paragraph 4 · Identify both groups for which Russia is urged to ensure unhindered access to Crimea — international human rights monitoring missions and human rights NGOs.",
+    "locator_basis": "Фрагмент резолюції ООН|Фрагмент резолюции ООН|UN resolution excerpt",
+    "locator_date": "2026-12-29",
+    "guide_group": "un"
   },
   {
     "id": "S533",
@@ -9748,7 +9808,11 @@
     "previous_files": [],
     "collection": "Крим · запровадження російського законодавства|Крым · введение российского законодательства|Crimea · imposition of Russian law",
     "check": "official",
-    "symbol": "A/RES/72/190"
+    "symbol": "A/RES/72/190",
+    "locator": "Пункт 2 · Генасамблея засуджує незаконне нав’язування Росією своїх законів, юрисдикції та управління в окупованому Криму. Які три поняття загубилися б у переказі «змінилися правила»?|Пункт 2 · Генассамблея осуждает незаконное навязывание Россией своих законов, юрисдикции и управления в оккупированном Крыму. Какие три понятия теряются в пересказе «изменились правила»?|Paragraph 2 · The Assembly condemns Russia’s unlawful imposition of its laws, jurisdiction and administration in occupied Crimea. Which distinctions disappear if this is summarized as “the rules changed”?",
+    "locator_basis": "Фрагмент резолюції ООН|Фрагмент резолюции ООН|UN resolution excerpt",
+    "locator_date": "2026-12-29",
+    "guide_group": "un"
   },
   {
     "id": "S535",
@@ -9789,7 +9853,11 @@
     "previous_files": [],
     "collection": "Мілітаризація Криму, частин Чорного й Азовського морів|Милитаризация Крыма, частей Чёрного и Азовского морей|Militarization of Crimea and parts of the Black Sea and the Sea of Azov",
     "check": "official",
-    "symbol": "A/RES/73/194"
+    "symbol": "A/RES/73/194",
+    "locator": "Знайдіть назви «Бердянськ», «Нікополь» і «Яни Капу» (Yana Kapu). Поруч із ними вказано дату події — 25 листопада 2018 року. Порівняйте її з датою у заголовку.|Найдите названия «Бердянск», «Никополь» и «Яны Капу» (Yana Kapu). Рядом стоит дата события — 25 ноября 2018 года. Сравните её с датой в заголовке.|Search for Berdyansk, Nikopol and Yana Kapu. The passage dates the incident to 25 November 2018. Compare that date with the heading.",
+    "locator_basis": "Фрагмент резолюції ООН|Фрагмент резолюции ООН|UN resolution excerpt",
+    "locator_date": "2026-12-29",
+    "guide_group": "un"
   },
   {
     "id": "S537",
@@ -9830,7 +9898,11 @@
     "previous_files": [],
     "collection": "Мілітаризація Криму · повторний розгляд Генасамблеєю ООН|Милитаризация Крыма · повторное рассмотрение Генассамблеей ООН|Militarization of Crimea · UN General Assembly follow-up",
     "check": "official",
-    "symbol": "A/RES/74/17"
+    "symbol": "A/RES/74/17",
+    "locator": "У преамбулі знайдіть посилання на резолюцію 73/194 від 17 грудня 2018 року. Далі виберіть один заклик у нумерованій частині й перевірте, чи був він у попередньому тексті.|В преамбуле найдите ссылку на резолюцию 73/194 от 17 декабря 2018 года. Выберите один призыв в нумерованной части и проверьте, был ли он в предыдущем тексте.|The preamble cites resolution 73/194 of 17 December 2018. Choose one appeal from the numbered paragraphs and check whether it appeared in the earlier text.",
+    "locator_basis": "Фрагмент резолюції ООН|Фрагмент резолюции ООН|UN resolution excerpt",
+    "locator_date": "2026-12-29",
+    "guide_group": "un"
   },
   {
     "id": "S539",
@@ -9871,7 +9943,11 @@
     "previous_files": [],
     "collection": "Права людини в Криму · як датувати резолюцію|Права человека в Крыму · как датировать резолюцию|Human rights in Crimea · dating a resolution",
     "check": "official",
-    "symbol": "A/RES/75/192"
+    "symbol": "A/RES/75/192",
+    "locator": "Сторінка 1 · У заголовку вказано 16 грудня 2020 року. Біля позначки «Distr.» стоїть 28 грудня. Для хронології рішень використовуйте першу дату.|Страница 1 · В заголовке стоит 16 декабря 2020 года. Рядом с пометой «Distr.» указано 28 декабря. Для хронологии решений используйте первую дату.|Page 1 · The heading gives 16 December 2020. The distribution field marked “Distr.” gives 28 December. Use the former for a timeline of decisions.",
+    "locator_basis": "Фрагмент резолюції ООН|Фрагмент резолюции ООН|UN resolution excerpt",
+    "locator_date": "2026-12-29",
+    "guide_group": "un"
   },
   {
     "id": "S541",
@@ -9912,7 +9988,11 @@
     "previous_files": [],
     "collection": "Тимчасово окупований Крим · незаконно утримувані громадяни|Временно оккупированный Крым · незаконно удерживаемые граждане|Temporarily occupied Crimea · unlawfully detained citizens",
     "check": "official",
-    "symbol": "A/RES/76/179"
+    "symbol": "A/RES/76/179",
+    "locator": "В англійському тексті знайдіть «without preconditions» у підпункті (f). Зверніть увагу на обидві дії — звільнити незаконно утримуваних громадян і дозволити їм повернутися в Україну.|В английском тексте найдите «without preconditions» в подпункте (f). Отметьте оба действия — освободить незаконно удерживаемых граждан и разрешить им вернуться в Украину.|Find “without preconditions” in subparagraph (f). Identify both actions requested — releasing unlawfully detained citizens and allowing them to return to Ukraine.",
+    "locator_basis": "Фрагмент резолюції ООН|Фрагмент резолюции ООН|UN resolution excerpt",
+    "locator_date": "2026-12-29",
+    "guide_group": "un"
   },
   {
     "id": "S543",
@@ -9971,7 +10051,12 @@
     "previous_files": [],
     "collection": "Міжнародний суд ООН · попередні заперечення у справі № 182|Международный суд ООН · предварительные возражения по делу № 182|International Court of Justice · preliminary objections in case 182",
     "check": "official",
-    "symbol": "ICJ 182"
+    "symbol": "ICJ 182",
+    "locator": "Знайдіть посилання на пункт 178 меморандуму України. Суд визнав свою юрисдикцію щодо вимоги (b) та її прийнятність. Щодо вимог (c) і (d) Суд встановив відсутність юрисдикції. Номер 178 стосується меморандуму.|Найдите ссылку на пункт 178 меморандума Украины. Суд признал свою юрисдикцию в отношении требования (b) и его приемлемость. По требованиям (c) и (d) Суд установил отсутствие юрисдикции. Номер 178 относится к меморандуму.|Find paragraph 178 of Ukraine’s Memorial as cited by the Court. The Court found it had jurisdiction over submission (b) and found it admissible. It lacked jurisdiction over (c) and (d). The number 178 refers to the Memorial.",
+    "locator_basis": "Повідомлення суду|Сообщение суда|Court announcement",
+    "locator_date": "2026-12-29",
+    "guide_group": "press",
+    "locator_url": "https://api.icj-cij.org/sites/default/files/case-related/182/182-20240202-pre-01-00-en.pdf#page=1"
   },
   {
     "id": "S546",
@@ -9993,7 +10078,11 @@
     "previous_files": [],
     "collection": "Підтримка тривалого миру в Україні|Поддержка прочного мира в Украине|Support for lasting peace in Ukraine",
     "check": "official",
-    "symbol": "A/RES/ES-11/10"
+    "symbol": "A/RES/ES-11/10",
+    "locator": "Пункт 1 містить заклик до негайного, повного й безумовного припинення вогню. У пункті 2 знайдіть характеристики миру. Якими даними ви перевірили б фактичне припинення вогню?|Пункт 1 содержит призыв к немедленному, полному и безусловному прекращению огня. В пункте 2 найдите характеристики мира. Какие данные нужны для проверки фактического прекращения огня?|Paragraph 1 calls for an immediate, full and unconditional ceasefire. Find the terms describing peace in paragraph 2. What evidence would you use to check whether firing actually stopped?",
+    "locator_basis": "Фрагмент резолюції ООН|Фрагмент резолюции ООН|UN resolution excerpt",
+    "locator_date": "2026-12-29",
+    "guide_group": "un"
   },
   {
     "id": "S547",
@@ -11800,5 +11889,95 @@
     "collection": "",
     "topics": [],
     "supports": "S126"
+  },
+  {
+    "id": "S655",
+    "url": "https://documents.un.org/api/symbol/access?l=en&s=A%2FHRC%2F52%2F62&t=pdf#page=2",
+    "host": "documents.un.org",
+    "type": "reference",
+    "classification_basis": "Supporting record for S023",
+    "availability": "not_checked",
+    "claim_verification": "not_checked",
+    "status": "indexed",
+    "files": [
+      "document-library.html",
+      "sources-11.html"
+    ],
+    "previous_files": [],
+    "collection": "",
+    "topics": [],
+    "supports": "S023"
+  },
+  {
+    "id": "S656",
+    "url": "https://documents.un.org/api/symbol/access?l=en&s=A%2FHRC%2F55%2F66&t=pdf#page=3",
+    "host": "documents.un.org",
+    "type": "reference",
+    "classification_basis": "Supporting record for S505",
+    "availability": "not_checked",
+    "claim_verification": "not_checked",
+    "status": "indexed",
+    "files": [
+      "document-library.html",
+      "sources-11.html"
+    ],
+    "previous_files": [],
+    "collection": "",
+    "topics": [],
+    "supports": "S505"
+  },
+  {
+    "id": "S657",
+    "url": "https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P51449922f93f3a-4278-42bc-b907-db9553d12069.pdf#page=15",
+    "host": "documents1.worldbank.org",
+    "type": "reference",
+    "classification_basis": "Supporting record for S171",
+    "availability": "not_checked",
+    "claim_verification": "not_checked",
+    "status": "indexed",
+    "files": [
+      "document-library.html",
+      "sources-11.html"
+    ],
+    "previous_files": [],
+    "collection": "",
+    "topics": [],
+    "supports": "S171"
+  },
+  {
+    "id": "S658",
+    "url": "https://api.icj-cij.org/sites/default/files/case-related/182/182-20220316-SUM-01-00-EN.pdf#page=8",
+    "host": "api.icj-cij.org",
+    "type": "reference",
+    "classification_basis": "Supporting record for S096",
+    "availability": "not_checked",
+    "claim_verification": "not_checked",
+    "status": "indexed",
+    "files": [
+      "document-library.html",
+      "sources-11.html"
+    ],
+    "previous_files": [],
+    "collection": "",
+    "topics": [],
+    "supports": "S096"
+  },
+  {
+    "id": "S659",
+    "url": "https://api.icj-cij.org/sites/default/files/case-related/182/182-20240202-pre-01-00-en.pdf#page=1",
+    "host": "api.icj-cij.org",
+    "type": "reference",
+    "classification_basis": "Supporting record for S545",
+    "availability": "not_checked",
+    "claim_verification": "not_checked",
+    "status": "indexed",
+    "files": [
+      "document-library.html",
+      "sources-11.html"
+    ],
+    "previous_files": [],
+    "collection": "",
+    "topics": [],
+    "supports": "S545"
   }
 ]
