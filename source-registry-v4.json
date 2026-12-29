@@ -2205,8 +2205,12 @@
     "claim_verification": "not_checked",
     "previous_files": [],
     "collection": "Статут ООН|Устав ООН|UN Charter",
-    "check": "unconfirmed",
-    "symbol": ""
+    "check": "official",
+    "symbol": "",
+    "locator": "Розділ I, стаття 2 · Пункт 3 стосується мирного вирішення міжнародних спорів, пункт 4 — утримання від погрози силою або її застосування. Випишіть, кого стосуються обидва приписи.|Глава I, статья 2 · Пункт 3 касается мирного разрешения международных споров, пункт 4 — воздержания от угрозы силой или её применения. На кого распространяются оба требования?|Chapter I, Article 2 · Paragraph 3 covers peaceful settlement of international disputes. Paragraph 4 addresses refraining from the threat or use of force. Who is bound by both provisions?",
+    "locator_basis": "Фрагмент документа|Фрагмент документа|Document excerpt",
+    "locator_date": "2026-12-29",
+    "locator_url": "https://www.un.org/about-us/un-charter/chapter-1"
   },
   {
     "id": "S117",
@@ -2331,7 +2335,11 @@
     "previous_files": [],
     "collection": "Акт проголошення незалежності України|Акт провозглашения независимости Украины|Act of Declaration of Independence of Ukraine",
     "check": "browser",
-    "symbol": "1427-12"
+    "symbol": "1427-12",
+    "locator": "За матеріалом УІНП, постановою № 1427-XII від 24 серпня 1991 року призначено референдум на 1 грудня. Відрізняйте дату ухвалення Акта від дати голосування громадян.|По материалу УИНП, постановлением № 1427-XII от 24 августа 1991 года референдум назначили на 1 декабря. Различайте принятие Акта и голосование граждан.|The institute’s account says resolution 1427-XII of 24 August 1991 scheduled the referendum for 1 December. Distinguish the adoption of the Act from the public vote.",
+    "locator_basis": "Історичний коментар|Исторический комментарий|Historical commentary",
+    "locator_date": "2026-12-29",
+    "locator_url": "https://www.uinp.gov.ua/istorychnyy-kalendar/serpen/24/1991-progoloshennya-derzhavnoyi-nezalezhnosti-ukrayiny"
   },
   {
     "id": "S126",
@@ -2351,7 +2359,11 @@
     "previous_files": [],
     "collection": "Конституція України|Конституция Украины|Constitution of Ukraine",
     "check": "browser",
-    "symbol": "254к/96-ВР"
+    "symbol": "254к/96-ВР",
+    "locator": "Розділ I · Перше речення статті 2 визначає територіальні межі дії суверенітету України. Прочитайте всю статтю й відокремте цю норму від положення про унітарний устрій.|Раздел I · Первое предложение статьи 2 устанавливает территориальные пределы суверенитета Украины. Прочитайте статью целиком и выделите отдельно положение об унитарном устройстве.|Chapter I · The first sentence of Article 2 sets out the territorial scope of Ukraine’s sovereignty. Read the whole article and identify the separate provision on the unitary state.",
+    "locator_basis": "Фрагмент документа|Фрагмент документа|Document excerpt",
+    "locator_date": "2026-12-29",
+    "locator_url": "https://www.president.gov.ua/ua/documents/constitution/konstituciya-ukrayini-rozdil-i?authuser=1"
   },
   {
     "id": "S127",
@@ -2407,7 +2419,10 @@
     ],
     "collection": "IV Універсал Української Центральної Ради|IV Универсал Украинской Центральной рады|Fourth Universal of the Ukrainian Central Rada",
     "check": "read",
-    "symbol": ""
+    "symbol": "",
+    "locator": "УІНП · У фрагменті під заголовком знайдіть слова про незалежність УНР. Зіставте їх з описом проголошення республіки в III Універсалі.|В отрывке под заголовком найдите слова о независимости УНР. Сравните с описанием провозглашения республики в III Универсале.|In the excerpt below the heading, locate the declaration of independence of the Ukrainian People’s Republic. Compare it with the proclamation of the republic in the Third Universal.",
+    "locator_basis": "Фрагмент документа|Фрагмент документа|Document excerpt",
+    "locator_date": "2026-12-29"
   },
   {
     "id": "S130",
@@ -3033,8 +3048,12 @@
       "sources-11.html"
     ],
     "collection": "Будапештський меморандум|Будапештский меморандум|Budapest Memorandum",
-    "check": "unconfirmed",
-    "symbol": "A/49/765"
+    "check": "official",
+    "symbol": "A/49/765",
+    "locator": "A/49/765 · Лист від 7 грудня 1994 року передає меморандум, підписаний 5 грудня. У додатку I, пункті 1 знайдіть згадку про наявні кордони України.|A/49/765 · В письме от 7 декабря 1994 года передан меморандум, подписанный 5 декабря. В приложении I, пункте 1 найдите упоминание существующих границ Украины.|A/49/765 · The letter dated 7 December 1994 transmits the memorandum signed on 5 December. In annex I, paragraph 1, locate the reference to Ukraine’s existing borders.",
+    "locator_basis": "Фрагмент документа|Фрагмент документа|Document excerpt",
+    "locator_date": "2026-12-29",
+    "locator_url": "https://digitallibrary.un.org/record/169471"
   },
   {
     "id": "S166",
@@ -8941,7 +8960,9 @@
     "status": "not_checked_this_pass",
     "previous_files": [],
     "files": [
-      "propaganda-12-09.html"
+      "document-library.html",
+      "propaganda-12-09.html",
+      "sources-11.html"
     ],
     "collection": ""
   },
@@ -9197,8 +9218,12 @@
     ],
     "collection": "Декларація про державний суверенітет України|Декларация о государственном суверенитете Украины|Declaration of State Sovereignty of Ukraine",
     "symbol": "55-XII",
-    "check": "unconfirmed",
-    "form": "Офіційний текст · Верховна Рада|Официальный текст · Верховная Рада|Official text · Verkhovna Rada"
+    "check": "official",
+    "form": "Офіційний текст · Верховна Рада|Официальный текст · Верховная Рада|Official text · Verkhovna Rada",
+    "locator": "Розділ V · Знайдіть положення про згоду Української РСР на зміну або використання її території. Яка назва держави вжита у тексті 1990 року?|Раздел V · Найдите положение о согласии Украинской ССР на изменение или использование её территории. Как в тексте 1990 года названо государство?|Section V · Locate the clause requiring the Ukrainian SSR’s consent to changes to or use of its territory. How does the 1990 text name the state?",
+    "locator_basis": "Фрагмент видання|Фрагмент издания|Published excerpt",
+    "locator_date": "2026-12-29",
+    "locator_url": "https://old.archives.gov.ua/Publicat/AU/AU_3_4_2010/15.pdf#page=9"
   },
   {
     "id": "S504",
@@ -10007,7 +10032,10 @@
     "collection": "Київська Русь · Ярослав і книжна справа|Киевская Русь · Ярослав и книжное дело|Kyivan Rus · Yaroslav and books",
     "symbol": "",
     "check": "record",
-    "form": "Літописний переклад|Перевод летописи|Chronicle in translation"
+    "form": "Літописний переклад|Перевод летописи|Chronicle in translation",
+    "locator": "1037 · У розповіді про Ярослава знайдіть згадку про читання вдень і вночі. Як літописець від опису звички князя переходить до похвали книгам?|1037 · Найдите упоминание о чтении Ярослава днём и ночью. Как летописец переходит от привычки князя к похвале книгам?|1037 · Locate the account of Yaroslav reading day and night. How does the chronicler move from describing a habit to praising books?",
+    "locator_basis": "Фрагмент видання|Фрагмент издания|Published excerpt",
+    "locator_date": "2026-12-29"
   },
   {
     "id": "S549",
@@ -10027,7 +10055,11 @@
     "collection": "Галицько-Волинська держава · коронація Данила|Галицко-Волынское государство · коронация Даниила|Galicia–Volhynia · Danylo’s coronation",
     "symbol": "",
     "check": "record",
-    "form": "Літописний переклад|Перевод летописи|Chronicle in translation"
+    "form": "Літописний переклад|Перевод летописи|Chronicle in translation",
+    "locator": "Шукайте ім’я «Опізо» під 6763 [1255] роком. Це місце розповіді в перекладі. Дату коронації 1253 року подано за «Енциклопедією українознавства».|Ищите имя «Опізо» под 6763 [1255] годом. Так расположен рассказ в переводе. Дата коронации 1253 года дана по «Енциклопедії українознавства».|Search for “Опізо” under 6763 [1255] in the translation. The entry heading differs from the coronation date of 1253 given in the Encyclopedia of Ukrainian Studies.",
+    "locator_basis": "Фрагмент видання|Фрагмент издания|Published excerpt",
+    "locator_date": "2026-12-29",
+    "locator_url": "https://litopys.org.ua/encycl/euii321.htm"
   },
   {
     "id": "S550",
@@ -10064,7 +10096,11 @@
     "collection": "Пилип Орлик і Військо Запорозьке · договірні статті|Филипп Орлик и Войско Запорожское · договорные статьи|Pylyp Orlyk and the Zaporozhian Host · articles of agreement",
     "symbol": "",
     "check": "record",
-    "form": "Архівна виставка · копії|Архивная выставка · копии|Archival exhibition · copies"
+    "form": "Архівна виставка · копії|Архивная выставка · копии|Archival exhibition · copies",
+    "locator": "В описі ЦДІАК за 5 квітня 1710 року згадано вступ і 16 пунктів. Знайдіть позначку «Копія» та шифр фонду 2236, опис 2, справа 10.|В описании ЦГИАК за 5 апреля 1710 года указаны введение и 16 пунктов. Найдите помету «Копія» и шифр фонда 2236, опись 2, дело 10.|The archive entry for 5 April 1710 lists a preamble and 16 points. Look for “Копія” (copy), fonds 2236, inventory 2, file 10.",
+    "locator_basis": "Опис у каталозі|Описание в каталоге|Catalogue entry",
+    "locator_date": "2026-12-29",
+    "locator_url": "https://cdiak.archives.gov.ua/v_do_Dnya_Konstytucii.php"
   },
   {
     "id": "S552",
@@ -10084,7 +10120,10 @@
     "collection": "Перше видання «Кобзаря» Тараса Шевченка|Первое издание «Кобзаря» Тараса Шевченко|First edition of Taras Shevchenko’s Kobzar",
     "symbol": "",
     "check": "record",
-    "form": "Цифрова копія видання|Цифровая копия издания|Digitised edition"
+    "form": "Цифрова копія видання|Цифровая копия издания|Digitised edition",
+    "locator": "НБУВ · У полі «Опис документа» наведено місце видання, друкарню Є. Фішера, рік 1840 та обсяг 114 сторінок. Як ці дані допомагають відрізнити видання від передруку?|В поле «Опис документа» указаны место издания, типография Е. Фишера, 1840 год и объём в 114 страниц. Как отличить это издание от перепечатки?|The catalogue description lists the place, E. Fischer’s printing house, the year 1840 and 114 pages. How could these details help identify a reprint?",
+    "locator_basis": "Опис у каталозі|Описание в каталоге|Catalogue entry",
+    "locator_date": "2026-12-29"
   },
   {
     "id": "S553",
@@ -10104,7 +10143,10 @@
     "collection": "Валуєвський циркуляр і обмеження українського друку|Валуевский циркуляр и ограничения украинской печати|The Valuev Circular and restrictions on Ukrainian publishing",
     "symbol": "",
     "check": "record",
-    "form": "Архівна виставка · історичний контекст|Архивная выставка · исторический контекст|Archival exhibition · historical context"
+    "form": "Архівна виставка · історичний контекст|Архивная выставка · исторический контекст|Archival exhibition · historical context",
+    "locator": "Для порівняння знайдіть циркуляр від 8 травня 1905 року, фонд 1680, опис 1, справа 10, аркуш 18 зі зворотом. Це пізніший документ. Його формулювання не можна приписувати Валуєву 1863 року.|Для сравнения найдите циркуляр от 8 мая 1905 года, фонд 1680, опись 1, дело 10, лист 18 с оборотом. Это более поздний документ. Его формулировки нельзя приписывать Валуеву в 1863 году.|For comparison, locate the circular of 8 May 1905, fonds 1680, inventory 1, file 10, folio 18 recto and verso. Its wording cannot be attributed to Valuev in 1863.",
+    "locator_basis": "Опис у каталозі|Описание в каталоге|Catalogue entry",
+    "locator_date": "2026-12-29"
   },
   {
     "id": "S554",
@@ -10124,7 +10166,10 @@
     "collection": "III Універсал Української Центральної Ради|III Универсал Украинской Центральной рады|Third Universal of the Ukrainian Central Rada",
     "symbol": "",
     "check": "record",
-    "form": "Листівка · цифрова копія|Листовка · цифровая копия|Leaflet · digital copy"
+    "form": "Листівка · цифрова копія|Листовка · цифровая копия|Leaflet · digital copy",
+    "locator": "У заголовку УІНП стоїть 20 листопада 1917 року, в описі — 7 листопада. Це дата одного Універсалу за новим і старим стилем відповідно.|В заголовке указано 20 ноября 1917 года, в описании — 7 ноября. Это дата одного Универсала по новому и старому стилю соответственно.|The heading gives 20 November 1917 and the description gives 7 November. These are the Gregorian and Julian dates of the same Universal.",
+    "locator_basis": "Опис у каталозі|Описание в каталоге|Catalogue entry",
+    "locator_date": "2026-12-29"
   },
   {
     "id": "S555",
@@ -10144,7 +10189,10 @@
     "collection": "Акт Злуки УНР і ЗУНР|Акт объединения УНР и ЗУНР|Unification of the two Ukrainian republics",
     "symbol": "ЦДАВО · 1429/1/5",
     "check": "record",
-    "form": "Архівна виставка · Універсал|Архивная выставка · Универсал|Archival exhibition · Universal"
+    "form": "Архівна виставка · Універсал|Архивная выставка · Универсал|Archival exhibition · Universal",
+    "locator": "ЦДАВО України · Фонд 1429, опис 1, справа 5, аркуш 5. Архів описує документ від 22 січня 1919 року як машинописний оригінал українською мовою.|ЦГАВО Украины · Фонд 1429, опись 1, дело 5, лист 5. Архив описывает документ от 22 января 1919 года как машинописный оригинал на украинском языке.|Fonds 1429, inventory 1, file 5, folio 5. The archive describes the document of 22 January 1919 as a typewritten original in Ukrainian.",
+    "locator_basis": "Опис у каталозі|Описание в каталоге|Catalogue entry",
+    "locator_date": "2026-12-29"
   },
   {
     "id": "S556",
@@ -10164,7 +10212,10 @@
     "collection": "Голодомор · постанова № 22 про «чорну дошку»|Голодомор · постановление № 22 о «чёрной доске»|Holodomor · regional decision No. 22 on blacklisting",
     "symbol": "№ 22",
     "check": "record",
-    "form": "Регіональна постанова · архівна виставка|Региональное постановление · архивная выставка|Regional decision · archival exhibition"
+    "form": "Регіональна постанова · архівна виставка|Региональное постановление · архивная выставка|Regional decision · archival exhibition",
+    "locator": "ДАДО · Фонд Р-279, опис 1, справа 697, аркуші 20–21. У підписі до постанови № 22 від 5 грудня 1932 року зазначено орган ухвалення — облвиконком.|Фонд Р-279, опись 1, дело 697, листы 20–21. В подписи к постановлению № 22 от 5 декабря 1932 года указан принявший его орган — облисполком.|Fonds Р-279, inventory 1, file 697, folios 20–21. The caption identifies the regional executive committee as the body that adopted resolution 22 on 5 December 1932.",
+    "locator_basis": "Опис у каталозі|Описание в каталоге|Catalogue entry",
+    "locator_date": "2026-12-29"
   },
   {
     "id": "S557",
@@ -10203,7 +10254,10 @@
     "collection": "Всеукраїнський референдум про незалежність|Всеукраинский референдум о независимости|Ukraine’s independence referendum",
     "symbol": "",
     "check": "record",
-    "form": "Протокол ЦВК · архівна виставка|Протокол ЦИК · архивная выставка|Central Election Commission protocol · archival exhibition"
+    "form": "Протокол ЦВК · архівна виставка|Протокол ЦИК · архивная выставка|Central Election Commission protocol · archival exhibition",
+    "locator": "Позиції 34–37 · № 34 містить постанову про проведення референдуму, № 36 — відомість про результати, № 37 — протокол ЦВК. Для перевірки підсумків почніть із № 37.|Позиции 34–37 · № 34 содержит постановление о проведении референдума, № 36 — ведомость результатов, № 37 — протокол ЦИК. Для проверки итогов начните с № 37.|Items 34–37 · Item 34 is the decision to hold the referendum, 36 is a results sheet and 37 is the Central Election Commission protocol. Start with 37 to check the outcome.",
+    "locator_basis": "Опис у каталозі|Описание в каталоге|Catalogue entry",
+    "locator_date": "2026-12-29"
   },
   {
     "id": "S559",
@@ -11638,5 +11692,113 @@
     ],
     "previous_files": [],
     "collection": ""
+  },
+  {
+    "id": "S649",
+    "url": "https://litopys.org.ua/encycl/euii321.htm",
+    "host": "litopys.org.ua",
+    "type": "reference",
+    "classification_basis": "Supporting record for S549",
+    "availability": "not_checked",
+    "claim_verification": "not_checked",
+    "status": "indexed",
+    "files": [
+      "document-library.html",
+      "sources-11.html"
+    ],
+    "previous_files": [],
+    "collection": "",
+    "topics": [],
+    "supports": "S549"
+  },
+  {
+    "id": "S650",
+    "url": "https://cdiak.archives.gov.ua/v_do_Dnya_Konstytucii.php",
+    "host": "cdiak.archives.gov.ua",
+    "type": "reference",
+    "classification_basis": "Supporting record for S551",
+    "availability": "not_checked",
+    "claim_verification": "not_checked",
+    "status": "indexed",
+    "files": [
+      "document-library.html",
+      "sources-11.html"
+    ],
+    "previous_files": [],
+    "collection": "",
+    "topics": [],
+    "supports": "S551"
+  },
+  {
+    "id": "S651",
+    "url": "https://old.archives.gov.ua/Publicat/AU/AU_3_4_2010/15.pdf#page=9",
+    "host": "old.archives.gov.ua",
+    "type": "reference",
+    "classification_basis": "Supporting record for S503",
+    "availability": "not_checked",
+    "claim_verification": "not_checked",
+    "status": "indexed",
+    "files": [
+      "document-library.html",
+      "sources-11.html"
+    ],
+    "previous_files": [],
+    "collection": "",
+    "topics": [],
+    "supports": "S503"
+  },
+  {
+    "id": "S652",
+    "url": "https://www.uinp.gov.ua/istorychnyy-kalendar/serpen/24/1991-progoloshennya-derzhavnoyi-nezalezhnosti-ukrayiny",
+    "host": "www.uinp.gov.ua",
+    "type": "reference",
+    "classification_basis": "Supporting record for S125",
+    "availability": "not_checked",
+    "claim_verification": "not_checked",
+    "status": "indexed",
+    "files": [
+      "document-library.html",
+      "sources-11.html"
+    ],
+    "previous_files": [],
+    "collection": "",
+    "topics": [],
+    "supports": "S125"
+  },
+  {
+    "id": "S653",
+    "url": "https://digitallibrary.un.org/record/169471",
+    "host": "digitallibrary.un.org",
+    "type": "reference",
+    "classification_basis": "Supporting record for S165",
+    "availability": "not_checked",
+    "claim_verification": "not_checked",
+    "status": "indexed",
+    "files": [
+      "document-library.html",
+      "sources-11.html"
+    ],
+    "previous_files": [],
+    "collection": "",
+    "topics": [],
+    "supports": "S165"
+  },
+  {
+    "id": "S654",
+    "url": "https://www.president.gov.ua/ua/documents/constitution/konstituciya-ukrayini-rozdil-i?authuser=1",
+    "host": "www.president.gov.ua",
+    "type": "reference",
+    "classification_basis": "Supporting record for S126",
+    "availability": "not_checked",
+    "claim_verification": "not_checked",
+    "status": "indexed",
+    "files": [
+      "document-library.html",
+      "sources-11.html"
+    ],
+    "previous_files": [],
+    "collection": "",
+    "topics": [],
+    "supports": "S126"
   }
 ]
