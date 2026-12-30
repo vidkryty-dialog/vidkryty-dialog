@@ -407,11 +407,11 @@
       "war-chronology-v4.html",
       "war-documentary-atlas.html"
     ],
-    "status": "reviewed_2026-12-28",
+    "status": "reviewed_2026-12-30",
     "type": "legal",
     "classification_basis": "URL pattern and local context; provisional",
     "availability": "unconfirmed",
-    "claim_verification": "not_checked",
+    "claim_verification": "selected_finding_only",
     "previous_files": [],
     "collection": "Територіальна цілісність України|Территориальная целостность Украины|Territorial integrity of Ukraine",
     "check": "official",
@@ -419,7 +419,13 @@
     "locator": "Пункт 5 пояснює, чому референдум 16 березня 2014 року не може бути підставою для зміни статусу Криму й Севастополя. У пункті 6 знайдіть адресатів заклику не визнавати таку зміну.|Пункт 5 объясняет, почему референдум 16 марта 2014 года не может служить основанием для изменения статуса Крыма и Севастополя. В пункте 6 найдите адресатов призыва не признавать такое изменение.|Paragraph 5 explains why the referendum of 16 March 2014 cannot justify changing the status of Crimea and Sevastopol. Who is asked to withhold recognition in paragraph 6?",
     "locator_basis": "Фрагмент резолюції ООН|Фрагмент резолюции ООН|UN resolution excerpt",
     "locator_date": "2026-12-29",
-    "guide_group": "un"
+    "guide_group": "un",
+    "review_url": "https://digitallibrary.un.org/record/767883/files/A_RES_68_262-EN.pdf?ln=en#page=2",
+    "review_date": "2026-12-30",
+    "review_paragraphs": "5–6",
+    "review52": "Голосування 16 березня 2014 року не дає підстав змінювати статус Криму й Севастополя. Заклик не визнавати таку зміну адресовано всім державам, міжнародним організаціям і спеціалізованим установам.|Голосование 16 марта 2014 года не даёт оснований менять статус Крыма и Севастополя. Призыв не признавать такое изменение обращён ко всем государствам, международным организациям и специализированным учреждениям.|The vote on 16 March 2014 cannot justify changing the status of Crimea or Sevastopol. The appeal to withhold recognition addresses all states, international organizations and specialized agencies.",
+    "review_language": "en",
+    "review_availability": "opened"
   },
   {
     "id": "S025",
@@ -432,11 +438,11 @@
       "sources-11.html",
       "war-documentary-atlas.html"
     ],
-    "status": "reviewed_2026-12-28",
+    "status": "reviewed_2026-12-30",
     "type": "legal",
     "classification_basis": "URL pattern and local context; provisional",
     "availability": "unconfirmed",
-    "claim_verification": "not_checked",
+    "claim_verification": "selected_finding_only",
     "previous_files": [],
     "collection": "Агресія проти України|Агрессия против Украины|Aggression against Ukraine",
     "check": "official",
@@ -444,7 +450,13 @@
     "locator": "Пункти 2–4 · Розділіть оцінку агресії та дві вимоги до РФ. Яка з них стосується припинення застосування сили, а яка — виведення військ?|Пункты 2–4 · Отделите оценку агрессии от двух требований к РФ. Какое касается прекращения применения силы, а какое — вывода войск?|Paragraphs 2–4 · Separate the assessment of aggression from the two demands addressed to Russia. Which concerns ending the use of force and which concerns withdrawing troops?",
     "locator_basis": "Фрагмент резолюції ООН|Фрагмент резолюции ООН|UN resolution excerpt",
     "locator_date": "2026-12-29",
-    "guide_group": "un"
+    "guide_group": "un",
+    "review_url": "https://digitallibrary.un.org/record/3965290/files/A_RES_ES-11_1-EN.pdf#page=3",
+    "review_date": "2026-12-30",
+    "review_paragraphs": "2–4",
+    "review52": "У пункті 2 Генасамблея засуджує агресію РФ проти України. Пункт 3 вимагає негайно припинити застосування сили, а пункт 4 — негайно, повністю й безумовно вивести всі російські війська з території України в її міжнародно визнаних кордонах.|В пункте 2 Генассамблея осуждает агрессию РФ против Украины. Пункт 3 требует немедленно прекратить применение силы, а пункт 4 — немедленно, полностью и безусловно вывести все российские войска с территории Украины в её международно признанных границах.|In paragraph 2 the Assembly condemns Russian aggression against Ukraine. Paragraph 3 demands an immediate end to the use of force. Paragraph 4 demands the immediate, complete and unconditional withdrawal of all Russian forces from Ukraine within its internationally recognized borders.",
+    "review_language": "en",
+    "review_availability": "opened"
   },
   {
     "id": "S026",
@@ -457,11 +469,11 @@
       "sources-11.html",
       "war-documentary-atlas.html"
     ],
-    "status": "reviewed_2026-12-28",
+    "status": "reviewed_2026-12-30",
     "type": "legal",
     "classification_basis": "URL pattern and local context; provisional",
     "availability": "unconfirmed",
-    "claim_verification": "not_checked",
+    "claim_verification": "selected_finding_only",
     "previous_files": [],
     "collection": "Територіальна цілісність України та принципи Статуту ООН|Территориальная целостность Украины и принципы Устава ООН|Territorial integrity of Ukraine and UN Charter principles",
     "check": "official",
@@ -469,7 +481,13 @@
     "locator": "Знайдіть дати 23–27 вересня 2022 року. У цьому фрагменті йдеться про частини Донецької, Херсонської, Луганської та Запорізької областей. Чому слово «частини» важливе для точного переказу?|Найдите даты 23–27 сентября 2022 года. Речь идёт о частях Донецкой, Херсонской, Луганской и Запорожской областей. Почему слово «части» важно для точного пересказа?|Find 23–27 September 2022. The passage refers to parts of the Donetsk, Kherson, Luhansk and Zaporizhzhia regions. Why does “parts of” matter when summarizing the text?",
     "locator_basis": "Фрагмент резолюції ООН|Фрагмент резолюции ООН|UN resolution excerpt",
     "locator_date": "2026-12-29",
-    "guide_group": "un"
+    "guide_group": "un",
+    "review_url": "https://digitallibrary.un.org/record/3990673/files/A_RES_ES-11_4-EN.pdf",
+    "review_date": "2026-12-30",
+    "review_paragraphs": "3",
+    "review52": "Ідеться про голосування 23–27 вересня 2022 року в частинах Донецької, Херсонської, Луганської та Запорізької областей. Генасамблея вказує, що ці дії та спроба анексії не дають підстав змінити статус областей.|Речь о голосовании 23–27 сентября 2022 года в частях Донецкой, Херсонской, Луганской и Запорожской областей. Генассамблея указывает, что эти действия и попытка аннексии не дают оснований менять статус областей.|The vote on 23–27 September 2022 took place in parts of the Donetsk, Kherson, Luhansk and Zaporizhzhia regions. The Assembly states that these actions and the attempted annexation cannot change the status of those regions.",
+    "review_language": "en",
+    "review_availability": "opened"
   },
   {
     "id": "S027",
@@ -486,11 +504,11 @@
       "war-chronology-v4.html",
       "war-documentary-atlas.html"
     ],
-    "status": "reviewed_2026-12-28",
+    "status": "reviewed_2026-12-30",
     "type": "legal",
     "classification_basis": "URL pattern and local context; provisional",
     "availability": "unconfirmed",
-    "claim_verification": "not_checked",
+    "claim_verification": "selected_finding_only",
     "previous_files": [],
     "collection": "Резолюція Ради Безпеки ООН 2202|Резолюция Совета Безопасности ООН 2202|UN Security Council resolution 2202",
     "check": "official",
@@ -498,7 +516,13 @@
     "locator": "Пункт 1 · Рада Безпеки схвалила Комплекс заходів 17 лютого 2015 року. У додатку I перевірте дату підписання самого Комплексу — 12 лютого.|Пункт 1 · Совет Безопасности одобрил Комплекс мер 17 февраля 2015 года. В приложении I проверьте дату подписания самого Комплекса — 12 февраля.|Paragraph 1 · The Security Council endorsed the package on 17 February 2015. Check annex I for the date the package was signed, 12 February.",
     "locator_basis": "Фрагмент резолюції ООН|Фрагмент резолюции ООН|UN resolution excerpt",
     "locator_date": "2026-12-29",
-    "guide_group": "un"
+    "guide_group": "un",
+    "review_url": "https://digitallibrary.un.org/record/787968/files/S_RES_2202%282015%29-EN.pdf?ln=en#page=1",
+    "review_date": "2026-12-30",
+    "review_paragraphs": "1, 3",
+    "review52": "Комплекс заходів підписали в Мінську 12 лютого 2015 року. 17 лютого Рада Безпеки схвалила його й закликала всі сторони виконати. Щоб оцінити виконання, потрібні окремі дані.|Комплекс мер подписали в Минске 12 февраля 2015 года. 17 февраля Совет Безопасности одобрил его и призвал все стороны выполнить. Для оценки исполнения нужны отдельные данные.|The measures were signed in Minsk on 12 February 2015. On 17 February the Security Council endorsed them and called for implementation by all parties. Assessing compliance requires separate evidence.",
+    "review_language": "en",
+    "review_availability": "opened"
   },
   {
     "id": "S028",
@@ -2481,8 +2505,8 @@
     "type": "legal",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "unconfirmed",
-    "claim_verification": "not_checked",
-    "status": "reviewed_2026-12-28",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-30",
     "previous_files": [],
     "files": [
       "atlas-documents-134.html",
@@ -2498,7 +2522,13 @@
     "locator": "Пункт 4 · Знайдіть формулювання про територіальну цілісність України в міжнародно визнаних кордонах. Як воно пов’язане із загальним принципом статті 2 (4) Статуту ООН?|Пункт 4 · Найдите положение о территориальной целостности Украины в международно признанных границах. Как оно связано с общим принципом статьи 2 (4) Устава ООН?|Paragraph 4 · Find the reference to Ukraine’s territorial integrity within its internationally recognized borders. How does it relate to the general principle in Article 2 (4) of the UN Charter?",
     "locator_basis": "Фрагмент резолюції ООН|Фрагмент резолюции ООН|UN resolution excerpt",
     "locator_date": "2026-12-29",
-    "guide_group": "un"
+    "guide_group": "un",
+    "review_url": "https://digitallibrary.un.org/record/4004933/files/A_RES_ES-11_6-EN.pdf",
+    "review_date": "2026-12-30",
+    "review_paragraphs": "4–5",
+    "review52": "Пункт 4 підтверджує територіальну цілісність України в міжнародно визнаних кордонах, включно з територіальними водами. У пункті 5 Генасамблея повторює вимогу вивести війська РФ.|Пункт 4 подтверждает территориальную целостность Украины в международно признанных границах, включая территориальные воды. В пункте 5 Генассамблея повторяет требование вывести войска РФ.|Paragraph 4 affirms Ukraine’s territorial integrity within its internationally recognized borders, including its territorial waters. In paragraph 5 the Assembly repeats its demand for Russian withdrawal.",
+    "review_language": "en",
+    "review_availability": "opened"
   },
   {
     "id": "S131",
@@ -2952,8 +2982,8 @@
     "type": "legal",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "indexed_only",
-    "claim_verification": "not_checked",
-    "status": "official_record_located",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-30",
     "previous_files": [],
     "files": [
       "atlas-documents-134.html",
@@ -2969,7 +2999,13 @@
     "locator": "Пункт 3 · Генасамблея визнає потребу в механізмі відшкодування. Пункт 4 · Вона рекомендує створити реєстр шкоди для обліку доказів та інформації про вимоги. Яку з цих функцій виконує реєстр?|В пункте 3 Генассамблея признаёт необходимость механизма возмещения. В пункте 4 рекомендует создать реестр ущерба для учёта доказательств и сведений о требованиях. Какова функция реестра?|Paragraph 3 recognizes the need for a reparation mechanism. Paragraph 4 recommends a register of damage to record evidence and claims information. What is the register’s specific function?",
     "locator_basis": "Фрагмент резолюції ООН|Фрагмент резолюции ООН|UN resolution excerpt",
     "locator_date": "2026-12-29",
-    "guide_group": "un"
+    "guide_group": "un",
+    "review_url": "https://digitallibrary.un.org/nanna/record/3994481/files/A_RES_ES-11_5-EN.pdf?registerDownload=1&version=1&withMetadata=0&withWatermark=0#page=2",
+    "review_date": "2026-12-30",
+    "review_paragraphs": "3–4",
+    "review52": "Пункт 3 визнає потребу в механізмі відшкодування. Пункт 4 рекомендує створити реєстр для документування доказів і відомостей про вимоги. З реєстрації вимоги не випливає рішення про виплату.|Пункт 3 признаёт необходимость механизма возмещения. Пункт 4 рекомендует создать реестр для документирования доказательств и сведений о требованиях. Из регистрации требования не следует решение о выплате.|Paragraph 3 recognizes the need for a reparations mechanism. Paragraph 4 recommends a register to document evidence and claims. Recording a claim does not establish that payment has been awarded.",
+    "review_language": "en",
+    "review_availability": "opened"
   },
   {
     "id": "S158",
