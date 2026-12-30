@@ -10163,7 +10163,10 @@
     "files": [
       "atlas-documents-134.html",
       "document-library.html",
-      "sources-11.html"
+      "sources-11.html",
+      "academic/history-01-uk.html",
+      "academic/history-01-ru.html",
+      "academic/history-01-en.html"
     ],
     "previous_files": [],
     "collection": "Галицько-Волинська держава · коронація Данила|Галицко-Волынское государство · коронация Даниила|Galicia–Volhynia · Danylo’s coronation",
@@ -10713,7 +10716,10 @@
     "claim_verification": "not_checked",
     "status": "indexed",
     "files": [
-      "war-chronology-v4.html"
+      "war-chronology-v4.html",
+      "academic/history-08-uk.html",
+      "academic/history-08-ru.html",
+      "academic/history-08-en.html"
     ],
     "previous_files": [],
     "collection": ""
@@ -12065,6 +12071,120 @@
       "academic/history-05-en.html",
       "academic/history-05-ru.html",
       "academic/history-05-uk.html"
+    ],
+    "previous_files": [],
+    "collection": "",
+    "topics": []
+  },
+  {
+    "id": "S662",
+    "url": "https://old.uinp.gov.ua/publication/zborivskii-dogovir",
+    "title": "Зборівський договір|Зборовский договор|Treaty of Zboriv",
+    "host": "old.uinp.gov.ua",
+    "type": "institutional",
+    "classification_basis": "History exercises",
+    "availability": "indexed_only",
+    "claim_verification": "not_checked",
+    "status": "indexed",
+    "files": [
+      "academic/history-02-uk.html",
+      "academic/history-02-ru.html",
+      "academic/history-02-en.html"
+    ],
+    "previous_files": [],
+    "collection": "",
+    "topics": []
+  },
+  {
+    "id": "S663",
+    "url": "https://www.encyclopediaofukraine.com/pages%5CB%5CI%5CBilaTserkvaTreatyof.htm",
+    "title": "Білоцерківський договір|Белоцерковский договор|Treaty of Bila Tserkva",
+    "host": "www.encyclopediaofukraine.com",
+    "type": "academic",
+    "classification_basis": "History exercises",
+    "availability": "indexed_only",
+    "claim_verification": "not_checked",
+    "status": "indexed",
+    "files": [
+      "academic/history-02-uk.html",
+      "academic/history-02-ru.html",
+      "academic/history-02-en.html"
+    ],
+    "previous_files": [],
+    "collection": "",
+    "topics": []
+  },
+  {
+    "id": "S664",
+    "url": "https://www.encyclopediaofukraine.com/pages/E/M/EmsUkase.htm",
+    "title": "Емський указ|Эмский указ|Ems Ukase",
+    "host": "www.encyclopediaofukraine.com",
+    "type": "academic",
+    "classification_basis": "History exercises",
+    "availability": "indexed_only",
+    "claim_verification": "not_checked",
+    "status": "indexed",
+    "files": [
+      "academic/history-03-uk.html",
+      "academic/history-03-ru.html",
+      "academic/history-03-en.html"
+    ],
+    "previous_files": [],
+    "collection": "",
+    "topics": []
+  },
+  {
+    "id": "S665",
+    "url": "https://www.uinp.gov.ua/pres-centr/novyny/gibrydni-viyny-rosiyi-istoriya-yaka-povtoryuyetsya",
+    "title": "УІНП · Київ, лютий 1918|УИНП · Киев, февраль 1918|UINP · Kyiv, February 1918",
+    "host": "www.uinp.gov.ua",
+    "type": "institutional",
+    "classification_basis": "History exercises",
+    "availability": "indexed_only",
+    "claim_verification": "not_checked",
+    "status": "indexed",
+    "files": [
+      "academic/history-04-uk.html",
+      "academic/history-04-ru.html",
+      "academic/history-04-en.html"
+    ],
+    "previous_files": [],
+    "collection": "",
+    "topics": []
+  },
+  {
+    "id": "S666",
+    "url": "https://src-h.slav.hokudai.ac.jp/coe21/publish/no20_ses/SES20-24_39.pdf#page=16",
+    "title": "Крим · референдум 1991, таблиця|Крым · референдум 1991, таблица|Crimea · 1991 referendum table",
+    "host": "src-h.slav.hokudai.ac.jp",
+    "type": "academic",
+    "classification_basis": "History exercises",
+    "availability": "indexed_only",
+    "claim_verification": "not_checked",
+    "status": "indexed",
+    "files": [
+      "academic/history-06-uk.html",
+      "academic/history-06-ru.html",
+      "academic/history-06-en.html"
+    ],
+    "previous_files": [],
+    "collection": "",
+    "topics": []
+  },
+  {
+    "id": "S667",
+    "url": "https://nato.int/en/about-us/official-texts-and-resources/official-texts/2021/06/14/brussels-summit-communique",
+    "title": "Брюссельське комюніке, 2021|Брюссельское коммюнике, 2021|Brussels Summit Communiqué, 2021",
+    "host": "nato.int",
+    "type": "institutional",
+    "classification_basis": "History exercises",
+    "availability": "indexed_only",
+    "claim_verification": "not_checked",
+    "status": "indexed",
+    "files": [
+      "academic/history-07-uk.html",
+      "academic/history-07-ru.html",
+      "academic/history-07-en.html"
     ],
     "previous_files": [],
     "collection": "",
