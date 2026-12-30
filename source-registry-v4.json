@@ -2375,23 +2375,13 @@
       "minsk-143.html",
       "war-chronology-v4.html"
     ],
-    "status": "reviewed_2026-12-30",
+    "status": "not_checked_this_pass",
     "type": "institutional",
     "classification_basis": "URL pattern and local context; provisional",
-    "availability": "opened",
-    "claim_verification": "selected_finding_only",
+    "availability": "not_checked",
+    "claim_verification": "not_checked",
     "previous_files": [],
-    "collection": "",
-    "event65": "W006",
-    "note65": "12 лютого підписали Комплекс заходів. Пункт 1 додатка I до резолюції 2202 передбачав припинення вогню з опівночі 15 лютого за місцевим часом. 17 лютого Радбез ООН схвалив документ. Дотримання режиму перевіряють за спостереженнями.|12 февраля подписали Комплекс мер. Пункт 1 приложения I к резолюции 2202 предусматривал прекращение огня с полуночи 15 февраля по местному времени. 17 февраля Совбез ООН одобрил документ. Соблюдение режима проверяют по наблюдениям.|The package was signed on 12 February. Paragraph 1 of Annex I to resolution 2202 called for a ceasefire from midnight at the start of 15 February, local time. The Security Council endorsed the package on 17 February. Assessing compliance requires observations.",
-    "title": "ОБСЄ · Комплекс заходів|ОБСЕ · Комплекс мер|OSCE · Package of Measures",
-    "review_reference": "OSCE · Package of Measures",
-    "review_url": "https://www.osce.org/cio/140156",
-    "review_date": "2026-12-30",
-    "review_language": "en",
-    "review_availability": "opened",
-    "extra65": "https://digitallibrary.un.org/record/787968/files/S_RES_2202%282015%29-EN.pdf?ln=en#page=1",
-    "label65": "Резолюція 2202 · додаток I|Резолюция 2202 · приложение I|Resolution 2202 · Annex I"
+    "collection": ""
   },
   {
     "id": "S106",
@@ -9656,23 +9646,15 @@
     "host": "www.osce.org",
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
-    "availability": "opened",
-    "claim_verification": "selected_finding_only",
-    "status": "reviewed_2026-12-30",
+    "availability": "not_checked",
+    "claim_verification": "not_checked",
+    "status": "not_checked_this_pass",
     "previous_files": [],
     "files": [
       "propaganda-12-18.html",
       "war-chronology-v4.html"
     ],
-    "collection": "",
-    "event65": "W002",
-    "note65": "Ні. СММ була цивільною і неозброєною. Вона спостерігала за безпекою, звітувала й сприяла діалогу. Місія працювала з 21 березня 2014 до 31 березня 2022 року.|Нет. СММ была гражданской и невооружённой. Она наблюдала за обстановкой, составляла отчёты и содействовала диалогу. Миссия работала с 21 марта 2014 по 31 марта 2022 года.|No. The civilian, unarmed mission monitored security, reported its observations and facilitated dialogue. It operated from 21 March 2014 to 31 March 2022.",
-    "title": "ОБСЄ · Мандат СММ|ОБСЕ · Мандат СММ|OSCE · SMM mandate",
-    "review_reference": "OSCE · SMM mandate",
-    "review_url": "https://www.osce.org/special-monitoring-mission-to-ukraine",
-    "review_date": "2026-12-30",
-    "review_language": "en",
-    "review_availability": "opened"
+    "collection": ""
   },
   {
     "id": "S481",
@@ -11691,24 +11673,14 @@
     "host": "www.osce.org",
     "type": "institutional",
     "classification_basis": "Institutional publication",
-    "availability": "opened",
-    "claim_verification": "selected_finding_only",
-    "status": "reviewed_2026-12-30",
+    "availability": "not_checked",
+    "claim_verification": "not_checked",
+    "status": "indexed",
     "files": [
       "war-chronology-v4.html"
     ],
     "previous_files": [],
-    "collection": "",
-    "event65": "W005",
-    "note65": "Протокол за підсумками консультацій Тристоронньої контактної групи. Перше посилання веде до заяви голови ОБСЄ про домовленість. Окремо відкрийте сторінку протоколу й перевірте дату в заголовку.|Протокол по итогам консультаций Трёхсторонней контактной группы. Первое сообщение принадлежит председателю ОБСЕ. Откройте также страницу протокола и проверьте дату в заголовке.|The Protocol on the results of consultations of the Trilateral Contact Group. The OSCE Chair issued a statement on the agreement. Check the date in the heading of the separate Protocol page.",
-    "title": "ОБСЄ · Мінський протокол|ОБСЕ · Минский протокол|OSCE · Minsk Protocol",
-    "review_reference": "OSCE · Minsk Protocol",
-    "review_url": "https://www.osce.org/cio/123245",
-    "review_date": "2026-12-30",
-    "review_language": "en",
-    "review_availability": "opened",
-    "extra65": "https://www.osce.org/home/123257",
-    "label65": "Мінський протокол|Минский протокол|Minsk Protocol"
+    "collection": ""
   },
   {
     "id": "S583",
@@ -11716,22 +11688,14 @@
     "host": "www.osce.org",
     "type": "institutional",
     "classification_basis": "Institutional publication",
-    "availability": "opened",
-    "claim_verification": "selected_finding_only",
-    "status": "reviewed_2026-12-30",
+    "availability": "not_checked",
+    "claim_verification": "not_checked",
+    "status": "indexed",
     "files": [
       "war-chronology-v4.html"
     ],
     "previous_files": [],
-    "collection": "",
-    "event65": "W008",
-    "note65": "Золоте, Петрівське і Станиця Луганська. Заява від 21 вересня 2016 року підтверджує узгодження ділянок. Щоб з’ясувати, де й коли відбулося розведення, потрібні звіти з місць.|Золотое, Петровское и Станица Луганская. Заявление от 21 сентября 2016 года подтверждает согласование участков. Для проверки сроков и хода разведения нужны отчёты с мест.|Zolote, Petrivske and Stanytsia Luhanska. The statement of 21 September 2016 confirms agreement on the areas. Field reports are needed to establish where and when forces actually disengaged.",
-    "title": "ОБСЄ · Розведення сил|ОБСЕ · Разведение сил|OSCE · Disengagement",
-    "review_reference": "OSCE · Disengagement",
-    "review_url": "https://www.osce.org/cio/266331",
-    "review_date": "2026-12-30",
-    "review_language": "en",
-    "review_availability": "opened"
+    "collection": ""
   },
   {
     "id": "S584",
@@ -11739,22 +11703,14 @@
     "host": "www.osce.org",
     "type": "institutional",
     "classification_basis": "Institutional publication",
-    "availability": "opened",
-    "claim_verification": "selected_finding_only",
-    "status": "reviewed_2026-12-30",
+    "availability": "not_checked",
+    "claim_verification": "not_checked",
+    "status": "indexed",
     "files": [
       "war-chronology-v4.html"
     ],
     "previous_files": [],
-    "collection": "",
-    "event65": "W011",
-    "note65": "Патрулі спостерігали за обміном у Майорську й Горлівці по різні боки лінії зіткнення. Пізніше місія зафіксувала прибуття людей до аеропорту Харкова.|Патрули наблюдали за обменом в Майорске и Горловке по разные стороны линии соприкосновения. Позже миссия зафиксировала прибытие людей в аэропорт Харькова.|Patrols observed the exchange at Maiorsk and Horlivka on opposite sides of the contact line. Later the mission observed the detainees arriving at Kharkiv airport.",
-    "title": "СММ · Обмін утримуваними|СММ · Обмен удерживаемыми лицами|SMM · Exchange of detainees",
-    "review_reference": "SMM · Exchange of detainees",
-    "review_url": "https://www.osce.org/special-monitoring-mission-to-ukraine/364296",
-    "review_date": "2026-12-30",
-    "review_language": "en",
-    "review_availability": "opened"
+    "collection": ""
   },
   {
     "id": "S585",
@@ -11762,22 +11718,14 @@
     "host": "cdn.osce.org",
     "type": "institutional",
     "classification_basis": "Institutional publication",
-    "availability": "opened",
-    "claim_verification": "selected_finding_only",
-    "status": "reviewed_2026-12-30",
+    "availability": "not_checked",
+    "claim_verification": "not_checked",
+    "status": "indexed",
     "files": [
       "war-chronology-v4.html"
     ],
     "previous_files": [],
-    "collection": "",
-    "event65": "W014",
-    "note65": "На першій сторінці звіту станом на 25 листопада йдеться про новий проліт мосту для цивільних. З цього факту не можна визначити стан інших переходів.|На первой странице отчёта по состоянию на 25 ноября говорится о новом пролёте моста для гражданских. По этому факту нельзя судить о состоянии других переходов.|Page one of the update as of 25 November describes a new bridge span opened to civilians. This observation does not establish conditions at other crossings.",
-    "title": "СММ · Міст у Станиці Луганській|СММ · Мост в Станице Луганской|SMM · Stanytsia Luhanska bridge",
-    "review_reference": "SMM · Stanytsia Luhanska bridge",
-    "review_url": "https://cdn.osce.org/sites/default/files/f/documents/b/3/440654.pdf#page=1",
-    "review_date": "2026-12-30",
-    "review_language": "en",
-    "review_availability": "opened"
+    "collection": ""
   },
   {
     "id": "S586",
@@ -11785,22 +11733,14 @@
     "host": "www.osce.org",
     "type": "institutional",
     "classification_basis": "Institutional publication",
-    "availability": "opened",
-    "claim_verification": "selected_finding_only",
-    "status": "reviewed_2026-12-30",
+    "availability": "not_checked",
+    "claim_verification": "not_checked",
+    "status": "indexed",
     "files": [
       "war-chronology-v4.html"
     ],
     "previous_files": [],
-    "collection": "",
-    "event65": "W016",
-    "note65": "Заходи погодили 22 липня 2020 року. У заяві вказано час набрання чинності наказами — 00:01 27 липня за київським часом. Це час, передбачений домовленістю.|Меры согласовали 22 июля 2020 года. В заявлении указано время вступления приказов в силу — 00:01 27 июля по киевскому времени. Это согласованный срок.|The measures were agreed on 22 July 2020. The statement specifies 00:01 Kyiv time on 27 July as the agreed start time for the orders.",
-    "title": "ОБСЄ · Заходи липня 2020 року|ОБСЕ · Меры июля 2020 года|OSCE · July 2020 measures",
-    "review_reference": "OSCE · July 2020 measures",
-    "review_url": "https://www.osce.org/chairmanship/457885",
-    "review_date": "2026-12-30",
-    "review_language": "en",
-    "review_availability": "opened"
+    "collection": ""
   },
   {
     "id": "S587",
@@ -11808,24 +11748,14 @@
     "host": "www.osce.org",
     "type": "institutional",
     "classification_basis": "Institutional publication",
-    "availability": "opened",
-    "claim_verification": "selected_finding_only",
-    "status": "reviewed_2026-12-30",
+    "availability": "not_checked",
+    "claim_verification": "not_checked",
+    "status": "indexed",
     "files": [
       "war-chronology-v4.html"
     ],
     "previous_files": [],
-    "collection": "",
-    "event65": "W019",
-    "note65": "Ні. 22 грудня учасники підтвердили намір дотримуватися заходів. У звіті № 302/2021 від 24 грудня за даними на 19:30 23 грудня СММ зафіксувала в Донецькій області 173 порушення, серед них 156 вибухів. Повторне додавання завищить підсумок.|Нет. 22 декабря участники подтвердили намерение соблюдать меры. В отчёте № 302/2021 от 24 декабря по данным на 19:30 23 декабря СММ зафиксировала в Донецкой области 173 нарушения, включая 156 взрывов. Повторное сложение завысит итог.|No. On 22 December participants reaffirmed their commitment. Daily Report 302/2021 of 24 December, based on information as of 19:30 on 23 December, recorded 173 violations in Donetsk region, including 156 explosions. Adding them again would double-count those events.",
-    "title": "ОБСЄ · Заява 22 грудня 2021 року|ОБСЕ · Заявление 22 декабря 2021 года|OSCE · Statement of 22 December 2021",
-    "review_reference": "OSCE · Statement of 22 December 2021",
-    "review_url": "https://www.osce.org/chairmanship/509006",
-    "review_date": "2026-12-30",
-    "review_language": "en",
-    "review_availability": "opened",
-    "extra65": "https://www.osce.org/sites/default/files/2021-12-24%20Daily%20Report.pdf#page=1",
-    "label65": "Звіт СММ № 302/2021|Отчёт СММ № 302/2021|SMM Daily Report 302/2021"
+    "collection": ""
   },
   {
     "id": "S588",
