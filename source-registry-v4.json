@@ -169,13 +169,23 @@
     "files": [
       "war-chronology-v4.html"
     ],
-    "status": "not_checked_this_pass",
+    "status": "reviewed_2026-12-30",
     "type": "institutional",
     "classification_basis": "URL pattern and local context; provisional",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
+    "claim_verification": "selected_finding_only",
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "review62": "S/RES/2623 (2022) · с. 1. Резолюцію ухвалено 2022-02-27. Дата поширення вгорі сторінки — 2022-02-27.|S/RES/2623 (2022) · с. 1. Резолюция принята 2022-02-27. Дата распространения вверху страницы — 2022-02-27.|S/RES/2623 (2022) · p. 1. Adopted on 2022-02-27. The distribution date at the top of the page is 2022-02-27.",
+    "review_reference": "S/RES/2623 (2022)",
+    "review_date": "2026-12-30",
+    "review_language": "en",
+    "review_url": "https://digitallibrary.un.org/record/3958807/files/S_RES_2623_%282022%29-EN.pdf#page=1",
+    "review_availability": "opened",
+    "events62": [
+      "W022"
+    ],
+    "title": "S/RES/2623 (2022)|S/RES/2623 (2022)|S/RES/2623 (2022)"
   },
   {
     "id": "S011",
@@ -235,13 +245,23 @@
     "files": [
       "war-chronology-v4.html"
     ],
-    "status": "not_checked_this_pass",
+    "status": "reviewed_2026-12-30",
     "type": "institutional",
     "classification_basis": "URL pattern and local context; provisional",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
+    "claim_verification": "selected_finding_only",
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "review62": "A/RES/ES-11/2 · с. 1. Резолюцію ухвалено 2022-03-24. Дата поширення вгорі сторінки — 2022-03-28.|A/RES/ES-11/2 · с. 1. Резолюция принята 2022-03-24. Дата распространения вверху страницы — 2022-03-28.|A/RES/ES-11/2 · p. 1. Adopted on 2022-03-24. The distribution date at the top of the page is 2022-03-28.",
+    "review_reference": "A/RES/ES-11/2",
+    "review_date": "2026-12-30",
+    "review_language": "en",
+    "review_url": "https://digitallibrary.un.org/record/3966630/files/A_RES_ES-11_2-EN.pdf?ln=en#page=1",
+    "review_availability": "opened",
+    "events62": [
+      "W025"
+    ],
+    "title": "A/RES/ES-11/2|A/RES/ES-11/2|A/RES/ES-11/2"
   },
   {
     "id": "S015",
@@ -391,11 +411,11 @@
       "war-chronology-v4.html",
       "war-documentary-atlas.html"
     ],
-    "status": "reviewed_2026-12-28",
+    "status": "reviewed_2026-12-30",
     "type": "legal",
     "classification_basis": "URL pattern and local context; provisional",
     "availability": "unconfirmed",
-    "claim_verification": "not_checked",
+    "claim_verification": "selected_finding_only",
     "previous_files": [],
     "collection": "Доповідь Незалежної міжнародної комісії з розслідування порушень в Україні|Доклад Независимой международной комиссии по расследованию нарушений на Украине|Report of the Independent International Commission of Inquiry on Ukraine",
     "check": "official",
@@ -404,7 +424,16 @@
     "locator_basis": "Фрагмент звіту|Фрагмент отчёта|Report excerpt",
     "locator_date": "2026-12-29",
     "guide_group": "report",
-    "locator_url": "https://documents.un.org/api/symbol/access?l=en&s=A%2FHRC%2F52%2F62&t=pdf#page=2"
+    "locator_url": "https://documents.un.org/api/symbol/access?l=en&s=A%2FHRC%2F52%2F62&t=pdf#page=2",
+    "review62": "A/HRC/52/62. Попередня редакція датована 2023-03-15, офіційна — 2023-09-25. Це дві версії однієї доповіді.|A/HRC/52/62. Предварительная редакция датирована 2023-03-15, официальная — 2023-09-25. Это две версии одного доклада.|A/HRC/52/62. The advance text dated 2023-03-15 and the official text dated 2023-09-25 are versions of the same report.",
+    "review_reference": "A/HRC/52/62 · UN",
+    "review_date": "2026-12-30",
+    "review_language": "en",
+    "review_url": "https://digitallibrary.un.org/nanna/record/4027584/files/A_HRC_52_62-EN.pdf?registerDownload=1&version=1&withMetadata=0&withWatermark=0#page=1",
+    "review_availability": "opened",
+    "events62": [
+      "W038"
+    ]
   },
   {
     "id": "S024",
@@ -1503,13 +1532,23 @@
     "files": [
       "war-chronology-v4.html"
     ],
-    "status": "not_checked_this_pass",
+    "status": "reviewed_2026-12-30",
     "type": "institutional",
     "classification_basis": "URL pattern and local context; provisional",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
+    "claim_verification": "selected_finding_only",
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "review62": "Доповідь від 2024-09-18 охоплює дев’ять хвиль атак на енергетику з 2024-03-22 до 2024-08-31.|Доклад от 2024-09-18 охватывает девять волн атак на энергетику с 2024-03-22 по 2024-08-31.|The report dated 2024-09-18 covers nine waves of attacks on energy infrastructure from 2024-03-22 to 2024-08-31.",
+    "review_reference": "OHCHR · Attacks on Ukraine’s Energy Infrastructure",
+    "review_date": "2026-12-30",
+    "review_language": "en",
+    "review_url": "https://ukraine.ohchr.org/en/Attacks-on-Ukraines-Energy-Infrastructure-Harm-to-the-Civilian-Population",
+    "review_availability": "opened",
+    "events62": [
+      "W056"
+    ],
+    "title": "OHCHR · Attacks on Ukraine’s Energy Infrastructure|OHCHR · Attacks on Ukraine’s Energy Infrastructure|OHCHR · Attacks on Ukraine’s Energy Infrastructure"
   },
   {
     "id": "S062",
@@ -1518,13 +1557,23 @@
     "files": [
       "war-chronology-v4.html"
     ],
-    "status": "not_checked_this_pass",
+    "status": "reviewed_2026-12-30",
     "type": "institutional",
     "classification_basis": "URL pattern and local context; provisional",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
+    "claim_verification": "selected_finding_only",
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "review62": "Дані про конфіскацію майна наведено станом на 2026-10-15. Доповідь опубліковано 2026-11-30.|Данные о конфискации имущества приведены по состоянию на 2026-10-15. Доклад опубликован 2026-11-30.|The property confiscation figures are as of 2026-10-15. The report was published on 2026-11-30.",
+    "review_reference": "OHCHR · Illegal confiscation of property",
+    "review_date": "2026-12-30",
+    "review_language": "en",
+    "review_url": "https://ukraine.ohchr.org/en/Illegal-confiscation-of-property-in-occupied-territory-of-Ukraine",
+    "review_availability": "opened",
+    "events62": [
+      "W075"
+    ],
+    "title": "OHCHR · Illegal confiscation of property|OHCHR · Illegal confiscation of property|OHCHR · Illegal confiscation of property"
   },
   {
     "id": "S063",
@@ -1686,13 +1735,24 @@
     "files": [
       "war-chronology-v4.html"
     ],
-    "status": "not_checked_this_pass",
+    "status": "reviewed_2026-12-30",
     "type": "institutional",
     "classification_basis": "URL pattern and local context; provisional",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
+    "claim_verification": "selected_finding_only",
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "review62": "Звіт за 2025-06-01 – 2025-11-30 опубліковано 2025-12-09. Звіт за 2025-12-01 – 2026-05-31 опубліковано 2026-06-29.|Доклад за 2025-06-01 – 2025-11-30 опубликован 2025-12-09. Доклад за 2025-12-01 – 2026-05-31 опубликован 2026-06-29.|The report covering 2025-06-01 – 2025-11-30 was published on 2025-12-09. The report covering 2025-12-01 – 2026-05-31 was published on 2026-06-29.",
+    "review_reference": "OHCHR · Periodic reports on Ukraine",
+    "review_date": "2026-12-30",
+    "review_language": "en",
+    "review_url": "https://ukraine.ohchr.org/en/reports/periodic-reports-on-the-human-rights-situation-in-ukraine",
+    "review_availability": "opened",
+    "events62": [
+      "W067",
+      "W072"
+    ],
+    "title": "Періодичні звіти УВКПЛ про Україну|Периодические доклады УВКПЧ об Украине|OHCHR periodic reports on Ukraine"
   },
   {
     "id": "S071",
@@ -2203,13 +2263,23 @@
     "files": [
       "war-chronology-v4.html"
     ],
-    "status": "not_checked_this_pass",
+    "status": "reviewed_2026-12-30",
     "type": "institutional",
     "classification_basis": "URL pattern and local context; provisional",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
+    "claim_verification": "selected_finding_only",
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "review62": "У доповіді від 2023-10-19 розрізнено кількість інтерв’ю (466) та опитаних осіб (445).|В докладе от 2023-10-19 различаются число интервью (466) и число опрошенных (445).|The report dated 2023-10-19 distinguishes 466 interviews from the 445 people interviewed.",
+    "review_reference": "A/78/540",
+    "review_date": "2026-12-30",
+    "review_language": "en",
+    "review_url": "https://digitallibrary.un.org/record/4026904/files/A_78_540-EN.pdf#page=1",
+    "review_availability": "opened",
+    "events62": [
+      "W046"
+    ],
+    "title": "A/78/540|A/78/540|A/78/540"
   },
   {
     "id": "S103",
@@ -9994,8 +10064,8 @@
     "type": "legal",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "indexed_only",
-    "claim_verification": "not_checked",
-    "status": "reviewed_2026-12-28",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-30",
     "check": "official",
     "symbol": "A/RES/ES-11/7",
     "previous_files": [],
@@ -10011,7 +10081,16 @@
     "locator": "На першій сторінці в преамбулі знайдіть статтю 2 Статуту ООН. Позначте дві складові — утримання від погрози силою або її застосування та мирне вирішення спорів.|На первой странице в преамбуле найдите статью 2 Устава ООН. Отметьте две составляющие — воздержание от угрозы силой или её применения и мирное разрешение споров.|On the first page, locate Article 2 of the UN Charter in the preamble. Mark the references to refraining from the threat or use of force and to settling disputes peacefully.",
     "locator_basis": "Фрагмент резолюції ООН|Фрагмент резолюции ООН|UN resolution excerpt",
     "locator_date": "2026-12-29",
-    "guide_group": "un"
+    "guide_group": "un",
+    "review62": "A/RES/ES-11/7 · с. 1. Резолюцію ухвалено 2025-02-24. Дата поширення вгорі сторінки — 2025-02-25.|A/RES/ES-11/7 · с. 1. Резолюция принята 2025-02-24. Дата распространения вверху страницы — 2025-02-25.|A/RES/ES-11/7 · p. 1. Adopted on 2025-02-24. The distribution date at the top of the page is 2025-02-25.",
+    "review_reference": "A/RES/ES-11/7",
+    "review_date": "2026-12-30",
+    "review_language": "en",
+    "review_url": "https://digitallibrary.un.org/record/4076916/files/A_RES_ES-11_7-EN.pdf?ln=en#page=1",
+    "review_availability": "opened",
+    "events62": [
+      "W059"
+    ]
   },
   {
     "id": "S507",
@@ -10422,8 +10501,8 @@
     "type": "legal",
     "classification_basis": "Official document or catalogue",
     "availability": "indexed_only",
-    "claim_verification": "not_checked",
-    "status": "official_record_located",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-30",
     "files": [
       "atlas-documents-134.html",
       "document-library.html",
@@ -10439,7 +10518,16 @@
     "locator": "Пункт 4 · Випишіть дві групи, яким Росія має забезпечити безперешкодний доступ до Криму — міжнародні моніторингові місії та правозахисні неурядові організації.|Пункт 4 · Найдите две группы, которым Россия должна обеспечить беспрепятственный доступ в Крым — международные наблюдательные миссии и правозащитные неправительственные организации.|Paragraph 4 · Identify both groups for which Russia is urged to ensure unhindered access to Crimea — international human rights monitoring missions and human rights NGOs.",
     "locator_basis": "Фрагмент резолюції ООН|Фрагмент резолюции ООН|UN resolution excerpt",
     "locator_date": "2026-12-29",
-    "guide_group": "un"
+    "guide_group": "un",
+    "review62": "A/RES/71/205 · с. 1. Резолюцію ухвалено 2016-12-19. Дата поширення вгорі сторінки — 2017-02-01.|A/RES/71/205 · с. 1. Резолюция принята 2016-12-19. Дата распространения вверху страницы — 2017-02-01.|A/RES/71/205 · p. 1. Adopted on 2016-12-19. The distribution date at the top of the page is 2017-02-01.",
+    "review_reference": "A/RES/71/205",
+    "review_date": "2026-12-30",
+    "review_language": "en",
+    "review_url": "https://digitallibrary.un.org/record/858544/files/A_RES_71_205-EN.pdf#page=1",
+    "review_availability": "opened",
+    "events62": [
+      "W009"
+    ]
   },
   {
     "id": "S533",
@@ -10467,8 +10555,8 @@
     "type": "legal",
     "classification_basis": "Official document or catalogue",
     "availability": "indexed_only",
-    "claim_verification": "not_checked",
-    "status": "official_record_located",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-30",
     "files": [
       "atlas-documents-134.html",
       "document-library.html",
@@ -10484,7 +10572,16 @@
     "locator": "Пункт 2 · Генасамблея засуджує незаконне нав’язування Росією своїх законів, юрисдикції та управління в окупованому Криму. Які три поняття загубилися б у переказі «змінилися правила»?|Пункт 2 · Генассамблея осуждает незаконное навязывание Россией своих законов, юрисдикции и управления в оккупированном Крыму. Какие три понятия теряются в пересказе «изменились правила»?|Paragraph 2 · The Assembly condemns Russia’s unlawful imposition of its laws, jurisdiction and administration in occupied Crimea. Which distinctions disappear if this is summarized as “the rules changed”?",
     "locator_basis": "Фрагмент резолюції ООН|Фрагмент резолюции ООН|UN resolution excerpt",
     "locator_date": "2026-12-29",
-    "guide_group": "un"
+    "guide_group": "un",
+    "review62": "A/RES/72/190 · с. 1. Резолюцію ухвалено 2017-12-19. Дата поширення вгорі сторінки — 2018-01-19.|A/RES/72/190 · с. 1. Резолюция принята 2017-12-19. Дата распространения вверху страницы — 2018-01-19.|A/RES/72/190 · p. 1. Adopted on 2017-12-19. The distribution date at the top of the page is 2018-01-19.",
+    "review_reference": "A/RES/72/190",
+    "review_date": "2026-12-30",
+    "review_language": "en",
+    "review_url": "https://digitallibrary.un.org/record/1469977/files/A_RES_72_190-EN.pdf#page=1",
+    "review_availability": "opened",
+    "events62": [
+      "W010"
+    ]
   },
   {
     "id": "S535",
@@ -10512,8 +10609,8 @@
     "type": "legal",
     "classification_basis": "Official document or catalogue",
     "availability": "indexed_only",
-    "claim_verification": "not_checked",
-    "status": "official_record_located",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-30",
     "files": [
       "atlas-documents-134.html",
       "document-library.html",
@@ -10529,7 +10626,16 @@
     "locator": "Знайдіть назви «Бердянськ», «Нікополь» і «Яни Капу» (Yana Kapu). Поруч із ними вказано дату події — 25 листопада 2018 року. Порівняйте її з датою у заголовку.|Найдите названия «Бердянск», «Никополь» и «Яны Капу» (Yana Kapu). Рядом стоит дата события — 25 ноября 2018 года. Сравните её с датой в заголовке.|Search for Berdyansk, Nikopol and Yana Kapu. The passage dates the incident to 25 November 2018. Compare that date with the heading.",
     "locator_basis": "Фрагмент резолюції ООН|Фрагмент резолюции ООН|UN resolution excerpt",
     "locator_date": "2026-12-29",
-    "guide_group": "un"
+    "guide_group": "un",
+    "review62": "A/RES/73/194 · с. 1. Резолюцію ухвалено 2018-12-17. Дата поширення вгорі сторінки — 2019-01-23.|A/RES/73/194 · с. 1. Резолюция принята 2018-12-17. Дата распространения вверху страницы — 2019-01-23.|A/RES/73/194 · p. 1. Adopted on 2018-12-17. The distribution date at the top of the page is 2019-01-23.",
+    "review_reference": "A/RES/73/194",
+    "review_date": "2026-12-30",
+    "review_language": "en",
+    "review_url": "https://digitallibrary.un.org/record/1661591/files/A_RES_73_194-EN.pdf#page=1",
+    "review_availability": "opened",
+    "events62": [
+      "W013"
+    ]
   },
   {
     "id": "S537",
@@ -10557,8 +10663,8 @@
     "type": "legal",
     "classification_basis": "Official document or catalogue",
     "availability": "indexed_only",
-    "claim_verification": "not_checked",
-    "status": "official_record_located",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-30",
     "files": [
       "atlas-documents-134.html",
       "document-library.html",
@@ -10574,7 +10680,16 @@
     "locator": "У преамбулі знайдіть посилання на резолюцію 73/194 від 17 грудня 2018 року. Далі виберіть один заклик у нумерованій частині й перевірте, чи був він у попередньому тексті.|В преамбуле найдите ссылку на резолюцию 73/194 от 17 декабря 2018 года. Выберите один призыв в нумерованной части и проверьте, был ли он в предыдущем тексте.|The preamble cites resolution 73/194 of 17 December 2018. Choose one appeal from the numbered paragraphs and check whether it appeared in the earlier text.",
     "locator_basis": "Фрагмент резолюції ООН|Фрагмент резолюции ООН|UN resolution excerpt",
     "locator_date": "2026-12-29",
-    "guide_group": "un"
+    "guide_group": "un",
+    "review62": "A/RES/74/17 · с. 1. Резолюцію ухвалено 2019-12-09. Дата поширення вгорі сторінки — 2019-12-13.|A/RES/74/17 · с. 1. Резолюция принята 2019-12-09. Дата распространения вверху страницы — 2019-12-13.|A/RES/74/17 · p. 1. Adopted on 2019-12-09. The distribution date at the top of the page is 2019-12-13.",
+    "review_reference": "A/RES/74/17",
+    "review_date": "2026-12-30",
+    "review_language": "en",
+    "review_url": "https://digitallibrary.un.org/record/3841716/files/A_RES_74_17-EN.pdf#page=1",
+    "review_availability": "opened",
+    "events62": [
+      "W015"
+    ]
   },
   {
     "id": "S539",
@@ -10602,8 +10717,8 @@
     "type": "legal",
     "classification_basis": "Official document or catalogue",
     "availability": "indexed_only",
-    "claim_verification": "not_checked",
-    "status": "official_record_located",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-30",
     "files": [
       "atlas-documents-134.html",
       "document-library.html",
@@ -10619,7 +10734,16 @@
     "locator": "Сторінка 1 · У заголовку вказано 16 грудня 2020 року. Біля позначки «Distr.» стоїть 28 грудня. Для хронології рішень використовуйте першу дату.|Страница 1 · В заголовке стоит 16 декабря 2020 года. Рядом с пометой «Distr.» указано 28 декабря. Для хронологии решений используйте первую дату.|Page 1 · The heading gives 16 December 2020. The distribution field marked “Distr.” gives 28 December. Use the former for a timeline of decisions.",
     "locator_basis": "Фрагмент резолюції ООН|Фрагмент резолюции ООН|UN resolution excerpt",
     "locator_date": "2026-12-29",
-    "guide_group": "un"
+    "guide_group": "un",
+    "review62": "A/RES/75/192 · с. 1. Резолюцію ухвалено 2020-12-16. Дата поширення вгорі сторінки — 2020-12-28.|A/RES/75/192 · с. 1. Резолюция принята 2020-12-16. Дата распространения вверху страницы — 2020-12-28.|A/RES/75/192 · p. 1. Adopted on 2020-12-16. The distribution date at the top of the page is 2020-12-28.",
+    "review_reference": "A/RES/75/192",
+    "review_date": "2026-12-30",
+    "review_language": "en",
+    "review_url": "https://digitallibrary.un.org/nanna/record/3896447/files/A_RES_75_192-EN.pdf?registerDownload=1&version=1&withMetadata=0&withWatermark=0#page=1",
+    "review_availability": "opened",
+    "events62": [
+      "W017"
+    ]
   },
   {
     "id": "S541",
@@ -10647,8 +10771,8 @@
     "type": "legal",
     "classification_basis": "Official document or catalogue",
     "availability": "indexed_only",
-    "claim_verification": "not_checked",
-    "status": "official_record_located",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-30",
     "files": [
       "atlas-documents-134.html",
       "document-library.html",
@@ -10664,7 +10788,16 @@
     "locator": "В англійському тексті знайдіть «without preconditions» у підпункті (f). Зверніть увагу на обидві дії — звільнити незаконно утримуваних громадян і дозволити їм повернутися в Україну.|В английском тексте найдите «without preconditions» в подпункте (f). Отметьте оба действия — освободить незаконно удерживаемых граждан и разрешить им вернуться в Украину.|Find “without preconditions” in subparagraph (f). Identify both actions requested — releasing unlawfully detained citizens and allowing them to return to Ukraine.",
     "locator_basis": "Фрагмент резолюції ООН|Фрагмент резолюции ООН|UN resolution excerpt",
     "locator_date": "2026-12-29",
-    "guide_group": "un"
+    "guide_group": "un",
+    "review62": "A/RES/76/179 · с. 1. Резолюцію ухвалено 2021-12-16. Дата поширення вгорі сторінки — 2022-01-10.|A/RES/76/179 · с. 1. Резолюция принята 2021-12-16. Дата распространения вверху страницы — 2022-01-10.|A/RES/76/179 · p. 1. Adopted on 2021-12-16. The distribution date at the top of the page is 2022-01-10.",
+    "review_reference": "A/RES/76/179",
+    "review_date": "2026-12-30",
+    "review_language": "en",
+    "review_url": "https://digitallibrary.un.org/record/3954787/files/A_RES_76_179-EN.pdf#page=1",
+    "review_availability": "opened",
+    "events62": [
+      "W018"
+    ]
   },
   {
     "id": "S543",
@@ -10743,8 +10876,8 @@
     "type": "legal",
     "classification_basis": "Official document or catalogue",
     "availability": "indexed_only",
-    "claim_verification": "not_checked",
-    "status": "official_record_located",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-30",
     "files": [
       "atlas-documents-134.html",
       "document-library.html",
@@ -10760,7 +10893,16 @@
     "locator": "Пункт 1 містить заклик до негайного, повного й безумовного припинення вогню. У пункті 2 знайдіть характеристики миру. Якими даними ви перевірили б фактичне припинення вогню?|Пункт 1 содержит призыв к немедленному, полному и безусловному прекращению огня. В пункте 2 найдите характеристики мира. Какие данные нужны для проверки фактического прекращения огня?|Paragraph 1 calls for an immediate, full and unconditional ceasefire. Find the terms describing peace in paragraph 2. What evidence would you use to check whether firing actually stopped?",
     "locator_basis": "Фрагмент резолюції ООН|Фрагмент резолюции ООН|UN resolution excerpt",
     "locator_date": "2026-12-29",
-    "guide_group": "un"
+    "guide_group": "un",
+    "review62": "A/RES/ES-11/10 · с. 1. Резолюцію ухвалено 2026-02-24. Дата поширення вгорі сторінки — 2026-02-25.|A/RES/ES-11/10 · с. 1. Резолюция принята 2026-02-24. Дата распространения вверху страницы — 2026-02-25.|A/RES/ES-11/10 · p. 1. Adopted on 2026-02-24. The distribution date at the top of the page is 2026-02-25.",
+    "review_reference": "A/RES/ES-11/10",
+    "review_date": "2026-12-30",
+    "review_language": "en",
+    "review_url": "https://digitallibrary.un.org/record/4103750/files/A_RES_ES-11_10-EN.pdf#page=1",
+    "review_availability": "opened",
+    "events62": [
+      "W070"
+    ]
   },
   {
     "id": "S547",
@@ -11425,8 +11567,8 @@
     "type": "institutional",
     "classification_basis": "Institutional publication",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-30",
     "files": [
       "war-chronology-v4.html",
       "academic/history-08-uk.html",
@@ -11434,7 +11576,17 @@
       "academic/history-08-en.html"
     ],
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "review62": "2014-02-27 — початок ефективного контролю РФ над Кримом за висновком ЄСПЛ. Пресреліз щодо прийнятності заяви датований 2021-01-14.|2014-02-27 — начало эффективного контроля РФ над Крымом по выводу ЕСПЧ. Пресс-релиз о приемлемости жалобы датирован 2021-01-14.|The Court found that Russia exercised effective control over Crimea from 2014-02-27. The admissibility press release is dated 2021-01-14.",
+    "review_reference": "ECHR · Ukraine v. Russia (re Crimea)",
+    "review_date": "2026-12-30",
+    "review_language": "en",
+    "review_url": "https://hudoc.echr.coe.int/app/conversion/pdf/?filename=Grand+Chamber+decision+Ukraine+v.+Russia+%28re+Crimea%29+-+complaints+concerning+pattern+of+human-rights+violations+partly+admissible.pdf&id=003-6904972-9271650&library=ECHR#page=4",
+    "review_availability": "opened",
+    "events62": [
+      "W001"
+    ],
+    "title": "ECHR · Ukraine v. Russia (re Crimea)|ECHR · Ukraine v. Russia (re Crimea)|ECHR · Ukraine v. Russia (re Crimea)"
   },
   {
     "id": "S581",
@@ -11713,13 +11865,23 @@
     "type": "institutional",
     "classification_basis": "Institutional publication",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-30",
     "files": [
       "war-chronology-v4.html"
     ],
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "review62": "A/HRC/52/62. Попередня редакція датована 2023-03-15, офіційна — 2023-09-25. Це дві версії однієї доповіді. С. 15 попередньої редакції описує випадки щодо 164 дітей.|A/HRC/52/62. Предварительная редакция датирована 2023-03-15, официальная — 2023-09-25. Это две версии одного доклада. На с. 15 предварительной редакции описаны случаи, касающиеся 164 детей.|A/HRC/52/62. The advance text dated 2023-03-15 and the official text dated 2023-09-25 are versions of the same report. Page 15 of the advance text covers cases involving 164 children.",
+    "review_reference": "A/HRC/52/62 · Advance unedited version",
+    "review_date": "2026-12-30",
+    "review_language": "en",
+    "review_url": "https://www.ohchr.org/sites/default/files/documents/hrbodies/hrcouncil/coiukraine/A_HRC_52_62_AUV_EN.pdf#page=15",
+    "review_availability": "opened",
+    "events62": [
+      "W090"
+    ],
+    "title": "A/HRC/52/62 · Advance unedited version|A/HRC/52/62 · Advance unedited version|A/HRC/52/62 · Advance unedited version"
   },
   {
     "id": "S600",
