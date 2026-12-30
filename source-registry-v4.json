@@ -11650,14 +11650,22 @@
     "host": "documents.un.org",
     "type": "institutional",
     "classification_basis": "Institutional publication",
-    "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "availability": "opened",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-30",
     "files": [
       "war-chronology-v4.html"
     ],
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "event64": "W004",
+    "note64": "Літак збили 17 липня 2014 року. У пункті 6 резолюції від 21 липня Рада Безпеки вимагала від збройних груп, які контролювали місце катастрофи й околиці, зберегти докази та негайно надати слідчим і міжнародним місіям безпечний і необмежений доступ.|Самолёт сбили 17 июля 2014 года. В пункте 6 резолюции от 21 июля Совет Безопасности потребовал от вооружённых групп, контролировавших место катастрофы и его окрестности, сохранить доказательства и немедленно обеспечить следователям и международным миссиям безопасный и беспрепятственный доступ.|The aircraft was shot down on 17 July 2014. In paragraph 6 of its resolution of 21 July, the Council required armed groups controlling the crash site and surrounding area to preserve evidence and immediately grant investigators and international missions safe, unrestricted access.",
+    "title": "MH17 · Рада Безпеки ООН · S/RES/2166 (2014), п. 6|MH17 · Совет Безопасности ООН · S/RES/2166 (2014), п. 6|MH17 · UN Security Council · S/RES/2166 (2014), para. 6",
+    "review_reference": "MH17 · UN Security Council · S/RES/2166 (2014), para. 6",
+    "review_url": "https://documents.un.org/doc/undoc/gen/n14/477/28/pdf/n1447728.pdf#page=1",
+    "review_date": "2026-12-30",
+    "review_language": "en",
+    "review_availability": "opened"
   },
   {
     "id": "S582",
@@ -11755,14 +11763,22 @@
     "host": "www.rechtspraak.nl",
     "type": "institutional",
     "classification_basis": "Institutional publication",
-    "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "availability": "opened",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-30",
     "files": [
       "war-chronology-v4.html"
     ],
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "event64": "W078",
+    "note64": "Суд встановив, що Пулатов знав про прибуття установки. Водночас доказів його активної чи вирішальної участі в її розгортанні або в дорученні Дубинського Харченку не було. Дивіться розділ про виправдання Пулатова.|Суд установил, что Пулатов знал о прибытии установки. При этом не было доказательств его активного или решающего участия в её развёртывании или в поручении Дубинского Харченко. См. раздел об оправдании Пулатова.|The court found that Pulatov knew the launcher had arrived. It found no evidence of active or crucial involvement in its deployment or in the task Dubinskiy assigned to Kharchenko. See “Acquittal of defendant Pulatov”.",
+    "title": "MH17 · Окружний суд Гааги · Виклад вироку|MH17 · Окружной суд Гааги · Изложение приговора|MH17 · District Court of The Hague · Judgment summary",
+    "review_reference": "MH17 · District Court of The Hague · Judgment summary",
+    "review_url": "https://www.rechtspraak.nl/english/high-profile-cases/flight-mh17-trial/2022/summary-17-november-2022",
+    "review_date": "2026-12-30",
+    "review_language": "en",
+    "review_availability": "opened"
   },
   {
     "id": "S589",
@@ -11770,14 +11786,22 @@
     "host": "www.prosecutionservice.nl",
     "type": "institutional",
     "classification_basis": "Institutional publication",
-    "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "availability": "opened",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-30",
     "files": [
       "war-chronology-v4.html"
     ],
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "event64": "W079",
+    "note64": "Ні. У вступі до огляду слідчі пояснили, що на 8 лютого 2023 року нові відомості були недостатньо конкретними для обвинувачення інших осіб. Про результат справи чотирьох підсудних читайте у W078.|Нет. Во введении к обзору следователи пояснили, что на 8 февраля 2023 года новые сведения были недостаточно конкретными для обвинения других лиц. Об исходе дела четырёх подсудимых см. W078.|No. The introduction explains that on 8 February 2023 the new information was too limited in detail to prosecute additional suspects. See W078 for the outcome for the four defendants.",
+    "title": "MH17 · Спільна слідча група · 08.02.2023|MH17 · Совместная следственная группа · 08.02.2023|MH17 · Joint Investigation Team · 8 February 2023",
+    "review_reference": "MH17 · Joint Investigation Team · 8 February 2023",
+    "review_url": "https://www.prosecutionservice.nl/topics/m/mh17-plane-crash/criminal-investigation-jit-mh17",
+    "review_date": "2026-12-30",
+    "review_language": "en",
+    "review_availability": "opened"
   },
   {
     "id": "S590",
@@ -11785,14 +11809,22 @@
     "host": "www.icao.int",
     "type": "institutional",
     "classification_basis": "Institutional publication",
-    "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "availability": "opened",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-30",
     "files": [
       "war-chronology-v4.html"
     ],
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "event64": "W080",
+    "note64": "Рада розглядала вимоги Австралії та Нідерландів до Російської Федерації. Стаття 3 bis Чиказької конвенції зобов’язує держави утримуватися від застосування зброї проти цивільних літаків у польоті. 12 травня 2025 року Рада встановила порушення Росією міжнародного повітряного права.|Совет рассмотрел требования Австралии и Нидерландов к Российской Федерации. Статья 3 bis Чикагской конвенции обязывает государства воздерживаться от применения оружия против гражданских самолётов в полёте. 12 мая 2025 года Совет установил нарушение Россией международного воздушного права.|The Council considered claims by Australia and the Netherlands against the Russian Federation. Article 3 bis of the Chicago Convention requires states to refrain from using weapons against civilian aircraft in flight. On 12 May 2025 the Council found that Russia had breached its international air law obligations.",
+    "title": "MH17 · Рада ІКАО · Стаття 3 bis|MH17 · Совет ИКАО · Статья 3 bis|MH17 · ICAO Council · Article 3 bis",
+    "review_reference": "MH17 · ICAO Council · Article 3 bis",
+    "review_url": "https://www.icao.int/news/icao-council-vote-flight-mh17-case",
+    "review_date": "2026-12-30",
+    "review_language": "en",
+    "review_availability": "opened"
   },
   {
     "id": "S591",
