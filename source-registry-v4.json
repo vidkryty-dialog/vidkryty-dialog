@@ -230,13 +230,35 @@
       "war-chronology-v4.html",
       "war-evidence-14.html"
     ],
-    "status": "not_checked_this_pass",
+    "status": "reviewed_2026-12-30",
     "type": "institutional",
     "classification_basis": "URL pattern and local context; provisional",
-    "availability": "not_checked",
-    "claim_verification": "not_checked",
+    "availability": "unconfirmed",
+    "claim_verification": "selected_finding_only",
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "votes68": [
+      {
+        "symbol": "A/RES/ES-11/1",
+        "counts": [
+          141,
+          5,
+          35,
+          12
+        ],
+        "roll": "https://digitallibrary.un.org/record/3959039?ln=en",
+        "pdf": "https://digitallibrary.un.org/record/3965290/files/A_RES_ES-11_1-EN.pdf?ln=en#page=1",
+        "summary": "Пункт 2 засуджує агресію Росії проти України як порушення статті 2(4) Статуту ООН. Пункт 4 вимагає негайного, повного й безумовного виведення російських військ.|Пункт 2 осуждает агрессию России против Украины как нарушение статьи 2(4) Устава ООН. Пункт 4 требует немедленного, полного и безусловного вывода российских войск.|Paragraph 2 deplores Russian aggression against Ukraine in violation of Article 2(4) of the UN Charter. Paragraph 4 demands immediate, complete and unconditional withdrawal of Russian forces.",
+        "event": "W023"
+      }
+    ],
+    "title": "A/RES/ES-11/1|A/RES/ES-11/1|A/RES/ES-11/1",
+    "review_date": "2026-12-30",
+    "review_url": "https://digitallibrary.un.org/record/3965290/files/A_RES_ES-11_1-EN.pdf?ln=en#page=1",
+    "review_language": "en",
+    "review_availability": "opened",
+    "review_reference": "A/RES/ES-11/1",
+    "search68": "W023 A/RES/ES-11/1 Пункт 2 засуджує агресію Росії проти України як порушення статті 2(4) Статуту ООН. Пункт 4 вимагає негайного, повного й безумовного виведення російських військ.|Пункт 2 осуждает агрессию России против Украины как нарушение статьи 2(4) Устава ООН. Пункт 4 требует немедленного, полного и безусловного вывода российских войск.|Paragraph 2 deplores Russian aggression against Ukraine in violation of Article 2(4) of the UN Charter. Paragraph 4 demands immediate, complete and unconditional withdrawal of Russian forces."
   },
   {
     "id": "S014",
@@ -261,7 +283,23 @@
     "events62": [
       "W025"
     ],
-    "title": "A/RES/ES-11/2|A/RES/ES-11/2|A/RES/ES-11/2"
+    "title": "A/RES/ES-11/2|A/RES/ES-11/2|A/RES/ES-11/2",
+    "votes68": [
+      {
+        "symbol": "A/RES/ES-11/2",
+        "counts": [
+          140,
+          5,
+          38,
+          10
+        ],
+        "roll": "https://digitallibrary.un.org/record/3965954",
+        "pdf": "https://digitallibrary.un.org/record/3966630/files/A_RES_ES-11_2-EN.pdf?ln=en#page=1",
+        "summary": "У пункті 7 Генасамблея вимагає від сторін забезпечити безпечний і безперешкодний гуманітарний доступ. Для перевірки виконання потрібні звіти з місць.|В пункте 7 Генассамблея требует от сторон обеспечить безопасный и беспрепятственный гуманитарный доступ. Для проверки исполнения нужны отчёты с мест.|Paragraph 7 demands that the parties ensure safe and unhindered humanitarian access. Assessing compliance requires field reports.",
+        "event": "W025"
+      }
+    ],
+    "search68": "W025 A/RES/ES-11/2 У пункті 7 Генасамблея вимагає від сторін забезпечити безпечний і безперешкодний гуманітарний доступ. Для перевірки виконання потрібні звіти з місць.|В пункте 7 Генассамблея требует от сторон обеспечить безопасный и беспрепятственный гуманитарный доступ. Для проверки исполнения нужны отчёты с мест.|Paragraph 7 demands that the parties ensure safe and unhindered humanitarian access. Assessing compliance requires field reports."
   },
   {
     "id": "S015",
@@ -276,13 +314,35 @@
       "war-documentary-atlas.html",
       "war-evidence-14.html"
     ],
-    "status": "not_checked_this_pass",
+    "status": "reviewed_2026-12-30",
     "type": "institutional",
     "classification_basis": "URL pattern and local context; provisional",
-    "availability": "not_checked",
-    "claim_verification": "not_checked",
+    "availability": "unconfirmed",
+    "claim_verification": "selected_finding_only",
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "votes68": [
+      {
+        "symbol": "A/RES/ES-11/4",
+        "counts": [
+          143,
+          5,
+          35,
+          10
+        ],
+        "roll": "https://digitallibrary.un.org/record/3990400?ln=en",
+        "pdf": "https://digitallibrary.un.org/record/3990673/files/A_RES_ES-11_4-EN.pdf#page=1",
+        "summary": "Пункт 4 закликає не визнавати зміни статусу Донецької, Херсонської, Луганської та Запорізької областей України, які Росія намагалася запровадити.|Пункт 4 призывает не признавать изменения статуса Донецкой, Херсонской, Луганской и Запорожской областей Украины, которые пыталась ввести Россия.|Paragraph 4 calls for non-recognition of changes Russia sought to make to the status of Ukraine’s Donetsk, Kherson, Luhansk and Zaporizhzhia regions.",
+        "event": "W032"
+      }
+    ],
+    "title": "A/RES/ES-11/4|A/RES/ES-11/4|A/RES/ES-11/4",
+    "review_date": "2026-12-30",
+    "review_url": "https://digitallibrary.un.org/record/3990673/files/A_RES_ES-11_4-EN.pdf#page=1",
+    "review_language": "en",
+    "review_availability": "opened",
+    "review_reference": "A/RES/ES-11/4",
+    "search68": "W032 A/RES/ES-11/4 Пункт 4 закликає не визнавати зміни статусу Донецької, Херсонської, Луганської та Запорізької областей України, які Росія намагалася запровадити.|Пункт 4 призывает не признавать изменения статуса Донецкой, Херсонской, Луганской и Запорожской областей Украины, которые пыталась ввести Россия.|Paragraph 4 calls for non-recognition of changes Russia sought to make to the status of Ukraine’s Donetsk, Kherson, Luhansk and Zaporizhzhia regions."
   },
   {
     "id": "S016",
@@ -291,13 +351,35 @@
     "files": [
       "war-chronology-v4.html"
     ],
-    "status": "not_checked_this_pass",
+    "status": "reviewed_2026-12-30",
     "type": "institutional",
     "classification_basis": "URL pattern and local context; provisional",
-    "availability": "not_checked",
-    "claim_verification": "not_checked",
+    "availability": "unconfirmed",
+    "claim_verification": "selected_finding_only",
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "votes68": [
+      {
+        "symbol": "A/RES/ES-11/5",
+        "counts": [
+          94,
+          14,
+          73,
+          12
+        ],
+        "roll": "https://digitallibrary.un.org/record/3994052",
+        "pdf": "https://digitallibrary.un.org/record/3994481/files/A_RES_ES-11_5-EN.pdf?ln=en#page=1",
+        "summary": "Пункт 4 рекомендує державам спільно з Україною створити міжнародний реєстр збитків. Він не визначає суми виплат окремим людям.|Пункт 4 рекомендует государствам совместно с Украиной создать международный реестр ущерба. Он не определяет суммы выплат отдельным лицам.|Paragraph 4 recommends that states establish an international register of damage in cooperation with Ukraine. It sets no individual compensation amounts.",
+        "event": "W034"
+      }
+    ],
+    "title": "A/RES/ES-11/5|A/RES/ES-11/5|A/RES/ES-11/5",
+    "review_date": "2026-12-30",
+    "review_url": "https://digitallibrary.un.org/record/3994481/files/A_RES_ES-11_5-EN.pdf?ln=en#page=1",
+    "review_language": "en",
+    "review_availability": "opened",
+    "review_reference": "A/RES/ES-11/5",
+    "search68": "W034 A/RES/ES-11/5 Пункт 4 рекомендує державам спільно з Україною створити міжнародний реєстр збитків. Він не визначає суми виплат окремим людям.|Пункт 4 рекомендует государствам совместно с Украиной создать международный реестр ущерба. Он не определяет суммы выплат отдельным лицам.|Paragraph 4 recommends that states establish an international register of damage in cooperation with Ukraine. It sets no individual compensation amounts."
   },
   {
     "id": "S017",
@@ -2494,10 +2576,79 @@
     "status": "not_checked_this_pass",
     "type": "reference",
     "classification_basis": "URL pattern and local context; provisional",
-    "availability": "not_checked",
+    "availability": "unconfirmed",
     "claim_verification": "not_checked",
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "votes68": [
+      {
+        "symbol": "A/RES/ES-11/1",
+        "counts": [
+          141,
+          5,
+          35,
+          12
+        ],
+        "roll": "https://digitallibrary.un.org/record/3959039?ln=en",
+        "pdf": "https://digitallibrary.un.org/record/3965290/files/A_RES_ES-11_1-EN.pdf?ln=en#page=1",
+        "summary": "Пункт 2 засуджує агресію Росії проти України як порушення статті 2(4) Статуту ООН. Пункт 4 вимагає негайного, повного й безумовного виведення російських військ.|Пункт 2 осуждает агрессию России против Украины как нарушение статьи 2(4) Устава ООН. Пункт 4 требует немедленного, полного и безусловного вывода российских войск.|Paragraph 2 deplores Russian aggression against Ukraine in violation of Article 2(4) of the UN Charter. Paragraph 4 demands immediate, complete and unconditional withdrawal of Russian forces.",
+        "event": "W023"
+      },
+      {
+        "symbol": "A/RES/ES-11/2",
+        "counts": [
+          140,
+          5,
+          38,
+          10
+        ],
+        "roll": "https://digitallibrary.un.org/record/3965954",
+        "pdf": "https://digitallibrary.un.org/record/3966630/files/A_RES_ES-11_2-EN.pdf?ln=en#page=1",
+        "summary": "У пункті 7 Генасамблея вимагає від сторін забезпечити безпечний і безперешкодний гуманітарний доступ. Для перевірки виконання потрібні звіти з місць.|В пункте 7 Генассамблея требует от сторон обеспечить безопасный и беспрепятственный гуманитарный доступ. Для проверки исполнения нужны отчёты с мест.|Paragraph 7 demands that the parties ensure safe and unhindered humanitarian access. Assessing compliance requires field reports.",
+        "event": "W025"
+      },
+      {
+        "symbol": "A/RES/ES-11/3",
+        "counts": [
+          93,
+          24,
+          58,
+          18
+        ],
+        "roll": "https://digitallibrary.un.org/record/3967778?ln=en",
+        "pdf": "https://digitallibrary.un.org/nanna/record/3967950/files/A_RES_ES-11_3-EN.pdf?registerDownload=1&version=1&withMetadata=0&withWatermark=0#page=1",
+        "summary": "Пункт 1 призупиняє права Росії як члена Ради ООН з прав людини. Членство Росії в самій ООН цим рішенням не припинено.|Пункт 1 приостанавливает права России как члена Совета ООН по правам человека. Членство России в самой ООН этим решением не прекращено.|Paragraph 1 suspends Russia’s membership rights in the Human Rights Council. It does not end Russia’s UN membership.",
+        "event": "W028"
+      },
+      {
+        "symbol": "A/RES/ES-11/4",
+        "counts": [
+          143,
+          5,
+          35,
+          10
+        ],
+        "roll": "https://digitallibrary.un.org/record/3990400?ln=en",
+        "pdf": "https://digitallibrary.un.org/record/3990673/files/A_RES_ES-11_4-EN.pdf#page=1",
+        "summary": "Пункт 4 закликає не визнавати зміни статусу Донецької, Херсонської, Луганської та Запорізької областей України, які Росія намагалася запровадити.|Пункт 4 призывает не признавать изменения статуса Донецкой, Херсонской, Луганской и Запорожской областей Украины, которые пыталась ввести Россия.|Paragraph 4 calls for non-recognition of changes Russia sought to make to the status of Ukraine’s Donetsk, Kherson, Luhansk and Zaporizhzhia regions.",
+        "event": "W032"
+      },
+      {
+        "symbol": "A/RES/ES-11/5",
+        "counts": [
+          94,
+          14,
+          73,
+          12
+        ],
+        "roll": "https://digitallibrary.un.org/record/3994052",
+        "pdf": "https://digitallibrary.un.org/record/3994481/files/A_RES_ES-11_5-EN.pdf?ln=en#page=1",
+        "summary": "Пункт 4 рекомендує державам спільно з Україною створити міжнародний реєстр збитків. Він не визначає суми виплат окремим людям.|Пункт 4 рекомендует государствам совместно с Украиной создать международный реестр ущерба. Он не определяет суммы выплат отдельным лицам.|Paragraph 4 recommends that states establish an international register of damage in cooperation with Ukraine. It sets no individual compensation amounts.",
+        "event": "W034"
+      }
+    ],
+    "title": "Голосування Генасамблеї · 2022|Голосования Генассамблеи · 2022|General Assembly votes · 2022",
+    "search68": "W023 A/RES/ES-11/1 Пункт 2 засуджує агресію Росії проти України як порушення статті 2(4) Статуту ООН. Пункт 4 вимагає негайного, повного й безумовного виведення російських військ.|Пункт 2 осуждает агрессию России против Украины как нарушение статьи 2(4) Устава ООН. Пункт 4 требует немедленного, полного и безусловного вывода российских войск.|Paragraph 2 deplores Russian aggression against Ukraine in violation of Article 2(4) of the UN Charter. Paragraph 4 demands immediate, complete and unconditional withdrawal of Russian forces. W025 A/RES/ES-11/2 У пункті 7 Генасамблея вимагає від сторін забезпечити безпечний і безперешкодний гуманітарний доступ. Для перевірки виконання потрібні звіти з місць.|В пункте 7 Генассамблея требует от сторон обеспечить безопасный и беспрепятственный гуманитарный доступ. Для проверки исполнения нужны отчёты с мест.|Paragraph 7 demands that the parties ensure safe and unhindered humanitarian access. Assessing compliance requires field reports. W028 A/RES/ES-11/3 Пункт 1 призупиняє права Росії як члена Ради ООН з прав людини. Членство Росії в самій ООН цим рішенням не припинено.|Пункт 1 приостанавливает права России как члена Совета ООН по правам человека. Членство России в самой ООН этим решением не прекращено.|Paragraph 1 suspends Russia’s membership rights in the Human Rights Council. It does not end Russia’s UN membership. W032 A/RES/ES-11/4 Пункт 4 закликає не визнавати зміни статусу Донецької, Херсонської, Луганської та Запорізької областей України, які Росія намагалася запровадити.|Пункт 4 призывает не признавать изменения статуса Донецкой, Херсонской, Луганской и Запорожской областей Украины, которые пыталась ввести Россия.|Paragraph 4 calls for non-recognition of changes Russia sought to make to the status of Ukraine’s Donetsk, Kherson, Luhansk and Zaporizhzhia regions. W034 A/RES/ES-11/5 Пункт 4 рекомендує державам спільно з Україною створити міжнародний реєстр збитків. Він не визначає суми виплат окремим людям.|Пункт 4 рекомендует государствам совместно с Украиной создать международный реестр ущерба. Он не определяет суммы выплат отдельным лицам.|Paragraph 4 recommends that states establish an international register of damage in cooperation with Ukraine. It sets no individual compensation amounts."
   },
   {
     "id": "S114",
@@ -2583,13 +2734,35 @@
     "files": [
       "war-chronology-v4.html"
     ],
-    "status": "not_checked_this_pass",
+    "status": "reviewed_2026-12-30",
     "type": "reference",
     "classification_basis": "URL pattern and local context; provisional",
-    "availability": "not_checked",
-    "claim_verification": "not_checked",
+    "availability": "unconfirmed",
+    "claim_verification": "selected_finding_only",
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "votes68": [
+      {
+        "symbol": "A/RES/ES-11/3",
+        "counts": [
+          93,
+          24,
+          58,
+          18
+        ],
+        "roll": "https://digitallibrary.un.org/record/3967778?ln=en",
+        "pdf": "https://digitallibrary.un.org/nanna/record/3967950/files/A_RES_ES-11_3-EN.pdf?registerDownload=1&version=1&withMetadata=0&withWatermark=0#page=1",
+        "summary": "Пункт 1 призупиняє права Росії як члена Ради ООН з прав людини. Членство Росії в самій ООН цим рішенням не припинено.|Пункт 1 приостанавливает права России как члена Совета ООН по правам человека. Членство России в самой ООН этим решением не прекращено.|Paragraph 1 suspends Russia’s membership rights in the Human Rights Council. It does not end Russia’s UN membership.",
+        "event": "W028"
+      }
+    ],
+    "title": "A/RES/ES-11/3|A/RES/ES-11/3|A/RES/ES-11/3",
+    "review_date": "2026-12-30",
+    "review_url": "https://digitallibrary.un.org/nanna/record/3967950/files/A_RES_ES-11_3-EN.pdf?registerDownload=1&version=1&withMetadata=0&withWatermark=0#page=1",
+    "review_language": "en",
+    "review_availability": "opened",
+    "review_reference": "A/RES/ES-11/3",
+    "search68": "W028 A/RES/ES-11/3 Пункт 1 призупиняє права Росії як члена Ради ООН з прав людини. Членство Росії в самій ООН цим рішенням не припинено.|Пункт 1 приостанавливает права России как члена Совета ООН по правам человека. Членство России в самой ООН этим решением не прекращено.|Paragraph 1 suspends Russia’s membership rights in the Human Rights Council. It does not end Russia’s UN membership."
   },
   {
     "id": "S119",
@@ -2854,7 +3027,23 @@
     "review_paragraphs": "4–5",
     "review52": "Пункт 4 підтверджує територіальну цілісність України в міжнародно визнаних кордонах, включно з територіальними водами. У пункті 5 Генасамблея повторює вимогу вивести війська РФ.|Пункт 4 подтверждает территориальную целостность Украины в международно признанных границах, включая территориальные воды. В пункте 5 Генассамблея повторяет требование вывести войска РФ.|Paragraph 4 affirms Ukraine’s territorial integrity within its internationally recognized borders, including its territorial waters. In paragraph 5 the Assembly repeats its demand for Russian withdrawal.",
     "review_language": "en",
-    "review_availability": "opened"
+    "review_availability": "opened",
+    "votes68": [
+      {
+        "symbol": "A/RES/ES-11/6",
+        "counts": [
+          141,
+          7,
+          32,
+          13
+        ],
+        "roll": "https://digitallibrary.un.org/record/4003921",
+        "pdf": "https://digitallibrary.un.org/record/4004933/files/A_RES_ES-11_6-EN.pdf?ln=en#page=1",
+        "summary": "У пункті 4 Генасамблея підтверджує територіальну цілісність України в міжнародно визнаних кордонах. У пункті 5 повторює вимогу вивести російські війська.|В пункте 4 Генассамблея подтверждает территориальную целостность Украины в международно признанных границах. В пункте 5 повторяет требование вывести российские войска.|Paragraph 4 reaffirms Ukraine’s territorial integrity within its internationally recognized borders. Paragraph 5 repeats the demand for Russian forces to withdraw.",
+        "event": "W037"
+      }
+    ],
+    "search68": "W037 A/RES/ES-11/6 У пункті 4 Генасамблея підтверджує територіальну цілісність України в міжнародно визнаних кордонах. У пункті 5 повторює вимогу вивести російські війська.|В пункте 4 Генассамблея подтверждает территориальную целостность Украины в международно признанных границах. В пункте 5 повторяет требование вывести российские войска.|Paragraph 4 reaffirms Ukraine’s territorial integrity within its internationally recognized borders. Paragraph 5 repeats the demand for Russian forces to withdraw."
   },
   {
     "id": "S131",
@@ -10209,7 +10398,36 @@
     "review_availability": "opened",
     "events62": [
       "W059"
-    ]
+    ],
+    "votes68": [
+      {
+        "symbol": "A/RES/ES-11/7",
+        "counts": [
+          93,
+          18,
+          65,
+          17
+        ],
+        "roll": "https://digitallibrary.un.org/record/4076672?ln=en",
+        "pdf": "https://digitallibrary.un.org/record/4076916/files/A_RES_ES-11_7-EN.pdf?ln=en#page=1",
+        "summary": "Пункт 2 наголошує на необхідності завершити війну у 2025 році й подвоїти дипломатичні зусилля. Того самого дня відбулося окреме голосування за ES-11/8.|Пункт 2 подчёркивает необходимость завершить войну в 2025 году и удвоить дипломатические усилия. В тот же день отдельно голосовали по ES-11/8.|Paragraph 2 stresses the need to end the war in 2025 and redouble diplomatic efforts. A separate vote on ES-11/8 took place that day.",
+        "event": "W059"
+      },
+      {
+        "symbol": "A/RES/ES-11/8",
+        "counts": [
+          93,
+          8,
+          73,
+          19
+        ],
+        "roll": "https://digitallibrary.un.org/record/4076673",
+        "pdf": "https://digitallibrary.un.org/record/4076919/files/A_RES_ES-11_8-EN.pdf#page=1",
+        "summary": "«Шлях до миру» закликає до якнайшвидшого завершення конфлікту й справедливого, тривалого та всеосяжного миру. Порівняйте голоси проти та утримання з ES-11/7.|«Путь к миру» призывает к скорейшему завершению конфликта и справедливому, прочному и всеобъемлющему миру. Сравните голоса против и воздержавшихся с ES-11/7.|“The path to peace” urges a swift end to the conflict and a just, lasting and comprehensive peace. Compare the votes against and abstentions with ES-11/7.",
+        "event": "W059"
+      }
+    ],
+    "search68": "W059 A/RES/ES-11/7 Пункт 2 наголошує на необхідності завершити війну у 2025 році й подвоїти дипломатичні зусилля. Того самого дня відбулося окреме голосування за ES-11/8.|Пункт 2 подчёркивает необходимость завершить войну в 2025 году и удвоить дипломатические усилия. В тот же день отдельно голосовали по ES-11/8.|Paragraph 2 stresses the need to end the war in 2025 and redouble diplomatic efforts. A separate vote on ES-11/8 took place that day. W059 A/RES/ES-11/8 «Шлях до миру» закликає до якнайшвидшого завершення конфлікту й справедливого, тривалого та всеосяжного миру. Порівняйте голоси проти та утримання з ES-11/7.|«Путь к миру» призывает к скорейшему завершению конфликта и справедливому, прочному и всеобъемлющему миру. Сравните голоса против и воздержавшихся с ES-11/7.|“The path to peace” urges a swift end to the conflict and a just, lasting and comprehensive peace. Compare the votes against and abstentions with ES-11/7."
   },
   {
     "id": "S507",
@@ -11021,7 +11239,23 @@
     "review_availability": "opened",
     "events62": [
       "W070"
-    ]
+    ],
+    "votes68": [
+      {
+        "symbol": "A/RES/ES-11/10",
+        "counts": [
+          107,
+          12,
+          51,
+          23
+        ],
+        "roll": "https://digitallibrary.un.org/record/4103179?ln=en",
+        "pdf": "https://digitallibrary.un.org/record/4103750/files/A_RES_ES-11_10-EN.pdf#page=1",
+        "summary": "Пункт 1 закликає до негайного, повного й безумовного припинення вогню між Росією та Україною.|Пункт 1 призывает к немедленному, полному и безусловному прекращению огня между Россией и Украиной.|Paragraph 1 calls for an immediate, full and unconditional ceasefire between Russia and Ukraine.",
+        "event": "W070"
+      }
+    ],
+    "search68": "W070 A/RES/ES-11/10 Пункт 1 закликає до негайного, повного й безумовного припинення вогню між Росією та Україною.|Пункт 1 призывает к немедленному, полному и безусловному прекращению огня между Россией и Украиной.|Paragraph 1 calls for an immediate, full and unconditional ceasefire between Russia and Ukraine."
   },
   {
     "id": "S547",
@@ -12200,7 +12434,23 @@
     "review_url": "https://documents.un.org/api/symbol/access?l=en&s=A%2FRES%2FES-11%2F9&t=pdf#page=1",
     "review_language": "en",
     "review_availability": "opened",
-    "review_reference": "A/RES/ES-11/9 · § 1"
+    "review_reference": "A/RES/ES-11/9 · § 1",
+    "votes68": [
+      {
+        "symbol": "A/RES/ES-11/9",
+        "counts": [
+          91,
+          12,
+          57,
+          33
+        ],
+        "roll": "https://digitallibrary.un.org/record/4094643?ln=en",
+        "pdf": "https://digitallibrary.un.org/record/4095316/files/A_RES_ES-11_9-EN.pdf#page=1",
+        "summary": "Пункт 1 вимагає від Росії негайного, безпечного й безумовного повернення всіх примусово переміщених або депортованих українських дітей.|Пункт 1 требует от России немедленного, безопасного и безусловного возвращения всех принудительно перемещённых или депортированных украинских детей.|Paragraph 1 demands that Russia ensure the immediate, safe and unconditional return of all forcibly transferred or deported Ukrainian children.",
+        "event": "W091"
+      }
+    ],
+    "search68": "W091 A/RES/ES-11/9 Пункт 1 вимагає від Росії негайного, безпечного й безумовного повернення всіх примусово переміщених або депортованих українських дітей.|Пункт 1 требует от России немедленного, безопасного и безусловного возвращения всех принудительно перемещённых или депортированных украинских детей.|Paragraph 1 demands that Russia ensure the immediate, safe and unconditional return of all forcibly transferred or deported Ukrainian children."
   },
   {
     "id": "S601",
