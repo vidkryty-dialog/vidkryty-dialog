@@ -1489,13 +1489,21 @@
     "files": [
       "war-chronology-v4.html"
     ],
-    "status": "not_checked_this_pass",
+    "status": "reviewed_2026-12-30",
     "type": "institutional",
     "classification_basis": "URL pattern and local context; provisional",
-    "availability": "not_checked",
-    "claim_verification": "not_checked",
+    "availability": "opened",
+    "claim_verification": "selected_finding_only",
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "title": "Територіальні межі обліку|Территориальные границы учёта|Geographic scope of the count",
+    "review54": "За ці шість місяців на підконтрольній уряду України території ООН підтвердила щонайменше 2 087 загиблих і 12 390 поранених цивільних. Для порівняння потрібні однакові території та періоди.|За эти шесть месяцев на подконтрольной правительству Украины территории ООН подтвердила гибель как минимум 2 087 гражданских и ранения 12 390. Для сравнения нужны одинаковые территории и периоды.|In the six months shown, the UN verified at least 2,087 civilians killed and 12,390 injured in Ukrainian government-controlled territory. Compare figures only after matching both geography and dates.",
+    "review_reference": "01.06–30.11.2026",
+    "related54": "S066",
+    "review_date": "2026-12-30",
+    "review_language": "en",
+    "review_url": "https://ukraine.ohchr.org/en/In-Ukraine-Civilian-Harm-Highest-since-2022-New-UN-Human-Rights-Report-Finds",
+    "review_availability": "opened"
   },
   {
     "id": "S064",
@@ -1519,13 +1527,21 @@
     "files": [
       "war-chronology-v4.html"
     ],
-    "status": "not_checked_this_pass",
+    "status": "reviewed_2026-12-30",
     "type": "institutional",
     "classification_basis": "URL pattern and local context; provisional",
-    "availability": "not_checked",
-    "claim_verification": "not_checked",
+    "availability": "opened",
+    "claim_verification": "selected_finding_only",
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "title": "Цивільні втрати · 11.2024|Потери среди гражданских · 11.2024|Civilian casualties · 11.2024",
+    "review54": "За цей місяць в Україні загинули щонайменше 165 цивільних, поранено 887. Це дані на дату випуску.|За этот месяц в Украине погибли не менее 165 гражданских лиц, ранены 887. Это данные на дату выпуска.|In Ukraine that month, at least 165 civilians were killed and 887 injured. These figures reflect this release.",
+    "review_reference": "10.12.2024 · § 1",
+    "related54": "S412",
+    "review_date": "2026-12-30",
+    "review_language": "en",
+    "review_url": "https://ukraine.ohchr.org/en/Protection-of-Civilians-in-Armed-Conflict-November-2024",
+    "review_availability": "opened"
   },
   {
     "id": "S066",
@@ -1556,13 +1572,21 @@
     "files": [
       "war-chronology-v4.html"
     ],
-    "status": "not_checked_this_pass",
+    "status": "reviewed_2026-12-30",
     "type": "institutional",
     "classification_basis": "URL pattern and local context; provisional",
-    "availability": "not_checked",
-    "claim_verification": "not_checked",
+    "availability": "opened",
+    "claim_verification": "selected_finding_only",
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "title": "Буча · заява Верховної комісарки ООН|Буча · заявление Верховного комиссара ООН|Bucha · UN High Commissioner’s statement",
+    "review54": "Мішель Бачелет закликала ідентифікувати загиблих, встановити причини смерті й провести незалежне розслідування. Для кількості задокументованих випадків дивіться пізніше повідомлення S408.|Мишель Бачелет призвала установить личности погибших и причины смерти и провести независимое расследование. Число задокументированных случаев приведено в более позднем сообщении S408.|Michelle Bachelet called for identification of those who died, determination of causes of death and independent investigations. See the later announcement S408 for documented cases.",
+    "review_reference": "04.04.2022",
+    "related54": "S408",
+    "review_date": "2026-12-30",
+    "review_language": "en",
+    "review_url": "https://ukraine.ohchr.org/en/comment-un-high-commissioner-human-rights-michelle-bachelet-bodies-town-bucha-ukraine-EN",
+    "review_availability": "opened"
   },
   {
     "id": "S068",
@@ -1572,13 +1596,21 @@
       "humanitarian-145.html",
       "war-chronology-v4.html"
     ],
-    "status": "not_checked_this_pass",
+    "status": "reviewed_2026-12-30",
     "type": "institutional",
     "classification_basis": "URL pattern and local context; provisional",
-    "availability": "not_checked",
-    "claim_verification": "not_checked",
+    "availability": "opened",
+    "claim_verification": "selected_finding_only",
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "title": "Права людини під час окупації|Права человека в период оккупации|Human rights under occupation",
+    "review54": "За період 24.02.2022–31.12.2023 ООН описала свавільні затримання цивільних, зокрема випадки катувань. РФ не надала місії доступу до окупованих територій та утримуваних нею осіб, затриманих у зв’язку з конфліктом.|За период 24.02.2022–31.12.2023 ООН описала произвольные задержания гражданских, включая случаи пыток. РФ не предоставила миссии доступ к оккупированным территориям и удерживаемым ею лицам, задержанным в связи с конфликтом.|For 24 February 2022 to 31 December 2023, the UN described arbitrary detention of civilians, including cases of torture. Russia denied access to occupied territory and conflict-related detainees in its custody.",
+    "review_reference": "20.03.2024 · §§ 1–3",
+    "related54": "S069",
+    "review_date": "2026-12-30",
+    "review_language": "en",
+    "review_url": "https://ukraine.ohchr.org/en/human-rights-situation-during-russian-occupation-territory-ukraine-and-its-aftermath-EN",
+    "review_availability": "opened"
   },
   {
     "id": "S069",
@@ -1587,13 +1619,21 @@
     "files": [
       "war-chronology-v4.html"
     ],
-    "status": "not_checked_this_pass",
+    "status": "reviewed_2026-12-30",
     "type": "institutional",
     "classification_basis": "URL pattern and local context; provisional",
-    "availability": "not_checked",
-    "claim_verification": "not_checked",
+    "availability": "opened",
+    "claim_verification": "selected_finding_only",
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "title": "Північ України · межі дослідження|Север Украины · рамки исследования|Northern Ukraine · scope of the report",
+    "review54": "Доповідь охоплює вбивства цивільних з 24 лютого до 6 квітня 2022 року у частинах Київської, Чернігівської й Сумської областей під контролем військ РФ. Висновки обмежені цим часом і територією.|Доклад охватывает убийства гражданских с 24 февраля по 6 апреля 2022 года в частях Киевской, Черниговской и Сумской областей под контролем войск РФ. Выводы ограничены этим временем и территорией.|The report covers killings of civilians from 24 February to 6 April 2022 in parts of Kyiv, Chernihiv and Sumy regions under Russian military control. Its findings are specific to that time and area.",
+    "review_reference": "07.12.2022",
+    "related54": "S408",
+    "review_date": "2026-12-30",
+    "review_language": "en",
+    "review_url": "https://ukraine.ohchr.org/en/killings-civilians-summary-executions-and-attacks-individual-civilians-EN",
+    "review_availability": "opened"
   },
   {
     "id": "S070",
@@ -7700,9 +7740,9 @@
     "host": "ukraine.ohchr.org",
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
-    "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "availability": "opened",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-30",
     "previous_files": [],
     "files": [
       "academic/economy-04-en.html",
@@ -7712,7 +7752,15 @@
       "academic/media-09-ru.html",
       "academic/media-09-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "title": "Цивільні втрати за 2025 рік|Потери среди гражданских за 2025 год|Civilian casualties in 2025",
+    "review54": "За 2025 рік місія підтвердила загибель 2 514 цивільних і поранення 12 142. Грудень уже враховано. У вступі помилково вказано 2025 рік публікації. Дату 12.01.2026 підтверджують заголовок сторінки та S406.|За 2025 год миссия подтвердила гибель 2 514 гражданских и ранения 12 142. Декабрь уже учтён. Во введении ошибочно указан 2025 год публикации. Дату 12.01.2026 подтверждают отметка на странице и S406.|The mission verified 2,514 civilians killed and 12,142 injured in 2025. December is included. The opening dateline incorrectly gives 2025. The posting date and S406 both indicate 12 January 2026.",
+    "review_reference": "2025 · 12.01.2026",
+    "related54": "S406",
+    "review_date": "2026-12-30",
+    "review_language": "en",
+    "review_url": "https://ukraine.ohchr.org/en/2025-deadliest-year-for-civilians-in-Ukraine-since-2022-UN-human-rights-monitors-find",
+    "review_availability": "opened"
   },
   {
     "id": "S406",
@@ -7720,16 +7768,24 @@
     "host": "ukraine.ohchr.org",
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
-    "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "availability": "opened",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-30",
     "previous_files": [],
     "files": [
       "academic/media-02-en.html",
       "academic/media-02-ru.html",
       "academic/media-02-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "title": "Цивільні втрати · 12.2025|Потери среди гражданских · 12.2025|Civilian casualties · 12.2025",
+    "review54": "За цей місяць в Україні загинули щонайменше 157 цивільних, поранено 888. Це дані на дату випуску.|За этот месяц в Украине погибли не менее 157 гражданских лиц, ранены 888. Это данные на дату выпуска.|In Ukraine that month, at least 157 civilians were killed and 888 injured. These figures reflect this release.",
+    "review_reference": "12.01.2026 · § 1",
+    "related54": "S405",
+    "review_date": "2026-12-30",
+    "review_language": "en",
+    "review_url": "https://ukraine.ohchr.org/en/Protection-of-Civilians-in-Armed-Conflict-December%202025",
+    "review_availability": "opened"
   },
   {
     "id": "S407",
@@ -7737,14 +7793,22 @@
     "host": "ukraine.ohchr.org",
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
-    "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "availability": "opened",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-30",
     "previous_files": [],
     "files": [
       "propaganda-12-20.html"
     ],
-    "collection": ""
+    "collection": "",
+    "title": "Цивільні втрати · 02.2026|Потери среди гражданских · 02.2026|Civilian casualties · 02.2026",
+    "review54": "За цей місяць в Україні загинули щонайменше 188 цивільних, поранено 757. Це дані на дату випуску.|За этот месяц в Украине погибли не менее 188 гражданских лиц, ранены 757. Это данные на дату выпуска.|In Ukraine that month, at least 188 civilians were killed and 757 injured. These figures reflect this release.",
+    "review_reference": "16.03.2026 · § 1",
+    "related54": "S412",
+    "review_date": "2026-12-30",
+    "review_language": "en",
+    "review_url": "https://ukraine.ohchr.org/en/Protection-of-Civilians-in-Armed-Conflict-February-2026",
+    "review_availability": "opened"
   },
   {
     "id": "S408",
@@ -7752,14 +7816,22 @@
     "host": "ukraine.ohchr.org",
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
-    "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "availability": "opened",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-30",
     "previous_files": [],
     "files": [
       "reconciliation-15.4.html"
     ],
-    "collection": ""
+    "collection": "",
+    "title": "Буча · статус перевірки|Буча · статус проверки|Bucha · verification status",
+    "review54": "На дату повідомлення місія задокументувала вбивства 73 цивільних у Бучі. Ще 105 повідомлень про можливі вбивства перевіряли. Додавати їх до підтверджених випадків на цю дату не можна.|На дату сообщения миссия задокументировала убийства 73 гражданских в Буче. Ещё 105 сообщений о возможных убийствах проверяли. Включать их в подтверждённое число на эту дату нельзя.|By the publication date, the mission had documented the killing of 73 civilians in Bucha. Another 105 alleged killings were under review. They cannot be added to the verified figure for that date.",
+    "review_reference": "07.12.2022",
+    "related54": "S069",
+    "review_date": "2026-12-30",
+    "review_language": "en",
+    "review_url": "https://ukraine.ohchr.org/en/UN-report-details-summary-executions-of-civilians-by-Russian-troops-in-northern-Ukraine-from-February-to-April",
+    "review_availability": "opened"
   },
   {
     "id": "S409",
@@ -7814,16 +7886,24 @@
     "host": "ukraine.ohchr.org",
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
-    "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "availability": "opened",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-30",
     "previous_files": [],
     "files": [
       "academic/media-09-en.html",
       "academic/media-09-ru.html",
       "academic/media-09-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "title": "Як ООН уточнює дані|Как ООН уточняет данные|How the UN revises figures",
+    "review54": "На с. 7 пунктир позначає січень–листопад 2026 року. На с. 8 місія описує перехресну перевірку свідчень, документів та інших даних. За приміткою 4 до загального підсумку можуть згодом увійти раніше не підтверджені випадки минулих місяців.|На с. 7 пунктир обозначает январь–ноябрь 2026 года. На с. 8 миссия описывает перекрёстную проверку показаний, документов и других данных. Согласно примечанию 4, в общий итог могут позднее войти ранее не подтверждённые случаи прошлых месяцев.|On page 7 the dotted line covers January–November 2026. Page 8 describes cross-checking testimony, documents and other evidence. Note 4 explains how later verification can add earlier incidents to the cumulative count.",
+    "review_reference": "11.2026 · PDF 7–8",
+    "related54": "S066",
+    "review_date": "2026-12-30",
+    "review_language": "uk",
+    "review_url": "https://ukraine.ohchr.org/sites/default/files/2026-12/Ukraine%20-%20protection%20of%20civilians%20in%20armed%20conflict%20_November__UKR.pdf#page=7",
+    "review_availability": "opened"
   },
   {
     "id": "S413",
@@ -11137,14 +11217,22 @@
     "host": "ukraine.ohchr.org",
     "type": "institutional",
     "classification_basis": "Institutional publication",
-    "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "availability": "opened",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-30",
     "files": [
       "war-chronology-v4.html"
     ],
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "title": "Гроза · оцінка доказів|Гроза · оценка доказательств|Hroza · assessment of evidence",
+    "review54": "Унаслідок удару по кафе загинули 59 цивільних. За оцінкою ООН, є розумні підстави вважати, що на місці або поруч не було військових чи іншої законної військової цілі. Збережіть це уточнення під час переказу.|В результате удара по кафе погибли 59 гражданских. По оценке ООН, имеются разумные основания полагать, что на месте или рядом не было военных или иной законной военной цели. Сохраните эту оговорку при пересказе.|The attack on the café killed 59 civilians. The UN found reasonable grounds to believe that no military personnel or other legitimate military target were present at or near the gathering. Retain that qualifier when summarizing.",
+    "review_reference": "05.10.2023",
+    "related54": "S412",
+    "review_date": "2026-12-30",
+    "review_language": "en",
+    "review_url": "https://ukraine.ohchr.org/en/attack-funeral-reception-hroza-EN",
+    "review_availability": "opened"
   },
   {
     "id": "S605",
@@ -11152,14 +11240,22 @@
     "host": "ukraine.ohchr.org",
     "type": "institutional",
     "classification_basis": "Institutional publication",
-    "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "availability": "opened",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-30",
     "files": [
       "war-chronology-v4.html"
     ],
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "title": "Цивільні втрати · 07.2024|Потери среди гражданских · 07.2024|Civilian casualties · 07.2024",
+    "review54": "За цей місяць в Україні загинули щонайменше 219 цивільних, поранено 1018. Це дані на дату випуску.|За этот месяц в Украине погибли не менее 219 гражданских лиц, ранены 1018. Это данные на дату выпуска.|In Ukraine that month, at least 219 civilians were killed and 1018 injured. These figures reflect this release.",
+    "review_reference": "09.08.2024 · § 1",
+    "related54": "S412",
+    "review_date": "2026-12-30",
+    "review_language": "en",
+    "review_url": "https://ukraine.ohchr.org/en/Protection-of-Civilians-in-Armed-Conflict-July-2024",
+    "review_availability": "opened"
   },
   {
     "id": "S606",
@@ -11204,14 +11300,22 @@
     "host": "ukraine.ohchr.org",
     "type": "institutional",
     "classification_basis": "Institutional publication",
-    "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "availability": "opened",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-30",
     "files": [
       "war-chronology-v4.html"
     ],
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "title": "Цивільні втрати · 08.2024|Потери среди гражданских · 08.2024|Civilian casualties · 08.2024",
+    "review54": "За цей місяць в Україні загинули щонайменше 184 цивільних, поранено 856. Це дані на дату випуску.|За этот месяц в Украине погибли не менее 184 гражданских лиц, ранены 856. Это данные на дату выпуска.|In Ukraine that month, at least 184 civilians were killed and 856 injured. These figures reflect this release.",
+    "review_reference": "06.09.2024 · § 1",
+    "related54": "S412",
+    "review_date": "2026-12-30",
+    "review_language": "en",
+    "review_url": "https://ukraine.ohchr.org/en/Protection-of-Civilians-in-Armed-Conflict-August-2024",
+    "review_availability": "opened"
   },
   {
     "id": "S609",
