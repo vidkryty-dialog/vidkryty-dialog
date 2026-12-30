@@ -50,9 +50,9 @@ function render(){
  let hay=[r.topic==='Children'?'діти дети':r.topic==='Civil'?'цивільна інфраструктура гражданская инфраструктура civilian infrastructure':'',r.topic?guides[r.topic][0]:'',r.id,r.date,r.text,r.doc,r.title,r.links].join(' ').toLowerCase();
  if((topic&&r.topic!==topic)||(focusId&&focusId!==r.id)||(year.value!=='all'&&!r.date.startsWith(year.value))||(cat.value!=='all'&&cat.value!==r.cat)||!terms.every(x=>hay.includes(x)))continue;
  let a=add(main,'article','');a.id=r.id;
- add(a,'small',r.id+' · '+t(types[r.cat]));add(a,'h2',t(r.title));add(a,'p',t(r.text));
+ add(a,'small',r.id+' · '+t(types[r.cat]));add(a,'h2',t(r.title)+(r.id==='W077'?t(' · Дані за січень–листопад 2026| · Данные за январь–ноябрь 2026| · January–November 2026 data'):''));add(a,'p',t(r.text));
  if(r.question){let d=add(a,'details','');add(d,'summary',t(r.question));add(d,'p',t(r.answer))}
- let f=add(a,'footer','');r.links.forEach(([u,id],j)=>{add(f,'a',t(j&&r.id==='W089'?'МКЧХ ↗|МККК ↗|ICRC ↗':j&&r.id==='W064'?'ЄСПЛ ↗|ЕСПЧ ↗|ECHR ↗':j?'Голосування ↗|Голосование ↗|Votes ↗':'Джерело ↗|Источник ↗|Source ↗'),u).className='link';add(f,'a',id,'source-registry-v4.html#'+l+'-'+id)});
+ let f=add(a,'footer','');if(r.id==='W077')add(f,'a','1.9 · '+t('Листопад|Ноябрь|November'),'academic/history-09-'+l+'.html#period42');r.links.forEach(([u,id],j)=>{add(f,'a',t(j&&r.id==='W089'?'МКЧХ ↗|МККК ↗|ICRC ↗':j&&r.id==='W064'?'ЄСПЛ ↗|ЕСПЧ ↗|ECHR ↗':j?'Голосування ↗|Голосование ↗|Votes ↗':'Джерело ↗|Источник ↗|Source ↗'),u).className='link';add(f,'a',id,'source-registry-v4.html#'+l+'-'+id)});
  if(r.doc){add(f,'a',t('Контекст |Контекст |Context ')+r.doc,'documentary-chronology.html#'+l+'-'+r.doc);add(f,'a',t('Атлас|Атлас|Atlas'),'war-documentary-atlas.html#'+l+'-'+r.doc)}
  if(r.topic&&!topic)add(f,'a',t(guides[r.topic][0])+' →','#'+l+'-'+r.topic);add(f,'a',t('Цей запис|Эта запись|Permalink'),'#'+l+'-'+r.id)
  }

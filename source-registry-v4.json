@@ -1504,15 +1504,19 @@
       "academic/history-09-en.html",
       "academic/history-09-ru.html",
       "academic/history-09-uk.html",
-      "war-chronology-v4.html"
+      "war-chronology-v4.html",
+      "evidence-lab-v4.html"
     ],
-    "status": "not_checked_this_pass",
+    "status": "reviewed_2026-12-30",
     "type": "institutional",
     "classification_basis": "URL pattern and local context; provisional",
-    "availability": "not_checked",
-    "claim_verification": "not_checked",
+    "availability": "opened",
+    "claim_verification": "selected_finding_only",
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "review42": "Резюме від 16.12.2026, абзаци 1 і 5. За листопад ООН зафіксувала щонайменше 337 загиблих і 1 372 поранених цивільних. За січень–листопад — 3 305 і 18 654 відповідно. Листопад уже входить до суми.|Сводка от 16.12.2026, абзацы 1 и 5. За ноябрь ООН зафиксировала не менее 337 погибших и 1 372 раненых гражданских лиц. За январь–ноябрь — 3 305 и 18 654 соответственно. Ноябрь уже входит в сумму.|Summary dated 16 December 2026, paragraphs 1 and 5. The UN recorded at least 337 civilians killed and 1,372 injured in November. The January–November figures are 3,305 and 18,654 respectively. November is already included.",
+    "review_date": "2026-12-30",
+    "review_url": "https://ukraine.ohchr.org/en/Protection-of-Civilians-in-Armed-Conflict-November-2026"
   },
   {
     "id": "S067",
@@ -5604,15 +5608,18 @@
     "host": "doi.org",
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
-    "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "availability": "indexed_only",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-30",
     "previous_files": [],
     "files": [
       "war-justification-v4.html"
     ],
     "collection": "",
-    "topics": []
+    "topics": [],
+    "review42": "Анотація. В опитуванні у США про війну в Іраку реакція на опис втрат як вкладення залежала від початкового ставлення до війни. Перенесення результату на іншу країну потребує окремої перевірки.|Аннотация. В опросе в США о войне в Ираке реакция на описание потерь как вложения зависела от исходного отношения к войне. Перенос результата на другую страну требует отдельной проверки.|Abstract. In a US survey on the Iraq war, responses to framing losses as an investment varied with prior views of the war. Generalising to another country requires separate evidence.",
+    "review_date": "2026-12-30",
+    "review_url": "https://journals.sagepub.com/doi/10.1177/0022002709339047"
   },
   {
     "id": "S291",
@@ -5830,9 +5837,9 @@
     "host": "doi.org",
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
-    "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "availability": "indexed_only",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-30",
     "previous_files": [],
     "files": [
       "academic/media-03-en.html",
@@ -5844,7 +5851,10 @@
     "collection": "",
     "topics": [
       "media"
-    ]
+    ],
+    "review42": "Рис. 2. У цій вибірці підтримку висловили 71 % за прямого запитання. Непряма оцінка становила 61 %. Це два способи вимірювання в одному дослідженні. За різницею неможливо назвати конкретних учасників.|Рис. 2. В этой выборке поддержку выразили 71 % при прямом вопросе. Косвенная оценка составила 61 %. Это два способа измерения в одном исследовании. По разнице нельзя назвать конкретных участников.|Figure 2. In this sample, 71% expressed support when asked directly. The list estimate was 61%. These are two measures in one study. The gap cannot identify individual respondents.",
+    "review_date": "2026-12-30",
+    "review_url": "https://journals.sagepub.com/doi/full/10.1177/20531680221108328"
   },
   {
     "id": "S302",

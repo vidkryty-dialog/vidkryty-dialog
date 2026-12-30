@@ -40,6 +40,7 @@ function render(){
  node(a,'b',t('Метод|Метод|Method'));node(a,'p',t(r.method));
  node(a,'b',t('Основний висновок|Основной вывод|Main finding'));node(a,'p',t(r.finding));
  if(r.audit_note){
+ node(a,'small',t('Запис та анотація або її фрагмент · Звірено окремий висновок · Повний текст не перевірено|Запись и аннотация или её фрагмент · Сверен отдельный вывод · Полный текст не проверен|Record and abstract or excerpt · Selected finding checked · Full text not reviewed')).className='scope43';
  const proof=node(a,'details','');proof.className='audit';
  node(proof,'summary',t('Що звірено з публікацією|Что сверено с публикацией|What was checked')+' · 29.12.2026');
  node(proof,'p',t(r.audit_note));
