@@ -3402,8 +3402,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-30",
     "previous_files": [],
     "files": [
       "reconciliation-15.10.html"
@@ -3411,7 +3411,16 @@
     "collection": "",
     "topics": [
       "peace"
-    ]
+    ],
+    "title": "Підлітки й досвід війни|Подростки и опыт войны|Adolescents and war exposure",
+    "review58": "У першій хвилі опитування 8 096 українських підлітків досвід воєнних подій був пов’язаний із частішими позитивними результатами скринінгу на депресію. Дані однієї хвилі не показують, як змінювався стан окремої людини.|В первой волне опроса 8 096 украинских подростков опыт военных событий был связан с более частыми положительными результатами скрининга на депрессию. Данные одной волны не показывают, как менялось состояние отдельного человека.|In the first survey wave of 8,096 Ukrainian adolescents, war exposure was associated with more positive depression screens. A single wave cannot show an individual’s trajectory.",
+    "review_reference": "Goto et al. · 2024",
+    "related58": "S201",
+    "review_date": "2026-12-30",
+    "review_language": "en",
+    "review_url": "https://pubmed.ncbi.nlm.nih.gov/38526470/",
+    "review_scope": "abstract",
+    "review_availability": "opened"
   },
   {
     "id": "S173",
@@ -3511,8 +3520,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-30",
     "previous_files": [],
     "files": [
       "reconciliation-15.12.html"
@@ -3520,7 +3529,16 @@
     "collection": "",
     "topics": [
       "peace"
-    ]
+    ],
+    "title": "Міжгруповий контакт і упередження|Межгрупповой контакт и предубеждения|Intergroup contact and prejudice",
+    "review58": "У метааналізі зменшення тривоги та емпатія пояснювали зв’язок між контактом і зниженням упереджень краще, ніж приріст знань. Результат не передбачає перебігу окремої розмови.|В метаанализе снижение тревоги и эмпатия объясняли связь между контактом и снижением предубеждений лучше, чем рост знаний. Результат не предсказывает ход отдельного разговора.|Reduced anxiety and empathy were stronger statistical mediators of the link between contact and lower prejudice than increased knowledge. This does not predict the outcome of a particular conversation.",
+    "review_reference": "Pettigrew & Tropp · 2008",
+    "related58": "S199",
+    "review_date": "2026-12-30",
+    "review_language": "en",
+    "review_url": "https://spssi.onlinelibrary.wiley.com/doi/10.1002/ejsp.504",
+    "review_scope": "abstract",
+    "review_availability": "opened"
   },
   {
     "id": "S178",
@@ -3799,8 +3817,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-30",
     "previous_files": [],
     "files": [
       "reconciliation-15.9.html"
@@ -3808,7 +3826,16 @@
     "collection": "",
     "topics": [
       "peace"
-    ]
+    ],
+    "title": "Обман і відновлення довіри|Обман и восстановление доверия|Deception and trust repair",
+    "review58": "У лабораторному досліді після обману довіра не повернулася до початкового рівня за час спостереження, навіть після вибачення й низки надійних дій. Подальший перебіг за межами досліду невідомий.|В лабораторном опыте после обмана доверие не вернулось к исходному уровню за время наблюдения даже после извинения и ряда надёжных действий. Дальнейшая динамика за пределами опыта неизвестна.|After deception, trust did not fully recover during the laboratory study even after an apology and consistent trustworthy actions. The study does not establish what happened beyond the observation period.",
+    "review_reference": "Schweitzer et al. · 2006",
+    "related58": "S202",
+    "review_date": "2026-12-30",
+    "review_language": "en",
+    "review_url": "https://www.sciencedirect.com/science/article/pii/S0749597806000665",
+    "review_scope": "abstract",
+    "review_availability": "opened"
   },
   {
     "id": "S192",
@@ -3953,8 +3980,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-30",
     "previous_files": [],
     "files": [
       "reconciliation-15.12.html"
@@ -3962,7 +3989,16 @@
     "collection": "",
     "topics": [
       "peace"
-    ]
+    ],
+    "title": "Контакт і тривалість ефекту|Контакт и длительность эффекта|Contact and follow-up",
+    "review58": "В огляд увійшли 27 досліджень із випадковим розподілом та відкладеним вимірюванням результату. У США провели 19 із них. Ефекти різнилися залежно від виду упереджень.|В обзор вошли 27 исследований со случайным распределением и отсроченным измерением результата. В США провели 19 из них. Эффекты различались в зависимости от вида предубеждений.|The review included 27 studies with random assignment and delayed outcome measurement. Nineteen took place in the US. Effects varied by the type of prejudice studied.",
+    "review_reference": "Paluck et al. · 2019",
+    "related58": "S214",
+    "review_date": "2026-12-30",
+    "review_language": "en",
+    "review_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/142C913E7FA9E121277B29E994124EC5/S2398063X18000258a.pdf/div-class-title-the-contact-hypothesis-re-evaluated-div.pdf#page=1",
+    "review_scope": "selected_passage",
+    "review_availability": "opened"
   },
   {
     "id": "S200",
@@ -3989,8 +4025,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-30",
     "previous_files": [],
     "files": [
       "reconciliation-15.10.html"
@@ -3998,7 +4034,16 @@
     "collection": "",
     "topics": [
       "peace"
-    ]
+    ],
+    "title": "Стійкість і відновлення|Устойчивость и восстановление|Resilience and recovery",
+    "review58": "Автор розрізняє збереження здатності функціонувати після втрати та поступове відновлення після виражених труднощів. Одне спостереження не показує траєкторії змін.|Автор различает сохранение способности функционировать после утраты и постепенное восстановление после выраженных трудностей. Одно наблюдение не показывает динамику.|The review distinguishes sustained functioning after loss from gradual recovery after disruption. A single observation cannot identify the trajectory.",
+    "review_reference": "Bonanno · 2004",
+    "related58": "S315",
+    "review_date": "2026-12-30",
+    "review_language": "en",
+    "review_url": "https://pubmed.ncbi.nlm.nih.gov/14736317/",
+    "review_scope": "abstract",
+    "review_availability": "opened"
   },
   {
     "id": "S202",
@@ -4007,8 +4052,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-30",
     "previous_files": [],
     "files": [
       "reconciliation-15.9.html"
@@ -4016,7 +4061,16 @@
     "collection": "",
     "topics": [
       "peace"
-    ]
+    ],
+    "title": "Довіра після звинувачення|Доверие после обвинения|Trust after an allegation",
+    "review58": "У двох дослідженнях реакція на вибачення чи заперечення залежала від того, чи сумнівалися в компетентності або доброчесності людини, та від подальших доказів. Зміна довіри не встановлює факту порушення.|В двух исследованиях реакция на извинение или отрицание зависела от сомнений в компетентности или добросовестности и от последующих доказательств. Изменение доверия не устанавливает факт нарушения.|In two studies, reactions to apologies and denials depended on whether competence or integrity was questioned and on subsequent evidence. Trust ratings do not establish whether a violation occurred.",
+    "review_reference": "Kim et al. · 2004",
+    "related58": "S191",
+    "review_date": "2026-12-30",
+    "review_language": "en",
+    "review_url": "https://pubmed.ncbi.nlm.nih.gov/14769123/",
+    "review_scope": "abstract",
+    "review_availability": "opened"
   },
   {
     "id": "S203",
@@ -4093,8 +4147,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-30",
     "previous_files": [],
     "files": [
       "reconciliation-15.7.html"
@@ -4102,7 +4156,16 @@
     "collection": "",
     "topics": [
       "peace"
-    ]
+    ],
+    "title": "Сприйняття упередженості медіа|Восприятие предвзятости СМИ|Perceived media bias",
+    "review58": "Учасники з протилежними поглядами по-різному згадували той самий сюжет. Щоб перевірити конкретну репліку, зіставте спогад із записом передачі.|Участники с противоположными взглядами по-разному вспоминали один и тот же сюжет. Чтобы проверить конкретную фразу, сопоставьте воспоминание с записью передачи.|Participants with opposing views recalled the same coverage differently. To check a specific remark, compare the recollection with the recording.",
+    "review_reference": "Vallone et al. · 1985",
+    "related58": "S307",
+    "review_date": "2026-12-30",
+    "review_language": "en",
+    "review_url": "https://pubmed.ncbi.nlm.nih.gov/4045697/",
+    "review_scope": "abstract",
+    "review_availability": "opened"
   },
   {
     "id": "S207",
@@ -4167,8 +4230,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-30",
     "previous_files": [],
     "files": [
       "reconciliation-15.5.html"
@@ -4176,7 +4239,16 @@
     "collection": "",
     "topics": [
       "peace"
-    ]
+    ],
+    "title": "Групова й особиста провина|Групповая и личная вина|Group-based and personal guilt",
+    "review58": "У лабораторному досліді учасники розрізняли переживання провини за дії групи та особисту провину. Вимірювання почуття не встановлює участі людини в конкретній дії.|В лабораторном опыте различались переживания вины за действия группы и личной вины. Измерение чувства не устанавливает участия человека в конкретном действии.|The laboratory study distinguished group-based guilt from personal guilt. Measuring a feeling does not establish someone’s involvement in a particular act.",
+    "review_reference": "Doosje et al. · 1998",
+    "related58": "S285",
+    "review_date": "2026-12-30",
+    "review_language": "en",
+    "review_url": "https://openurl.ebsco.com/contentitem/doi%3A10.1037/0022-3514.75.4.872?id=ebsco%3Adoi%3A10.1037%2F0022-3514.75.4.872&sid=ebsco%3Aplink%3Acrawler",
+    "review_scope": "abstract",
+    "review_availability": "opened"
   },
   {
     "id": "S211",
@@ -4203,8 +4275,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-30",
     "previous_files": [],
     "files": [
       "reconciliation-15.7.html"
@@ -4212,7 +4284,16 @@
     "collection": "",
     "topics": [
       "peace"
-    ]
+    ],
+    "title": "Емоції та наміри|Эмоции и намерения|Emotions and intentions",
+    "review58": "У трьох дослідженнях автори розрізняли гнів і страх, а також схильність протидіяти іншій групі чи віддалитися від неї. Для висновку про конкретний вчинок потрібні дані про поведінку.|В трёх исследованиях авторы различали гнев и страх, а также склонность противодействовать другой группе или отдалиться от неё. Для вывода о поступке нужны данные о поведении.|Three studies distinguished anger from fear and the inclination to confront another group from the inclination to withdraw. An intention alone cannot establish what someone did.",
+    "review_reference": "Mackie et al. · 2000",
+    "related58": "S307",
+    "review_date": "2026-12-30",
+    "review_language": "en",
+    "review_url": "https://pubmed.ncbi.nlm.nih.gov/11045741/",
+    "review_scope": "abstract",
+    "review_availability": "opened"
   },
   {
     "id": "S213",
@@ -4638,8 +4719,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-30",
     "previous_files": [],
     "files": [
       "reconciliation-15.5.html"
@@ -4647,7 +4728,16 @@
     "collection": "",
     "topics": [
       "peace"
-    ]
+    ],
+    "title": "Сором і можливість виправлення|Стыд и возможность исправления|Shame and reparability",
+    "review58": "У метааналізі 90 вибірок зв’язок сорому з готовністю діяти конструктивно був позитивним за більшої можливості виправлення й негативним за меншої. Ці дані не доводять користі присоромлення.|В метаанализе 90 выборок связь стыда с готовностью действовать конструктивно была положительной при большей возможности исправления и отрицательной при меньшей. Это не доказывает пользу пристыживания.|Across 90 samples, shame was positively associated with constructive responses when failure was more reparable and negatively associated when less reparable. This does not show that shaming someone helps.",
+    "review_reference": "Leach & Cidam · 2015",
+    "related58": "S285",
+    "review_date": "2026-12-30",
+    "review_language": "en",
+    "review_url": "https://pubmed.ncbi.nlm.nih.gov/26641074/",
+    "review_scope": "abstract",
+    "review_availability": "opened"
   },
   {
     "id": "S232",
@@ -4721,8 +4811,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-30",
     "previous_files": [],
     "files": [
       "reconciliation-15.16.html"
@@ -4730,7 +4820,16 @@
     "collection": "",
     "topics": [
       "peace"
-    ]
+    ],
+    "title": "Відмова прийняти вибачення|Отказ принять извинения|Declining an apology",
+    "review58": "У шести експериментах із 2 432 учасниками досліджували судження сторонніх спостерігачів. Відмова постраждалої групи прийняти вибачення змінювала оцінки спостерігачів. За цими оцінками не можна судити про мотиви постраждалих.|В шести экспериментах с 2 432 участниками изучали суждения сторонних наблюдателей. Отказ пострадавшей группы принять извинения менял их оценки. По ним нельзя судить о мотивах пострадавших.|Six experiments with 2,432 participants examined third-party judgments. Rejection of an apology by a victim group changed observers’ impressions. Those impressions cannot establish the group’s motives.",
+    "review_reference": "Kazarovytska & Imhoff · 2024",
+    "related58": "S277",
+    "review_date": "2026-12-30",
+    "review_language": "en",
+    "review_url": "https://pubmed.ncbi.nlm.nih.gov/39023929/",
+    "review_scope": "abstract",
+    "review_availability": "opened"
   },
   {
     "id": "S236",
@@ -5040,8 +5139,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-30",
     "previous_files": [],
     "files": [
       "reconciliation-15.8.html"
@@ -5049,7 +5148,17 @@
     "collection": "",
     "topics": [
       "peace"
-    ]
+    ],
+    "title": "Конфлікти у 56 школах|Конфликты в 56 школах|Conflict in 56 schools",
+    "review58": "Після виправлення 2018 року оцінка зниження кількості дисциплінарних повідомлень про конфлікти за рік становить 25 % порівняно з контрольними школами. Випадки, про які не повідомляли, до цього показника не входять.|После исправления 2018 года оценка снижения числа дисциплинарных сообщений о конфликтах за год составляет 25 % по сравнению с контрольными школами. Этот показатель не учитывает случаи, о которых не сообщили.|The corrected estimate is 25% fewer disciplinary reports of conflict over one year compared with control schools. The measure excludes unreported incidents.",
+    "review_reference": "Paluck et al. · 2016 / 2018",
+    "related58": "S212",
+    "review_date": "2026-12-30",
+    "review_language": "en",
+    "review_url": "https://pubmed.ncbi.nlm.nih.gov/26729884/",
+    "review_scope": "abstract_and_correction",
+    "review_availability": "opened",
+    "correction_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5899505/"
   },
   {
     "id": "S251",
@@ -5269,8 +5378,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-30",
     "previous_files": [],
     "files": [
       "propaganda-12-04.html",
@@ -5280,7 +5389,16 @@
     "topics": [
       "media",
       "peace"
-    ]
+    ],
+    "title": "Вік, період і когорта|Возраст, период и когорта|Age, period and cohort",
+    "review58": "Вік залежить від року спостереження та року народження. Щоб оцінити три окремі лінійні ефекти, потрібні додаткові припущення. Різниця відповідей між поколіннями сама по собі не доводить передачі переконань у родині.|Возраст зависит от года наблюдения и года рождения. Для оценки трёх отдельных линейных эффектов нужны дополнительные допущения. Различие ответов поколений само по себе не доказывает передачу убеждений в семье.|Age depends on the observation year and birth year. Separating the three linear effects requires additional assumptions. A generational difference alone cannot establish transmission of beliefs within families.",
+    "review_reference": "Bell · 2020",
+    "related58": "S308",
+    "review_date": "2026-12-30",
+    "review_language": "en",
+    "review_url": "https://pubmed.ncbi.nlm.nih.gov/32429768/",
+    "review_scope": "abstract",
+    "review_availability": "opened"
   },
   {
     "id": "S260",
@@ -5621,8 +5739,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-30",
     "previous_files": [],
     "files": [
       "reconciliation-15.11.html"
@@ -5630,7 +5748,16 @@
     "collection": "",
     "topics": [
       "peace"
-    ]
+    ],
+    "title": "Складові вибачення|Составляющие извинения|Components of an apology",
+    "review58": "Учасники оцінювали вибачення з різними поєднаннями шести складових. Розгорнутіші вибачення отримували вищі оцінки. Дослідження не визначає, чи має адресат прийняти вибачення.|Участники оценивали извинения с разными сочетаниями шести составляющих. Более развёрнутые извинения оценивали выше. Из этого не следует, что адресат обязан принять извинения.|Participants rated apologies combining six components. More complete apologies received higher ratings. Those ratings impose no obligation on recipients to accept an apology.",
+    "review_reference": "Lewicki et al. · 2016",
+    "related58": "S235",
+    "review_date": "2026-12-30",
+    "review_language": "en",
+    "review_url": "https://onlinelibrary.wiley.com/doi/full/10.1111/ncmr.12073",
+    "review_scope": "abstract",
+    "review_availability": "opened"
   },
   {
     "id": "S278",
@@ -5792,8 +5919,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-30",
     "previous_files": [],
     "files": [
       "reconciliation-15.5.html"
@@ -5801,7 +5928,16 @@
     "collection": "",
     "topics": [
       "peace"
-    ]
+    ],
+    "title": "Моральні емоції та поведінка|Моральные эмоции и поведение|Moral emotions and behaviour",
+    "review58": "Огляд розглядає сором, провину й збентеження як окремі емоції та аналізує їхній зв’язок із поведінкою. Щоб оцінити відшкодування шкоди, окремо перевірте дії людини.|Обзор рассматривает стыд, вину и смущение как отдельные эмоции и анализирует их связь с поведением. Для оценки возмещения вреда отдельно проверяйте действия человека.|The review distinguishes shame, guilt and embarrassment and examines their links to behaviour. Assess actual steps separately when evaluating efforts to repair harm.",
+    "review_reference": "Tangney et al. · 2007",
+    "related58": "S231",
+    "review_date": "2026-12-30",
+    "review_language": "en",
+    "review_url": "https://pubmed.ncbi.nlm.nih.gov/16953797/",
+    "review_scope": "abstract",
+    "review_availability": "opened"
   },
   {
     "id": "S286",
@@ -6232,8 +6368,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-30",
     "previous_files": [],
     "files": [
       "reconciliation-15.12.html"
@@ -6241,7 +6377,16 @@
     "collection": "",
     "topics": [
       "peace"
-    ]
+    ],
+    "title": "Спільний розгляд проблеми|Совместный разбор проблемы|Interactive problem solving",
+    "review58": "Келман пропонує розглядати взаємодію сторін як спосіб дослідити причини й перебіг конфлікту. Це опис підходу. Він не дає числової оцінки ефективності зустрічей.|Келман предлагает рассматривать взаимодействие сторон как способ изучить причины и развитие конфликта. Это описание подхода. Оно не даёт численной оценки эффективности встреч.|Kelman describes how parties can examine the causes and dynamics of a conflict together. This conceptual account provides no numerical estimate of meeting effectiveness.",
+    "review_reference": "Kelman · 1999",
+    "related58": "S177",
+    "review_date": "2026-12-30",
+    "review_language": "en",
+    "review_url": "https://www.tandfonline.com/doi/abs/10.1207/s15327949pac0503_2",
+    "review_scope": "abstract",
+    "review_availability": "indexed_only"
   },
   {
     "id": "S307",
@@ -6250,8 +6395,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-30",
     "previous_files": [],
     "files": [
       "reconciliation-15.7.html"
@@ -6259,7 +6404,16 @@
     "collection": "",
     "topics": [
       "peace"
-    ]
+    ],
+    "title": "Сприйняття загрози|Восприятие угрозы|Perceived threat",
+    "review58": "Метааналіз 95 вибірок виявив зв’язок п’яти видів загрози з негативним ставленням до інших груп. Сам зв’язок не показує, що виникло раніше.|Метаанализ 95 выборок выявил связь пяти видов угрозы с негативным отношением к другим группам. Сама связь не показывает, что возникло раньше.|A meta-analysis of 95 samples linked five types of threat to negative attitudes towards other groups. The associations alone do not establish which came first.",
+    "review_reference": "Riek et al. · 2006",
+    "related58": "S212",
+    "review_date": "2026-12-30",
+    "review_language": "en",
+    "review_url": "https://pubmed.ncbi.nlm.nih.gov/17201592/",
+    "review_scope": "abstract",
+    "review_availability": "indexed_only"
   },
   {
     "id": "S308",
@@ -6268,8 +6422,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-30",
     "previous_files": [],
     "files": [
       "reconciliation-15.18.html"
@@ -6277,7 +6431,16 @@
     "collection": "",
     "topics": [
       "peace"
-    ]
+    ],
+    "title": "Постпам’ять і родинні фотографії|Постпамять и семейные фотографии|Postmemory and family photographs",
+    "review58": "На прикладі пам’яті про Голокост авторка розглядає, як фотографії пов’язують наступне покоління з подіями до його народження. Концепція не встановлює, які переконання успадкує конкретна людина.|На примере памяти о Холокосте автор рассматривает, как фотографии связывают следующее поколение с событиями до его рождения. Концепция не предсказывает убеждений конкретного человека.|Hirsch examines how photographs connect the next generation with Holocaust experiences predating their birth. The concept does not predict which beliefs an individual will adopt.",
+    "review_reference": "Hirsch · 2008",
+    "related58": "S259",
+    "review_date": "2026-12-30",
+    "review_language": "en",
+    "review_url": "https://warwick.ac.uk/fac/arts/history/research/centres/ehrc/research/current_research/memory/poetics_today-2008-hirsch-103-28.pdf#page=1",
+    "review_scope": "abstract",
+    "review_availability": "opened"
   },
   {
     "id": "S309",
@@ -6398,8 +6561,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-30",
     "previous_files": [],
     "files": [
       "reconciliation-15.10.html"
@@ -6407,7 +6570,16 @@
     "collection": "",
     "topics": [
       "peace"
-    ]
+    ],
+    "title": "Підтримка після масового насильства|Поддержка после массового насилия|Support after mass violence",
+    "review58": "Експертна група узагальнила дослідження й запропонувала п’ять орієнтирів для ранньої підтримки. Серед них відчуття безпеки та зв’язок з іншими. Це експертний синтез даних із різних ситуацій.|Экспертная группа обобщила исследования и предложила пять ориентиров ранней поддержки. Среди них чувство безопасности и связь с другими. Это экспертный синтез данных из разных ситуаций.|An expert panel drew on research across settings to propose five principles for early support, including safety and connectedness. This was an expert synthesis.",
+    "review_reference": "Hobfoll et al. · 2007",
+    "related58": "S201",
+    "review_date": "2026-12-30",
+    "review_language": "en",
+    "review_url": "https://pubmed.ncbi.nlm.nih.gov/18181708/",
+    "review_scope": "abstract",
+    "review_availability": "opened"
   },
   {
     "id": "S316",
