@@ -144,15 +144,23 @@
     "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=RU",
     "host": "data.worldbank.org",
     "files": [],
-    "status": "not_checked_this_pass",
+    "status": "reviewed_2026-12-30",
     "type": "data",
     "classification_basis": "URL pattern and local context; provisional",
-    "availability": "not_checked",
-    "claim_verification": "not_checked",
+    "availability": "opened",
+    "claim_verification": "selected_finding_only",
     "previous_files": [
       "war-economics-v4.html"
     ],
-    "collection": ""
+    "collection": "",
+    "title": "Інфляція в РФ|Инфляция в РФ|Inflation in Russia",
+    "review55": "Світовий банк наводить річну зміну споживчих цін у відсотках. Для обчислення зміни купівельної спроможності потрібен також дохід за той самий період.|Всемирный банк приводит годовое изменение потребительских цен в процентах. Для расчёта изменения покупательной способности нужен также доход за тот же период.|The World Bank series reports annual consumer price inflation in percent. To calculate a change in purchasing power, also obtain income for the same period.",
+    "review_reference": "FP.CPI.TOTL.ZG",
+    "related55": "S635",
+    "review_date": "2026-12-30",
+    "review_language": "en",
+    "review_url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=RU",
+    "review_availability": "opened"
   },
   {
     "id": "S010",
@@ -2373,13 +2381,21 @@
     "files": [
       "war-chronology-v4.html"
     ],
-    "status": "not_checked_this_pass",
+    "status": "reviewed_2026-12-30",
     "type": "institutional",
     "classification_basis": "URL pattern and local context; provisional",
-    "availability": "not_checked",
-    "claim_verification": "not_checked",
+    "availability": "opened",
+    "claim_verification": "selected_finding_only",
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "title": "Україна · потреби відновлення|Украина · потребности восстановления|Ukraine · recovery needs",
+    "review55": "На дату оцінки потреби відбудови й відновлення на наступні десять років становили 486 млрд доларів США. Оцінки різних випусків охоплюють спільні потреби, тому їх не додають.|На дату оценки потребности реконструкции и восстановления на следующие десять лет составляли 486 млрд долларов США. Оценки разных выпусков пересекаются, поэтому их не складывают.|Estimated reconstruction and recovery needs over the next decade were 486 billion US dollars at the assessment date. Successive estimates overlap and should not be added.",
+    "review_reference": "RDNA3 · 31.12.2023",
+    "related55": "S120",
+    "review_date": "2026-12-30",
+    "review_language": "en",
+    "review_url": "https://www.worldbank.org/en/news/press-release/2024/02/15/updated-ukraine-recovery-and-reconstruction-needs-assessment-released",
+    "review_availability": "opened"
   },
   {
     "id": "S120",
@@ -2391,13 +2407,21 @@
       "academic/media-05-uk.html",
       "war-chronology-v4.html"
     ],
-    "status": "not_checked_this_pass",
+    "status": "reviewed_2026-12-30",
     "type": "institutional",
     "classification_basis": "URL pattern and local context; provisional",
-    "availability": "not_checked",
-    "claim_verification": "not_checked",
+    "availability": "opened",
+    "claim_verification": "selected_finding_only",
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "title": "Україна · потреби відновлення|Украина · потребности восстановления|Ukraine · recovery needs",
+    "review55": "На дату оцінки потреби відбудови й відновлення на наступні десять років становили 524 млрд доларів США. Оцінки різних випусків охоплюють спільні потреби, тому їх не додають.|На дату оценки потребности реконструкции и восстановления на следующие десять лет составляли 524 млрд долларов США. Оценки разных выпусков пересекаются, поэтому их не складывают.|Estimated reconstruction and recovery needs over the next decade were 524 billion US dollars at the assessment date. Successive estimates overlap and should not be added.",
+    "review_reference": "RDNA4 · 31.12.2024",
+    "related55": "S121",
+    "review_date": "2026-12-30",
+    "review_language": "en",
+    "review_url": "https://www.worldbank.org/en/news/press-release/2025/02/25/updated-ukraine-recovery-and-reconstruction-needs-assessment-released",
+    "review_availability": "opened"
   },
   {
     "id": "S121",
@@ -2423,13 +2447,21 @@
       "war-chronology-v4.html",
       "war-documentary-atlas.html"
     ],
-    "status": "not_checked_this_pass",
+    "status": "reviewed_2026-12-30",
     "type": "institutional",
     "classification_basis": "URL pattern and local context; provisional",
-    "availability": "not_checked",
-    "claim_verification": "not_checked",
+    "availability": "opened",
+    "claim_verification": "selected_finding_only",
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "title": "Україна · потреби відновлення|Украина · потребности восстановления|Ukraine · recovery needs",
+    "review55": "На дату оцінки потреби відбудови й відновлення на наступні десять років становили майже 588 млрд доларів США. Оцінки різних випусків охоплюють спільні потреби, тому їх не додають.|На дату оценки потребности реконструкции и восстановления на следующие десять лет составляли почти 588 млрд долларов США. Оценки разных выпусков пересекаются, поэтому их не складывают.|Estimated reconstruction and recovery needs over the next decade were nearly 588 billion US dollars at the assessment date. Successive estimates overlap and should not be added.",
+    "review_reference": "RDNA5 · 31.12.2025",
+    "related55": "S120",
+    "review_date": "2026-12-30",
+    "review_language": "en",
+    "review_url": "https://www.worldbank.org/en/news/press-release/2026/02/23/updated-ukraine-recovery-and-reconstruction-needs-assessment-released",
+    "review_availability": "opened"
   },
   {
     "id": "S125",
@@ -7163,9 +7195,9 @@
     "host": "ilostat.ilo.org",
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
-    "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "availability": "opened",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-30",
     "previous_files": [],
     "files": [
       "academic/economy-04-en.html",
@@ -7173,7 +7205,15 @@
       "academic/economy-04-uk.html",
       "propaganda-12-10.html"
     ],
-    "collection": ""
+    "collection": "",
+    "title": "Рівень безробіття|Уровень безработицы|Unemployment rate",
+    "review55": "Знаменник — робоча сила. Для визначення безробіття враховують відсутність роботи, готовність працювати й пошук роботи. З цього показника не видно рівня зарплат.|Знаменатель — рабочая сила. При определении безработицы учитывают отсутствие работы, готовность работать и поиск работы. Показатель не раскрывает уровень зарплат.|The denominator is the labour force. Unemployment involves being without work, available for work and seeking work. The rate does not measure wages.",
+    "review_reference": "ILOSTAT · Quick definition",
+    "related55": "S635",
+    "review_date": "2026-12-30",
+    "review_language": "en",
+    "review_url": "https://ilostat.ilo.org/data/snapshots/unemployment-rate/",
+    "review_availability": "opened"
   },
   {
     "id": "S371",
@@ -7622,16 +7662,24 @@
     "host": "stat.gov.ua",
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
-    "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "availability": "opened",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-30",
     "previous_files": [],
     "files": [
       "academic/economy-01-en.html",
       "academic/economy-01-ru.html",
       "academic/economy-01-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "title": "Держстат · ціни в Україні|Госстат · цены в Украине|Ukraine · consumer prices",
+    "review55": "Індекс за грудень 2024 року до грудня 2023 року становить 112,0. Ціни зросли на 12 %. Для середньорічного доходу потрібен індекс за відповідний період.|Индекс за декабрь 2024 года к декабрю 2023 года равен 112,0. Цены выросли на 12 %. Для среднегодового дохода нужен индекс за соответствующий период.|The December 2024 index was 112.0 with December 2023 set to 100. Prices rose 12%. Annual average income requires a matching price series.",
+    "review_reference": "1.3 · PDF 36",
+    "related55": "S467",
+    "review_date": "2026-12-30",
+    "review_language": "uk",
+    "review_url": "https://stat.gov.ua/sites/default/files/2025-05/zb%20ICC_2024.pdf#page=36",
+    "review_availability": "opened"
   },
   {
     "id": "S399",
@@ -8105,16 +8153,24 @@
     "host": "www.bofit.fi",
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
-    "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "availability": "opened",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-30",
     "previous_files": [],
     "files": [
       "academic/economy-01-en.html",
       "academic/economy-01-ru.html",
       "academic/economy-01-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "title": "РФ · прогноз зростання|РФ · прогноз роста|Russia · growth forecast",
+    "review55": "BOFIT підвищив прогноз зростання економіки РФ на 2024 рік на 1,5 відсоткового пункту до 3,5 %. Підсумкові дані за рік слід перевіряти окремо.|BOFIT повысил прогноз роста экономики РФ на 2024 год на 1,5 процентного пункта до 3,5 %. Итоговые данные за год следует проверять отдельно.|BOFIT raised its forecast for Russian economic growth in 2024 by 1.5 percentage points to 3.5%. Check the eventual annual outcome separately.",
+    "review_reference": "BOFIT · 02.10.2024",
+    "related55": "S452",
+    "review_date": "2026-12-30",
+    "review_language": "en",
+    "review_url": "https://www.bofit.fi/en/bofit/news/2024/bofit-venaja-ennuste-2024-2026--2/",
+    "review_availability": "opened"
   },
   {
     "id": "S426",
@@ -8578,16 +8634,24 @@
     "host": "www.imf.org",
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
-    "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "availability": "opened",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-30",
     "previous_files": [],
     "files": [
       "academic/economy-01-en.html",
       "academic/economy-01-ru.html",
       "academic/economy-01-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "title": "Номінальний і реальний ВВП|Номинальный и реальный ВВП|Nominal and real GDP",
+    "review55": "Номінальний ВВП вимірюють у поточних цінах. Дефлятор дає змогу порівняти обсяги виробництва в постійних цінах. Для доходів родин потрібен окремий показник.|Номинальный ВВП измеряют в текущих ценах. Дефлятор позволяет сравнить объёмы производства в постоянных ценах. Для доходов семей нужен отдельный показатель.|Nominal GDP uses current prices. A deflator allows output comparisons at constant prices. Household income requires a separate measure.",
+    "review_reference": "IMF · GDP",
+    "related55": "S467",
+    "review_date": "2026-12-30",
+    "review_language": "en",
+    "review_url": "https://www.imf.org/en/publications/fandd/issues/series/back-to-basics/gross-domestic-product-gdp",
+    "review_availability": "opened"
   },
   {
     "id": "S453",
@@ -8815,16 +8879,24 @@
     "host": "www.oecd.org",
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
-    "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "availability": "opened",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-30",
     "previous_files": [],
     "files": [
       "academic/economy-01-en.html",
       "academic/economy-01-ru.html",
       "academic/economy-01-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "title": "Реальний дохід на особу|Реальный доход на человека|Real income per capita",
+    "review55": "ОЕСР коригує наявний дохід на зміну цін кінцевого споживання домогосподарств і обчислює показник на особу. Для ВВП використовують інший дефлятор.|ОЭСР корректирует располагаемый доход на изменение цен конечного потребления домохозяйств и рассчитывает показатель на человека. Для ВВП применяют другой дефлятор.|The OECD adjusts disposable income for household consumption prices and expresses it per person. GDP uses a different deflator.",
+    "review_reference": "OECD · PDF 1",
+    "related55": "S452",
+    "review_date": "2026-12-30",
+    "review_language": "en",
+    "review_url": "https://www.oecd.org/content/dam/oecd/en/data/methods/QSA-Methodological-Note.pdf",
+    "review_availability": "opened"
   },
   {
     "id": "S468",
@@ -9143,9 +9215,9 @@
     "host": "www.sipri.org",
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
-    "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "availability": "opened",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-30",
     "previous_files": [],
     "files": [
       "academic/economy-01-en.html",
@@ -9155,7 +9227,15 @@
       "academic/economy-02-ru.html",
       "academic/economy-02-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "title": "РФ · військові витрати|РФ · военные расходы|Russia · military spending",
+    "review55": "За оцінкою SIPRI, у 2025 році військові витрати РФ становили близько 190 млрд доларів США, або 7,5 % ВВП. Частка у державному бюджеті має інший знаменник.|По оценке SIPRI, в 2025 году военные расходы РФ составили около 190 млрд долларов США, или 7,5 % ВВП. У доли в государственном бюджете другой знаменатель.|SIPRI estimates Russian military spending at about USD 190 billion in 2025, or 7.5% of GDP. A budget share uses a different denominator.",
+    "review_reference": "SIPRI · PDF 1–2",
+    "related55": "S452",
+    "review_date": "2026-12-30",
+    "review_language": "en",
+    "review_url": "https://www.sipri.org/sites/default/files/2026-04/2604_milex_2025.pdf",
+    "review_availability": "opened"
   },
   {
     "id": "S488",
@@ -11423,16 +11503,24 @@
     "host": "databank.worldbank.org",
     "type": "institutional",
     "classification_basis": "Publication host, block IV",
-    "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "availability": "opened",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-30",
     "files": [
       "academic/economy-07-en.html",
       "academic/economy-07-ru.html",
       "academic/economy-07-uk.html"
     ],
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "title": "Глибина бідності|Глубина бедности|Poverty gap",
+    "review55": "Для кожної людини обчислюють нестачу до національної межі бідності у відсотках від цієї межі. Для людей поза бідністю ставлять нуль. Потім усереднюють за всім населенням.|Для каждого человека вычисляют дефицит до национальной черты бедности в процентах от этой черты. Для тех, кто вне бедности, берут ноль. Затем усредняют по всему населению.|Measure each person’s shortfall as a percentage of the national poverty line. Assign zero to people above the line. Average across the entire population.",
+    "review_reference": "SI.POV.NAGP",
+    "related55": "S631",
+    "review_date": "2026-12-30",
+    "review_language": "en",
+    "review_url": "https://databank.worldbank.org/metadataglossary/world-development-indicators/series/SI.POV.NAGP",
+    "review_availability": "opened"
   },
   {
     "id": "S616",
@@ -11695,16 +11783,24 @@
     "host": "thedocs.worldbank.org",
     "type": "institutional",
     "classification_basis": "Publication host, block IV",
-    "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "availability": "opened",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-30",
     "files": [
       "academic/economy-07-en.html",
       "academic/economy-07-ru.html",
       "academic/economy-07-uk.html"
     ],
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "title": "Бідність в Україні|Бедность в Украине|Poverty in Ukraine",
+    "review55": "За оцінкою Світового банку, серед тих, хто залишився в Україні, у 2023 році за національною межею бідності жило на 1,8 млн осіб більше, ніж у 2020 році. Це оцінка зміни чисельності.|По оценке Всемирного банка, среди оставшихся в Украине в 2023 году за национальной чертой бедности жило на 1,8 млн человек больше, чем в 2020 году. Это оценка изменения численности.|The World Bank projected 1.8 million more people below the national poverty line in 2023 than in 2020 among those remaining in Ukraine. This is a change in the headcount.",
+    "review_reference": "Listening to Ukraine · PDF 1",
+    "related55": "S615",
+    "review_date": "2026-12-30",
+    "review_language": "en",
+    "review_url": "https://thedocs.worldbank.org/en/doc/2c2d81f33cb64ac4695818d3cf988fa2-0080012024/original/Listening-to-Ukraine-Poverty-Note.pdf",
+    "review_availability": "opened"
   },
   {
     "id": "S632",
@@ -11763,9 +11859,9 @@
     "host": "www.bofit.fi",
     "type": "institutional",
     "classification_basis": "Publication host, block IV",
-    "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "availability": "opened",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-30",
     "files": [
       "academic/economy-04-en.html",
       "academic/economy-04-ru.html",
@@ -11775,7 +11871,15 @@
       "academic/economy-06-uk.html"
     ],
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "title": "РФ · середня зарплата|РФ · средняя зарплата|Russia · average wages",
+    "review55": "У травні 2024 року середня місячна зарплата в РФ була на 18 % вищою, ніж роком раніше. З урахуванням споживчих цін приріст був майже 9 %. Середнє приховує різницю між працівниками.|В мае 2024 года средняя месячная зарплата в РФ была на 18 % выше, чем годом ранее. С учётом потребительских цен рост составил почти 9 %. Среднее скрывает различия между работниками.|In May 2024 Russia’s average monthly wage was up 18% year on year. After consumer price adjustment it rose nearly 9%. The average masks differences among workers.",
+    "review_reference": "BOFIT · 05.2024 / 05.2023",
+    "related55": "S637",
+    "review_date": "2026-12-30",
+    "review_language": "en",
+    "review_url": "https://www.bofit.fi/en/monitoring/weekly/2024/vw202431_2/",
+    "review_availability": "opened"
   },
   {
     "id": "S636",
@@ -11783,16 +11887,24 @@
     "host": "www.bofit.fi",
     "type": "institutional",
     "classification_basis": "Publication host, block IV",
-    "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "availability": "opened",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-30",
     "files": [
       "academic/economy-10-en.html",
       "academic/economy-10-ru.html",
       "academic/economy-10-uk.html"
     ],
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "title": "РФ · інвестиції|РФ · инвестиции|Russia · investment",
+    "review55": "За даними національних рахунків, які наводить BOFIT, у 2025 році валове нагромадження основного капіталу в РФ скоротилося на 0,4 %. Динаміка різнилася за регіонами.|По данным национальных счетов, которые приводит BOFIT, в 2025 году валовое накопление основного капитала в РФ сократилось на 0,4 %. Динамика различалась по регионам.|BOFIT cites national accounts showing a 0.4% contraction in Russian gross fixed capital formation in 2025. Investment trends varied across regions.",
+    "review_reference": "BOFIT · 17/2026",
+    "related55": "S425",
+    "review_date": "2026-12-30",
+    "review_language": "en",
+    "review_url": "https://www.bofit.fi/en/monitoring/weekly/2026/vw202617_1/",
+    "review_availability": "opened"
   },
   {
     "id": "S637",
@@ -11800,16 +11912,24 @@
     "host": "www.cbr.ru",
     "type": "institutional",
     "classification_basis": "Publication host, block IV",
-    "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "availability": "opened",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-30",
     "files": [
       "academic/economy-07-en.html",
       "academic/economy-07-ru.html",
       "academic/economy-07-uk.html"
     ],
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "title": "РФ · доходи домогосподарств|РФ · доходы домохозяйств|Russia · household income",
+    "review55": "За оцінкою Банку Росії, у 65 % домогосподарств реальні доходи зросли між 2022 і 2024 роками. Невідомо, яка частина решти мала незмінні доходи. Саме порівняння не встановлює впливу війни.|По оценке Банка России, у 65 % домохозяйств реальные доходы выросли между 2022 и 2024 годами. Из сообщения неясно, у какой части остальных доходы не изменились. Само сравнение не устанавливает эффект войны.|The Bank of Russia estimates that 65% of households saw real income rise from 2022 to 2024. The release does not say how many of the rest saw no change. This comparison alone cannot isolate the effect of the war.",
+    "review_reference": "27.03.2025 · § 1–3",
+    "related55": "S635",
+    "review_date": "2026-12-30",
+    "review_language": "ru",
+    "review_url": "https://www.cbr.ru/press/event/?id=23495",
+    "review_availability": "opened"
   },
   {
     "id": "S638",
