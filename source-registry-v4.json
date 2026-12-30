@@ -1836,13 +1836,24 @@
     "files": [
       "war-chronology-v4.html"
     ],
-    "status": "not_checked_this_pass",
+    "status": "reviewed_2026-12-30",
     "type": "institutional",
     "classification_basis": "URL pattern and local context; provisional",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
+    "claim_verification": "selected_finding_only",
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "events63": [
+      "W043"
+    ],
+    "note63": "У другому абзаці ПРООН уточнює, що звіт склали до 6 червня, хоча оприлюднили 20 червня. Наведені суми не охоплюють наслідків прориву.|Во втором абзаце ПРООН уточняет, что отчёт составили до 6 июня, хотя опубликовали 20 июня. Суммы не охватывают последствия прорыва.|UNDP explains in the second paragraph that the report was compiled before 6 June and released on 20 June. Its totals exclude the effects of the breach.",
+    "label63": "UNDP · 2023-06-20",
+    "title": "UNDP · 2023-06-20|UNDP · 2023-06-20|UNDP · 2023-06-20",
+    "review_reference": "UNDP · 2023-06-20",
+    "review_url": "https://ukraine.un.org/en/237345-undp-energy-damage-assessment-ukraine-reveals-continued-vulnerabilities",
+    "review_date": "2026-12-30",
+    "review_language": "en",
+    "review_availability": "opened"
   },
   {
     "id": "S077",
@@ -1851,13 +1862,24 @@
     "files": [
       "war-chronology-v4.html"
     ],
-    "status": "not_checked_this_pass",
+    "status": "reviewed_2026-12-30",
     "type": "institutional",
     "classification_basis": "URL pattern and local context; provisional",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
+    "claim_verification": "selected_finding_only",
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "events63": [
+      "W045"
+    ],
+    "note63": "Ні. Прямі збитки становили 2,79 млрд доларів, втрати перевищували 11 млрд. Разом це майже 14 млрд. Потреби відновлення оцінили окремо у 5,04 млрд. Із них 1,82 млрд припадало на 2023–2024 роки.|Нет. Прямой ущерб составил 2,79 млрд долларов, потери превысили 11 млрд. Вместе это почти 14 млрд. Потребности восстановления оценили отдельно в 5,04 млрд. Из них 1,82 млрд приходилось на 2023–2024 годы.|No. US$2.79 billion in direct damage and over US$11 billion in losses totalled nearly US$14 billion. Estimated recovery needs were a separate US$5.04 billion, including US$1.82 billion for 2023–2024.",
+    "label63": "PDNA · 2023-10-17",
+    "title": "PDNA · 2023-10-17|PDNA · 2023-10-17|PDNA · 2023-10-17",
+    "review_reference": "PDNA · 2023-10-17",
+    "review_url": "https://ukraine.un.org/en/249742-kakhovka-dam-destruction-inflicted-us14-billion-damage-and-loss-ukraine-government-ukraine",
+    "review_date": "2026-12-30",
+    "review_language": "en",
+    "review_availability": "opened"
   },
   {
     "id": "S078",
@@ -1866,13 +1888,24 @@
     "files": [
       "war-chronology-v4.html"
     ],
-    "status": "not_checked_this_pass",
+    "status": "reviewed_2026-12-30",
     "type": "institutional",
     "classification_basis": "URL pattern and local context; provisional",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
+    "claim_verification": "selected_finding_only",
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "events63": [
+      "W047"
+    ],
+    "note63": "ЮНЕП поєднала офіційні дані, супутникові знімки й дистанційне зондування. Оцінка не охоплює всіх наслідків для зрошення.|ЮНЕП использовала официальные данные, спутниковые снимки и дистанционное зондирование. Оценка не охватывает всех последствий для орошения.|UNEP combined official data, satellite images and remote sensing. The assessment does not cover the full effects on irrigation.",
+    "label63": "UNEP · 2023-10-26",
+    "title": "UNEP · 2023-10-26|UNEP · 2023-10-26|UNEP · 2023-10-26",
+    "review_reference": "UNEP · 2023-10-26",
+    "review_url": "https://ukraine.un.org/en/250667-rapid-environmental-assessment-kakhovka-dam-breach-ukraine-2023",
+    "review_date": "2026-12-30",
+    "review_language": "en",
+    "review_availability": "opened"
   },
   {
     "id": "S079",
@@ -1881,13 +1914,25 @@
     "files": [
       "war-chronology-v4.html"
     ],
-    "status": "not_checked_this_pass",
+    "status": "reviewed_2026-12-30",
     "type": "institutional",
     "classification_basis": "URL pattern and local context; provisional",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
+    "claim_verification": "selected_finding_only",
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "events63": [
+      "W041",
+      "W053"
+    ],
+    "note63": "Греблю зруйновано 6 червня 2023 року. В огляді від 6 червня 2024 року ООН описує затоплення понад 620 км² і вимушений виїзд тисяч людей. Обидві картки посилаються на огляд S079. W041 датує подію, W053 — публікацію. Для незалежної перевірки потрібне інше джерело з власними даними.|Плотина разрушена 6 июня 2023 года. В обзоре от 6 июня 2024 года ООН описывает затопление более 620 км² и вынужденный отъезд тысяч людей. Обе карточки ссылаются на обзор S079. W041 датирует событие, W053 — публикацию. Для независимой проверки нужен другой источник с собственными данными.|The dam was destroyed on 6 June 2023. On 6 June 2024 the UN reported that flooding covered over 620 km² and forced thousands to flee. Both cards cite S079. W041 dates the event and W053 dates the publication. Independent verification requires a separate source with its own data.",
+    "label63": "UN · 2024-06-06",
+    "title": "UN · 2024-06-06|UN · 2024-06-06|UN · 2024-06-06",
+    "review_reference": "UN · 2024-06-06",
+    "review_url": "https://ukraine.un.org/en/270890-kakhovka-dam-destruction-one-year",
+    "review_date": "2026-12-30",
+    "review_language": "en",
+    "review_availability": "opened"
   },
   {
     "id": "S080",
@@ -1926,13 +1971,24 @@
     "files": [
       "war-chronology-v4.html"
     ],
-    "status": "not_checked_this_pass",
+    "status": "reviewed_2026-12-30",
     "type": "institutional",
     "classification_basis": "URL pattern and local context; provisional",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
+    "claim_verification": "selected_finding_only",
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "events63": [
+      "W042"
+    ],
+    "note63": "У перших двох абзацах ООН відокремлює термінову евакуацію й допомогу від тривалих ризиків для водопостачання та зрошення.|В первых двух абзацах ООН отделяет срочную эвакуацию и помощь от длительных рисков для водоснабжения и орошения.|The first two paragraphs distinguish urgent evacuation and aid from longer-term risks to water supplies and irrigation.",
+    "label63": "ООН · 2023-06-09",
+    "title": "ООН · 2023-06-09|ООН · 2023-06-09|ООН · 2023-06-09",
+    "review_reference": "ООН · 2023-06-09",
+    "review_url": "https://ukraine.un.org/uk/235545-%D0%BF%D0%BE%D1%82%D0%B5%D0%BD%D1%86%D1%96%D0%B9%D0%BD%D1%96-%D0%B4%D0%BE%D0%B2%D0%B3%D0%BE%D1%81%D1%82%D1%80%D0%BE%D0%BA%D0%BE%D0%B2%D1%96-%D0%BD%D0%B0%D1%81%D0%BB%D1%96%D0%B4%D0%BA%D0%B8-%D1%80%D1%83%D0%B9%D0%BD%D1%83%D0%B2%D0%B0%D0%BD%D0%BD%D1%8F-%D0%B4%D0%B0%D0%BC%D0%B1%D0%B8-%D0%BA%D0%B0%D1%85%D0%BE%D0%B2%D1%81%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE-%D0%B2%D0%BE%D0%B4%D0%BE%D1%81%D1%85%D0%BE%D0%B2%D0%B8%D1%89%D0%B0",
+    "review_date": "2026-12-30",
+    "review_language": "uk",
+    "review_availability": "opened"
   },
   {
     "id": "S083",
@@ -11775,13 +11831,24 @@
     "type": "institutional",
     "classification_basis": "Institutional publication",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-30",
     "files": [
       "war-chronology-v4.html"
     ],
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "events63": [
+      "W084"
+    ],
+    "note63": "ВООЗ повідомила про руйнування доріг і медичних закладів. Додаткове потрапляння хімікатів у воду описано як ризик. Концентрацій ця заява не наводить.|ВОЗ сообщила о разрушении дорог и медицинских учреждений. Дополнительное попадание химикатов в воду описано как риск. Концентрации в заявлении не указаны.|WHO reported destruction of roads and health facilities. It warned of possible additional chemical releases into water without giving concentrations.",
+    "label63": "WHO · 2023-06-13",
+    "title": "WHO · 2023-06-13|WHO · 2023-06-13|WHO · 2023-06-13",
+    "review_reference": "WHO · 2023-06-13",
+    "review_url": "https://www.who.int/europe/news/item/13-06-2023-who-steps-up-its-humanitarian-response-in-southern-ukraine-following-the-destruction-of-the-kakhovka-dam",
+    "review_date": "2026-12-30",
+    "review_language": "en",
+    "review_availability": "opened"
   },
   {
     "id": "S594",
@@ -11790,13 +11857,24 @@
     "type": "institutional",
     "classification_basis": "Institutional publication",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-30",
     "files": [
       "war-chronology-v4.html"
     ],
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "events63": [
+      "W085"
+    ],
+    "note63": "Станом на 18 червня 2023 року уряд РФ відхилив запит ООН про доступ. Деніз Браун повідомила, що переговори триватимуть. Пізніший стан доступу слід перевіряти окремо.|На 18 июня 2023 года правительство РФ отклонило запрос ООН о доступе. Дениз Браун сообщила, что переговоры продолжатся. Позднейшие условия доступа нужно проверять отдельно.|As of 18 June 2023 the Russian government had declined the UN request for access. Denise Brown said talks would continue. Later access requires separate evidence.",
+    "label63": "UN · Denise Brown · 2023-06-18",
+    "title": "UN · Denise Brown · 2023-06-18|UN · Denise Brown · 2023-06-18|UN · Denise Brown · 2023-06-18",
+    "review_reference": "UN · Denise Brown · 2023-06-18",
+    "review_url": "https://ukraine.un.org/en/237063-aid-cannot-be-denied-people-who-need-it",
+    "review_date": "2026-12-30",
+    "review_language": "en",
+    "review_availability": "opened"
   },
   {
     "id": "S595",
@@ -11811,7 +11889,15 @@
       "war-chronology-v4.html"
     ],
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "events63": [
+      "W086"
+    ],
+    "note63": "185 ÷ 579 × 100 ≈ 31,95 %. Це частка досліджених проб, які не відповідали нормам. Числа є в індексованому уривку МОЗ України. PDF ВООЗ не вдалося відкрити.|185 ÷ 579 × 100 ≈ 31,95 %. Это доля исследованных проб, не соответствовавших нормам. Числа есть в индексированном фрагменте Минздрава Украины. PDF ВОЗ открыть не удалось.|185 ÷ 579 × 100 ≈ 31.95%. This is the share of tested samples that failed standards. The figures appear in an indexed excerpt from Ukraine’s health ministry. The WHO PDF could not be opened.",
+    "label63": "WHO · WHO-EURO-2024-9276-49048-73118",
+    "title": "WHO · WHO-EURO-2024-9276-49048-73118|WHO · WHO-EURO-2024-9276-49048-73118|WHO · WHO-EURO-2024-9276-49048-73118",
+    "supplement63": "https://moz.gov.ua/uk/gigienichnim-normam-ne-vidpovidajut-schonajmenshe-30-prob-vodi-vidibranih-z-poverhnevih-vodojm-%E2%80%93-igor-kuzin",
+    "supplement_status": "indexed_only"
   },
   {
     "id": "S596",
