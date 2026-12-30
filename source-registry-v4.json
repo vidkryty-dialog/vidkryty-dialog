@@ -11,13 +11,20 @@
       "war-2022-144.html",
       "war-chronology-v4.html"
     ],
-    "status": "not_checked_this_pass",
+    "status": "reviewed_2026-12-30",
     "type": "legal",
     "classification_basis": "URL pattern and local context; provisional",
-    "availability": "not_checked",
-    "claim_verification": "not_checked",
+    "availability": "opened",
+    "claim_verification": "selected_finding_only",
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "title": "МС ООН · Тимчасові заходи, 16.03.2022|МС ООН · Временные меры, 16.03.2022|ICJ · Provisional measures, 16 March 2022",
+    "review53": "На сторінці 8 резюме Суд наводить резолютивну частину наказу. Суд зобов’язав РФ негайно зупинити воєнні операції, які вона розпочала 24 лютого 2022 року на території України. Це тимчасовий захід. Питання по суті спору залишалися відкритими.|На странице 8 резюме Суд приводит резолютивную часть постановления. Суд обязал РФ немедленно приостановить военные операции, начатые ею 24 февраля 2022 года на территории Украины. Это временная мера. Вопросы по существу спора оставались открытыми.|Page 8 of the Court’s summary reproduces the operative clause. The Court ordered Russia to suspend immediately the military operations it began in Ukraine on 24 February 2022. This provisional measure left the merits of the dispute open.",
+    "review_reference": "§ 86 (1) · PDF 8",
+    "review_date": "2026-12-30",
+    "review_language": "en",
+    "review_url": "https://api.icj-cij.org/sites/default/files/case-related/182/182-20220316-SUM-01-00-EN.pdf#page=8",
+    "review_availability": "opened"
   },
   {
     "id": "S002",
@@ -1936,11 +1943,11 @@
       "war-chronology-v4.html",
       "war-documentary-atlas.html"
     ],
-    "status": "official_record_located",
+    "status": "reviewed_2026-12-30",
     "type": "legal",
     "classification_basis": "URL pattern and local context; provisional",
     "availability": "indexed_only",
-    "claim_verification": "not_checked",
+    "claim_verification": "selected_finding_only",
     "previous_files": [],
     "collection": "МКС · повідомлення про ордери на арешт Володимира Путіна й Марії Львової-Бєлової|МУС · сообщение об ордерах на арест Владимира Путина и Марии Львовой-Беловой|ICC · announcement of warrants for Vladimir Putin and Maria Lvova-Belova",
     "check": "official",
@@ -1948,7 +1955,13 @@
     "locator": "У повідомленні МКС від 17 березня 2023 року знайдіть окремі абзаци про Володимира Путіна й Марію Львову-Бєлову. Випишіть, які дії щодо дітей розглядають як імовірні злочини та на якій підставі видано ордери.|В сообщении МУС от 17 марта 2023 года найдите отдельные абзацы о Владимире Путине и Марии Львовой-Беловой. Какие действия в отношении детей рассматриваются как предполагаемые преступления и на каком основании выданы ордера?|In the ICC announcement of 17 March 2023, locate the separate paragraphs on Vladimir Putin and Maria Lvova-Belova. Identify the alleged crimes involving children and the stated grounds for issuing the warrants.",
     "locator_basis": "Повідомлення суду|Сообщение суда|Court announcement",
     "locator_date": "2026-12-29",
-    "guide_group": "press"
+    "guide_group": "press",
+    "review53": "Палата попереднього провадження II повідомила про видачу ордерів на арешт Володимира Путіна й Марії Львової-Бєлової. З повідомлення про ордери не можна зробити висновок про доведеність вини.|Палата предварительного производства II выдала ордера на арест Владимира Путина и Марии Львовой-Беловой. Из сообщения об ордерах нельзя заключить, что вина доказана.|Pre-Trial Chamber II issued arrest warrants for Vladimir Putin and Maria Lvova-Belova. The announcement does not establish guilt.",
+    "review_reference": "17.03.2023",
+    "review_date": "2026-12-30",
+    "review_language": "en",
+    "review_url": "https://www.icc-cpi.int/news/situation-ukraine-icc-judges-issue-arrest-warrants-against-vladimir-vladimirovich-putin-and?lang=English",
+    "review_availability": "indexed_only"
   },
   {
     "id": "S093",
@@ -8302,16 +8315,23 @@
     "host": "www.icc-cpi.int",
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
-    "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "availability": "opened",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-30",
     "previous_files": [],
     "files": [
       "academic/law-02-en.html",
       "academic/law-02-ru.html",
       "academic/law-02-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "title": "МКС · Римський статут|МУС · Римский статут|ICC · Rome Statute",
+    "review53": "Для ордера палата перевіряє, чи є розумні підстави вважати, що особа вчинила злочин під юрисдикцією Суду, і чи потрібен арешт. Діє презумпція невинуватості. Щоб Суд визнав особу винною, прокурор має довести вину поза розумним сумнівом.|Для выдачи ордера палата проверяет, есть ли разумные основания полагать, что лицо совершило преступление под юрисдикцией Суда, и необходим ли арест. Действует презумпция невиновности. Для осуждения прокурор должен доказать вину вне разумных сомнений.|For a warrant the Chamber assesses reasonable grounds to believe the person committed a crime within the Court’s jurisdiction and the need for arrest. The presumption of innocence applies. A conviction requires the Prosecutor to prove guilt beyond reasonable doubt.",
+    "review_reference": "58 (1) · 66 (1–3)",
+    "review_date": "2026-12-30",
+    "review_language": "en",
+    "review_url": "https://www.icc-cpi.int/sites/default/files/2024-05/Rome-Statute-eng.pdf",
+    "review_availability": "opened"
   },
   {
     "id": "S443",
@@ -10099,9 +10119,9 @@
     "host": "api.icj-cij.org",
     "type": "legal",
     "classification_basis": "Official document or catalogue",
-    "availability": "indexed_only",
-    "claim_verification": "not_checked",
-    "status": "official_record_located",
+    "availability": "opened",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-30",
     "files": [
       "atlas-documents-134.html",
       "document-library.html",
@@ -10117,7 +10137,13 @@
     "locator_basis": "Повідомлення суду|Сообщение суда|Court announcement",
     "locator_date": "2026-12-29",
     "guide_group": "press",
-    "locator_url": "https://api.icj-cij.org/sites/default/files/case-related/182/182-20240202-pre-01-00-en.pdf#page=1"
+    "locator_url": "https://api.icj-cij.org/sites/default/files/case-related/182/182-20240202-pre-01-00-en.pdf#page=1",
+    "review53": "Пункт 178 меморандуму України містить вимогу (b). У пункті 151 рішення від 2 лютого 2024 року Суд визнав свою юрисдикцію щодо цієї вимоги та її прийнятність. Висновок означає, що Суд може розглянути вимогу. Її обґрунтованість потребує окремого розгляду.|Пункт 178 меморандума Украины содержит требование (b). В пункте 151 решения от 2 февраля 2024 года Суд признал свою юрисдикцию в отношении этого требования и его приемлемость. Суд может рассмотреть требование. Его обоснованность требует отдельного рассмотрения.|Submission (b) appears in paragraph 178 of Ukraine’s Memorial. In paragraph 151 of its judgment of 2 February 2024, the Court found it had jurisdiction over that submission and held it admissible. Whether the submission succeeds on its merits is a separate question.",
+    "review_reference": "§ 151 (8)–(9)",
+    "review_date": "2026-12-30",
+    "review_language": "en",
+    "review_url": "https://api.icj-cij.org/sites/default/files/case-related/182/182-20240202-jud-01-00-en.pdf",
+    "review_availability": "opened"
   },
   {
     "id": "S546",
@@ -11141,14 +11167,21 @@
     "host": "www.icc-cpi.int",
     "type": "institutional",
     "classification_basis": "Institutional publication",
-    "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "availability": "indexed_only",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-30",
     "files": [
       "war-chronology-v4.html"
     ],
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "title": "МКС · Ордери щодо Кобилаша та Соколова|МУС · Ордера в отношении Кобылаша и Соколова|ICC · Warrants for Kobylash and Sokolov",
+    "review53": "МКС повідомив про ордери на арешт Сергія Кобилаша та Віктора Соколова. 5 березня 2024 року — дата видачі ордерів. Описаний у повідомленні період імовірних діянь охоплює щонайменше 10 жовтня 2022 — 9 березня 2023 року.|МУС сообщил об ордерах на арест Сергея Кобылаша и Виктора Соколова. 5 марта 2024 года — дата выдачи ордеров. Указанный период предполагаемых деяний охватывает как минимум время с 10 октября 2022 по 9 марта 2023 года.|The ICC announced arrest warrants for Sergei Kobylash and Viktor Sokolov. The warrants were issued on 5 March 2024. The alleged conduct spans at least the period from 10 October 2022 to 9 March 2023.",
+    "review_reference": "05.03.2024",
+    "review_date": "2026-12-30",
+    "review_language": "en",
+    "review_url": "https://www.icc-cpi.int/news/situation-ukraine-icc-judges-issue-arrest-warrants-against-sergei-ivanovich-kobylash-and",
+    "review_availability": "indexed_only"
   },
   {
     "id": "S607",
