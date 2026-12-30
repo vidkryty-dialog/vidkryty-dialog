@@ -657,13 +657,23 @@
     "files": [
       "war-chronology-v4.html"
     ],
-    "status": "not_checked_this_pass",
+    "status": "reviewed_2026-12-30",
     "type": "institutional",
     "classification_basis": "URL pattern and local context; provisional",
-    "availability": "not_checked",
-    "claim_verification": "not_checked",
+    "availability": "opened",
+    "claim_verification": "selected_finding_only",
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "note69": "Пряма шкода до 31.12.2024 — 176,1 млрд доларів. Втрати у 588,8 млрд включають прогноз до 30.06.2026. Потреби — 523,6 млрд.|Прямой ущерб до 31.12.2024 — 176,1 млрд долларов. Потери в 588,8 млрд включают прогноз до 30.06.2026. Потребности — 523,6 млрд.|Direct damage through 31 December 2024 was US$176.1 billion. Losses of US$588.8 billion include projections to 30 June 2026. Needs were US$523.6 billion.",
+    "label69": "RDNA4 · PDF 44",
+    "url69": "https://documents1.worldbank.org/curated/en/099022025114040022/pdf/P1801741ca39ec0d81b5371ff73a675a0a8.pdf#page=44",
+    "event69": "W060",
+    "title": "RDNA4 · PDF 44|RDNA4 · PDF 44|RDNA4 · PDF 44",
+    "review_reference": "RDNA4 · PDF 44",
+    "review_date": "2026-12-30",
+    "review_language": "en",
+    "review_url": "https://documents1.worldbank.org/curated/en/099022025114040022/pdf/P1801741ca39ec0d81b5371ff73a675a0a8.pdf#page=44",
+    "review_availability": "opened"
   },
   {
     "id": "S029",
@@ -2033,13 +2043,23 @@
     "files": [
       "war-chronology-v4.html"
     ],
-    "status": "not_checked_this_pass",
+    "status": "reviewed_2026-12-30",
     "type": "institutional",
     "classification_basis": "URL pattern and local context; provisional",
-    "availability": "not_checked",
-    "claim_verification": "not_checked",
+    "availability": "opened",
+    "claim_verification": "selected_finding_only",
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "note69": "ООН опублікувала огляд 23 лютого 2026 року. У ньому наведено 195,1 млрд доларів прямої шкоди, 666,7 млрд втрат і 587,7 млрд потреб.|ООН опубликовала обзор 23 февраля 2026 года. В нём указаны 195,1 млрд долларов прямого ущерба, 666,7 млрд потерь и 587,7 млрд потребностей.|The UN overview published on 23 February 2026 lists US$195.1 billion in damage, US$666.7 billion in losses and US$587.7 billion in needs.",
+    "label69": "RDNA5 · UN · 2026-02-23",
+    "url69": "https://ukraine.un.org/en/310512-world-bank-united-nations-and-european-union-issues-rapid-damage-and-needs-assessment",
+    "event69": "W069",
+    "title": "RDNA5 · UN · 2026-02-23|RDNA5 · UN · 2026-02-23|RDNA5 · UN · 2026-02-23",
+    "review_reference": "RDNA5 · UN · 2026-02-23",
+    "review_date": "2026-12-30",
+    "review_language": "en",
+    "review_url": "https://ukraine.un.org/en/310512-world-bank-united-nations-and-european-union-issues-rapid-damage-and-needs-assessment",
+    "review_availability": "opened"
   },
   {
     "id": "S081",
@@ -2785,7 +2805,11 @@
     "review_date": "2026-12-30",
     "review_language": "en",
     "review_url": "https://www.worldbank.org/en/news/press-release/2024/02/15/updated-ukraine-recovery-and-reconstruction-needs-assessment-released",
-    "review_availability": "opened"
+    "review_availability": "opened",
+    "note69": "У повідомленні потреби заокруглено до 486 млрд доларів. На порівняльній діаграмі RDNA5 — 486,2 млрд.|В сообщении потребности округлены до 486 млрд долларов. На сравнительной диаграмме RDNA5 — 486,2 млрд.|The release rounds needs to US$486 billion. The RDNA5 comparison chart gives US$486.2 billion.",
+    "label69": "RDNA3 · 2024-02-15",
+    "url69": "https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P51449922f93f3a-4278-42bc-b907-db9553d12069.pdf#page=15",
+    "event69": "W050"
   },
   {
     "id": "S120",
@@ -2811,7 +2835,11 @@
     "review_date": "2026-12-30",
     "review_language": "en",
     "review_url": "https://www.worldbank.org/en/news/press-release/2025/02/25/updated-ukraine-recovery-and-reconstruction-needs-assessment-released",
-    "review_availability": "opened"
+    "review_availability": "opened",
+    "note69": "524 млрд доларів у повідомленні — це округлена оцінка потреб у 523,6 млрд за десять років.|524 млрд долларов в сообщении — округлённая оценка потребностей в 523,6 млрд за десять лет.|The US$524 billion headline rounds the ten-year needs estimate of US$523.6 billion.",
+    "label69": "RDNA4 · 2025-02-25",
+    "url69": "https://documents1.worldbank.org/curated/en/099022025114040022/pdf/P1801741ca39ec0d81b5371ff73a675a0a8.pdf#page=44",
+    "event69": "W060"
   },
   {
     "id": "S121",
@@ -2851,7 +2879,11 @@
     "review_date": "2026-12-30",
     "review_language": "en",
     "review_url": "https://www.worldbank.org/en/news/press-release/2026/02/23/updated-ukraine-recovery-and-reconstruction-needs-assessment-released",
-    "review_availability": "opened"
+    "review_availability": "opened",
+    "note69": "Майже 588 млрд доларів — округлена сума потреб за десять років. З неї не можна визначити обсяг уже виділених коштів.|Почти 588 млрд долларов — округлённая сумма потребностей за десять лет. По ней нельзя определить объём уже выделенных средств.|Nearly US$588 billion is the rounded estimate of ten-year needs. It does not tell us how much funding has been committed.",
+    "label69": "RDNA5 · 2026-02-23",
+    "url69": "https://www.worldbank.org/en/news/press-release/2026/02/23/updated-ukraine-recovery-and-reconstruction-needs-assessment-released",
+    "event69": "W069"
   },
   {
     "id": "S125",
@@ -3766,8 +3798,8 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "opened",
-    "claim_verification": "not_checked",
-    "status": "reviewed_2026-12-28",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-30",
     "previous_files": [],
     "files": [
       "academic/economy-01-en.html",
@@ -3795,7 +3827,16 @@
     "locator_basis": "Фрагмент звіту|Фрагмент отчёта|Report excerpt",
     "locator_date": "2026-12-29",
     "guide_group": "report",
-    "locator_url": "https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P51449922f93f3a-4278-42bc-b907-db9553d12069.pdf#page=15"
+    "locator_url": "https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P51449922f93f3a-4278-42bc-b907-db9553d12069.pdf#page=15",
+    "note69": "Шкода охоплює 46 місяців. Втрати охоплюють 64 місяці, включно з 18 місяцями прогнозу до 30.06.2027. Потреби стосуються 2026–2035 років.|Ущерб охватывает 46 месяцев. Потери охватывают 64 месяца, включая 18 месяцев прогноза до 30.06.2027. Потребности относятся к 2026–2035 годам.|Damage covers 46 months. Losses span 64 months, including 18 projected months through 30 June 2027. Needs cover 2026–2035.",
+    "label69": "RDNA5 · Box 1",
+    "url69": "https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P51449922f93f3a-4278-42bc-b907-db9553d12069.pdf#page=21",
+    "event69": "W069",
+    "review_reference": "RDNA5 · Box 1",
+    "review_date": "2026-12-30",
+    "review_language": "en",
+    "review_url": "https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P51449922f93f3a-4278-42bc-b907-db9553d12069.pdf#page=21",
+    "review_availability": "opened"
   },
   {
     "id": "S172",
@@ -12787,16 +12828,26 @@
     "host": "documents1.worldbank.org",
     "type": "institutional",
     "classification_basis": "Publication host, block IV",
-    "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "availability": "opened",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-30",
     "files": [
       "academic/economy-09-en.html",
       "academic/economy-09-ru.html",
       "academic/economy-09-uk.html"
     ],
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "note69": "Близько 14 % житлового фонду пошкоджено або зруйновано. Оцінка прямої шкоди житлу становить 61,1 млрд доларів.|Около 14 % жилищного фонда повреждено или разрушено. Прямой ущерб жилью оценён в 61,1 млрд долларов.|About 14% of the housing stock was damaged or destroyed. Estimated housing damage was US$61.1 billion.",
+    "label69": "RDNA5 · Housing · PDF 14",
+    "url69": "https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P51449922f93f3a-4278-42bc-b907-db9553d12069.pdf#page=14",
+    "event69": "W069",
+    "title": "RDNA5 · Housing · PDF 14|RDNA5 · Housing · PDF 14|RDNA5 · Housing · PDF 14",
+    "review_reference": "RDNA5 · Housing · PDF 14",
+    "review_date": "2026-12-30",
+    "review_language": "en",
+    "review_url": "https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P51449922f93f3a-4278-42bc-b907-db9553d12069.pdf#page=14",
+    "review_availability": "opened"
   },
   {
     "id": "S618",
@@ -13522,9 +13573,9 @@
     "host": "documents1.worldbank.org",
     "type": "reference",
     "classification_basis": "Supporting record for S171",
-    "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "availability": "opened",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-30",
     "files": [
       "academic/history-09-en.html",
       "academic/history-09-ru.html",
@@ -13535,7 +13586,17 @@
     "previous_files": [],
     "collection": "",
     "topics": [],
-    "supports": "S171"
+    "supports": "S171",
+    "note69": "На діаграмі потреби відновлення за RDNA3, RDNA4 і RDNA5 становлять відповідно 486,2, 523,6 та 587,7 млрд доларів. Це послідовні оцінки зі зміщенням періоду відновлення.|На диаграмме потребности в восстановлении по RDNA3, RDNA4 и RDNA5 составляют соответственно 486,2, 523,6 и 587,7 млрд долларов. Это последовательные оценки со сдвигом периода восстановления.|The chart gives recovery needs of US$486.2 billion, US$523.6 billion and US$587.7 billion in RDNA3, RDNA4 and RDNA5 respectively. The recovery window shifts with each assessment.",
+    "label69": "RDNA5 · PDF 15",
+    "url69": "https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P51449922f93f3a-4278-42bc-b907-db9553d12069.pdf#page=15",
+    "event69": "W069",
+    "title": "RDNA5 · PDF 15|RDNA5 · PDF 15|RDNA5 · PDF 15",
+    "review_reference": "RDNA5 · PDF 15",
+    "review_date": "2026-12-30",
+    "review_language": "en",
+    "review_url": "https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P51449922f93f3a-4278-42bc-b907-db9553d12069.pdf#page=15",
+    "review_availability": "opened"
   },
   {
     "id": "S658",
