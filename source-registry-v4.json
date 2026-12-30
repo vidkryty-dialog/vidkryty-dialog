@@ -1679,7 +1679,12 @@
     "review_date": "2026-12-30",
     "review_language": "en",
     "review_url": "https://ukraine.ohchr.org/en/comment-un-high-commissioner-human-rights-michelle-bachelet-bodies-town-bucha-ukraine-EN",
-    "review_availability": "opened"
+    "review_availability": "opened",
+    "events66": [
+      "W027"
+    ],
+    "note66": "У заяві від 4 квітня йшлося про збереження доказів, встановлення особи кожного загиблого та точної причини смерті. Перший візит УВКПЛ описано у W082.|В заявлении от 4 апреля речь шла о сохранении доказательств, установлении личности каждого погибшего и точной причины смерти. Первый визит УВКПЧ описан в W082.|The 4 April statement called for preserving evidence, identifying the dead and establishing exact causes of death. See W082 for OHCHR’s first visit.",
+    "url66": "https://ukraine.ohchr.org/en/comment-un-high-commissioner-human-rights-michelle-bachelet-bodies-town-bucha-ukraine-EN"
   },
   {
     "id": "S068",
@@ -1726,7 +1731,12 @@
     "review_date": "2026-12-30",
     "review_language": "en",
     "review_url": "https://ukraine.ohchr.org/en/killings-civilians-summary-executions-and-attacks-individual-civilians-EN",
-    "review_availability": "opened"
+    "review_availability": "opened",
+    "events66": [
+      "W035"
+    ],
+    "note66": "Доповідь охоплює частини Київської, Чернігівської й Сумської областей за 24 лютого — 6 квітня 2022 року. Дані про Бучу в W083 мають вужчі часові й територіальні межі.|Доклад охватывает части Киевской, Черниговской и Сумской областей за 24 февраля — 6 апреля 2022 года. Данные по Буче в W083 относятся к более узкому периоду и территории.|The report covers parts of Kyiv, Chernihiv and Sumy regions from 24 February to 6 April 2022. W083 covers a shorter period and a single town.",
+    "url66": "https://ukraine.ohchr.org/en/killings-civilians-summary-executions-and-attacks-individual-civilians-EN"
   },
   {
     "id": "S070",
@@ -2359,13 +2369,24 @@
     "files": [
       "war-chronology-v4.html"
     ],
-    "status": "not_checked_this_pass",
+    "status": "reviewed_2026-12-30",
     "type": "institutional",
     "classification_basis": "URL pattern and local context; provisional",
-    "availability": "not_checked",
-    "claim_verification": "not_checked",
+    "availability": "unconfirmed",
+    "claim_verification": "selected_finding_only",
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "title": "A/HRC/55/66 · §§ 12–15|A/HRC/55/66 · §§ 12–15|A/HRC/55/66 · §§ 12–15",
+    "review_date": "2026-12-30",
+    "review_url": "https://digitallibrary.un.org/record/4048787/files/A_HRC_55_66-EN.pdf#page=4",
+    "review_language": "en",
+    "review_availability": "opened",
+    "review_reference": "A/HRC/55/66 · §§ 12–15",
+    "events66": [
+      "W021"
+    ],
+    "note66": "За пунктом 13, російські війська атакували місто з 24 лютого 2022 року й оточили його до 1 березня. Комісія опитала людей, які вижили, оскільки не мала доступу до міста.|Согласно пункту 13, российские войска атаковали город с 24 февраля 2022 года и окружили его к 1 марта. Комиссия опросила выживших, поскольку не имела доступа в город.|Paragraph 13 dates the start of Russian attacks to 24 February 2022 and the encirclement to completion by 1 March. The Commission interviewed survivors because it could not enter the city.",
+    "url66": "https://digitallibrary.un.org/record/4048787/files/A_HRC_55_66-EN.pdf#page=4"
   },
   {
     "id": "S105",
@@ -11902,14 +11923,26 @@
     "host": "www.ohchr.org",
     "type": "institutional",
     "classification_basis": "Institutional publication",
-    "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "availability": "unconfirmed",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-30",
     "files": [
       "war-chronology-v4.html"
     ],
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "title": "OHCHR · Killings of civilians in Bucha|OHCHR · Killings of civilians in Bucha|OHCHR · Killings of civilians in Bucha",
+    "review_date": "2026-12-30",
+    "review_url": "https://ukraine.un.org/sites/default/files/2025-07/2022-12-07%20OHCHR%20Thematic%20Report%20Killings%20-%20ENG.pdf#page=13",
+    "review_language": "en",
+    "review_availability": "opened",
+    "review_reference": "OHCHR · Killings of civilians in Bucha",
+    "events66": [
+      "W081",
+      "W082"
+    ],
+    "note66": "УВКПЛ описує пік вуличних боїв 3–4 березня. До 5 березня російські сили вже повністю контролювали місто. Вони залишалися там до 30 березня. Перший візит відбувся 9 квітня 2022 року, ще 11 — згодом. Разом 12. Це візити УВКПЛ до Бучі, без поїздок журналістів та інших груп.|УВКПЧ описывает пик уличных боёв 3–4 марта. К 5 марта российские силы уже полностью контролировали город. Они оставались там до 30 марта. Первый визит состоялся 9 апреля 2022 года, ещё 11 — позднее. Всего 12. Это визиты УВКПЧ в Бучу, без поездок журналистов и других групп.|OHCHR places the peak of street fighting on 3–4 March. Russian forces had full control by 5 March and remained until 30 March. OHCHR first visited Bucha on 9 April 2022 and returned 11 times, for 12 visits in total. Visits by journalists and other groups are outside this count.",
+    "url66": "https://ukraine.un.org/sites/default/files/2025-07/2022-12-07%20OHCHR%20Thematic%20Report%20Killings%20-%20ENG.pdf#page=13"
   },
   {
     "id": "S592",
@@ -11917,14 +11950,25 @@
     "host": "ukraine.un.org",
     "type": "institutional",
     "classification_basis": "Institutional publication",
-    "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "availability": "opened",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-30",
     "files": [
       "war-chronology-v4.html"
     ],
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "title": "OHCHR · 2022-12-07 · Bucha|OHCHR · 2022-12-07 · Bucha|OHCHR · 2022-12-07 · Bucha",
+    "review_date": "2026-12-30",
+    "review_url": "https://ukraine.un.org/sites/default/files/2025-07/2022-12-07%20OHCHR%20Thematic%20Report%20Killings%20-%20ENG.pdf#page=13",
+    "review_language": "en",
+    "review_availability": "opened",
+    "review_reference": "OHCHR · 2022-12-07 · Bucha",
+    "events66": [
+      "W083"
+    ],
+    "note66": "Станом на 31 жовтня 2022 року УВКПЛ задокументувало 73 вбивства цивільних у Бучі за 4–30 березня. З них 24 описано докладно. Ще 105 повідомлень перевіряли. Додавати ці три числа не можна.|К 31 октября 2022 года УВКПЧ задокументировало 73 убийства гражданских в Буче за 4–30 марта. Из них 24 описаны подробно. Ещё 105 сообщений проверяли. Складывать эти три числа нельзя.|By 31 October 2022 OHCHR had documented 73 civilian killings in Bucha during 4–30 March. It described 24 of those cases in detail. Another 105 allegations were under review. The three figures cannot be summed.",
+    "url66": "https://ukraine.un.org/sites/default/files/2025-07/2022-12-07%20OHCHR%20Thematic%20Report%20Killings%20-%20ENG.pdf#page=13"
   },
   {
     "id": "S593",
@@ -12007,14 +12051,26 @@
     "host": "digitallibrary.un.org",
     "type": "institutional",
     "classification_basis": "Institutional publication",
-    "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "availability": "unconfirmed",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-30",
     "files": [
       "war-chronology-v4.html"
     ],
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "title": "A/HRC/52/CRP.4 · § 200|A/HRC/52/CRP.4 · § 200|A/HRC/52/CRP.4 · § 200",
+    "review_date": "2026-12-30",
+    "review_url": "https://www.ohchr.org/sites/default/files/2023-08/A_HRC_52_CRP.4_En%20%28003%29.pdf#page=41",
+    "review_language": "en",
+    "review_availability": "opened",
+    "review_reference": "A/HRC/52/CRP.4 · § 200",
+    "events66": [
+      "W087",
+      "W088"
+    ],
+    "note66": "У пункті 200 комісія врахувала застосування потужних боєприпасів у населеному районі, жертви серед цивільних і пошкодження медичного об’єкта під особливим захистом. Вона також вказала на брак запобіжних заходів для перевірки цілі. У пункті 206 комісія зіставила розташування театру окремо від інших будівель і пряме влучання в його середину. У висновку збережено оцінку ймовірності. Число людей в укритті не визначає кількості загиблих.|В пункте 200 комиссия учла применение мощных боеприпасов в населённом районе, жертвы среди гражданских и повреждение медицинского объекта под особой защитой. Она также указала на недостаточные меры по проверке цели. В пункте 206 комиссия сопоставила обособленное расположение театра и прямое попадание в центр здания. Вывод выражен как оценка вероятности. Число укрывавшихся не определяет число погибших.|In paragraph 200 the Commission considered powerful munitions used in a populated area, civilian casualties and damage to a specially protected medical facility. It also found that feasible precautions to verify the target had not been taken. Paragraph 206 considers the theatre’s separation from nearby buildings and the direct hit in its centre. The finding is expressed in terms of likelihood. The number sheltering there cannot establish the death toll.",
+    "url66": "https://www.ohchr.org/sites/default/files/2023-08/A_HRC_52_CRP.4_En%20%28003%29.pdf#page=41"
   },
   {
     "id": "S597",
@@ -12022,14 +12078,25 @@
     "host": "ukraine.un.org",
     "type": "institutional",
     "classification_basis": "Institutional publication",
-    "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "availability": "opened",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-30",
     "files": [
       "war-chronology-v4.html"
     ],
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "title": "UN · 2022-05-03|UN · 2022-05-03|UN · 2022-05-03",
+    "review_date": "2026-12-30",
+    "review_url": "https://ukraine.un.org/uk/node/180300",
+    "review_language": "en",
+    "review_availability": "opened",
+    "review_reference": "UN · 2022-05-03",
+    "events66": [
+      "W089"
+    ],
+    "note66": "ООН повідомила про евакуацію 101 людини. У Мангуші приєдналися ще 58. До Запоріжжя супроводили 127 людей. МКЧХ зазначив, що частина людей вирушила в інші місця. Числа стосуються різних етапів маршруту.|ООН сообщила об эвакуации 101 человека. В Мангуше присоединились ещё 58. До Запорожья сопроводили 127 человек. МККК указал, что часть людей направилась в другие места. Числа относятся к разным этапам маршрута.|The UN reported 101 people evacuated, 58 more joining at Manhush and 127 escorted to Zaporizhzhia. The ICRC noted that some people went elsewhere. The counts refer to different stages of the journey.",
+    "url66": "https://ukraine.un.org/uk/node/180300"
   },
   {
     "id": "S598",
@@ -12037,14 +12104,25 @@
     "host": "www.icrc.org",
     "type": "institutional",
     "classification_basis": "Institutional publication",
-    "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "availability": "opened",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-30",
     "files": [
       "war-chronology-v4.html"
     ],
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "title": "ICRC · 2022-05-03|ICRC · 2022-05-03|ICRC · 2022-05-03",
+    "review_date": "2026-12-30",
+    "review_url": "https://www.icrc.org/en/document/ukraine-civilians-leave-azovstal-safe-passage-operation",
+    "review_language": "en",
+    "review_availability": "opened",
+    "review_reference": "ICRC · 2022-05-03",
+    "events66": [
+      "W089"
+    ],
+    "note66": "ООН повідомила про евакуацію 101 людини. У Мангуші приєдналися ще 58. До Запоріжжя супроводили 127 людей. МКЧХ зазначив, що частина людей вирушила в інші місця. Числа стосуються різних етапів маршруту.|ООН сообщила об эвакуации 101 человека. В Мангуше присоединились ещё 58. До Запорожья сопроводили 127 человек. МККК указал, что часть людей направилась в другие места. Числа относятся к разным этапам маршрута.|The UN reported 101 people evacuated, 58 more joining at Manhush and 127 escorted to Zaporizhzhia. The ICRC noted that some people went elsewhere. The counts refer to different stages of the journey.",
+    "url66": "https://www.icrc.org/en/document/ukraine-civilians-leave-azovstal-safe-passage-operation"
   },
   {
     "id": "S599",
@@ -12107,14 +12185,25 @@
     "host": "ukraine.un.org",
     "type": "institutional",
     "classification_basis": "Institutional publication",
-    "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "availability": "opened",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-30",
     "files": [
       "war-chronology-v4.html"
     ],
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "title": "UN · 2022-04-08|UN · 2022-04-08|UN · 2022-04-08",
+    "review_date": "2026-12-30",
+    "review_url": "https://ukraine.un.org/en/177187-statement-un-crisis-coordinator-ukraine-amin-awad-behalf-united-nations-country-team-ukraine",
+    "review_language": "en",
+    "review_availability": "opened",
+    "review_reference": "UN · 2022-04-08",
+    "events66": [
+      "W093"
+    ],
+    "note66": "8 квітня ООН повідомила про щонайменше 39 загиблих цивільних. У лютому 2023 року HRW і SITU назвали щонайменше 58. Обидві нижні межі стосуються одного удару по вокзалу Краматорська.|8 апреля ООН сообщила как минимум о 39 погибших гражданских. В феврале 2023 года HRW и SITU указали как минимум 58. Обе нижние границы относятся к одному удару по вокзалу Краматорска.|On 8 April the UN reported at least 39 civilians killed. In February 2023 HRW and SITU reported at least 58. Both lower bounds describe the same strike on Kramatorsk station.",
+    "url66": "https://ukraine.un.org/en/177187-statement-un-crisis-coordinator-ukraine-amin-awad-behalf-united-nations-country-team-ukraine"
   },
   {
     "id": "S603",
@@ -12122,14 +12211,25 @@
     "host": "www.hrw.org",
     "type": "institutional",
     "classification_basis": "Institutional publication",
-    "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "availability": "opened",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-30",
     "files": [
       "war-chronology-v4.html"
     ],
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "title": "HRW · SITU Research · 2023-02-21|HRW · SITU Research · 2023-02-21|HRW · SITU Research · 2023-02-21",
+    "review_date": "2026-12-30",
+    "review_url": "https://www.hrw.org/news/2023/02/21/ukraine-new-light-russias-rail-station-attack",
+    "review_language": "en",
+    "review_availability": "opened",
+    "review_reference": "HRW · SITU Research · 2023-02-21",
+    "events66": [
+      "W094"
+    ],
+    "note66": "HRW опитала 69 осіб. HRW і SITU проаналізували понад 200 відео та фотографій і відтворили перебіг удару в часі й просторі. Число 69 охоплює також лікарів, рятувальників та інших співрозмовників.|HRW опросила 69 человек. HRW и SITU изучили более 200 видео и фотографий и восстановили ход удара во времени и пространстве. В число 69 входят также врачи, спасатели и другие собеседники.|HRW interviewed 69 people, including doctors and first responders. HRW and SITU analysed over 200 videos and photographs to reconstruct when and where events occurred.",
+    "url66": "https://www.hrw.org/news/2023/02/21/ukraine-new-light-russias-rail-station-attack"
   },
   {
     "id": "S604",
