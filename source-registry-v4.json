@@ -978,16 +978,25 @@
       "academic/identity-02-ru.html",
       "academic/identity-02-uk.html"
     ],
-    "status": "not_checked_this_pass",
+    "status": "reviewed_2026-12-30",
     "type": "academic",
     "classification_basis": "URL pattern and local context; provisional",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
+    "claim_verification": "selected_finding_only",
     "previous_files": [],
     "collection": "",
     "topics": [
       "identity"
-    ]
+    ],
+    "title": "Виправдання системи|Оправдание системы|System justification",
+    "review57": "Огляд розглядає гіпотезу, що люди іноді виправдовують наявний порядок навіть усупереч інтересам своєї групи. Зі згоди з одним рішенням не можна встановити мотив людини.|Обзор рассматривает гипотезу, что люди иногда оправдывают существующий порядок даже вопреки интересам своей группы. По согласию с одним решением нельзя определить мотив человека.|The review examines why people may defend an existing order even against their group’s interests. Agreement with a single decision cannot establish someone’s motive.",
+    "review_reference": "Jost et al. · 2004",
+    "related57": "S389",
+    "review_date": "2026-12-30",
+    "review_language": "en",
+    "review_url": "https://nyaspubs.onlinelibrary.wiley.com/doi/10.1111/j.1467-9221.2004.00402.x",
+    "review_scope": "abstract",
+    "review_availability": "opened"
   },
   {
     "id": "S040",
@@ -3457,8 +3466,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-30",
     "previous_files": [],
     "files": [
       "academic/identity-01-en.html",
@@ -3468,7 +3477,16 @@
     "collection": "",
     "topics": [
       "identity"
-    ]
+    ],
+    "title": "Мінімальні групи|Минимальные группы|Minimal groups",
+    "review57": "У першій серії дослідів учасники надавали перевагу своїй групі під час розподілу винагород навіть за малозначущого поділу. Це спостереження стосується вибору в конкретному завданні.|В первой серии опытов участники отдавали предпочтение своей группе при распределении вознаграждений даже при малозначимом делении. Наблюдение относится к выбору в конкретном задании.|In the first series, participants favoured their own group when allocating rewards even after a trivial classification. The observation concerns choices in that task.",
+    "review_reference": "Tajfel et al. · 1971",
+    "related57": "S234",
+    "review_date": "2026-12-30",
+    "review_language": "en",
+    "review_url": "https://cir.nii.ac.jp/crid/1362544420672217472",
+    "review_scope": "abstract",
+    "review_availability": "opened"
   },
   {
     "id": "S176",
@@ -4242,7 +4260,8 @@
     "audit_date": "2026-12-29",
     "metadata_verification": "title_doi_year",
     "audit_basis": "bibliographic_record_and_abstract_or_excerpt",
-    "citation": "Pettigrew, T. F., & Tropp, L. R. (2006). Journal of Personality and Social Psychology, 90(5), 751–783."
+    "citation": "Pettigrew, T. F., & Tropp, L. R. (2006). Journal of Personality and Social Psychology, 90(5), 751–783.",
+    "same_work_as": "S391"
   },
   {
     "id": "S215",
@@ -4315,8 +4334,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-30",
     "previous_files": [],
     "files": [
       "collective-memory.html",
@@ -4326,7 +4345,16 @@
     "topics": [
       "media",
       "identity"
-    ]
+    ],
+    "title": "Джерело спогаду|Источник воспоминания|Source monitoring",
+    "review57": "Огляд описує помилки у визначенні джерела знайомої інформації. Для усної історії важливо записати окремо, що людина пам’ятає і звідки, за її словами, вона про це знає.|Обзор описывает ошибки при определении источника знакомой информации. В устной истории полезно отдельно записать, что человек помнит и откуда, по его словам, он это знает.|The review discusses misattributed familiarity. In oral history, record both the recalled information and how the speaker says they learned it.",
+    "review_reference": "Johnson et al. · 1993",
+    "related57": "S251",
+    "review_date": "2026-12-30",
+    "review_language": "en",
+    "review_url": "https://pubmed.ncbi.nlm.nih.gov/8346328/",
+    "review_scope": "abstract",
+    "review_availability": "opened"
   },
   {
     "id": "S219",
@@ -4495,8 +4523,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-30",
     "previous_files": [],
     "files": [
       "academic/identity-01-en.html",
@@ -4508,7 +4536,16 @@
     "topics": [
       "identity",
       "peace"
-    ]
+    ],
+    "title": "Колективний нарцисизм|Коллективный нарциссизм|Collective narcissism",
+    "review57": "У п’яти дослідженнях показник колективного нарцисизму передбачав міжгрупову агресивність. За окремим висловом про гордість за країну не можна визначити цей показник чи передбачити вчинок.|В пяти исследованиях показатель коллективного нарциссизма предсказывал межгрупповую агрессивность. По отдельному высказыванию о гордости за страну нельзя определить этот показатель или предсказать поступок.|Across five studies, collective narcissism predicted intergroup aggressiveness. One expression of national pride cannot establish a scale score or predict an individual act.",
+    "review_reference": "Golec de Zavala et al. · 2009",
+    "related57": "S270",
+    "review_date": "2026-12-30",
+    "review_language": "en",
+    "review_url": "https://kar.kent.ac.uk/34356/",
+    "review_scope": "abstract",
+    "review_availability": "opened"
   },
   {
     "id": "S227",
@@ -4655,8 +4692,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-30",
     "previous_files": [],
     "files": [
       "academic/identity-02-en.html",
@@ -4666,7 +4703,16 @@
     "collection": "",
     "topics": [
       "identity"
-    ]
+    ],
+    "title": "Два виміри соціального домінування|Два измерения социального доминирования|Two dimensions of social dominance",
+    "review57": "Шкала розрізняє підтримку прямого домінування одних груп над іншими та підтримку нерівності через суспільні правила й політику. Дослідники порівнювали ці виміри за кількома показниками.|Шкала различает поддержку прямого доминирования одних групп над другими и поддержку неравенства через общественные правила и политику. Исследователи сравнивали эти измерения по нескольким показателям.|The scale distinguishes support for overt group dominance from support for inequality maintained through social policies and beliefs. The two dimensions predicted different outcomes.",
+    "review_reference": "Ho et al. · 2015 · SDO₇",
+    "related57": "S175",
+    "review_date": "2026-12-30",
+    "review_language": "en",
+    "review_url": "https://pubmed.ncbi.nlm.nih.gov/26479362/",
+    "review_scope": "abstract",
+    "review_availability": "opened"
   },
   {
     "id": "S235",
@@ -5012,8 +5058,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-30",
     "previous_files": [],
     "files": [
       "collective-memory.html"
@@ -5021,7 +5067,16 @@
     "collection": "",
     "topics": [
       "identity"
-    ]
+    ],
+    "title": "Збіг спогадів|Совпадение воспоминаний|Memory convergence",
+    "review57": "У лабораторних групах збіг спогадів залежав, зокрема, від того, хто з ким розмовляв. Щоб оцінити точність спільного переказу, його потрібно зіставити з незалежним записом.|В лабораторных группах совпадение воспоминаний зависело в том числе от того, кто с кем общался. Чтобы оценить точность общего пересказа, его нужно сопоставить с независимой записью.|In laboratory groups, memory overlap depended partly on who talked to whom. To assess accuracy, compare the shared account with an independent record.",
+    "review_reference": "Coman et al. · 2016",
+    "related57": "S218",
+    "review_date": "2026-12-30",
+    "review_language": "en",
+    "review_url": "https://pubmed.ncbi.nlm.nih.gov/27357678/",
+    "review_scope": "abstract",
+    "review_availability": "opened"
   },
   {
     "id": "S252",
@@ -5081,8 +5136,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-30",
     "previous_files": [],
     "files": [
       "academic/media-08-en.html",
@@ -5094,7 +5149,16 @@
     "topics": [
       "media",
       "identity"
-    ]
+    ],
+    "title": "Оцінки внеску у Другу світову війну|Оценки вклада во Вторую мировую войну|Estimates of contributions to World War II",
+    "review57": "У дослідженні взяли участь 1 338 людей з 11 країн. Сума оцінок власного внеску для восьми країн союзників становила 309 %. Відповіді зібрали окремо, без спільного розподілу ста відсотків.|В исследовании участвовали 1 338 человек из 11 стран. Сумма оценок собственного вклада для восьми стран союзников составила 309 %. Ответы собирали отдельно, без совместного распределения ста процентов.|The study included 1,338 people from 11 countries. Estimates of each country’s own contribution summed to 309% across eight Allied countries. These separate estimates did not divide a shared total of 100%.",
+    "review_reference": "Roediger et al. · 2019",
+    "related57": "S251",
+    "review_date": "2026-12-30",
+    "review_language": "en",
+    "review_url": "https://pubmed.ncbi.nlm.nih.gov/31405968/",
+    "review_scope": "abstract",
+    "review_availability": "opened"
   },
   {
     "id": "S255",
@@ -5413,8 +5477,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-30",
     "previous_files": [],
     "files": [
       "academic/identity-01-en.html",
@@ -5424,7 +5488,16 @@
     "collection": "",
     "topics": [
       "identity"
-    ]
+    ],
+    "title": "Форми патріотизму|Формы патриотизма|Forms of patriotism",
+    "review57": "У двох студентських вибірках конструктивний патріотизм був пов’язаний із кількома показниками політичної залученості. Зв’язок у цих вибірках не встановлює причини й не характеризує всіх громадян.|В двух студенческих выборках конструктивный патриотизм был связан с несколькими показателями политической вовлечённости. Связь в этих выборках не устанавливает причину и не характеризует всех граждан.|In two undergraduate samples, constructive patriotism correlated with several measures of political involvement. The associations establish neither causation nor a pattern for all citizens.",
+    "review_reference": "Schatz et al. · 1999",
+    "related57": "S226",
+    "review_date": "2026-12-30",
+    "review_language": "en",
+    "review_url": "https://www.researchgate.net/publication/227739541_On_the_Varieties_of_National_Attachment_Blind_Versus_Constructive_Patriotism",
+    "review_scope": "abstract",
+    "review_availability": "opened"
   },
   {
     "id": "S271",
@@ -6002,8 +6075,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-30",
     "previous_files": [],
     "files": [
       "academic/identity-01-en.html",
@@ -6013,7 +6086,16 @@
     "collection": "",
     "topics": [
       "identity"
-    ]
+    ],
+    "title": "Мова та українська ідентичність|Язык и украинская идентичность|Language and Ukrainian identity",
+    "review57": "Автор описує, як після Євромайдану багато російськомовних людей міцно ототожнювали себе з українською нацією, зберігаючи звичну мову. Висновок стосується описаного історичного періоду.|Автор описывает, как после Евромайдана многие русскоязычные люди прочно отождествляли себя с украинской нацией, сохраняя привычный язык. Вывод относится к описанному историческому периоду.|Kulyk describes how many Russian speakers strongly identified with the Ukrainian nation after Euromaidan while keeping their usual language. The analysis concerns that historical period.",
+    "review_reference": "Kulyk · 2016",
+    "related57": "S270",
+    "review_date": "2026-12-30",
+    "review_language": "en",
+    "review_url": "https://journals.sagepub.com/doi/abs/10.1177/0725513616668621",
+    "review_scope": "abstract",
+    "review_availability": "opened"
   },
   {
     "id": "S300",
@@ -7616,15 +7698,24 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-30",
     "previous_files": [],
     "files": [
       "academic/identity-02-en.html",
       "academic/identity-02-ru.html",
       "academic/identity-02-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "title": "Підпорядкування та агресія|Подчинение и агрессия|Submission and aggression",
+    "review57": "Після повідомлень про загрозу показник підпорядкування зростав порівняно з нейтральною умовою. Для показника агресії автори такої зміни не виявили. Учасники відповідали на запитання до і після повідомлення.|После сообщений об угрозе показатель подчинения вырос по сравнению с нейтральным условием. Для показателя агрессии авторы такого изменения не обнаружили. Участники отвечали на вопросы до и после сообщения.|Relative to the neutral condition, threat prompts increased reported submission. The authors did not detect a corresponding change in aggression scores. Participants answered questions before and after the prompt.",
+    "review_reference": "Winter et al. · 2023",
+    "related57": "S039",
+    "review_date": "2026-12-30",
+    "review_language": "en",
+    "review_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10618266/",
+    "review_scope": "abstract",
+    "review_availability": "opened"
   },
   {
     "id": "S390",
@@ -7648,8 +7739,8 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-30",
     "previous_files": [],
     "files": [
       "academic/identity-02-en.html",
@@ -7657,7 +7748,17 @@
       "academic/identity-02-uk.html",
       "research-library.html"
     ],
-    "collection": ""
+    "collection": "",
+    "same_work_as": "S214",
+    "title": "Міжгруповий контакт|Межгрупповой контакт|Intergroup contact",
+    "review57": "У метааналізі 515 досліджень із 713 незалежними вибірками контакт загалом був пов’язаний із меншими упередженнями. S391 і S214 ведуть до тієї самої праці через PubMed і DOI.|В метаанализе 515 исследований с 713 независимыми выборками контакт в целом был связан с меньшими предубеждениями. S391 и S214 ведут к одной и той же работе через PubMed и DOI.|Across 515 studies with 713 independent samples, contact generally correlated with lower prejudice. S391 and S214 refer to the same publication via PubMed and DOI.",
+    "review_reference": "Pettigrew & Tropp · 2006",
+    "related57": "S214",
+    "review_date": "2026-12-30",
+    "review_language": "en",
+    "review_url": "https://pubmed.ncbi.nlm.nih.gov/16737372/",
+    "review_scope": "abstract",
+    "review_availability": "opened"
   },
   {
     "id": "S392",
