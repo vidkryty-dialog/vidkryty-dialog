@@ -2519,11 +2519,11 @@
       "documentary-chronology.html",
       "sources-11.html"
     ],
-    "status": "reviewed_2026-12-28",
+    "status": "reviewed_2026-12-30",
     "type": "legal",
     "classification_basis": "URL pattern and local context; provisional",
     "availability": "browser_challenge",
-    "claim_verification": "not_checked",
+    "claim_verification": "selected_finding_only",
     "previous_files": [],
     "collection": "Акт проголошення незалежності України|Акт провозглашения независимости Украины|Act of Declaration of Independence of Ukraine",
     "check": "browser",
@@ -2531,7 +2531,15 @@
     "locator": "За матеріалом УІНП, постановою № 1427-XII від 24 серпня 1991 року призначено референдум на 1 грудня. Відрізняйте дату ухвалення Акта від дати голосування громадян.|По материалу УИНП, постановлением № 1427-XII от 24 августа 1991 года референдум назначили на 1 декабря. Различайте принятие Акта и голосование граждан.|The institute’s account says resolution 1427-XII of 24 August 1991 scheduled the referendum for 1 December. Distinguish the adoption of the Act from the public vote.",
     "locator_basis": "Історичний коментар|Исторический комментарий|Historical commentary",
     "locator_date": "2026-12-29",
-    "locator_url": "https://www.uinp.gov.ua/istorychnyy-kalendar/serpen/24/1991-progoloshennya-derzhavnoyi-nezalezhnosti-ukrayiny"
+    "locator_url": "https://www.uinp.gov.ua/istorychnyy-kalendar/serpen/24/1991-progoloshennya-derzhavnoyi-nezalezhnosti-ukrayiny",
+    "review60": "За постанову, що призначила референдум на 1 грудня, проголосував 321 депутат. Далі окремо голосували за Акт проголошення незалежності. Його підтримали 346 депутатів.|За постановление о референдуме 1 декабря проголосовал 321 депутат. Затем отдельно голосовали за Акт провозглашения независимости. Его поддержали 346 депутатов.|The resolution scheduling the referendum for 1 December received 321 votes. The separate vote on the Act of Declaration of Independence that followed recorded 346 votes in favour.",
+    "review_reference": "24.08.1991 · 27–28",
+    "review_label60": "Стенограма засідання|Стенограмма заседания|Parliamentary transcript",
+    "related60": "S576",
+    "review_date": "2026-12-30",
+    "review_language": "uk",
+    "review_url": "https://www.rada.gov.ua/meeting/stenogr/show/4595.html",
+    "review_availability": "opened"
   },
   {
     "id": "S126",
@@ -2543,11 +2551,11 @@
       "documentary-chronology.html",
       "sources-11.html"
     ],
-    "status": "reviewed_2026-12-28",
+    "status": "reviewed_2026-12-30",
     "type": "legal",
     "classification_basis": "URL pattern and local context; provisional",
     "availability": "browser_challenge",
-    "claim_verification": "not_checked",
+    "claim_verification": "selected_finding_only",
     "previous_files": [],
     "collection": "Конституція України|Конституция Украины|Constitution of Ukraine",
     "check": "browser",
@@ -2555,7 +2563,15 @@
     "locator": "Розділ I · Перше речення статті 2 визначає територіальні межі дії суверенітету України. Прочитайте всю статтю й відокремте цю норму від положення про унітарний устрій.|Раздел I · Первое предложение статьи 2 устанавливает территориальные пределы суверенитета Украины. Прочитайте статью целиком и выделите отдельно положение об унитарном устройстве.|Chapter I · The first sentence of Article 2 sets out the territorial scope of Ukraine’s sovereignty. Read the whole article and identify the separate provision on the unitary state.",
     "locator_basis": "Фрагмент документа|Фрагмент документа|Document excerpt",
     "locator_date": "2026-12-29",
-    "locator_url": "https://www.president.gov.ua/ua/documents/constitution/konstituciya-ukrayini-rozdil-i?authuser=1"
+    "locator_url": "https://www.president.gov.ua/ua/documents/constitution/konstituciya-ukrayini-rozdil-i?authuser=1",
+    "review60": "Перше речення статті 2 поширює суверенітет України на всю її територію. Далі йдеться про унітарний устрій і цілісність території в межах наявного кордону.|Первое предложение статьи 2 распространяет суверенитет Украины на всю её территорию. Далее говорится об унитарном устройстве и целостности территории в пределах существующей границы.|Article 2 first states that Ukraine’s sovereignty extends throughout its territory. It then addresses the unitary state and territorial integrity within the existing border.",
+    "review_reference": "I · 2",
+    "review_label60": "Конституція · стаття 2|Конституция · статья 2|Constitution · Article 2",
+    "related60": "S503",
+    "review_date": "2026-12-30",
+    "review_language": "uk",
+    "review_url": "https://www.president.gov.ua/ua/documents/constitution/konstituciya-ukrayini-rozdil-i",
+    "review_availability": "opened"
   },
   {
     "id": "S127",
@@ -3250,8 +3266,8 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "unconfirmed",
-    "claim_verification": "not_checked",
-    "status": "reviewed_2026-12-28",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-30",
     "previous_files": [],
     "files": [
       "academic/history-07-en.html",
@@ -3268,7 +3284,15 @@
     "locator": "A/49/765 · Лист від 7 грудня 1994 року передає меморандум, підписаний 5 грудня. У додатку I, пункті 1 знайдіть згадку про наявні кордони України.|A/49/765 · В письме от 7 декабря 1994 года передан меморандум, подписанный 5 декабря. В приложении I, пункте 1 найдите упоминание существующих границ Украины.|A/49/765 · The letter dated 7 December 1994 transmits the memorandum signed on 5 December. In annex I, paragraph 1, locate the reference to Ukraine’s existing borders.",
     "locator_basis": "Фрагмент документа|Фрагмент документа|Document excerpt",
     "locator_date": "2026-12-29",
-    "locator_url": "https://digitallibrary.un.org/record/169471"
+    "locator_url": "https://digitallibrary.un.org/record/169471",
+    "review60": "Меморандум підписано 5 грудня 1994 року. Супровідний лист датовано 7 грудня. На першій сторінці документа ООН стоїть 19 грудня. У пункті 1 додатка I йдеться про повагу до незалежності, суверенітету й наявних кордонів України.|Меморандум подписан 5 декабря 1994 года. Сопроводительное письмо датировано 7 декабря. На первой странице документа ООН стоит 19 декабря. Пункт 1 приложения I касается уважения независимости, суверенитета и существующих границ Украины.|The memorandum was signed on 5 December 1994. The covering letter is dated 7 December. The UN document bears the date 19 December. Paragraph 1 of annex I addresses respect for Ukraine’s independence, sovereignty and existing borders.",
+    "review_reference": "A/49/765 · I · 1",
+    "review_label60": "Лист і додаток I|Письмо и приложение I|Letter and annex I",
+    "related60": "S126",
+    "review_date": "2026-12-30",
+    "review_language": "en",
+    "review_url": "https://digitallibrary.un.org/nanna/record/169471/files/A_49_765_S_1994_1399-EN.pdf?registerDownload=1&version=1&withMetadata=0&withWatermark=0#page=2",
+    "review_availability": "opened"
   },
   {
     "id": "S166",
@@ -8120,8 +8144,8 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-30",
     "previous_files": [],
     "files": [
       "academic/history-06-en.html",
@@ -8132,7 +8156,17 @@
       "academic/history-10-uk.html",
       "collective-memory.html"
     ],
-    "collection": ""
+    "collection": "",
+    "title": "УІНП · референдум 1991 року|УИНП · референдум 1991 года|UINP · 1991 referendum",
+    "review60": "За підтвердження Акта проголосувала 28 804 071 особа з 31 891 742 учасників. Отже, 90,32 % — частка голосів «за» серед учасників. Для явки знаменником є кількість виборців у списках.|За подтверждение Акта проголосовали 28 804 071 из 31 891 742 участников. Таким образом, 90,32 % — доля голосов «за» среди участников. Для явки знаменатель — число избирателей в списках.|Of 31,891,742 participants, 28,804,071 voted to confirm the Act. The 90.32% figure uses participants as its denominator. Turnout uses registered voters.",
+    "review_reference": "01.12.1991",
+    "review_label60": "УІНП · референдум 1991 року|УИНП · референдум 1991 года|UINP · 1991 referendum",
+    "related60": "S558",
+    "review_date": "2026-12-30",
+    "review_language": "uk",
+    "review_url": "https://uinp.gov.ua/index.php/istorychnyy-kalendar/gruden/1/1991-vseukrayinskyy-referendum-ta-vybory-prezydenta-ukrayiny",
+    "review_availability": "opened",
+    "count_source": "https://hp-rada.gov.ua/index.php/usi-novyny-mista/golovna/20-rokv-vseukrayinskomu-referendumu-schodo-progoloshennya-nezalezhnost-ukrayini-709"
   },
   {
     "id": "S404",
@@ -9864,8 +9898,8 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "record_reviewed",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-30",
     "previous_files": [],
     "files": [
       "academic/history-06-en.html",
@@ -9883,7 +9917,15 @@
     "locator": "Розділ V · Знайдіть положення про згоду Української РСР на зміну або використання її території. Яка назва держави вжита у тексті 1990 року?|Раздел V · Найдите положение о согласии Украинской ССР на изменение или использование её территории. Как в тексте 1990 года названо государство?|Section V · Locate the clause requiring the Ukrainian SSR’s consent to changes to or use of its territory. How does the 1990 text name the state?",
     "locator_basis": "Фрагмент видання|Фрагмент издания|Published excerpt",
     "locator_date": "2026-12-29",
-    "locator_url": "https://old.archives.gov.ua/Publicat/AU/AU_3_4_2010/15.pdf#page=9"
+    "locator_url": "https://old.archives.gov.ua/Publicat/AU/AU_3_4_2010/15.pdf#page=9",
+    "review60": "У розділі про територіальне верховенство вжито назву «Українська РСР». Зміна або використання території в наявних кордонах потребує її згоди. Зіставте з назвою держави в Акті 1991 року.|В разделе о территориальном верховенстве используется название «Украинская ССР». Изменение или использование территории в существующих границах требует её согласия. Сравните с названием государства в Акте 1991 года.|Section V refers to the Ukrainian SSR. Its consent is required for alteration or use of the territory within the existing borders. Compare the name of the state in the 1991 Act.",
+    "review_reference": "V · PDF 9",
+    "review_label60": "Декларація · розділ V|Декларация · раздел V|Declaration · Section V",
+    "related60": "S557",
+    "review_date": "2026-12-30",
+    "review_language": "uk",
+    "review_url": "https://old.archives.gov.ua/Publicat/AU/AU_3_4_2010/15.pdf#page=9",
+    "review_availability": "opened"
   },
   {
     "id": "S504",
@@ -10944,8 +10986,8 @@
     "type": "reference",
     "classification_basis": "Historical edition or archival collection",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-30",
     "files": [
       "atlas-documents-134.html",
       "document-library.html",
@@ -10953,7 +10995,16 @@
       "sources-11.html"
     ],
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "title": "Ухвалення Декларації|Принятие Декларации|Adoption of the Declaration",
+    "review60": "Освітній портал Верховної Ради датує ухвалення Декларації про державний суверенітет 16 липня 1990 року. Текст розділу V дивіться в S503.|Образовательный портал Верховной Рады датирует принятие Декларации о государственном суверенитете 16 июля 1990 года. Текст раздела V см. в S503.|Parliament’s education portal dates adoption of the Declaration of State Sovereignty to 16 July 1990. See S503 for Section V.",
+    "review_reference": "16.07.1990",
+    "review_label60": "Ухвалення Декларації|Принятие Декларации|Adoption of the Declaration",
+    "related60": "S503",
+    "review_date": "2026-12-30",
+    "review_language": "uk",
+    "review_url": "https://osvita.rada.gov.ua/news/main_news/73877.html",
+    "review_availability": "opened"
   },
   {
     "id": "S558",
@@ -10962,8 +11013,8 @@
     "type": "reference",
     "classification_basis": "Historical edition or archival collection",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "record_reviewed",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-30",
     "files": [
       "academic/history-06-en.html",
       "academic/history-06-ru.html",
@@ -10980,7 +11031,15 @@
     "form": "Протокол ЦВК · архівна виставка|Протокол ЦИК · архивная выставка|Central Election Commission protocol · archival exhibition",
     "locator": "Позиції 34–37 · № 34 містить постанову про проведення референдуму, № 36 — відомість про результати, № 37 — протокол ЦВК. Для перевірки підсумків почніть із № 37.|Позиции 34–37 · № 34 содержит постановление о проведении референдума, № 36 — ведомость результатов, № 37 — протокол ЦИК. Для проверки итогов начните с № 37.|Items 34–37 · Item 34 is the decision to hold the referendum, 36 is a results sheet and 37 is the Central Election Commission protocol. Start with 37 to check the outcome.",
     "locator_basis": "Опис у каталозі|Описание в каталоге|Catalogue entry",
-    "locator_date": "2026-12-29"
+    "locator_date": "2026-12-29",
+    "review60": "В індексованому описі виставки № 34 — постанова 11 жовтня, № 35 — плакат, № 36 — відомість про результати, № 37 — протокол ЦВК. Цифри за сканом протоколу тут не звіряли.|В индексированном описании выставки № 34 — постановление 11 октября, № 35 — плакат, № 36 — ведомость результатов, № 37 — протокол ЦИК. Цифры по скану протокола здесь не проверяли.|The indexed exhibition lists the 11 October resolution at 34, a poster at 35, results at 36 and the electoral commission protocol at 37. The figures were not checked against the protocol scan.",
+    "review_reference": "34–37",
+    "review_label60": "Архівний перелік|Архивный перечень|Archival inventory",
+    "related60": "S403",
+    "review_date": "2026-12-30",
+    "review_language": "uk",
+    "review_url": "https://old.archives.gov.ua/Sections/28_Nez/",
+    "review_availability": "indexed_only"
   },
   {
     "id": "S559",
@@ -11247,13 +11306,22 @@
     "type": "reference",
     "classification_basis": "Wikimedia Commons file description",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-30",
     "files": [
       "documentary-photo-catalog.html"
     ],
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "title": "Акт · архівна справа|Акт · архивное дело|Act · archival file",
+    "review60": "ЦДАВО підтверджує фонд 1, опис 16, справу 4630. Аркуш 2 вказано в описі копії на Commons. Номер зображення в переглядачі може відрізнятися від номера аркуша.|ЦГАВО подтверждает фонд 1, опись 16, дело 4630. Лист 2 указан в описании копии на Commons. Номер изображения в просмотрщике может отличаться от номера листа.|The archive confirms fonds 1, inventory 16, file 4630. The Commons description identifies folio 2. Viewer image numbers may differ from archival folio numbers.",
+    "review_reference": "1 / 16 / 4630",
+    "review_label60": "Акт · архівна справа|Акт · архивное дело|Act · archival file",
+    "related60": "S125",
+    "review_date": "2026-12-30",
+    "review_language": "uk",
+    "review_url": "https://e-resource.tsdavo.gov.ua/file-viewer/21191",
+    "review_availability": "opened"
   },
   {
     "id": "S577",
