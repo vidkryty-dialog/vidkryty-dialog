@@ -696,11 +696,11 @@
       "cognitive-visual-lab.html",
       "scientific-foundations.html"
     ],
-    "status": "not_checked_this_pass",
+    "status": "reviewed_2026-12-30",
     "type": "academic",
     "classification_basis": "URL pattern and local context; provisional",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
+    "claim_verification": "selected_finding_only",
     "bibliography": {
       "title": "Creating false memories: Remembering words not presented in lists",
       "authors": [
@@ -719,7 +719,16 @@
     "collection": "",
     "topics": [
       "mind"
-    ]
+    ],
+    "title": "Хибні спогади|Ложные воспоминания|False memories",
+    "review56": "У першому досліді учасники відтворювали пов’язане за змістом слово, якого не було в списку. Це результат завдання зі словами. Він не дає підстав відкидати конкретне свідчення.|В первом опыте участники воспроизводили связанное по смыслу слово, которого не было в списке. Результат задания со словами не позволяет отвергнуть конкретное свидетельство.|In the first experiment, participants recalled a related word absent from the list. A word-list experiment cannot establish whether any particular witness account is accurate.",
+    "review_reference": "Roediger & McDermott · 1995",
+    "related56": "S041",
+    "review_date": "2026-12-30",
+    "review_language": "en",
+    "review_url": "https://openurl.ebsco.com/contentitem/pdh%3A1995-42833-001?crl=c&id=ebsco%3Apdh%3A1995-42833-001&sid=ebsco%3Aplink%3Ascholar",
+    "review_scope": "abstract",
+    "review_availability": "opened"
   },
   {
     "id": "S033",
@@ -886,16 +895,25 @@
     "files": [
       "conformity.html"
     ],
-    "status": "not_checked_this_pass",
+    "status": "reviewed_2026-12-30",
     "type": "academic",
     "classification_basis": "URL pattern and local context; provisional",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
+    "claim_verification": "selected_finding_only",
     "previous_files": [],
     "collection": "",
     "topics": [
       "identity"
-    ]
+    ],
+    "title": "Конформізм і помилки|Конформность и ошибки|Conformity and errors",
+    "review56": "У трьох експериментальних групах 29 зі 123 учасників не припустилися жодної помилки, шестеро помилилися в усіх 12 критичних спробах. Показник 36,8 % стосується відповідей.|В трёх экспериментальных группах 29 из 123 участников не допустили ни одной ошибки, шестеро ошиблись во всех 12 критических пробах. Показатель 36,8 % относится к ответам.|Across three experimental groups, 29 of 123 participants made no errors and six erred on all 12 critical trials. The 36.8% figure refers to responses.",
+    "review_reference": "Asch · 1956 · Table 3",
+    "related56": "S230",
+    "review_date": "2026-12-30",
+    "review_language": "en",
+    "review_url": "https://innovationfootprints.com/wp-content/uploads/2015/06/minority-v.-majority-asch1956.pdf#page=1",
+    "review_scope": "selected_passage",
+    "review_availability": "opened"
   },
   {
     "id": "S038",
@@ -1027,11 +1045,11 @@
       "cognitive-visual-lab.html",
       "scientific-foundations.html"
     ],
-    "status": "not_checked_this_pass",
+    "status": "reviewed_2026-12-30",
     "type": "academic",
     "classification_basis": "URL pattern and local context; provisional",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
+    "claim_verification": "selected_finding_only",
     "bibliography": {
       "title": "The truth about the truth: a meta-analytic review of the truth effect",
       "authors": [
@@ -1052,7 +1070,16 @@
     "collection": "",
     "topics": [
       "mind"
-    ]
+    ],
+    "title": "Повторення і правдивість|Повторение и правдивость|Repetition and perceived truth",
+    "review56": "У метааналізі 51 дослідження ефект повторення був більшим при зіставленні знайомих і нових тверджень, ніж при повторній оцінці того самого твердження. Вимірювали суб’єктивні оцінки.|В метаанализе 51 исследования эффект повторения был больше при сравнении знакомых и новых утверждений, чем при повторной оценке одного утверждения. Измеряли субъективные оценки.|Across 51 studies, the repetition effect was larger when comparing repeated and new statements than when rating the same statement twice. The outcome was perceived truth.",
+    "review_reference": "Dechêne et al. · 2010",
+    "related56": "S032",
+    "review_date": "2026-12-30",
+    "review_language": "en",
+    "review_url": "https://pubmed.ncbi.nlm.nih.gov/20023210/",
+    "review_scope": "abstract",
+    "review_availability": "opened"
   },
   {
     "id": "S042",
@@ -4019,8 +4046,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-30",
     "previous_files": [],
     "files": [
       "cognitive-autonomy.html",
@@ -4030,7 +4057,16 @@
     "topics": [
       "media",
       "mind"
-    ]
+    ],
+    "title": "Перевірка протилежної версії|Проверка противоположной версии|Considering the opposite",
+    "review56": "У двох дослідах розгляд протилежної версії зменшував упередженість суджень сильніше, ніж загальне прохання бути об’єктивним. Результат стосується завдань цих дослідів.|В двух опытах рассмотрение противоположной версии уменьшало предвзятость суждений сильнее, чем общая просьба быть объективным. Вывод ограничен задачами этих опытов.|In two experiments, considering the opposite reduced judgment bias more than a general request to be impartial. The comparison applies to the tasks tested.",
+    "review_reference": "Lord et al. · 1984",
+    "related56": "S324",
+    "review_date": "2026-12-30",
+    "review_language": "en",
+    "review_url": "https://pubmed.ncbi.nlm.nih.gov/6527215/",
+    "review_scope": "abstract",
+    "review_availability": "opened"
   },
   {
     "id": "S206",
@@ -4327,8 +4363,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-30",
     "previous_files": [],
     "files": [
       "propaganda-12-17.html"
@@ -4336,7 +4372,16 @@
     "collection": "",
     "topics": [
       "media"
-    ]
+    ],
+    "title": "Три форми надмірної впевненості|Три формы избыточной уверенности|Three forms of overconfidence",
+    "review56": "Можна завищити власний бал, завищити своє місце серед інших або вказати надто вузький діапазон можливих значень. Кожна помилка потребує окремої перевірки.|Можно завысить свой балл, завысить своё место среди других или указать слишком узкий диапазон возможных значений. Каждая ошибка требует отдельной проверки.|People may overestimate their score, rank themselves too high relative to others, or give an unduly narrow range of estimates. Each requires a different test.",
+    "review_reference": "Moore & Healy · 2008",
+    "related56": "S256",
+    "review_date": "2026-12-30",
+    "review_language": "en",
+    "review_url": "https://pubmed.ncbi.nlm.nih.gov/18426301/",
+    "review_scope": "abstract",
+    "review_availability": "opened"
   },
   {
     "id": "S221",
@@ -4527,8 +4572,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-30",
     "previous_files": [],
     "files": [
       "cognitive-mechanisms-atlas.html",
@@ -4538,7 +4583,16 @@
     "topics": [
       "identity",
       "mind"
-    ]
+    ],
+    "title": "Анонімність і вплив групи|Анонимность и влияние группы|Anonymity and group influence",
+    "review56": "Навіть за анонімних відповідей учасники в групі частіше помилялися в оцінці довжини ліній, ніж наодинці. За окремою помилкою мотив людини визначити неможливо.|Даже при анонимных ответах участники в группе чаще ошибались в оценке длины линий, чем в одиночку. По отдельной ошибке нельзя установить мотив человека.|Even with anonymous responses, participants judging line lengths in a group made more errors than those working alone. A single error cannot establish a person’s motive.",
+    "review_reference": "Deutsch & Gerard · 1955",
+    "related56": "S037",
+    "review_date": "2026-12-30",
+    "review_language": "en",
+    "review_url": "https://openurl.ebsco.com/contentitem/pdh%3A1957-02366-001?crl=f&id=ebsco%3Apdh%3A1957-02366-001&jrnl=0096851X&sid=ebsco%3Aplink%3Acrawler-pdh",
+    "review_scope": "abstract",
+    "review_availability": "opened"
   },
   {
     "id": "S231",
@@ -4815,8 +4869,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-30",
     "previous_files": [],
     "files": [
       "cognitive-autonomy.html"
@@ -4824,7 +4878,16 @@
     "collection": "",
     "topics": [
       "mind"
-    ]
+    ],
+    "title": "Поширення і переконання|Распространение и убеждение|Sharing and belief",
+    "review56": "В опитуваннях достовірність заголовка сильніше впливала на оцінку його точності, ніж на намір поширити його. За фактом поширення складно встановити, у що вірить людина.|В опросах достоверность заголовка сильнее влияла на оценку его точности, чем на намерение им поделиться. По факту распространения сложно установить убеждения человека.|Headline veracity mattered more for accuracy judgments than for sharing intentions. Sharing alone is insufficient evidence of what a person believes.",
+    "review_reference": "Pennycook et al. · 2021 · PDF 1",
+    "related56": "S256",
+    "review_date": "2026-12-30",
+    "review_language": "en",
+    "review_url": "https://www.nature.com/articles/s41586-021-03344-2.pdf#page=1",
+    "review_scope": "abstract",
+    "review_availability": "opened"
   },
   {
     "id": "S245",
@@ -4987,8 +5050,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-30",
     "previous_files": [],
     "files": [
       "academic/media-07-en.html",
@@ -5000,7 +5063,16 @@
     "topics": [
       "media",
       "identity"
-    ]
+    ],
+    "title": "Дегуманізація і мотиви шкоди|Дегуманизация и мотивы вреда|Dehumanization and motives for harm",
+    "review56": "У сценаріях дегуманізувальна мова підвищувала заявлену готовність завдати шкоди за гроші. Коли мотивом було покарання за аморальний учинок, такого ефекту не виявили. Оцінювали відповіді на ситуації.|В сценариях дегуманизирующий язык повышал заявленную готовность причинить вред за деньги. Когда мотивом было наказание за аморальный поступок, такого эффекта не выявили. Оценивались ответы на сценарии.|Dehumanizing language increased stated willingness to harm for money in hypothetical scenarios. The researchers did not detect that effect for punishment of immoral behaviour. These were responses to scenarios.",
+    "review_reference": "Rai et al. · 2017",
+    "related56": "S042",
+    "review_date": "2026-12-30",
+    "review_language": "en",
+    "review_url": "https://pubmed.ncbi.nlm.nih.gov/28739935/",
+    "review_scope": "abstract",
+    "review_availability": "opened"
   },
   {
     "id": "S254",
@@ -5060,8 +5132,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-30",
     "previous_files": [],
     "files": [
       "propaganda-12-17.html"
@@ -5069,7 +5141,16 @@
     "collection": "",
     "topics": [
       "media"
-    ]
+    ],
+    "title": "Самооцінка й перевірка новин|Самооценка и проверка новостей|Self-assessment and news judgments",
+    "review56": "У двох вибірках США із 8 285 учасниками середнє завищення власного місця в завданні із заголовками становило близько 22 процентильних пунктів. Це різниця в рангу, а не частка помилкових відповідей.|В двух выборках США с 8 285 участниками среднее завышение своего места в задании с заголовками составило около 22 процентильных пунктов. Это разница в ранге, а не доля ошибочных ответов.|Across two US samples totalling 8,285 participants, the average overestimate of relative performance on headlines was about 22 percentile points. This measures a rank gap. It does not measure the error rate.",
+    "review_reference": "Lyons et al. · 2021",
+    "related56": "S220",
+    "review_date": "2026-12-30",
+    "review_language": "en",
+    "review_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8201962/",
+    "review_scope": "selected_passage",
+    "review_availability": "opened"
   },
   {
     "id": "S257",
@@ -5941,8 +6022,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-30",
     "previous_files": [],
     "files": [
       "cognitive-autonomy.html"
@@ -5950,7 +6031,16 @@
     "collection": "",
     "topics": [
       "mind"
-    ]
+    ],
+    "title": "Точність прогнозів|Точность прогнозов|Forecast accuracy",
+    "review56": "У дворічному турнірі геополітичних прогнозів автори досліджували навчання, командну роботу й відстеження результатів. Щоб оцінити точність, потрібна серія прогнозів із відомими наслідками.|В двухлетнем турнире геополитических прогнозов авторы изучали обучение, командную работу и отслеживание результатов. Для оценки точности нужен ряд прогнозов с известными исходами.|The authors examined training, teamwork and performance tracking in a two-year geopolitical forecasting tournament. Assessing accuracy requires a series of forecasts with known outcomes.",
+    "review_reference": "Mellers et al. · 2014",
+    "related56": "S324",
+    "review_date": "2026-12-30",
+    "review_language": "en",
+    "review_url": "https://pubmed.ncbi.nlm.nih.gov/24659192/",
+    "review_scope": "abstract",
+    "review_availability": "opened"
   },
   {
     "id": "S301",
@@ -6400,8 +6490,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-30",
     "previous_files": [],
     "files": [
       "cognitive-autonomy.html",
@@ -6411,7 +6501,16 @@
     "topics": [
       "media",
       "mind"
-    ]
+    ],
+    "title": "Метакогнітивна чутливість|Метакогнитивная чувствительность|Metacognitive sensitivity",
+    "review56": "Зіставте впевненість із правильністю кожної відповіді. Чи вища впевненість там, де відповіді правильні? Одна лише середня впевненість цього не показує.|Сопоставьте уверенность с правильностью каждого ответа. Выше ли уверенность там, где ответы верны? Одна лишь средняя уверенность этого не показывает.|Compare confidence and accuracy trial by trial. Is confidence higher for correct answers? Mean confidence alone cannot answer that question.",
+    "review_reference": "Fleming & Lau · 2014",
+    "related56": "S220",
+    "review_date": "2026-12-30",
+    "review_language": "en",
+    "review_url": "https://pubmed.ncbi.nlm.nih.gov/25076880/?dopt=Abstract",
+    "review_scope": "abstract",
+    "review_availability": "opened"
   },
   {
     "id": "S325",
