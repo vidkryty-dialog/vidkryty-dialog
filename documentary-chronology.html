@@ -30,10 +30,18 @@ const statuses={record:'Знайдено в каталозі чи публіка
 const topics={media:'Медіа й пропаганда|Медиа и пропаганда|Media and propaganda',identity:'Ідентичність|Идентичность|Identity',peace:'Примирення|Примирение|Reconciliation',mind:'Мислення|Мышление|Cognition'};
 const types={all:'Усі категорії|Все категории|All categories',quiz:'Практикум дат|Практикум дат|Date exercises',...(mode===2?{featured:'Публікації з описом|Публикации с описанием|Featured papers',doi:'DOI',...topics,collection:'Добірка бібліотеки|Подборка библиотеки|Library selection',active:'Є на сторінках|Есть на страницах|Present on pages',old:'Попередній реєстр|Прежний реестр|Previous registry',legal:'Правові|Правовые|Legal',academic:'Наукові та DOI|Научные и DOI|Research and DOI',institutional:'Установи|Учреждения|Institutions',reference:'Довідкові|Справочные|Reference',data:'Дані|Данные|Data',technical:'Технічні|Технические|Technical',template:'Шаблони|Шаблоны|Templates',other:'Без класифікації|Без классификации|Unclassified'}:{history:'Історія до 1991 року включно|История по 1991 год включительно|History through 1991',economy:'Економіка|Экономика|Economy',state:'Державність|Государственность|Statehood',law:'Міжнародне право|Международное право|International law',un:'Резолюції ООН|Резолюции ООН|UN resolutions',court:'Судові матеріали|Судебные материалы|Court records',rights:'Права людини|Права человека|Human rights'})};
 const year=el('year');
+const dates51={
+ S125:['1991-12-01','Референдум|Референдум|Referendum'],
+ S558:['1991-12-01','Референдум|Референдум|Referendum'],
+ S024:['2014-03-16','Голосування в Криму|Голосование в Крыму|Vote in Crimea','W003'],
+ S027:['2015-02-12','Узгодження Комплексу заходів|Согласование Комплекса мер|Package of Measures agreed','W006'],
+ S536:['2018-11-25','Подія біля Керченської протоки|Событие у Керченского пролива|Incident near the Kerch Strait','W013'],
+ S025:['2022-02-24','Початок повномасштабного вторгнення|Начало полномасштабного вторжения|Start of the full-scale invasion','W020'],
+ S171:['2025-12-31','Межа даних оцінки|Граница данных оценки|Assessment data cut-off','W069']};
 function render(){
  el("practice").textContent="";
  let v=cat.value,s=q.value.trim().toLowerCase();
- let list=data.filter(r=>(year.value==='all'||year.value===r.date.slice(0,4))&&(v==='all'||(v==='quiz'&&r.quiz)||v===r.cat||(v==='history'&&r.form&&r.date.slice(0,4)<='1991')||(v==='doi'&&r.host==='doi.org')||(v==='featured'&&r.paper)||(r.topics&&r.topics.includes(v))||v===r.type||(v==='collection'&&r.collection)||(v==='active'&&r.files.length)||(v==='old'&&!r.files.length))&&match30(r.id,[r.locator,r.locator_basis,r.quiz,r.id,r.url,r.cite,r.paper,r.pmid,r.symbol,r.title,r.form,r.note,r.q,r.answer,r.date,r.collection,r.files,r.previous_files,r.mod,types[r.cat||r.type]],s));
+ let list=data.filter(r=>(year.value==='all'||year.value===r.date.slice(0,4))&&(v==='all'||(v==='quiz'&&r.quiz)||v===r.cat||(v==='history'&&r.form&&r.date.slice(0,4)<='1991')||(v==='doi'&&r.host==='doi.org')||(v==='featured'&&r.paper)||(r.topics&&r.topics.includes(v))||v===r.type||(v==='collection'&&r.collection)||(v==='active'&&r.files.length)||(v==='old'&&!r.files.length))&&match30(r.id,[dates51[r.id]||"",r.locator,r.locator_basis,r.quiz,r.id,r.url,r.cite,r.paper,r.pmid,r.symbol,r.title,r.form,r.note,r.q,r.answer,r.date,r.collection,r.files,r.previous_files,r.mod,types[r.cat||r.type]],s));
  main.textContent='';el('count').textContent=list.length?list.length+' / '+data.length:t('Збігів немає. Змініть запит або скиньте фільтр.|Нет совпадений. Измените запрос или сбросьте фильтр.|No matches. Change the query or reset the filter.');
  let prev='';
  for(const r of list.slice(0,limit)){
@@ -67,6 +75,12 @@ function render(){
  }})
  }
  node(a,'p',t(r.note));
+ const event51=dates51[r.id],dates=node(a,'section','');dates.className='dates51';
+ node(dates,'b',t(r.id==='S558'?'Дата запису|Дата записи|Record date':'Дата документа|Дата документа|Document date')+' · '+r.date);
+ node(dates,'p',event51?t(event51[1])+' · '+event51[0]:t('Окремої дати події в картці не вказано.|Отдельная дата события в карточке не указана.|No separate event date is listed on this card.'));
+ const key=event51&&event51[2];
+ node(dates,'a','10.10 · '+(key||t('Хронологія війни|Хронология войны|War chronology')),'war-chronology-v4.html#'+code()+(key?'-'+key:''));
+
  if(!mode){let d=node(a,'details','');node(d,'summary',t(r.q));node(d,'p',t(r.answer))}
  if(r.pair){
  let other=data.find(x=>x.id===r.pair),d=node(a,'details','');d.className='pair';

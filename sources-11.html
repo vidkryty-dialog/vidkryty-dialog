@@ -30,7 +30,7 @@ const statuses={record:'Знайдено в каталозі чи публіка
 const topics={media:'Медіа й пропаганда|Медиа и пропаганда|Media and propaganda',identity:'Ідентичність|Идентичность|Identity',peace:'Примирення|Примирение|Reconciliation',mind:'Мислення|Мышление|Cognition'};
 const types={all:'Усі категорії|Все категории|All categories',resGuide:'Резолюції ООН з підказками|Резолюции ООН с подсказками|Guided UN resolutions',courtGuide:'Судові матеріали з підказками|Судебные материалы с подсказками|Guided court materials',reportGuide:'Звіти з підказками|Отчёты с подсказками|Guided reports',located:'З орієнтиром у джерелі|С указателем в источнике|Source guides',...(mode===2?{featured:'Публікації з описом|Публикации с описанием|Featured papers',doi:'DOI',...topics,collection:'Добірка бібліотеки|Подборка библиотеки|Library selection',active:'Є на сторінках|Есть на страницах|Present on pages',old:'Попередній реєстр|Прежний реестр|Previous registry',legal:'Правові|Правовые|Legal',academic:'Наукові та DOI|Научные и DOI|Research and DOI',institutional:'Установи|Учреждения|Institutions',reference:'Довідкові|Справочные|Reference',data:'Дані|Данные|Data',technical:'Технічні|Технические|Technical',template:'Шаблони|Шаблоны|Templates',other:'Без класифікації|Без классификации|Unclassified'}:{history:'Історія до 1991 року включно|История по 1991 год включительно|History through 1991',economy:'Економіка|Экономика|Economy',state:'Державність|Государственность|Statehood',law:'Міжнародне право|Международное право|International law',un:'Резолюції ООН|Резолюции ООН|UN resolutions',court:'Судові матеріали|Судебные материалы|Court records',rights:'Права людини|Права человека|Human rights'})};
 const year=el('year');
-function render(){
+const draft51=new Map();function render(){
  el("practice").textContent="";
  let v=cat.value,s=q.value.trim().toLowerCase();
  let list=data.filter(r=>(year.value==='all'||year.value===r.date.slice(0,4))&&(v==='all'||(v==='resGuide'&&r.guide_group==='un')||(v==='courtGuide'&&['press','judgment','summary'].includes(r.guide_group))||(v==='reportGuide'&&r.guide_group==='report')||(v==='located'&&r.locator)||v===r.cat||(v==='history'&&r.form&&r.date.slice(0,4)<='1991')||(v==='doi'&&r.host==='doi.org')||(v==='featured'&&r.paper)||(r.topics&&r.topics.includes(v))||v===r.type||(v==='collection'&&r.collection)||(v==='active'&&r.files.length)||(v==='old'&&!r.files.length))&&match30(r.id,[r.id,r.locator,r.locator_basis,r.locator_url,r.url,r.cite,r.paper,r.pmid,r.symbol,r.title,r.form,r.note,r.q,r.answer,r.date,r.collection,r.files,r.previous_files,r.mod,types[r.cat||r.type]],s));
@@ -50,6 +50,16 @@ function render(){
  for(let f of r.files.length?r.files:r.previous_files)node(node(d,'div',''),r.files.length?'a':'span',f,r.files.length?f:null);
  }else{
  node(a,'p',t(r.note));
+ if(r.q){
+ const box=node(a,'section','');box.className='task';
+ node(box,'b',t(r.q));
+ const link=node(box,'a',t('Відкрити оригінал у новій вкладці ↗|Открыть оригинал в новой вкладке ↗|Open original in a new tab ↗'),r.url);
+ link.target='_blank';link.rel='noopener noreferrer';link.style.display='block';
+ const label=node(box,'label',t('Запишіть пункт або сторінку й свій висновок. Чернетка зникне після перезавантаження.|Запишите пункт или страницу и свой вывод. Черновик исчезнет после перезагрузки.|Note the paragraph or page and your conclusion. Reloading clears the draft.'));
+ const field=node(label,'textarea','');field.rows=3;field.style='display:block;width:100%;box-sizing:border-box;font:inherit';field.value=draft51.get(r.id)||'';
+ field.oninput=()=>draft51.set(r.id,field.value);
+ node(box,'button',t('Очистити запис|Очистить запись|Clear note')).onclick=()=>{field.value='';draft51.delete(r.id);field.focus()}}
+
  if(r.locator){
  const b=node(a,'details','');b.className='audit';
  node(b,'summary',t('Де шукати підтвердження|Где искать подтверждение|Where to look'));
@@ -58,7 +68,7 @@ function render(){
  if(r.locator_url)node(b,'a',t('Додаткове джерело ↗|Дополнительный источник ↗|Supporting source ↗'),r.locator_url)
  }
 
- if(!mode){let d=node(a,'details','');node(d,'summary',t(r.q));node(d,'p',t(r.answer))}
+ if(!mode){let d=node(a,'details','');node(d,'summary',t('Звірити з поясненням|Сверить с пояснением|Compare with explanation'));node(d,'p',t(r.answer))}
  if(r.pair){
  let other=data.find(x=>x.id===r.pair),d=node(a,'details','');d.className='pair';
  node(d,'summary',t('Порівняти документи|Сравнить документы|Compare documents')+' · '+other.date);

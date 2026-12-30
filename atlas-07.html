@@ -30,7 +30,10 @@ function draw(){
  let r=data[current],pos=visible.indexOf(current),place=places[r.city],l=langs[lang];
  el('count').textContent=(pos+1)+' / '+visible.length;
  el('slide').max=visible.length-1;el('slide').value=pos;el('back').disabled=pos===0;el('next').disabled=pos===visible.length-1;
- el('place').textContent=r.date+' · '+tr(place[2]);set('title',r.title);set('note',r.note);
+ el('place').textContent=r.date+' · '+tr(place[2]);
+ const local=visible.filter(k=>data[k].city===r.city);
+ el('place').textContent+=' · '+tr('Подія у вибірці міста|Событие в выборке города|City event in filter')+' '+(local.indexOf(current)+1)+' / '+local.length;
+ set('title',r.title);set('note',r.note);
  el('links').textContent='';
  if(r.id!=='-')node(el('links'),'a',tr('Документ|Документ|Record')+' · '+r.id,'sources-11.html#'+l+'-'+r.id).className='link';
  if(r.date==='1933')node(el('links'),'a',tr('Музей Голодомору ↗|Музей Голодомора ↗|Holodomor Museum ↗'),'https://holodomormuseum.org.ua/');

@@ -54,6 +54,14 @@ function draw(){
  put('left',r.area==='minsk'?'Місце домовленостей|Место договорённостей|Location of talks':'Географічний орієнтир|Географический ориентир|Geographic reference');
  put('right',r.body==='rd'?'Місце в пресрелізі|Место в пресс-релизе|Press release dateline':'Місце роботи установи|Место работы учреждения|Institution location');
  map('A',r.a);map('B',r.b);
+ const prev51=el('check51');if(prev51)prev51.remove();
+ if(r.id==='S027'){
+ const box=document.createElement('section');box.id='check51';el('links').before(box);
+ add(box,'p',t('Де засідала Рада Безпеки ООН, коли схвалила Комплекс заходів?|Где заседал Совет Безопасности ООН, когда одобрил Комплекс мер?|Where did the UN Security Council meet to endorse the Package of Measures?'));
+ const out=add(box,'p','');out.setAttribute('role','status');
+ for(const k of [r.a,r.b]){
+ const btn=add(box,'button',t(places[k][3]));btn.onclick=()=>{out.textContent=t(k===r.b?'Так. Рада засідала в Нью-Йорку. У Мінську погодили самі заходи.|Да. Совет заседал в Нью-Йорке. В Минске согласовали сами меры.|Yes. The Council met in New York. The measures were agreed in Minsk.':'У Мінську погодили заходи. Знайдіть на карті місце засідання Ради.|В Минске согласовали меры. Найдите на карте место заседания Совета.|The measures were agreed in Minsk. Locate the Council meeting on the map.')}}}
+
  const f=el('links');f.parentElement.querySelectorAll('.locator41').forEach(b=>b.remove());f.textContent='';add(f,'a',t('Джерело ↗|Источник ↗|Source ↗'),r.url).className='link';add(f,'a',t('Картка|Карточка|Record')+' '+r.id,'sources-11.html#'+l+'-'+r.id);{
  const b=add(f.parentElement,'details','');b.className='locator41';
  add(b,'summary',t('Де шукати підтвердження|Где искать подтверждение|Where to look'));

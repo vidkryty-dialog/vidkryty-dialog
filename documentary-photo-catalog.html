@@ -36,9 +36,13 @@ function render(){
  let terms=[id,date,author,name,rights,question,answer,src];
  if((+kind.value&&+kind.value!==cat)||!(match30(id,terms,q.value)||normal30(q.value)===src.toLowerCase()))continue;
  let a=add(main,'article','');a.id=l+'-'+id;if(cat===2)a.className='scan';
- add(a,'b',id+' · '+t(types[cat])+' · '+date);add(a,'h2',t(name));add(a,'p',t(author));add(a,'small','Commons · '+rights);
+ add(a,'b',id+' · '+t(types[cat]));add(a,'h2',t(name));
+ const fields=add(a,'dl','');
+ for(const [label,val] of [['Автор або установа|Автор или учреждение|Creator or institution',t(author)],['Дата за описом|Дата по описанию|Date in description',date],['Умови використання за каталогом|Условия использования по каталогу|Terms listed in catalogue',rights]]){
+ add(fields,'dt',t(label)).style.fontWeight='bold';add(fields,'dd',val).style.margin='0 0 .6em'}
+ add(a,'small',t('Перед використанням звірте ліцензію й авторство на сторінці файлу в Commons.|Перед использованием сверьте лицензию и авторство на странице файла в Commons.|Check the licence and attribution on the Commons file page before reuse.'));
  let d=add(a,'details','');add(d,'summary',t(question));add(d,'p',t(answer));
- let f=add(a,'footer','');add(f,'a',t('Зображення ↗|Изображение ↗|Image ↗'),url).className='link';
+ let f=add(a,'footer','');add(f,'a',t('Файл на Commons ↗|Файл на Commons ↗|File on Commons ↗'),url).className='link';
  add(f,'a',t('Реєстр |Реестр |Registry ')+id,'source-registry-v4.html#'+l+'-'+id);
  add(f,'a',t('Контекст |Контекст |Context ')+src,'sources-11.html#'+l+'-'+src);
  }

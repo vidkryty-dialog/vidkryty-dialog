@@ -50,6 +50,10 @@ function render(){
  for(let f of r.files.length?r.files:r.previous_files)node(node(d,'div',''),r.files.length?'a':'span',f,r.files.length?f:null);
  }else{
  node(a,'p',t(r.note));
+ if(r.id==='S024'){
+ node(a,'p',t('Тут знайдіть шифр A/RES/68/262 і дату ухвалення. У 10.3 відкрийте оригінал і з’ясуйте, що саме сказано про голосування в пункті 5 і до кого звернено пункт 6.|Здесь найдите шифр A/RES/68/262 и дату принятия. В 10.3 откройте оригинал и выясните, что сказано о голосовании в пункте 5 и к кому обращён пункт 6.|Find the symbol A/RES/68/262 and adoption date here. In 10.3 open the original. What does paragraph 5 say about the vote, and whom does paragraph 6 address?'));
+ node(a,'a',t('10.3 · Звірити пункти 5–6|10.3 · Сверить пункты 5–6|10.3 · Check paragraphs 5–6'),'sources-11.html#'+code()+'-S024')}
+
  if(r.locator){
  const b=node(a,'details','');b.className='audit';
  node(b,'summary',t('Де шукати підтвердження|Где искать подтверждение|Where to look'));

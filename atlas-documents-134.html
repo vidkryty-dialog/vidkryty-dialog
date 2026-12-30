@@ -6,7 +6,7 @@ details.locator41{padding:.8em;margin:.8em 0;background:#edf6f4;color:#153747;bo
 <header><b id="level"></b><h1></h1><div id="intro"></div><details id="library30"></details></header>
 <aside><label for="preset" id="pLabel"></label><select id="preset"></select>
 <div id="choose"><div><label for="a" id="la"></label><select id="a"></select></div><div><label for="b" id="lb"></label><select id="b"></select></div></div>
-<button id="swap"></button><div role="status" id="summary"></div><details id="guide"><summary id="prompt"></summary><p id="response"></p></details></aside>
+<button id="swap"></button><div role="status" id="summary"></div><p id="ask51"></p><details id="guide"><summary id="prompt"></summary><p id="response"></p></details></aside>
 <section><article id="A"></article><article id="B"></article></section>
 <aside><b id="how"></b><p id="method"></p><footer id="navlinks"></footer></aside><noscript>Увімкніть JavaScript · Включите JavaScript · Enable JavaScript</noscript>
 <script>
@@ -60,6 +60,7 @@ function draw(){
  panel('A',a);panel('B',b);
  el('summary').textContent=t(places[a.city][3])+' · '+a.date+'  /  '+t(places[b.city][3])+' · '+b.date;
  el('guide').open=false;
+ put('ask51','Чи виконують обидва міста однакову роль? Для кожного назвіть дію, що там відбулася. Тоді відкрийте пояснення.|Одинакова ли роль обоих городов? Для каждого назовите действие, которое там произошло. Затем откройте пояснение.|Do the cities play the same role? Name the action that took place in each city before opening the explanation.');
  put('prompt',j<0?'Що можна перевірити за цією парою?|Что можно проверить по этой паре?|What can you check with this pair?':pairs[j][2]);
  put('response',j<0?'Для обох матеріалів випишіть автора, дату та роль міста. Відкрийте запитання під кожною мапою й зіставте, що підтверджує кожен текст. Збіг місця або дати сам по собі не доводить причинного зв’язку.|Для обоих материалов выпишите автора, дату и роль города. Откройте вопросы под картами и сравните, что подтверждает каждый текст. Совпадение места или даты само по себе не доказывает причинной связи.|List the author, date and role of each city. Open the questions below both maps and compare what each text supports. Sharing a place or date alone does not establish causation.':pairs[j][3])
 }
