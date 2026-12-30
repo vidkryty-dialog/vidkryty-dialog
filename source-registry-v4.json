@@ -2617,8 +2617,8 @@
     "type": "institutional",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "opened",
-    "claim_verification": "not_checked",
-    "status": "reviewed_2026-12-28",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-30",
     "previous_files": [],
     "files": [
       "academic/history-04-en.html",
@@ -2633,7 +2633,15 @@
     "symbol": "",
     "locator": "УІНП · У фрагменті під заголовком знайдіть слова про незалежність УНР. Зіставте їх з описом проголошення республіки в III Універсалі.|В отрывке под заголовком найдите слова о независимости УНР. Сравните с описанием провозглашения республики в III Универсале.|In the excerpt below the heading, locate the declaration of independence of the Ukrainian People’s Republic. Compare it with the proclamation of the republic in the Third Universal.",
     "locator_basis": "Фрагмент документа|Фрагмент документа|Document excerpt",
-    "locator_date": "2026-12-29"
+    "locator_date": "2026-12-29",
+    "review61": "У фрагменті, наведеному УІНП, УНР проголошено самостійною та незалежною державою. Порівняйте цей статус із проголошенням республіки в листопаді 1917 року.|Во фрагменте, приведённом УИНП, УНР провозглашена самостоятельным и независимым государством. Сопоставьте этот статус с провозглашением республики в ноябре 1917 года.|The excerpt reproduced by the Institute declares the Ukrainian People’s Republic an independent state. Compare this status with the proclamation of the republic in November 1917.",
+    "review_reference": "22.01.1918",
+    "review_label61": "IV Універсал · фрагмент|IV Универсал · фрагмент|Fourth Universal · excerpt",
+    "related61": "S555",
+    "review_date": "2026-12-30",
+    "review_language": "uk",
+    "review_url": "https://unr.uinp.gov.ua/documents/listivka-iv-universal-ukrainskoi-tsentralnoi-radi-pro-progoloshennya-nezalezhnosti-ukrainskoi-narodnoi-respubliki-22-sichnya-1918-r",
+    "review_availability": "opened"
   },
   {
     "id": "S130",
@@ -9881,15 +9889,24 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-30",
     "previous_files": [],
     "files": [
       "academic/history-05-en.html",
       "academic/history-05-ru.html",
       "academic/history-05-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "title": "Закон про Голодомор|Закон о Голодоморе|Law on the Holodomor",
+    "review61": "Стаття 1 закону визнає Голодомор 1932–1933 років в Україні геноцидом Українського народу. Дата ухвалення закону позначає час правової оцінки. Для дослідження рішень 1932 року зверніться до тогочасних документів.|Статья 1 закона признаёт Голодомор 1932–1933 годов в Украине геноцидом Украинского народа. Дата принятия закона указывает время правовой оценки. Для изучения решений 1932 года обратитесь к документам того времени.|Article 1 recognizes the Holodomor of 1932–1933 in Ukraine as genocide of the Ukrainian people. The adoption date marks the legal assessment. Consult contemporary records for decisions taken in 1932.",
+    "review_reference": "28.11.2006 · № 376-V",
+    "review_label61": "Закон про Голодомор|Закон о Голодоморе|Law on the Holodomor",
+    "related61": "S556",
+    "review_date": "2026-12-30",
+    "review_language": "uk",
+    "review_url": "https://www.president.gov.ua/documents/376v-5122",
+    "review_availability": "opened"
   },
   {
     "id": "S503",
@@ -10908,8 +10925,8 @@
     "type": "reference",
     "classification_basis": "Historical edition or archival collection",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "record_reviewed",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-30",
     "files": [
       "academic/history-04-en.html",
       "academic/history-04-ru.html",
@@ -10925,7 +10942,15 @@
     "form": "Листівка · цифрова копія|Листовка · цифровая копия|Leaflet · digital copy",
     "locator": "У заголовку УІНП стоїть 20 листопада 1917 року, в описі — 7 листопада. Це дата одного Універсалу за новим і старим стилем відповідно.|В заголовке указано 20 ноября 1917 года, в описании — 7 ноября. Это дата одного Универсала по новому и старому стилю соответственно.|The heading gives 20 November 1917 and the description gives 7 November. These are the Gregorian and Julian dates of the same Universal.",
     "locator_basis": "Опис у каталозі|Описание в каталоге|Catalogue entry",
-    "locator_date": "2026-12-29"
+    "locator_date": "2026-12-29",
+    "review61": "У заголовку листівки УІНП вказує 20 листопада, в описі — 7 листопада за старим стилем. Обидві дати стосуються проголошення Української Народної Республіки.|В заголовке карточки УИНП указано 20 ноября, в описании — 7 ноября по старому стилю. Обе даты относятся к провозглашению Украинской Народной Республики.|The catalogue heading gives 20 November. The description uses 7 November under the old calendar. Both refer to the proclamation of the Ukrainian People’s Republic.",
+    "review_reference": "07 / 20.11.1917",
+    "review_label61": "III Універсал · опис УІНП|III Универсал · описание УИНП|Third Universal · UINP record",
+    "related61": "S129",
+    "review_date": "2026-12-30",
+    "review_language": "uk",
+    "review_url": "https://unr.uinp.gov.ua/documents/listivka-iii-universal-ukrainskoi-tsentralnoi-radi-pro-progoloshennya-ukrainskoi-narodnoi-respubliki-20-listopada-1917-r",
+    "review_availability": "opened"
   },
   {
     "id": "S555",
@@ -10934,8 +10959,8 @@
     "type": "reference",
     "classification_basis": "Historical edition or archival collection",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "record_reviewed",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-30",
     "files": [
       "academic/history-04-en.html",
       "academic/history-04-ru.html",
@@ -10951,7 +10976,15 @@
     "form": "Архівна виставка · Універсал|Архивная выставка · Универсал|Archival exhibition · Universal",
     "locator": "ЦДАВО України · Фонд 1429, опис 1, справа 5, аркуш 5. Архів описує документ від 22 січня 1919 року як машинописний оригінал українською мовою.|ЦГАВО Украины · Фонд 1429, опись 1, дело 5, лист 5. Архив описывает документ от 22 января 1919 года как машинописный оригинал на украинском языке.|Fonds 1429, inventory 1, file 5, folio 5. The archive describes the document of 22 January 1919 as a typewritten original in Ukrainian.",
     "locator_basis": "Опис у каталозі|Описание в каталоге|Catalogue entry",
-    "locator_date": "2026-12-29"
+    "locator_date": "2026-12-29",
+    "review61": "Виставковий опис називає Універсал Директорії про злуку УНР із ЗУНР машинописним оригіналом українською мовою. ЦДАВО України, фонд 1429, опис 1, справа 5, аркуш 5.|В описании выставки Универсал Директории об объединении УНР и ЗУНР назван машинописным оригиналом на украинском языке. ЦГАВО Украины, фонд 1429, опись 1, дело 5, лист 5.|The exhibition describes the Directorate’s proclamation of union as a typewritten original in Ukrainian. The archive lists fonds 1429, inventory 1, file 5, folio 5.",
+    "review_reference": "22.01.1919 · 1429 / 1 / 5 / 5",
+    "review_label61": "Універсал Директорії|Универсал Директории|Universal of the Directorate",
+    "related61": "S129",
+    "review_date": "2026-12-30",
+    "review_language": "uk",
+    "review_url": "https://cdiak.archives.gov.ua/v_do_Dnya_Derzhavnosti.php",
+    "review_availability": "indexed_only"
   },
   {
     "id": "S556",
@@ -10960,8 +10993,8 @@
     "type": "reference",
     "classification_basis": "Historical edition or archival collection",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "record_reviewed",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-30",
     "files": [
       "academic/history-05-en.html",
       "academic/history-05-ru.html",
@@ -10977,7 +11010,15 @@
     "form": "Регіональна постанова · архівна виставка|Региональное постановление · архивная выставка|Regional decision · archival exhibition",
     "locator": "ДАДО · Фонд Р-279, опис 1, справа 697, аркуші 20–21. У підписі до постанови № 22 від 5 грудня 1932 року зазначено орган ухвалення — облвиконком.|Фонд Р-279, опись 1, дело 697, листы 20–21. В подписи к постановлению № 22 от 5 декабря 1932 года указан принявший его орган — облисполком.|Fonds Р-279, inventory 1, file 697, folios 20–21. The caption identifies the regional executive committee as the body that adopted resolution 22 on 5 December 1932.",
     "locator_basis": "Опис у каталозі|Описание в каталоге|Catalogue entry",
-    "locator_date": "2026-12-29"
+    "locator_date": "2026-12-29",
+    "review61": "В описі Державного архіву Донецької області вказано постанову про занесення на «чорну дошку». Фонд Р-279, опис 1, справа 697, аркуші 20–21. За цим описом не можна встановити масштаби виконання рішення.|В описании Государственного архива Донецкой области указано постановление о занесении на «чёрную доску». Фонд Р-279, опись 1, дело 697, листы 20–21. По описанию нельзя установить масштаб исполнения решения.|The Donetsk regional archive lists a blacklisting resolution in fonds Р-279, inventory 1, file 697, folios 20–21. The catalogue entry alone cannot establish how widely it was enforced.",
+    "review_reference": "05.12.1932 · № 22",
+    "review_label61": "Постанова облвиконкому|Постановление облисполкома|Regional executive committee resolution",
+    "related61": "S502",
+    "review_date": "2026-12-30",
+    "review_language": "uk",
+    "review_url": "https://dn.archives.gov.ua/vystavka-onlajn-do-90-yi-richnyczi-golodomoru-1932-1933-rr-genoczydu-ukrayinskogo-narodu/",
+    "review_availability": "indexed_only"
   },
   {
     "id": "S557",
@@ -11261,13 +11302,22 @@
     "type": "reference",
     "classification_basis": "Wikimedia Commons file description",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-30",
     "files": [
       "documentary-photo-catalog.html"
     ],
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "title": "IV Універсал · опис зображення|IV Универсал · описание изображения|Fourth Universal · image metadata",
+    "review61": "Опис файлу на Commons подає 9 січня за старим стилем і 22 січня за новим. Це датування документа. Час завантаження цифрової копії вказано окремо.|Описание файла на Commons указывает 9 января по старому стилю и 22 января по новому. Это датировка документа. Время загрузки цифровой копии указано отдельно.|The Commons file description gives 9 January under the old calendar and 22 January under the new one. The file upload history concerns the digital copy.",
+    "review_reference": "09 / 22.01.1918",
+    "review_label61": "IV Універсал · опис зображення|IV Универсал · описание изображения|Fourth Universal · image metadata",
+    "related61": "S129",
+    "review_date": "2026-12-30",
+    "review_language": "uk",
+    "review_url": "https://commons.wikimedia.org/wiki/File:IV_%D0%A3%D0%BD%D1%96%D0%B2%D0%B5%D1%80%D1%81%D0%B0%D0%BB_%D0%A3%D0%A6%D0%A0.jpg",
+    "review_availability": "opened"
   },
   {
     "id": "S574",
@@ -12869,13 +12919,13 @@
   {
     "id": "S665",
     "url": "https://www.uinp.gov.ua/pres-centr/novyny/gibrydni-viyny-rosiyi-istoriya-yaka-povtoryuyetsya",
-    "title": "УІНП · Київ, лютий 1918|УИНП · Киев, февраль 1918|UINP · Kyiv, February 1918",
+    "title": "Переговори про автономію|Переговоры об автономии|Negotiations on autonomy",
     "host": "www.uinp.gov.ua",
     "type": "institutional",
     "classification_basis": "History exercises",
     "availability": "indexed_only",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-30",
     "files": [
       "academic/history-04-uk.html",
       "academic/history-04-ru.html",
@@ -12883,7 +12933,15 @@
     ],
     "previous_files": [],
     "collection": "",
-    "topics": []
+    "topics": [],
+    "review61": "За оглядом УІНП, після I Універсалу Центральна Рада й Тимчасовий уряд вели переговори. УЦР погодилася відкласти законодавче затвердження автономії до Установчих зборів.|По обзору УИНП, после I Универсала Центральная Рада и Временное правительство вели переговоры. Рада согласилась отложить законодательное утверждение автономии до Учредительного собрания.|The Institute’s account describes negotiations following the First Universal. The Central Rada agreed to defer legislative approval of autonomy until the Constituent Assembly.",
+    "review_reference": "1917 · I–II",
+    "review_label61": "Переговори про автономію|Переговоры об автономии|Negotiations on autonomy",
+    "related61": "S554",
+    "review_date": "2026-12-30",
+    "review_language": "uk",
+    "review_url": "https://www.uinp.gov.ua/pres-centr/novyny/gibrydni-viyny-rosiyi-istoriya-yaka-povtoryuyetsya",
+    "review_availability": "opened"
   },
   {
     "id": "S666",
