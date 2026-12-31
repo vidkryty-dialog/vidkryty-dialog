@@ -5301,8 +5301,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-31",
     "previous_files": [],
     "files": [
       "academic/media-01-en.html",
@@ -5313,7 +5313,18 @@
     "collection": "",
     "topics": [
       "media"
-    ]
+    ],
+    "note76": "В експерименті 1 вчені перевіряли, як заголовок із другорядною деталлю впливає на пам’ять і висновки читачів.|В эксперименте 1 учёные проверяли, как заголовок со второстепенной деталью влияет на память и выводы читателей.|Experiment 1 tested how headlines emphasizing secondary details affected readers’ memory and reasoning.",
+    "label76": "Ecker et al. · 2014 · Abstract",
+    "section76": "7",
+    "url76": "https://pubmed.ncbi.nlm.nih.gov/25347407/",
+    "title": "Ecker et al. · 2014 · Abstract|Ecker et al. · 2014 · Abstract|Ecker et al. · 2014 · Abstract",
+    "review_reference": "Ecker et al. · 2014 · Abstract",
+    "review_date": "2026-12-31",
+    "review_language": "en",
+    "review_url": "https://pubmed.ncbi.nlm.nih.gov/25347407/",
+    "review_availability": "opened",
+    "page76": "01"
   },
   {
     "id": "S237",
@@ -5437,8 +5448,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-31",
     "previous_files": [],
     "files": [
       "academic/media-04-en.html",
@@ -5448,7 +5459,18 @@
     "collection": "",
     "topics": [
       "media"
-    ]
+    ],
+    "note76": "В анотації зазначено 182 дослідження, 366 оцінок ефекту й 31 184 учасники. Кілька оцінок можуть походити з однієї вибірки.|В аннотации указаны 182 исследования, 366 оценок эффекта и 31 184 участника. Несколько оценок могут относиться к одной выборке.|The abstract reports 182 studies, 366 effect sizes and 31,184 participants. Multiple estimates may come from one sample.",
+    "label76": "Ye et al. · 2026 · Abstract",
+    "section76": "7",
+    "url76": "https://pubmed.ncbi.nlm.nih.gov/41760614/",
+    "title": "Ye et al. · 2026 · Abstract|Ye et al. · 2026 · Abstract|Ye et al. · 2026 · Abstract",
+    "review_reference": "Ye et al. · 2026 · Abstract",
+    "review_date": "2026-12-31",
+    "review_language": "en",
+    "review_url": "https://pubmed.ncbi.nlm.nih.gov/41760614/",
+    "review_availability": "opened",
+    "page76": "04"
   },
   {
     "id": "S243",
@@ -6409,8 +6431,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-31",
     "previous_files": [],
     "files": [
       "academic/media-02-en.html",
@@ -6420,7 +6442,18 @@
     "collection": "",
     "topics": [
       "media"
-    ]
+    ],
+    "note76": "Автори вивчали реакцію уряду США приблизно на 5 000 стихійних лих у 1968–2002 роках. Це кількість подій, а не репортажів.|Авторы изучали реакцию правительства США примерно на 5 000 стихийных бедствий в 1968–2002 годах. Это число событий, а не репортажей.|The authors studied the US government response to about 5,000 natural disasters in 1968–2002. The count refers to events, not news reports.",
+    "label76": "Eisensee & Strömberg · 2007 · p. 1",
+    "section76": "8",
+    "url76": "https://igier.unibocconi.eu/sites/default/files/media/attach/Stromberg_180407.pdf#page=1",
+    "title": "Eisensee & Strömberg · 2007 · p. 1|Eisensee & Strömberg · 2007 · p. 1|Eisensee & Strömberg · 2007 · p. 1",
+    "review_reference": "Eisensee & Strömberg · 2007 · p. 1",
+    "review_date": "2026-12-31",
+    "review_language": "en",
+    "review_url": "https://igier.unibocconi.eu/sites/default/files/media/attach/Stromberg_180407.pdf#page=1",
+    "review_availability": "opened",
+    "page76": "02"
   },
   {
     "id": "S287",
@@ -6948,8 +6981,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-31",
     "previous_files": [],
     "files": [
       "academic/media-03-en.html",
@@ -6959,7 +6992,18 @@
     "collection": "",
     "topics": [
       "media"
-    ]
+    ],
+    "note76": "У моделі й реальних мережах структура зв’язків може робити рідкісну ознаку поширеною серед знайомих. Приклад із маршрутами створено для заняття.|В модели и реальных сетях структура связей может делать редкий признак распространённым среди знакомых. Пример с маршрутами придуман для занятия.|In model and real networks, connections can make a rare trait common among immediate contacts. The route example was devised for this lesson.",
+    "label76": "Lerman, Yan & Wu · 2016",
+    "section76": "4",
+    "url76": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0147617",
+    "title": "Lerman, Yan & Wu · 2016|Lerman, Yan & Wu · 2016|Lerman, Yan & Wu · 2016",
+    "review_reference": "Lerman, Yan & Wu · 2016",
+    "review_date": "2026-12-31",
+    "review_language": "en",
+    "review_url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0147617",
+    "review_availability": "opened",
+    "page76": "03"
   },
   {
     "id": "S312",
