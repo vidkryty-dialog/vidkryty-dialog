@@ -4087,8 +4087,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-31",
     "previous_files": [],
     "files": [
       "propaganda-12-04.html"
@@ -4096,7 +4096,18 @@
     "collection": "",
     "topics": [
       "media"
-    ]
+    ],
+    "note79": "У даних CIVED 1999 року відкритість обговорення пов’язана з громадянськими знаннями та наміром голосувати поінформовано. Фактичну явку за наміром визначити неможливо.|В данных CIVED 1999 года открытость обсуждения связана с гражданскими знаниями и намерением голосовать осознанно. По намерению нельзя установить фактическую явку.|In the 1999 CIVED data, open discussion was associated with civic knowledge and intentions to be an informed voter. Intention alone cannot establish turnout.",
+    "label79": "Campbell · 2008 · Abstract",
+    "section79": "6",
+    "url79": "https://link.springer.com/article/10.1007/s11109-008-9063-z",
+    "title": "Campbell · 2008 · Abstract|Campbell · 2008 · Abstract|Campbell · 2008 · Abstract",
+    "review_reference": "Campbell · 2008 · Abstract",
+    "review_date": "2026-12-31",
+    "review_language": "en",
+    "review_url": "https://link.springer.com/article/10.1007/s11109-008-9063-z",
+    "review_availability": "opened",
+    "page79": "04"
   },
   {
     "id": "S182",
@@ -5021,8 +5032,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-31",
     "previous_files": [],
     "files": [
       "propaganda-12-03.html"
@@ -5030,7 +5041,18 @@
     "collection": "",
     "topics": [
       "media"
-    ]
+    ],
+    "note79": "У Руанді дві групи слухали різні радіосеріали. Дослідниця зафіксувала зміни у сприйнятті норм і поведінці. Особисті переконання змінилися мало.|В Руанде две группы слушали разные радиосериалы. Исследовательница отметила изменения в восприятии норм и поведении. Личные убеждения изменились мало.|In Rwanda the groups listened to different radio dramas. Perceived norms and behaviour changed, with little change in personal beliefs.",
+    "label79": "Paluck · 2009 · Abstract",
+    "section79": "10",
+    "url79": "https://pubmed.ncbi.nlm.nih.gov/19254104/",
+    "title": "Paluck · 2009 · Abstract|Paluck · 2009 · Abstract|Paluck · 2009 · Abstract",
+    "review_reference": "Paluck · 2009 · Abstract",
+    "review_date": "2026-12-31",
+    "review_language": "en",
+    "review_url": "https://pubmed.ncbi.nlm.nih.gov/19254104/",
+    "review_availability": "opened",
+    "page79": "03"
   },
   {
     "id": "S224",
@@ -6153,8 +6175,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-31",
     "previous_files": [],
     "files": [
       "propaganda-12-01.html"
@@ -6162,7 +6184,18 @@
     "collection": "",
     "topics": [
       "media"
-    ]
+    ],
+    "note79": "У дослідженій місцевості частки голосів становили 22 % і 27 %. За поліпшення якості прийому на одне стандартне відхилення оцінки становили +1,2 та +1,1 відсоткового пункту відповідно.|В изученной местности доли голосов составили 22 % и 27 %. При улучшении приёма на одно стандартное отклонение оценки составили +1,2 и +1,1 процентного пункта соответственно.|Vote shares in the study area were 22% and 27%. A one-standard-deviation improvement in reception was associated with increases of 1.2 and 1.1 percentage points respectively.",
+    "label79": "Peisakhin & Rozenas · 2018",
+    "section79": "9",
+    "url79": "https://onlinelibrary.wiley.com/doi/full/10.1111/ajps.12355",
+    "title": "Peisakhin & Rozenas · 2018|Peisakhin & Rozenas · 2018|Peisakhin & Rozenas · 2018",
+    "review_reference": "Peisakhin & Rozenas · 2018",
+    "review_date": "2026-12-31",
+    "review_language": "en",
+    "review_url": "https://onlinelibrary.wiley.com/doi/full/10.1111/ajps.12355",
+    "review_availability": "opened",
+    "page79": "01"
   },
   {
     "id": "S272",
@@ -7363,8 +7396,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-31",
     "previous_files": [],
     "files": [
       "propaganda-12-02.html"
@@ -7372,7 +7405,18 @@
     "collection": "",
     "topics": [
       "media"
-    ]
+    ],
+    "note79": "Докладне попередження зменшило використання відкликаної інформації у подальших висновках. Частина впливу збереглася.|Подробное предупреждение уменьшило использование отозванной информации в последующих выводах. Часть влияния сохранилась.|A specific warning reduced reliance on retracted information in later reasoning. Some influence persisted.",
+    "label79": "Ecker, Lewandowsky & Tang · 2010 · Abstract",
+    "section79": "8",
+    "url79": "https://link.springer.com/article/10.3758/MC.38.8.1087",
+    "title": "Ecker, Lewandowsky & Tang · 2010 · Abstract|Ecker, Lewandowsky & Tang · 2010 · Abstract|Ecker, Lewandowsky & Tang · 2010 · Abstract",
+    "review_reference": "Ecker, Lewandowsky & Tang · 2010 · Abstract",
+    "review_date": "2026-12-31",
+    "review_language": "en",
+    "review_url": "https://link.springer.com/article/10.3758/MC.38.8.1087",
+    "review_availability": "opened",
+    "page79": "02"
   },
   {
     "id": "S327",
