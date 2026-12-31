@@ -4038,8 +4038,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-31",
     "previous_files": [],
     "files": [
       "academic/media-05-en.html",
@@ -4049,7 +4049,18 @@
     "collection": "",
     "topics": [
       "media"
-    ]
+    ],
+    "note77": "Огляд охопив 75 праць. Відношення часток сприятливих для виробника результатів щодо ефективності становило 1,27, а сприятливих висновків авторів — 1,34.|Обзор охватил 75 работ. Отношение долей благоприятных для производителя результатов по эффективности составило 1,27, а благоприятных выводов авторов — 1,34.|The review included 75 papers. The risk ratio was 1.27 for favourable efficacy results and 1.34 for favourable author conclusions.",
+    "label77": "Lundh et al. · 2018 · Abstract",
+    "section77": "7",
+    "url77": "https://pubmed.ncbi.nlm.nih.gov/30132025/",
+    "title": "Lundh et al. · 2018 · Abstract|Lundh et al. · 2018 · Abstract|Lundh et al. · 2018 · Abstract",
+    "review_reference": "Lundh et al. · 2018 · Abstract",
+    "review_date": "2026-12-31",
+    "review_language": "en",
+    "review_url": "https://pubmed.ncbi.nlm.nih.gov/30132025/",
+    "review_availability": "search_excerpt",
+    "page77": "05"
   },
   {
     "id": "S180",
@@ -5479,8 +5490,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-31",
     "previous_files": [],
     "files": [
       "academic/media-07-en.html",
@@ -5490,7 +5501,18 @@
     "collection": "",
     "topics": [
       "media"
-    ]
+    ],
+    "note77": "В Іспанії автори спостерігали менше колективних звинувачень на адресу мусульман порівняно з контрольною групою через місяць і через рік. Ці строки стосуються саме цього дослідження.|В Испании авторы наблюдали меньше коллективных обвинений в адрес мусульман по сравнению с контрольной группой через месяц и через год. Эти сроки относятся к данному исследованию.|In Spain, the authors found less collective blame of Muslims relative to a control group after one month and one year. These follow-up periods refer to this specific study.",
+    "label77": "Bruneau et al. · 2020 · Abstract",
+    "section77": "5",
+    "url77": "https://pubmed.ncbi.nlm.nih.gov/31591519/",
+    "title": "Bruneau et al. · 2020 · Abstract|Bruneau et al. · 2020 · Abstract|Bruneau et al. · 2020 · Abstract",
+    "review_reference": "Bruneau et al. · 2020 · Abstract",
+    "review_date": "2026-12-31",
+    "review_language": "en",
+    "review_url": "https://pubmed.ncbi.nlm.nih.gov/31591519/",
+    "review_availability": "search_excerpt",
+    "page77": "07"
   },
   {
     "id": "S244",
@@ -6366,8 +6388,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-31",
     "previous_files": [],
     "files": [
       "academic/media-06-en.html",
@@ -6377,7 +6399,18 @@
     "collection": "",
     "topics": [
       "media"
-    ]
+    ],
+    "note77": "У восьми дослідженнях даних зі США автори аналізували посилання й дописи. У двох експериментах загалом взяли участь 1 475 людей.|В восьми исследованиях данных из США авторы анализировали ссылки и публикации. В двух экспериментах участвовали в общей сложности 1 475 человек.|Eight studies analysed US data on links and posts. Two behavioural experiments involved 1,475 participants in total.",
+    "label77": "McLoughlin et al. · 2024 · Abstract",
+    "section77": "6",
+    "url77": "https://pubmed.ncbi.nlm.nih.gov/39607912/",
+    "title": "McLoughlin et al. · 2024 · Abstract|McLoughlin et al. · 2024 · Abstract|McLoughlin et al. · 2024 · Abstract",
+    "review_reference": "McLoughlin et al. · 2024 · Abstract",
+    "review_date": "2026-12-31",
+    "review_language": "en",
+    "review_url": "https://pubmed.ncbi.nlm.nih.gov/39607912/",
+    "review_availability": "opened",
+    "page77": "06"
   },
   {
     "id": "S284",
@@ -9013,15 +9046,26 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-31",
     "previous_files": [],
     "files": [
       "academic/media-08-en.html",
       "academic/media-08-ru.html",
       "academic/media-08-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "note77": "Підписи датовано 7 травня 1945 року, 02:41. Пункт 2 визначає час припинення активних бойових дій 8 травня о 23:01 за центральноєвропейським часом.|Подписи датированы 7 мая 1945 года, 02:41. Пункт 2 предписывает прекратить активные боевые действия 8 мая в 23:01 по центральноевропейскому времени.|The signature block records 02:41 on 7 May 1945. Paragraph 2 orders active operations to cease at 23:01 Central European time on 8 May.",
+    "label77": "US National Archives · Reims · § 2",
+    "section77": "5",
+    "url77": "https://www.archives.gov/milestone-documents/surrender-of-germany",
+    "title": "US National Archives · Reims · § 2|US National Archives · Reims · § 2|US National Archives · Reims · § 2",
+    "review_reference": "US National Archives · Reims · § 2",
+    "review_date": "2026-12-31",
+    "review_language": "en",
+    "review_url": "https://www.archives.gov/milestone-documents/surrender-of-germany",
+    "review_availability": "opened",
+    "page77": "08"
   },
   {
     "id": "S423",
