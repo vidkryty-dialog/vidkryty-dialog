@@ -8009,7 +8009,11 @@
     "review_date": "2026-12-30",
     "review_language": "en",
     "review_url": "https://ilostat.ilo.org/data/snapshots/unemployment-rate/",
-    "review_availability": "opened"
+    "review_availability": "opened",
+    "note71": "Робоча сила охоплює зайнятих і безробітних. Саме від цієї суми обчислюють відсоток безробітних.|Рабочая сила включает занятых и безработных. Именно от этой суммы рассчитывают процент безработных.|The labour force comprises employed and unemployed people. This sum is the denominator for the unemployment rate.",
+    "label71": "ILOSTAT · Unemployment rate",
+    "section71": 8,
+    "url71": "https://ilostat.ilo.org/data/snapshots/unemployment-rate/"
   },
   {
     "id": "S371",
@@ -8633,7 +8637,11 @@
     "review_date": "2026-12-30",
     "review_language": "en",
     "review_url": "https://ukraine.ohchr.org/en/2025-deadliest-year-for-civilians-in-Ukraine-since-2022-UN-human-rights-monitors-find",
-    "review_availability": "opened"
+    "review_availability": "opened",
+    "note71": "У 2025 році місія підтвердила загибель 2 514 цивільних і поранення 12 142 в Україні. Показник зростання на 31 % стосується обох груп разом порівняно з 2024 роком.|За 2025 год миссия подтвердила гибель 2 514 гражданских и ранения 12 142 в Украине. Рост на 31 % относится к обеим группам вместе по сравнению с 2024 годом.|The mission verified 2,514 civilians killed and 12,142 injured in Ukraine in 2025. The 31% increase from 2024 refers to the combined count.",
+    "label71": "UN HRMMU · 12.01.2026",
+    "section71": 3,
+    "url71": "https://ukraine.ohchr.org/en/2025-deadliest-year-for-civilians-in-Ukraine-since-2022-UN-human-rights-monitors-find"
   },
   {
     "id": "S406",
@@ -12803,16 +12811,26 @@
     "host": "cdn.who.int",
     "type": "institutional",
     "classification_basis": "Publication host, block IV",
-    "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "availability": "opened",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-31",
     "files": [
       "academic/economy-04-en.html",
       "academic/economy-04-ru.html",
       "academic/economy-04-uk.html"
     ],
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "note71": "Надлишкова смертність — різниця між фактичною й очікуваною кількістю смертей. Документ ВООЗ про COVID-19 пояснює метод. Він не містить оцінки смертності через війну в Україні.|Избыточная смертность — разность фактического и ожидаемого числа смертей. Документ ВОЗ о COVID-19 объясняет метод. В нём нет оценки смертности из-за войны в Украине.|Excess mortality is the difference between observed and expected deaths. This WHO document on COVID-19 explains the method. It does not estimate deaths from the war in Ukraine.",
+    "label71": "WHO · Excess mortality",
+    "section71": 3,
+    "url71": "https://cdn.who.int/media/docs/default-source/world-health-data-platform/covid-19-excessmortality/who_methods_for_estimating_the_excess_mortality_associated_with_the_covid-19_pandemic.pdf#page=3",
+    "title": "WHO · Excess mortality|WHO · Excess mortality|WHO · Excess mortality",
+    "review_reference": "WHO · Excess mortality",
+    "review_date": "2026-12-31",
+    "review_language": "en",
+    "review_url": "https://cdn.who.int/media/docs/default-source/world-health-data-platform/covid-19-excessmortality/who_methods_for_estimating_the_excess_mortality_associated_with_the_covid-19_pandemic.pdf#page=3",
+    "review_availability": "opened"
   },
   {
     "id": "S615",
@@ -12991,16 +13009,26 @@
     "host": "dtm.iom.int",
     "type": "institutional",
     "classification_basis": "Publication host, block IV",
-    "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "availability": "unconfirmed",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-31",
     "files": [
       "academic/economy-04-en.html",
       "academic/economy-04-ru.html",
       "academic/economy-04-uk.html"
     ],
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "note71": "У грудні 2025 року МОМ оцінювала кількість внутрішньо переміщених осіб у 3 712 000, а тих, хто повернувся до звичного місця проживання, у 4 405 000. Опитування тривало з 15 жовтня до 22 грудня.|В декабре 2025 года МОМ оценивала число внутренне перемещённых лиц в 3 712 000, а вернувшихся к обычному месту жительства в 4 405 000. Опрос проходил с 15 октября по 22 декабря.|IOM estimated 3,712,000 internally displaced people and 4,405,000 returnees in December 2025. The survey ran from 15 October to 22 December.",
+    "label71": "IOM · Ukraine Internal Displacement Report · January 2026",
+    "section71": 4,
+    "url71": "https://dtm.iom.int/sites/g/files/tmzbdl1461/files/reports/IOM_UKR_Internal%20Displacement%20Report_GPS%20R22_January_2026_0.pdf?iframe=true#page=3",
+    "title": "IOM · Ukraine Internal Displacement Report · January 2026|IOM · Ukraine Internal Displacement Report · January 2026|IOM · Ukraine Internal Displacement Report · January 2026",
+    "review_reference": "IOM · Ukraine Internal Displacement Report · January 2026",
+    "review_date": "2026-12-31",
+    "review_language": "en",
+    "review_url": "https://dtm.iom.int/sites/g/files/tmzbdl1461/files/reports/IOM_UKR_Internal%20Displacement%20Report_GPS%20R22_January_2026_0.pdf?iframe=true#page=3",
+    "review_availability": "opened"
   },
   {
     "id": "S625",
@@ -13042,16 +13070,26 @@
     "host": "ec.europa.eu",
     "type": "institutional",
     "classification_basis": "Publication host, block IV",
-    "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "availability": "opened",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-31",
     "files": [
       "academic/economy-04-en.html",
       "academic/economy-04-ru.html",
       "academic/economy-04-uk.html"
     ],
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "note71": "До чисельності на початок року додають народження та сальдо міграції й віднімають смерті. Результат стосується початку наступного року.|К численности на начало года прибавляют рождения и сальдо миграции и вычитают смерти. Результат относится к началу следующего года.|Add births and net migration to the opening population and subtract deaths to obtain the population at the start of the next year.",
+    "label71": "Eurostat · DEMOBAL · PDF 13",
+    "section71": 2,
+    "url71": "https://ec.europa.eu/eurostat/documents/3859598/23260479/KS-01-26-011-EN-N.pdf/88c6a29b-9346-c9c0-b92a-1883473c265d?download=true&t=1773941683844&version=1.0#page=13",
+    "title": "Eurostat · DEMOBAL · PDF 13|Eurostat · DEMOBAL · PDF 13|Eurostat · DEMOBAL · PDF 13",
+    "review_reference": "Eurostat · DEMOBAL · PDF 13",
+    "review_date": "2026-12-31",
+    "review_language": "en",
+    "review_url": "https://ec.europa.eu/eurostat/documents/3859598/23260479/KS-01-26-011-EN-N.pdf/88c6a29b-9346-c9c0-b92a-1883473c265d?download=true&t=1773941683844&version=1.0#page=13",
+    "review_availability": "opened"
   },
   {
     "id": "S628",
@@ -13059,16 +13097,26 @@
     "host": "ec.europa.eu",
     "type": "institutional",
     "classification_basis": "Publication host, block IV",
-    "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "availability": "opened",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-31",
     "files": [
       "academic/economy-04-en.html",
       "academic/economy-04-ru.html",
       "academic/economy-04-uk.html"
     ],
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "note71": "У Німеччині перебували 1 250 620 отримувачів тимчасового захисту з України. Найбільше на тисячу жителів було в Чехії — 36,0. Середній показник ЄС — 9,7.|В Германии находились 1 250 620 получателей временной защиты из Украины. Больше всего на тысячу жителей было в Чехии — 36,0. Показатель ЕС — 9,7.|Germany hosted 1,250,620 temporary protection beneficiaries from Ukraine. Czechia had the highest rate at 36.0 per thousand residents, compared with 9.7 across the EU.",
+    "label71": "Eurostat · 31.12.2025",
+    "section71": 5,
+    "url71": "https://ec.europa.eu/eurostat/en/web/products-eurostat-news/w/ddn-20260210-1",
+    "title": "Eurostat · 31.12.2025|Eurostat · 31.12.2025|Eurostat · 31.12.2025",
+    "review_reference": "Eurostat · 31.12.2025",
+    "review_date": "2026-12-31",
+    "review_language": "en",
+    "review_url": "https://ec.europa.eu/eurostat/en/web/products-eurostat-news/w/ddn-20260210-1",
+    "review_availability": "opened"
   },
   {
     "id": "S629",
@@ -13093,16 +13141,26 @@
     "host": "humancapital.worldbank.org",
     "type": "institutional",
     "classification_basis": "Publication host, block IV",
-    "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "availability": "opened",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-31",
     "files": [
       "academic/economy-04-en.html",
       "academic/economy-04-ru.html",
       "academic/economy-04-uk.html"
     ],
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "note71": "Світовий банк включає до людського капіталу знання, навички та здоров’я, які люди набувають протягом життя.|Всемирный банк включает в человеческий капитал знания, навыки и здоровье, которые люди приобретают на протяжении жизни.|The World Bank defines human capital in terms of the knowledge, skills and health people accumulate throughout life.",
+    "label71": "World Bank · Human Capital",
+    "section71": 9,
+    "url71": "https://humancapital.worldbank.org/en/about",
+    "title": "World Bank · Human Capital|World Bank · Human Capital|World Bank · Human Capital",
+    "review_reference": "World Bank · Human Capital",
+    "review_date": "2026-12-31",
+    "review_language": "en",
+    "review_url": "https://humancapital.worldbank.org/en/about",
+    "review_availability": "opened"
   },
   {
     "id": "S631",
@@ -13206,7 +13264,11 @@
     "review_date": "2026-12-30",
     "review_language": "en",
     "review_url": "https://www.bofit.fi/en/monitoring/weekly/2024/vw202431_2/",
-    "review_availability": "opened"
+    "review_availability": "opened",
+    "note71": "Безробіття в РФ становило 4,3 % у січні 2022 року і 2,9 % у січні 2024 року. Огляд розглядає одночасні зміни попиту на працю й доступності працівників.|Безработица в РФ составляла 4,3 % в январе 2022 года и 2,9 % в январе 2024 года. Обзор рассматривает одновременные изменения спроса на труд и доступности работников.|Russian unemployment stood at 4.3% in January 2022 and 2.9% in January 2024. The review discusses concurrent changes in labour demand and worker availability.",
+    "label71": "BOFIT · 31/2024",
+    "section71": 8,
+    "url71": "https://www.bofit.fi/en/monitoring/weekly/2024/vw202431_2/"
   },
   {
     "id": "S636",
@@ -13421,16 +13483,26 @@
     "host": "www.un.org",
     "type": "institutional",
     "classification_basis": "Publication host, block IV",
-    "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "availability": "unconfirmed",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-31",
     "files": [
       "academic/economy-04-en.html",
       "academic/economy-04-ru.html",
       "academic/economy-04-uk.html"
     ],
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "note71": "Сумарний коефіцієнт народжуваності узагальнює вікові показники. Його тлумачення передбачає збереження цих показників протягом репродуктивного періоду.|Суммарный коэффициент рождаемости обобщает возрастные показатели. Его интерпретация предполагает сохранение этих показателей на протяжении репродуктивного периода.|The total fertility rate combines age-specific rates. Its interpretation assumes those rates persist throughout the reproductive years.",
+    "label71": "UNdata · Total fertility rate",
+    "section71": 6,
+    "url71": "https://data.un.org/Glossary.aspx?q=Total+fertility+rate",
+    "title": "UNdata · Total fertility rate|UNdata · Total fertility rate|UNdata · Total fertility rate",
+    "review_reference": "UNdata · Total fertility rate",
+    "review_date": "2026-12-31",
+    "review_language": "en",
+    "review_url": "https://data.un.org/Glossary.aspx?q=Total+fertility+rate",
+    "review_availability": "opened"
   },
   {
     "id": "S648",
@@ -13438,16 +13510,26 @@
     "host": "www.unicef.org",
     "type": "institutional",
     "classification_basis": "Publication host, block IV",
-    "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "availability": "opened",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-31",
     "files": [
       "academic/economy-04-en.html",
       "academic/economy-04-ru.html",
       "academic/economy-04-uk.html"
     ],
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "note71": "Репортаж із Харківщини описує підготовку до очних занять, зокрема під землею. Для оцінки зміни успішності потрібні окремі дані.|Репортаж из Харьковской области описывает подготовку к очным занятиям, в том числе под землёй. Для оценки изменений успеваемости нужны отдельные данные.|The story describes preparations for in-person classes in Kharkiv region, including underground classrooms. Assessing changes in learning outcomes requires separate data.",
+    "label71": "UNICEF · 29.08.2025",
+    "section71": 10,
+    "url71": "https://www.unicef.org/ukraine/en/stories/real-desk-real-blackboard-real-joy",
+    "title": "UNICEF · 29.08.2025|UNICEF · 29.08.2025|UNICEF · 29.08.2025",
+    "review_reference": "UNICEF · 29.08.2025",
+    "review_date": "2026-12-31",
+    "review_language": "en",
+    "review_url": "https://www.unicef.org/ukraine/en/stories/real-desk-real-blackboard-real-joy",
+    "review_availability": "opened"
   },
   {
     "id": "S649",
