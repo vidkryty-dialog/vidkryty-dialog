@@ -3347,13 +3347,24 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-31",
     "previous_files": [],
     "files": [
       "propaganda-12-13.html"
     ],
-    "collection": ""
+    "collection": "",
+    "note82": "Для повної перевірки походження кожного складника зображення потрібні його власні дані. Запис про готовий файл може містити лише відомості про попередню перевірку складників.|Для полной проверки происхождения каждого компонента изображения нужны его собственные данные. Запись о готовом файле может содержать лишь сведения о предыдущей проверке компонентов.|Verifying the full provenance of each component requires its own data. The final file may only record that the components were previously checked.",
+    "label82": "C2PA · FAQs · Content Credentials",
+    "section82": "8",
+    "url82": "https://c2pa.org/faqs/",
+    "title": "C2PA · FAQs · Content Credentials|C2PA · FAQs · Content Credentials|C2PA · FAQs · Content Credentials",
+    "review_reference": "C2PA · FAQs · Content Credentials",
+    "review_date": "2026-12-31",
+    "review_language": "en",
+    "review_url": "https://c2pa.org/faqs/",
+    "review_availability": "opened",
+    "page82": "13"
   },
   {
     "id": "S147",
@@ -3456,8 +3467,8 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-31",
     "previous_files": [],
     "files": [
       "academic/media-01-en.html",
@@ -3469,7 +3480,18 @@
       "propaganda-12-16.html",
       "war-justification-v4.html"
     ],
-    "collection": ""
+    "collection": "",
+    "note82": "Зі 193 держав 141 проголосувала за, 5 проти, 35 утрималися і 12 не голосували. У записі ООН дві останні категорії подано окремо.|Из 193 государств 141 проголосовало за, 5 против, 35 воздержались и 12 не голосовали. В записи ООН последние две категории указаны отдельно.|Of 193 states, 141 voted in favour, 5 against, 35 abstained and 12 did not vote. The UN record lists the last two categories separately.",
+    "label82": "UN Digital Library · A/RES/ES-11/1 · 02.03.2022",
+    "section82": "6",
+    "url82": "https://digitallibrary.un.org/record/3959039?ln=en",
+    "title": "UN Digital Library · A/RES/ES-11/1 · 02.03.2022|UN Digital Library · A/RES/ES-11/1 · 02.03.2022|UN Digital Library · A/RES/ES-11/1 · 02.03.2022",
+    "review_reference": "UN Digital Library · A/RES/ES-11/1 · 02.03.2022",
+    "review_date": "2026-12-31",
+    "review_language": "en",
+    "review_url": "https://digitallibrary.un.org/record/3959039?ln=en",
+    "review_availability": "search_excerpt",
+    "page82": "16"
   },
   {
     "id": "S153",
@@ -3493,13 +3515,24 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-31",
     "previous_files": [],
     "files": [
       "propaganda-12-17.html"
     ],
-    "collection": ""
+    "collection": "",
+    "note83": "Проєкт S/2022/155 отримав 11 голосів за, один проти й три утримання. Голова пояснив, що проєкт не ухвалено через голос проти постійного члена Ради Безпеки.|За проект S/2022/155 подано 11 голосов, против один, трое воздержались. Председатель объяснил, что проект не принят из-за голоса против постоянного члена Совета Безопасности.|Draft S/2022/155 received 11 votes in favour, one against and three abstentions. The President attributed its non-adoption to a negative vote by a permanent member.",
+    "label83": "UN · S/PV.8979 · p. 6",
+    "section83": "3",
+    "url83": "https://documents.un.org/api/symbol/access?l=en&s=S%2Fpv.8979&t=pdf#page=6",
+    "title": "UN · S/PV.8979 · p. 6|UN · S/PV.8979 · p. 6|UN · S/PV.8979 · p. 6",
+    "review_reference": "UN · S/PV.8979 · p. 6",
+    "review_date": "2026-12-31",
+    "review_language": "en",
+    "review_url": "https://documents.un.org/api/symbol/access?l=en&s=S%2Fpv.8979&t=pdf#page=6",
+    "review_availability": "opened",
+    "page83": "17"
   },
   {
     "id": "S155",
@@ -8506,13 +8539,24 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-31",
     "previous_files": [],
     "files": [
       "propaganda-12-19.html"
     ],
-    "collection": ""
+    "collection": "",
+    "note83": "У моделі Тулміна припущення, яке поєднує дані з тезою, може бути явним або прихованим. У вправі розглянуто три з шести складників моделі.|В модели Тулмина предположение, связывающее данные с тезисом, может быть явным или скрытым. В упражнении рассмотрены три из шести компонентов модели.|In the Toulmin model, the warrant linking grounds to a claim may be explicit or implicit. The exercise focuses on three of the six components.",
+    "label83": "Purdue OWL · Toulmin Argument",
+    "section83": "6",
+    "url83": "https://owl.purdue.edu/owl/general_writing/academic_writing/historical_perspectives_on_argumentation/toulmin_argument.html",
+    "title": "Purdue OWL · Toulmin Argument|Purdue OWL · Toulmin Argument|Purdue OWL · Toulmin Argument",
+    "review_reference": "Purdue OWL · Toulmin Argument",
+    "review_date": "2026-12-31",
+    "review_language": "en",
+    "review_url": "https://owl.purdue.edu/owl/general_writing/academic_writing/historical_perspectives_on_argumentation/toulmin_argument.html",
+    "review_availability": "opened",
+    "page83": "19"
   },
   {
     "id": "S387",
@@ -8768,13 +8812,24 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-31",
     "previous_files": [],
     "files": [
       "propaganda-12-14.html"
     ],
-    "collection": ""
+    "collection": "",
+    "note82": "У картці договору від 31 травня 1997 року автентичними вказано український і російський тексти. Договір набрав чинності 1 квітня 1999 року, реєстрація в ООН відбулася 2 жовтня 2014 року.|В карточке договора от 31 мая 1997 года аутентичными указаны украинский и русский тексты. Договор вступил в силу 1 апреля 1999 года, регистрация в ООН состоялась 2 октября 2014 года.|The record for the treaty concluded on 31 May 1997 lists Ukrainian and Russian as authentic texts. It entered into force on 1 April 1999 and was registered with the UN on 2 October 2014.",
+    "label82": "UN Treaty Collection · I-52240",
+    "section82": "7",
+    "url82": "https://treaties.un.org/Pages/showDetails.aspx?objid=08000002803e6fae",
+    "title": "UN Treaty Collection · I-52240|UN Treaty Collection · I-52240|UN Treaty Collection · I-52240",
+    "review_reference": "UN Treaty Collection · I-52240",
+    "review_date": "2026-12-31",
+    "review_language": "en",
+    "review_url": "https://treaties.un.org/Pages/showDetails.aspx?objid=08000002803e6fae",
+    "review_availability": "opened",
+    "page82": "14"
   },
   {
     "id": "S400",
@@ -9014,13 +9069,24 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-31",
     "previous_files": [],
     "files": [
       "propaganda-12-20.html"
     ],
-    "collection": ""
+    "collection": "",
+    "note83": "За резюме за лютий 2026 року загинуло щонайменше 188 цивільних, 757 поранено. Порівняння за лютий 2025 року охоплює 130 загиблих і 592 поранених, за лютий 2024 року — 156 і 360 відповідно.|По сводке за февраль 2026 года погибли как минимум 188 гражданских лиц, 757 ранены. За февраль 2025 года указаны 130 погибших и 592 раненых, за февраль 2024 года — 156 и 360 соответственно.|The February 2026 summary reports at least 188 civilians killed and 757 injured. It lists 130 killed and 592 injured for February 2025, and 156 killed and 360 injured for February 2024.",
+    "label83": "UN HRMMU · February 2026 · Summary",
+    "section83": "5",
+    "url83": "https://ukraine.ohchr.org/en/Protection-of-Civilians-in-Armed-Conflict-February-2026",
+    "title": "UN HRMMU · February 2026 · Summary|UN HRMMU · February 2026 · Summary|UN HRMMU · February 2026 · Summary",
+    "review_reference": "UN HRMMU · February 2026 · Summary",
+    "review_date": "2026-12-31",
+    "review_language": "en",
+    "review_url": "https://ukraine.ohchr.org/en/Protection-of-Civilians-in-Armed-Conflict-February-2026",
+    "review_availability": "opened",
+    "page83": "20"
   },
   {
     "id": "S412",
@@ -10247,13 +10313,24 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-31",
     "previous_files": [],
     "files": [
       "propaganda-12-18.html"
     ],
-    "collection": ""
+    "collection": "",
+    "note83": "Звіт від 22 лютого спирається на дані станом на 19:30 21 лютого. У Донецькій області зафіксовано 703 порушення режиму припинення вогню, серед них 332 вибухи.|Отчёт от 22 февраля основан на данных на 19:30 21 февраля. В Донецкой области зафиксировано 703 нарушения режима прекращения огня, включая 332 взрыва.|The 22 February report uses information as of 19:30 on 21 February. It records 703 ceasefire violations in Donetsk region, including 332 explosions.",
+    "label83": "OSCE SMM · 41/2022 · p. 1",
+    "section83": "3",
+    "url83": "https://www.osce.org/sites/default/files/2022-02-22%20Daily%20Report_ENG.pdf",
+    "title": "OSCE SMM · 41/2022 · p. 1|OSCE SMM · 41/2022 · p. 1|OSCE SMM · 41/2022 · p. 1",
+    "review_reference": "OSCE SMM · 41/2022 · p. 1",
+    "review_date": "2026-12-31",
+    "review_language": "en",
+    "review_url": "https://www.osce.org/sites/default/files/2022-02-22%20Daily%20Report_ENG.pdf",
+    "review_availability": "opened",
+    "page83": "18"
   },
   {
     "id": "S479",
@@ -10262,13 +10339,24 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-31",
     "previous_files": [],
     "files": [
       "propaganda-12-18.html"
     ],
-    "collection": ""
+    "collection": "",
+    "note83": "Звіт від 23 лютого спирається на дані станом на 19:30 22 лютого. У Донецькій області зафіксовано 528 порушень, серед них 345 вибухів.|Отчёт от 23 февраля основан на данных на 19:30 22 февраля. В Донецкой области зафиксировано 528 нарушений, включая 345 взрывов.|The 23 February report uses information as of 19:30 on 22 February. It records 528 violations in Donetsk region, including 345 explosions.",
+    "label83": "OSCE SMM · 42/2022 · p. 1",
+    "section83": "3",
+    "url83": "https://www.osce.org/sites/default/files/2022-02-23%20Daily%20Report_ENG.pdf",
+    "title": "OSCE SMM · 42/2022 · p. 1|OSCE SMM · 42/2022 · p. 1|OSCE SMM · 42/2022 · p. 1",
+    "review_reference": "OSCE SMM · 42/2022 · p. 1",
+    "review_date": "2026-12-31",
+    "review_language": "en",
+    "review_url": "https://www.osce.org/sites/default/files/2022-02-23%20Daily%20Report_ENG.pdf",
+    "review_availability": "opened",
+    "page83": "18"
   },
   {
     "id": "S480",
@@ -10301,13 +10389,24 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-31",
     "previous_files": [],
     "files": [
       "propaganda-12-15.html"
     ],
-    "collection": ""
+    "collection": "",
+    "note82": "В опитуванні у США в січні 2003 року за першого формулювання підтримка становила 68 %, проти були 25 %. За згадки про можливі втрати серед військових США частки становили 43 % і 48 % відповідно.|В опросе в США в январе 2003 года при первой формулировке поддержка составила 68 %, против были 25 %. При упоминании возможных потерь среди военных США доли составили 43 % и 48 % соответственно.|In the January 2003 US survey, 68% favoured and 25% opposed military action under the first wording. When possible US military casualties were mentioned, the figures were 43% and 48%, respectively.",
+    "label82": "Pew Research Center · Writing Survey Questions",
+    "section82": "3",
+    "url82": "https://www.pewresearch.org/writing-survey-questions/",
+    "title": "Pew Research Center · Writing Survey Questions|Pew Research Center · Writing Survey Questions|Pew Research Center · Writing Survey Questions",
+    "review_reference": "Pew Research Center · Writing Survey Questions",
+    "review_date": "2026-12-31",
+    "review_language": "en",
+    "review_url": "https://www.pewresearch.org/writing-survey-questions/",
+    "review_availability": "opened",
+    "page82": "15"
   },
   {
     "id": "S482",
