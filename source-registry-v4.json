@@ -5665,8 +5665,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-31",
     "previous_files": [],
     "files": [
       "propaganda-12-01.html",
@@ -5678,7 +5678,18 @@
     "collection": "",
     "topics": [
       "media"
-    ]
+    ],
+    "note81": "Огляд описує, як спростована інформація може й далі впливати на міркування. Щоб помітити цей вплив, перевірте, на чому ґрунтується пояснення події.|Обзор описывает, как опровергнутая информация может продолжать влиять на рассуждения. Чтобы заметить это влияние, проверьте, на чём основано объяснение события.|The review describes how corrected misinformation can continue to influence reasoning. Look at what the explanation of an event relies on.",
+    "label81": "Ecker et al. · 2022 · Abstract",
+    "section81": "3",
+    "url81": "https://www.nature.com/articles/s44159-021-00006-y",
+    "title": "Ecker et al. · 2022 · Abstract|Ecker et al. · 2022 · Abstract|Ecker et al. · 2022 · Abstract",
+    "review_reference": "Ecker et al. · 2022 · Abstract",
+    "review_date": "2026-12-31",
+    "review_language": "en",
+    "review_url": "https://www.nature.com/articles/s44159-021-00006-y",
+    "review_availability": "search_excerpt",
+    "page81": "11"
   },
   {
     "id": "S248",
@@ -7532,13 +7543,24 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-31",
     "previous_files": [],
     "files": [
       "propaganda-12-12.html"
     ],
-    "collection": ""
+    "collection": "",
+    "note81": "Для перевірки центрального твердження стандарт передбачає щонайменше два джерела, крім випадків, коли доречне лише одне. До публікації текст має відредагувати ще хтось, крім автора.|Для проверки главного утверждения стандарт предусматривает минимум два источника, кроме случаев, когда подходит только один. До публикации текст должен отредактировать ещё кто-то, кроме автора.|The standard calls for at least two sources for the central claim unless only one relevant source exists. Someone other than the author must edit the investigation before publication.",
+    "label81": "EFCSN · Code of Standards · G, J",
+    "section81": "6",
+    "url81": "https://efcsn.com/code-of-standards/",
+    "title": "EFCSN · Code of Standards · G, J|EFCSN · Code of Standards · G, J|EFCSN · Code of Standards · G, J",
+    "review_reference": "EFCSN · Code of Standards · G, J",
+    "review_date": "2026-12-31",
+    "review_language": "en",
+    "review_url": "https://efcsn.com/code-of-standards/",
+    "review_availability": "opened",
+    "page81": "12"
   },
   {
     "id": "S331",
@@ -9844,13 +9866,24 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-31",
     "previous_files": [],
     "files": [
       "propaganda-12-09.html"
     ],
-    "collection": ""
+    "collection": "",
+    "note81": "У лютому 2021 року в колонці для України загалом наведено 39 %, 49 %, 6 % і 6 %. Останній рядок відповідей охоплює тих, кому було важко відповісти.|В феврале 2021 года в колонке по Украине в целом указаны 39 %, 49 %, 6 % и 6 %. Последняя категория включает затруднившихся ответить.|For February 2021 the national column lists 39%, 49%, 6% and 6%. The last category covers respondents who were unsure.",
+    "label81": "КМІС · 02.03.2021 · Таблиця 4",
+    "section81": "7",
+    "url81": "https://www.kiis.com.ua/?cat=reports&id=1015&lang=ukr&page=1",
+    "title": "КМІС · 02.03.2021 · Таблиця 4|КМІС · 02.03.2021 · Таблиця 4|КМІС · 02.03.2021 · Таблиця 4",
+    "review_reference": "КМІС · 02.03.2021 · Таблиця 4",
+    "review_date": "2026-12-31",
+    "review_language": "uk",
+    "review_url": "https://www.kiis.com.ua/?cat=reports&id=1015&lang=ukr&page=1",
+    "review_availability": "opened",
+    "page81": "09"
   },
   {
     "id": "S457",
@@ -10329,13 +10362,24 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-31",
     "previous_files": [],
     "files": [
       "propaganda-12-10.html"
     ],
-    "collection": ""
+    "collection": "",
+    "note81": "У виданні за квітень 2025 року SIPRI оцінює військові видатки РФ за 2024 рік у 149 млрд доларів США в поточних цінах. Реальне зростання на 38 % розраховано в цінах 2023 року.|В выпуске за апрель 2025 года SIPRI оценивает военные расходы РФ за 2024 год в 149 млрд долларов США в текущих ценах. Реальный рост на 38 % рассчитан в ценах 2023 года.|The April 2025 edition estimates Russian military spending in 2024 at USD 149 billion in current prices. The 38% real increase uses constant 2023 prices.",
+    "label81": "SIPRI · April 2025 · Table 1",
+    "section81": "2",
+    "url81": "https://www.sipri.org/sites/default/files/2025-04/2504_fs_milex_2024.pdf#page=2",
+    "title": "SIPRI · April 2025 · Table 1|SIPRI · April 2025 · Table 1|SIPRI · April 2025 · Table 1",
+    "review_reference": "SIPRI · April 2025 · Table 1",
+    "review_date": "2026-12-31",
+    "review_language": "en",
+    "review_url": "https://www.sipri.org/sites/default/files/2025-04/2504_fs_milex_2024.pdf#page=2",
+    "review_availability": "opened",
+    "page81": "10"
   },
   {
     "id": "S486",
