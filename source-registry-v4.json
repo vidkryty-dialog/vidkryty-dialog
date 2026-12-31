@@ -12807,16 +12807,26 @@
     "host": "arxiv.org",
     "type": "academic",
     "classification_basis": "Publication host, block IV",
-    "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "availability": "opened",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-31",
     "files": [
       "academic/economy-06-en.html",
       "academic/economy-06-ru.html",
       "academic/economy-06-uk.html"
     ],
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "note74": "У дослідженні громад Колумбії автор виявив зниження насильства та близькі до нуля оцінки впливу на низку економічних показників. Для перенесення висновків на іншу країну потрібно обґрунтувати порівнянність умов.|В исследовании муниципалитетов Колумбии автор выявил снижение насилия и близкие к нулю оценки влияния на ряд экономических показателей. Для переноса выводов на другую страну нужно обосновать сопоставимость условий.|The study of Colombian municipalities found reduced violence and effects near zero on several economic indicators. Applying these findings elsewhere requires evidence that conditions are comparable.",
+    "label74": "Fajardo-Steinhäuser · arXiv 2301.01843",
+    "section74": 8,
+    "url74": "https://arxiv.org/abs/2301.01843",
+    "title": "Fajardo-Steinhäuser · arXiv 2301.01843|Fajardo-Steinhäuser · arXiv 2301.01843|Fajardo-Steinhäuser · arXiv 2301.01843",
+    "review_reference": "Fajardo-Steinhäuser · arXiv 2301.01843",
+    "review_date": "2026-12-31",
+    "review_language": "en",
+    "review_url": "https://arxiv.org/abs/2301.01843",
+    "review_availability": "opened"
   },
   {
     "id": "S611",
@@ -12824,16 +12834,26 @@
     "host": "bank.gov.ua",
     "type": "institutional",
     "classification_basis": "Publication host, block IV",
-    "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "availability": "opened",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-31",
     "files": [
       "academic/economy-06-en.html",
       "academic/economy-06-ru.html",
       "academic/economy-06-uk.html"
     ],
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "note74": "НБУ пов’язує зниження безпекових ризиків із розширенням асортименту експорту та наближенням експортних цін до світових. Для металургії обмеженнями залишалися втрати потужностей, дефіцит електроенергії й атаки на інфраструктуру.|НБУ связывает снижение рисков безопасности с расширением ассортимента экспорта и сближением экспортных и мировых цен. В металлургии сохранялись ограничения из-за утраты мощностей, дефицита электроэнергии и атак на инфраструктуру.|The NBU links lower security risks to a wider export mix and export prices closer to world levels. Metals producers still faced lost capacity, electricity shortages and attacks on infrastructure.",
+    "label74": "NBU · Inflation Report · 04.2025 · Box 3",
+    "section74": 6,
+    "url74": "https://bank.gov.ua/admin_uploads/article/IR_2025-Q2_eng.pdf?v=13#page=32",
+    "title": "NBU · Inflation Report · 04.2025 · Box 3|NBU · Inflation Report · 04.2025 · Box 3|NBU · Inflation Report · 04.2025 · Box 3",
+    "review_reference": "NBU · Inflation Report · 04.2025 · Box 3",
+    "review_date": "2026-12-31",
+    "review_language": "en",
+    "review_url": "https://bank.gov.ua/admin_uploads/article/IR_2025-Q2_eng.pdf?v=13#page=32",
+    "review_availability": "opened"
   },
   {
     "id": "S612",
@@ -13032,16 +13052,26 @@
     "host": "doi.org",
     "type": "academic",
     "classification_basis": "Publication host, block IV",
-    "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "availability": "unconfirmed",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-31",
     "files": [
       "academic/economy-06-en.html",
       "academic/economy-06-ru.html",
       "academic/economy-06-uk.html"
     ],
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "note74": "Автори зіставили ВВП на особу в Країні Басків із показником змодельованого регіону. Умовне портове місто в занятті ілюструє метод на інших даних.|Авторы сопоставили ВВП на человека в Стране Басков с показателем смоделированного региона. Учебный пример портового города иллюстрирует метод на других данных.|The authors compared per capita GDP in the Basque Country with that of a synthetic region. The lesson uses fictional port data to illustrate the method.",
+    "label74": "Abadie & Gardeazabal · 2003",
+    "section74": 3,
+    "url74": "https://www.aeaweb.org/articles?id=10.1257%2F000282803321455188",
+    "title": "Abadie & Gardeazabal · 2003|Abadie & Gardeazabal · 2003|Abadie & Gardeazabal · 2003",
+    "review_reference": "Abadie & Gardeazabal · 2003",
+    "review_date": "2026-12-31",
+    "review_language": "en",
+    "review_url": "https://www.aeaweb.org/articles?id=10.1257%2F000282803321455188",
+    "review_availability": "opened"
   },
   {
     "id": "S622",
@@ -13321,16 +13351,26 @@
     "host": "www.aeaweb.org",
     "type": "academic",
     "classification_basis": "Publication host, block IV",
-    "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "availability": "opened",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-31",
     "files": [
       "academic/economy-06-en.html",
       "academic/economy-06-ru.html",
       "academic/economy-06-uk.html"
     ],
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "note74": "Якщо подія впливає і на регіони порівняння, оцінка може бути зміщеною. Перевірте, як змінюється результат без сусідніх регіонів, до яких могли перейти замовлення.|Если событие влияет и на регионы сравнения, оценка может быть смещена. Проверьте результат без соседних регионов, в которые могли перейти заказы.|If the event also affects comparison regions, the estimate may be biased. Test whether excluding neighbours that may have received diverted orders changes the result.",
+    "label74": "Abadie · 2020 · PDF 27–28",
+    "section74": 5,
+    "url74": "https://www.aeaweb.org/content/file?id=12409",
+    "title": "Abadie · 2020 · PDF 27–28|Abadie · 2020 · PDF 27–28|Abadie · 2020 · PDF 27–28",
+    "review_reference": "Abadie · 2020 · PDF 27–28",
+    "review_date": "2026-12-31",
+    "review_language": "en",
+    "review_url": "https://www.aeaweb.org/content/file?id=12409",
+    "review_availability": "opened"
   },
   {
     "id": "S635",
@@ -13362,7 +13402,11 @@
     "note71": "Безробіття в РФ становило 4,3 % у січні 2022 року і 2,9 % у січні 2024 року. Огляд розглядає одночасні зміни попиту на працю й доступності працівників.|Безработица в РФ составляла 4,3 % в январе 2022 года и 2,9 % в январе 2024 года. Обзор рассматривает одновременные изменения спроса на труд и доступности работников.|Russian unemployment stood at 4.3% in January 2022 and 2.9% in January 2024. The review discusses concurrent changes in labour demand and worker availability.",
     "label71": "BOFIT · 31/2024",
     "section71": 8,
-    "url71": "https://www.bofit.fi/en/monitoring/weekly/2024/vw202431_2/"
+    "url71": "https://www.bofit.fi/en/monitoring/weekly/2024/vw202431_2/",
+    "note74": "Зростання середньої оплати на 70–80 % від початку 2022 року стосується окремих виробництв РФ. Для оцінки реальної оплати години потрібні також дані про ціни й відпрацьовані години.|Рост средней оплаты на 70–80 % с начала 2022 года относится к отдельным производствам РФ. Оценка реальной почасовой оплаты требует данных о ценах и отработанном времени.|The 70–80% increase in average pay since early 2022 concerns selected Russian industries. Real hourly pay also depends on prices and hours worked.",
+    "label74": "BOFIT · 02.08.2024",
+    "section74": 9,
+    "url74": "https://www.bofit.fi/en/monitoring/weekly/2024/vw202431_2/"
   },
   {
     "id": "S636",
@@ -13556,16 +13600,26 @@
     "host": "www.oecd.org",
     "type": "institutional",
     "classification_basis": "Publication host, block IV",
-    "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "availability": "opened",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-31",
     "files": [
       "academic/economy-06-en.html",
       "academic/economy-06-ru.html",
       "academic/economy-06-uk.html"
     ],
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "note74": "ОЕСР розрізняє 11 вимірів поточного добробуту і 4 типи ресурсів для майбутнього. Окремі показники для портового міста обрано для вправи.|ОЭСР различает 11 измерений текущего благополучия и 4 типа ресурсов для будущего. Показатели для портового города выбраны для упражнения.|The OECD distinguishes 11 dimensions of current well-being and four types of resources for future well-being. The port indicators are examples chosen for this exercise.",
+    "label74": "OECD · Well-being Data Monitor",
+    "section74": 11,
+    "url74": "https://www.oecd.org/en/data/tools/well-being-data-monitor.html",
+    "title": "OECD · Well-being Data Monitor|OECD · Well-being Data Monitor|OECD · Well-being Data Monitor",
+    "review_reference": "OECD · Well-being Data Monitor",
+    "review_date": "2026-12-31",
+    "review_language": "en",
+    "review_url": "https://www.oecd.org/en/data/tools/well-being-data-monitor.html",
+    "review_availability": "opened"
   },
   {
     "id": "S645",
@@ -13600,16 +13654,26 @@
     "host": "www.un.org",
     "type": "institutional",
     "classification_basis": "Publication host, block IV",
-    "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "availability": "unconfirmed",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-31",
     "files": [
       "academic/economy-06-en.html",
       "academic/economy-06-ru.html",
       "academic/economy-06-uk.html"
     ],
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "note74": "У заяві від 17 липня 2023 року Генеральний секретар ООН повідомив про рішення РФ припинити виконання ініціативи. Він назвав понад 32 млн тонн продовольства, зокрема понад 725 тис. тонн для гуманітарних операцій ВПП.|В заявлении от 17 июля 2023 года Генеральный секретарь ООН сообщил о решении РФ прекратить выполнение инициативы. Он указал свыше 32 млн тонн продовольствия, включая более 725 тыс. тонн для гуманитарных операций ВПП.|On 17 July 2023 the UN Secretary-General reported Russia’s decision to terminate implementation of the initiative. He cited over 32 million tonnes of food, including over 725,000 tonnes for WFP humanitarian operations.",
+    "label74": "UN · 17.07.2023",
+    "section74": 6,
+    "url74": "https://ukraine.un.org/en/239708-secretary-general-press-remarks-black-sea-initiative-and-memorandum-understanding",
+    "title": "UN · 17.07.2023|UN · 17.07.2023|UN · 17.07.2023",
+    "review_reference": "UN · 17.07.2023",
+    "review_date": "2026-12-31",
+    "review_language": "en",
+    "review_url": "https://ukraine.un.org/en/239708-secretary-general-press-remarks-black-sea-initiative-and-memorandum-understanding",
+    "review_availability": "opened"
   },
   {
     "id": "S647",
