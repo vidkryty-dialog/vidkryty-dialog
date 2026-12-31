@@ -3534,13 +3534,24 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-31",
     "previous_files": [],
     "files": [
       "propaganda-12-07.html"
     ],
-    "collection": ""
+    "collection": "",
+    "note80": "Пункт 2 містить оцінку агресії РФ проти України, пункт 3 вимагає припинити застосування сили, пункт 4 — вивести війська.|Пункт 2 содержит оценку агрессии РФ против Украины, пункт 3 требует прекратить применение силы, пункт 4 — вывести войска.|Paragraph 2 addresses Russian aggression against Ukraine. Paragraph 3 demands an end to the use of force and paragraph 4 demands withdrawal of forces.",
+    "label80": "A/RES/ES-11/1 · §§ 2–4",
+    "section80": "4",
+    "url80": "https://mandates.un.org/mandate/A/RES/ES-11/1",
+    "title": "A/RES/ES-11/1 · §§ 2–4|A/RES/ES-11/1 · §§ 2–4|A/RES/ES-11/1 · §§ 2–4",
+    "review_reference": "A/RES/ES-11/1 · §§ 2–4",
+    "review_date": "2026-12-31",
+    "review_language": "en",
+    "review_url": "https://mandates.un.org/mandate/A/RES/ES-11/1",
+    "review_availability": "opened",
+    "page80": "07"
   },
   {
     "id": "S157",
@@ -3664,13 +3675,24 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-31",
     "previous_files": [],
     "files": [
       "propaganda-12-08.html"
     ],
-    "collection": ""
+    "collection": "",
+    "note80": "Пункт 5 стосується референдуму 16 березня 2014 року. Пункт 6 закликає не визнавати на його підставі зміну статусу Автономної Республіки Крим і міста Севастополя.|Пункт 5 касается референдума 16 марта 2014 года. Пункт 6 призывает не признавать на его основании изменение статуса Автономной Республики Крым и города Севастополя.|Paragraph 5 concerns the referendum of 16 March 2014. Paragraph 6 calls for non-recognition of any change in the status of the Autonomous Republic of Crimea and the city of Sevastopol based on that referendum.",
+    "label80": "A/RES/68/262 · §§ 1, 5–6",
+    "section80": "9",
+    "url80": "https://mandates.un.org/mandate/A/RES/68/262",
+    "title": "A/RES/68/262 · §§ 1, 5–6|A/RES/68/262 · §§ 1, 5–6|A/RES/68/262 · §§ 1, 5–6",
+    "review_reference": "A/RES/68/262 · §§ 1, 5–6",
+    "review_date": "2026-12-31",
+    "review_language": "en",
+    "review_url": "https://mandates.un.org/mandate/A/RES/68/262",
+    "review_availability": "opened",
+    "page80": "08"
   },
   {
     "id": "S164",
@@ -5463,8 +5485,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-31",
     "previous_files": [],
     "files": [
       "propaganda-12-05.html"
@@ -5472,7 +5494,18 @@
     "collection": "",
     "topics": [
       "media"
-    ]
+    ],
+    "note80": "П’ять дослідів охопили 11 759 учасників загалом. За досліджених умов ефект текстових і відеоматеріалів міг зберігатися місяць.|В пяти экспериментах участвовали в общей сложности 11 759 человек. В изученных условиях эффект текстов и видео мог сохраняться месяц.|The five experiments included 11,759 participants in total. Under the conditions studied, effects of text and video could persist for a month.",
+    "label80": "Maertens et al. · 2025 · Abstract",
+    "section80": "10",
+    "url80": "https://pubmed.ncbi.nlm.nih.gov/40069544/",
+    "title": "Maertens et al. · 2025 · Abstract|Maertens et al. · 2025 · Abstract|Maertens et al. · 2025 · Abstract",
+    "review_reference": "Maertens et al. · 2025 · Abstract",
+    "review_date": "2026-12-31",
+    "review_language": "en",
+    "review_url": "https://pubmed.ncbi.nlm.nih.gov/40069544/",
+    "review_availability": "search_excerpt",
+    "page80": "05"
   },
   {
     "id": "S242",
@@ -7201,8 +7234,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-31",
     "previous_files": [],
     "files": [
       "propaganda-12-06.html"
@@ -7210,7 +7243,18 @@
     "collection": "",
     "topics": [
       "media"
-    ]
+    ],
+    "note80": "Автори розрізняють три завдання для мемів. Визначити прийом у тексті, позначити відповідний уривок і проаналізувати текст разом із зображенням.|Авторы различают три задачи для мемов. Определить приём в тексте, выделить соответствующий фрагмент и проанализировать текст вместе с изображением.|The authors distinguish identifying techniques in meme text, locating the relevant spans, and analysing text and image together.",
+    "label80": "Dimitrov et al. · SemEval-2021 · Task 6",
+    "section80": "7",
+    "url80": "https://aclanthology.org/2021.semeval-1.7/",
+    "title": "Dimitrov et al. · SemEval-2021 · Task 6|Dimitrov et al. · SemEval-2021 · Task 6|Dimitrov et al. · SemEval-2021 · Task 6",
+    "review_reference": "Dimitrov et al. · SemEval-2021 · Task 6",
+    "review_date": "2026-12-31",
+    "review_language": "en",
+    "review_url": "https://aclanthology.org/2021.semeval-1.7/",
+    "review_availability": "opened",
+    "page80": "06"
   },
   {
     "id": "S318",
