@@ -3385,16 +3385,26 @@
     "host": "cepr.org",
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
-    "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "availability": "opened",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-31",
     "previous_files": [],
     "files": [
       "academic/economy-03-en.html",
       "academic/economy-03-ru.html",
       "academic/economy-03-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "note72": "У редакції від 6 липня 2026 року автори оцінюють зниження випуску підприємств, які залежали від імпорту майбутніх підсанкційних товарів, у 12 %. Цю оцінку не можна переносити на весь ВВП РФ.|В редакции от 6 июля 2026 года авторы оценивают снижение выпуска предприятий, зависевших от импорта товаров, позже попавших под санкции, в 12 %. Эту оценку нельзя переносить на весь ВВП РФ.|The 6 July 2026 revision estimates a 12% output decline for firms that had relied on imports later subject to sanctions. This figure cannot be applied to Russia’s entire GDP.",
+    "label72": "CEPR · DP20601 · 06.07.2026",
+    "section72": 6,
+    "url72": "https://cepr.org/publications/dp20601",
+    "title": "CEPR · DP20601 · 06.07.2026|CEPR · DP20601 · 06.07.2026|CEPR · DP20601 · 06.07.2026",
+    "review_reference": "CEPR · DP20601 · 06.07.2026",
+    "review_date": "2026-12-31",
+    "review_language": "en",
+    "review_url": "https://cepr.org/publications/dp20601",
+    "review_availability": "opened"
   },
   {
     "id": "S150",
@@ -7297,16 +7307,26 @@
     "host": "ec.europa.eu",
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
-    "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "availability": "opened",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-31",
     "previous_files": [],
     "files": [
       "academic/economy-03-en.html",
       "academic/economy-03-ru.html",
       "academic/economy-03-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "note72": "З лютого до грудня 2022 року частка РФ в імпорті ЄС із країн за межами Союзу знизилася з 9,5 % до 4,3 %. Частка в експорті ЄС за його межі знизилася з 4 % до 2 %. Дані скориговано на сезонність.|С февраля по декабрь 2022 года доля РФ в импорте ЕС из стран за пределами Союза снизилась с 9,5 % до 4,3 %. Доля в экспорте ЕС за его пределы снизилась с 4 % до 2 %. Данные скорректированы на сезонность.|From February to December 2022 Russia’s share of extra-EU imports fell from 9.5% to 4.3%. Its share of extra-EU exports fell from 4% to 2%. The series are seasonally adjusted.",
+    "label72": "Eurostat · 03.03.2023",
+    "section72": 3,
+    "url72": "https://ec.europa.eu/eurostat/en/web/products-eurostat-news/w/ddn-20230303-1",
+    "title": "Eurostat · 03.03.2023|Eurostat · 03.03.2023|Eurostat · 03.03.2023",
+    "review_reference": "Eurostat · 03.03.2023",
+    "review_date": "2026-12-31",
+    "review_language": "en",
+    "review_url": "https://ec.europa.eu/eurostat/en/web/products-eurostat-news/w/ddn-20230303-1",
+    "review_availability": "opened"
   },
   {
     "id": "S330",
@@ -9030,7 +9050,11 @@
     "review_date": "2026-12-31",
     "review_language": "en",
     "review_url": "https://www.bofit.fi/en/monitoring/weekly/2024/vw202413_1/",
-    "review_availability": "opened"
+    "review_availability": "opened",
+    "note72": "У березні 2024 року BOFIT прогнозував зростання ВВП РФ на 2 % у 2024 році й по 1 % у 2025 та 2026 роках. Під таблицею вказано, де починається прогноз.|В марте 2024 года BOFIT прогнозировал рост ВВП РФ на 2 % в 2024 году и по 1 % в 2025 и 2026 годах. Под таблицей указано, где начинается прогноз.|In March 2024 BOFIT projected Russian GDP growth of 2% in 2024 and 1% in each of 2025 and 2026. The table note identifies where the forecast starts.",
+    "label72": "BOFIT · 2024/13",
+    "section72": 10,
+    "url72": "https://www.bofit.fi/en/monitoring/weekly/2024/vw202413_1/"
   },
   {
     "id": "S427",
@@ -9038,16 +9062,26 @@
     "host": "www.bofit.fi",
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
-    "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "availability": "opened",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-31",
     "previous_files": [],
     "files": [
       "academic/economy-03-en.html",
       "academic/economy-03-ru.html",
       "academic/economy-03-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "note72": "Лівий графік порівнює вартість російського імпорту машин групи 84 у перших півріччях 2023 та 2021 років. За шкалою спад становив приблизно 26 % для товарів під санкціями й 6 % для решти групи.|Левый график сравнивает стоимость российского импорта машин группы 84 за первые полугодия 2023 и 2021 годов. По шкале снижение составило около 26 % для товаров под санкциями и 6 % для остальных товаров группы.|The left chart compares Russian machinery imports under HS 84 in the first halves of 2023 and 2021. Reading the scale gives approximate declines in value of 26% for sanctioned goods and 6% for other goods in the group.",
+    "label72": "BOFIT · 14.09.2023 · PDF 20",
+    "section72": 5,
+    "url72": "https://www.bofit.fi/globalassets/bofit-vanha-ala-lisaa-tanne-mitaan/research/conferences-and-workshops/2023/bofit-forecast-for-russia-2023-2024.pdf#page=20",
+    "title": "BOFIT · 14.09.2023 · PDF 20|BOFIT · 14.09.2023 · PDF 20|BOFIT · 14.09.2023 · PDF 20",
+    "review_reference": "BOFIT · 14.09.2023 · PDF 20",
+    "review_date": "2026-12-31",
+    "review_language": "en",
+    "review_url": "https://www.bofit.fi/globalassets/bofit-vanha-ala-lisaa-tanne-mitaan/research/conferences-and-workshops/2023/bofit-forecast-for-russia-2023-2024.pdf#page=20",
+    "review_availability": "opened"
   },
   {
     "id": "S428",
@@ -9072,16 +9106,26 @@
     "host": "www.consilium.europa.eu",
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
-    "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "availability": "opened",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-31",
     "previous_files": [],
     "files": [
       "academic/economy-03-en.html",
       "academic/economy-03-ru.html",
       "academic/economy-03-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "note72": "Рада ЄС перелічує обмеження у фінансах, енергетиці й транспорті, а також щодо товарів подвійного використання. Для оцінки змін у виробництві потрібні дані підприємств.|Совет ЕС перечисляет ограничения в финансах, энергетике и транспорте, а также в отношении товаров двойного назначения. Для оценки изменений в производстве нужны данные предприятий.|The Council lists restrictions covering finance, energy, transport and dual-use goods. Assessing changes in production requires firm-level data.",
+    "label72": "Council of the EU · 25.02.2022",
+    "section72": 2,
+    "url72": "https://www.consilium.europa.eu/en/meetings/fac/2022/02/25/",
+    "title": "Council of the EU · 25.02.2022|Council of the EU · 25.02.2022|Council of the EU · 25.02.2022",
+    "review_reference": "Council of the EU · 25.02.2022",
+    "review_date": "2026-12-31",
+    "review_language": "en",
+    "review_url": "https://www.consilium.europa.eu/en/meetings/fac/2022/02/25/",
+    "review_availability": "opened"
   },
   {
     "id": "S430",
@@ -9138,16 +9182,26 @@
     "host": "www.ebrd.com",
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
-    "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "availability": "opened",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-31",
     "previous_files": [],
     "files": [
       "academic/economy-03-en.html",
       "academic/economy-03-ru.html",
       "academic/economy-03-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "note72": "Автори порівняли щомісячний експорт між країнами за шестизначними кодами товарів. Виявлені зміни узгоджуються з посередництвом у торгівлі. За сукупними потоками не можна визначити шлях кожної партії.|Авторы сравнили ежемесячный экспорт между странами по шестизначным кодам товаров. Выявленные изменения согласуются с посредничеством в торговле. По общим потокам нельзя определить маршрут каждой партии.|The authors compared monthly bilateral exports by six-digit product code. They found patterns consistent with intermediated trade. Aggregate flows cannot establish the route of every shipment.",
+    "label72": "EBRD · Working Paper 276 · 02.2023",
+    "section72": 6,
+    "url72": "https://www.ebrd.com/home/news-and-events/publications/economics/working-papers/the-eurasian-roundabout.html",
+    "title": "EBRD · Working Paper 276 · 02.2023|EBRD · Working Paper 276 · 02.2023|EBRD · Working Paper 276 · 02.2023",
+    "review_reference": "EBRD · Working Paper 276 · 02.2023",
+    "review_date": "2026-12-31",
+    "review_language": "en",
+    "review_url": "https://www.ebrd.com/home/news-and-events/publications/economics/working-papers/the-eurasian-roundabout.html",
+    "review_availability": "opened"
   },
   {
     "id": "S434",
