@@ -9003,16 +9003,26 @@
     "host": "www.bofit.fi",
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
-    "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "availability": "opened",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-31",
     "previous_files": [],
     "files": [
       "academic/economy-03-en.html",
       "academic/economy-03-ru.html",
       "academic/economy-03-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "note70": "У березні 2024 року BOFIT прогнозував зростання ВВП РФ на 2 % у 2024 році й по 1 % у 2025 та 2026 роках. Під таблицею вказано, де починається прогноз.|В марте 2024 года BOFIT прогнозировал рост ВВП РФ на 2 % в 2024 году и по 1 % в 2025 и 2026 годах. Под таблицей указано, где начинается прогноз.|In March 2024 BOFIT projected Russian GDP growth of 2% in 2024 and 1% in each of 2025 and 2026. The table note identifies where the forecast starts.",
+    "label70": "BOFIT · 2024/13",
+    "lesson70": 3,
+    "url70": "https://www.bofit.fi/en/monitoring/weekly/2024/vw202413_1/",
+    "title": "BOFIT · 2024/13|BOFIT · 2024/13|BOFIT · 2024/13",
+    "review_reference": "BOFIT · 2024/13",
+    "review_date": "2026-12-31",
+    "review_language": "en",
+    "review_url": "https://www.bofit.fi/en/monitoring/weekly/2024/vw202413_1/",
+    "review_availability": "opened"
   },
   {
     "id": "S427",
@@ -9442,16 +9452,26 @@
     "host": "www.imf.org",
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
-    "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "availability": "unconfirmed",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-31",
     "previous_files": [],
     "files": [
       "academic/economy-01-en.html",
       "academic/economy-01-ru.html",
       "academic/economy-01-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "note70": "Ваги в індексі споживчих цін відображають структуру витрат. Найпоширеніше джерело цих даних — обстеження бюджетів домогосподарств. Витрати окремої сім’ї можуть мати іншу структуру.|Веса в индексе потребительских цен отражают структуру расходов. Самый распространённый источник таких данных — обследования бюджетов домохозяйств. У конкретной семьи структура расходов может отличаться.|Consumer price index weights reflect spending patterns. Household budget surveys are the most common data source. An individual household may spend in different proportions.",
+    "label70": "CPI Manual · 2020 · § 3.4",
+    "lesson70": 1,
+    "url70": "https://www.imf.org/-/media/files/data/cpi/cpi-manual-concepts-and-methods.pdf#page=73",
+    "title": "CPI Manual · 2020 · § 3.4|CPI Manual · 2020 · § 3.4|CPI Manual · 2020 · § 3.4",
+    "review_reference": "CPI Manual · 2020 · § 3.4",
+    "review_date": "2026-12-31",
+    "review_language": "en",
+    "review_url": "https://www.imf.org/-/media/files/data/cpi/cpi-manual-concepts-and-methods.pdf#page=73",
+    "review_availability": "opened"
   },
   {
     "id": "S452",
@@ -10031,16 +10051,26 @@
     "host": "www.sipri.org",
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
-    "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "availability": "opened",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-31",
     "previous_files": [],
     "files": [
       "academic/economy-02-en.html",
       "academic/economy-02-ru.html",
       "academic/economy-02-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "note70": "У плані РФ на 2025 рік на розділ «Національна оборона» припадало 32 % федеральних видатків. Ширша оцінка військових витрат становила 37 % видатків або 7,2 % прогнозного ВВП.|В плане РФ на 2025 год на раздел «Национальная оборона» приходилось 32 % федеральных расходов. Более широкая оценка военных расходов составляла 37 % расходов или 7,2 % прогнозного ВВП.|Russia’s 2025 plan allocated 32% of federal spending to national defence. The broader military estimate was 37% of federal spending or 7.2% of projected GDP.",
+    "label70": "SIPRI · 2025 · Table 6",
+    "lesson70": 2,
+    "url70": "https://www.sipri.org/sites/default/files/2025-04/preparing_for_a_fourth_year_of_war-military_spending_in_russias_budget_for_2025.pdf#page=9",
+    "title": "SIPRI · 2025 · Table 6|SIPRI · 2025 · Table 6|SIPRI · 2025 · Table 6",
+    "review_reference": "SIPRI · 2025 · Table 6",
+    "review_date": "2026-12-31",
+    "review_language": "en",
+    "review_url": "https://www.sipri.org/sites/default/files/2025-04/preparing_for_a_fourth_year_of_war-military_spending_in_russias_budget_for_2025.pdf#page=9",
+    "review_availability": "opened"
   },
   {
     "id": "S487",
@@ -10068,7 +10098,11 @@
     "review_date": "2026-12-30",
     "review_language": "en",
     "review_url": "https://www.sipri.org/sites/default/files/2026-04/2604_milex_2025.pdf",
-    "review_availability": "opened"
+    "review_availability": "opened",
+    "note70": "За оцінкою SIPRI за 2025 рік військові витрати РФ становили 190 млрд доларів США або 7,5 % ВВП. Реальне зростання проти 2024 року — 5,9 %.|По оценке SIPRI за 2025 год военные расходы РФ составили 190 млрд долларов США или 7,5 % ВВП. Реальный рост к 2024 году — 5,9 %.|SIPRI estimates Russian military expenditure in 2025 at US$190 billion, or 7.5% of GDP. Real growth from 2024 was 5.9%.",
+    "label70": "SIPRI · 2026 · Table 1",
+    "lesson70": 2,
+    "url70": "https://www.sipri.org/sites/default/files/2026-04/2604_milex_2025.pdf#page=2"
   },
   {
     "id": "S488",
@@ -13222,7 +13256,11 @@
     "review_date": "2026-12-30",
     "review_language": "ru",
     "review_url": "https://www.cbr.ru/press/event/?id=23495",
-    "review_availability": "opened"
+    "review_availability": "opened",
+    "note70": "За даними шостої хвилі обстеження Банку Росії, у 2022–2024 роках реальні доходи зросли у 65 % домогосподарств. Частка домогосподарств зі зростанням не показує величину приросту.|По данным шестой волны обследования Банка России, за 2022–2024 годы реальные доходы выросли у 65 % домохозяйств. Доля домохозяйств с ростом не показывает величину прироста.|The Bank of Russia’s sixth survey round reported rising real income for 65% of households between 2022 and 2024. This share does not measure the size of the increase.",
+    "label70": "Банк России · 27.03.2025",
+    "lesson70": 7,
+    "url70": "https://www.cbr.ru/press/event/?id=23495"
   },
   {
     "id": "S638",
