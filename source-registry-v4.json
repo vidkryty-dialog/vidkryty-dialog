@@ -5548,8 +5548,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-31",
     "previous_files": [],
     "files": [
       "academic/media-10-en.html",
@@ -5559,7 +5559,18 @@
     "collection": "",
     "topics": [
       "media"
-    ]
+    ],
+    "note78": "У досліді з 23 377 користувачами Facebook у США змінився склад стрічки. За вісьмома заздалегідь визначеними показниками установок вимірюваного ефекту не виявили.|В эксперименте с 23 377 пользователями Facebook в США состав ленты изменился. По восьми заранее выбранным показателям установок измеримого эффекта не обнаружили.|The experiment with 23,377 US Facebook users changed feed composition. Researchers found no measurable effect on eight preregistered attitude measures.",
+    "label78": "Nyhan et al. · 2023 · Nature",
+    "section78": "6",
+    "url78": "https://www.nature.com/articles/s41586-023-06297-w",
+    "title": "Nyhan et al. · 2023 · Nature|Nyhan et al. · 2023 · Nature|Nyhan et al. · 2023 · Nature",
+    "review_reference": "Nyhan et al. · 2023 · Nature",
+    "review_date": "2026-12-31",
+    "review_language": "en",
+    "review_url": "https://www.nature.com/articles/s41586-023-06297-w",
+    "review_availability": "search_excerpt",
+    "page78": "10"
   },
   {
     "id": "S246",
@@ -5568,8 +5579,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-31",
     "previous_files": [],
     "files": [
       "academic/media-10-en.html",
@@ -5579,7 +5590,18 @@
     "collection": "",
     "topics": [
       "media"
-    ]
+    ],
+    "note78": "У семитижневому експерименті 2023 року в США результати залежали від напряму перемикання стрічки X. Значущої зміни афективної поляризації не виявили в жодному напрямі.|В семинедельном эксперименте 2023 года в США результаты зависели от направления переключения ленты X. Значимого изменения аффективной поляризации не обнаружили ни в одном направлении.|In the seven-week US experiment in 2023, results depended on the direction of the feed switch on X. Neither direction significantly changed affective polarization.",
+    "label78": "Gauthier et al. · 2026 · Nature",
+    "section78": "8",
+    "url78": "https://www.nature.com/articles/s41586-026-10098-2",
+    "title": "Gauthier et al. · 2026 · Nature|Gauthier et al. · 2026 · Nature|Gauthier et al. · 2026 · Nature",
+    "review_reference": "Gauthier et al. · 2026 · Nature",
+    "review_date": "2026-12-31",
+    "review_language": "en",
+    "review_url": "https://www.nature.com/articles/s41586-026-10098-2",
+    "review_availability": "opened",
+    "page78": "10"
   },
   {
     "id": "S247",
@@ -8406,8 +8428,8 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-31",
     "previous_files": [],
     "files": [
       "academic/media-09-en.html",
@@ -8415,7 +8437,18 @@
       "academic/media-09-uk.html",
       "propaganda-12-10.html"
     ],
-    "collection": ""
+    "collection": "",
+    "note78": "Напрям зв’язку в сукупності може бути протилежним до напряму в кожній підгрупі. Рейси в занятті умовні.|Направление связи в общей выборке может быть противоположным направлению в каждой подгруппе. Рейсы в занятии условные.|The overall association can run in the opposite direction to that in each subgroup. The train example is hypothetical.",
+    "label78": "Stanford Encyclopedia of Philosophy · Simpson’s Paradox",
+    "section78": "9",
+    "url78": "https://plato.stanford.edu/entries/paradox-simpson/",
+    "title": "Stanford Encyclopedia of Philosophy · Simpson’s Paradox|Stanford Encyclopedia of Philosophy · Simpson’s Paradox|Stanford Encyclopedia of Philosophy · Simpson’s Paradox",
+    "review_reference": "Stanford Encyclopedia of Philosophy · Simpson’s Paradox",
+    "review_date": "2026-12-31",
+    "review_language": "en",
+    "review_url": "https://plato.stanford.edu/entries/paradox-simpson/",
+    "review_availability": "opened",
+    "page78": "09"
   },
   {
     "id": "S389",
@@ -8572,15 +8605,26 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-31",
     "previous_files": [],
     "files": [
       "academic/media-09-en.html",
       "academic/media-09-ru.html",
       "academic/media-09-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "note78": "У стовпчиковій діаграмі довжина передає значення, тому ONS радить починати числову вісь із нуля.|На столбчатой диаграмме длина передаёт значение, поэтому ONS рекомендует начинать числовую ось с нуля.|Bar length encodes the value, so the ONS recommends starting the value axis at zero.",
+    "label78": "ONS · Axes and gridlines",
+    "section78": "4",
+    "url78": "https://service-manual.ons.gov.uk/data-visualisation/guidance/axes-and-gridlines",
+    "title": "ONS · Axes and gridlines|ONS · Axes and gridlines|ONS · Axes and gridlines",
+    "review_reference": "ONS · Axes and gridlines",
+    "review_date": "2026-12-31",
+    "review_language": "en",
+    "review_url": "https://service-manual.ons.gov.uk/data-visualisation/guidance/axes-and-gridlines",
+    "review_availability": "opened",
+    "page78": "09"
   },
   {
     "id": "S398",
