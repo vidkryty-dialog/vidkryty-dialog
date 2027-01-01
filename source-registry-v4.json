@@ -1501,13 +1501,23 @@
     "files": [
       "war-chronology-v4.html"
     ],
-    "status": "not_checked_this_pass",
+    "status": "reviewed_2027-01-01",
     "type": "institutional",
     "classification_basis": "URL pattern and local context; provisional",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
+    "claim_verification": "selected_finding_only",
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "title": "UN DPPA · M. Jenča · 06.12.2023|UN DPPA · M. Jenča · 06.12.2023|UN DPPA · M. Jenča · 06.12.2023",
+    "note103": "Виступ у Раді Безпеки описує становище на 6 грудня. Для підсумків усього 2023 року потрібні дані до кінця грудня.|Выступление в Совете Безопасности описывает ситуацию на 6 декабря. Для итогов всего 2023 года нужны данные до конца декабря.|The Security Council briefing reflects conditions on 6 December. A full-year assessment requires data through the end of December.",
+    "targets103": [
+      "W048"
+    ],
+    "review_date": "2027-01-01",
+    "review_reference": "UN DPPA · M. Jenča · 06.12.2023",
+    "review_url": "https://dppa.un.org/en/speeches-and-statements/2023-has-been-devastating-for-the-people-of-ukraine-asg-jenca-tells",
+    "review_language": "en",
+    "review_availability": "indexed_only"
   },
   {
     "id": "S047",
@@ -1876,13 +1886,23 @@
     "files": [
       "war-chronology-v4.html"
     ],
-    "status": "not_checked_this_pass",
+    "status": "reviewed_2027-01-01",
     "type": "institutional",
     "classification_basis": "URL pattern and local context; provisional",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
+    "claim_verification": "selected_finding_only",
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "title": "OHCHR · Energy infrastructure · 26.12.2024|OHCHR · Energy infrastructure · 26.12.2024|OHCHR · Energy infrastructure · 26.12.2024",
+    "note103": "Удар по енергетиці стався 25 грудня. УВКПЛ опублікувало повідомлення наступного дня. Картку датовано за публікацією.|Удар по энергетике произошёл 25 декабря. УВКПЧ опубликовало сообщение на следующий день. Дата карточки соответствует публикации.|The attack on energy infrastructure took place on 25 December. OHCHR published its account the following day. The entry uses the publication date.",
+    "targets103": [
+      "W058"
+    ],
+    "review_date": "2027-01-01",
+    "review_reference": "OHCHR · Energy infrastructure · 26.12.2024",
+    "review_url": "https://ukraine.ohchr.org/en/Massive-Attack-on-Ukraine-s-Energy-Infrastructure-Damages-and-Disrupts-Essential-Services",
+    "review_language": "en",
+    "review_availability": "opened"
   },
   {
     "id": "S065",
@@ -2057,13 +2077,23 @@
     "files": [
       "war-chronology-v4.html"
     ],
-    "status": "not_checked_this_pass",
+    "status": "reviewed_2027-01-01",
     "type": "institutional",
     "classification_basis": "URL pattern and local context; provisional",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
+    "claim_verification": "selected_finding_only",
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "title": "OHCHR · 43rd report · § 117|OHCHR · 43rd report · § 117|OHCHR · 43rd report · § 117",
+    "note103": "Пункт 117 доповіді УВКПЛ відсилає до рішення ЄСПЛ від 9 липня 2025 року. Повний виклад висновків суду шукайте в самому рішенні.|Пункт 117 доклада УВКПЧ отсылает к решению ЕСПЧ от 9 июля 2025 года. Полные выводы суда ищите в самом решении.|Paragraph 117 of the OHCHR report refers to the ECtHR judgment of 9 July 2025. Consult the judgment for the full findings.",
+    "targets103": [
+      "W064"
+    ],
+    "review_date": "2027-01-01",
+    "review_reference": "OHCHR · 43rd report · § 117",
+    "review_url": "https://ukraine.ohchr.org/sites/default/files/2025-12/2025-12-09%20OHCHR%2043rd%20periodic%20report%20on%20Ukraine%20ENG.pdf#page=31",
+    "review_language": "en",
+    "review_availability": "opened"
   },
   {
     "id": "S073",
@@ -2072,13 +2102,23 @@
     "files": [
       "war-chronology-v4.html"
     ],
-    "status": "not_checked_this_pass",
+    "status": "reviewed_2027-01-01",
     "type": "institutional",
     "classification_basis": "URL pattern and local context; provisional",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
+    "claim_verification": "selected_finding_only",
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "title": "UN Ukraine · Kharkiv · 26.09.2022|UN Ukraine · Kharkiv · 26.09.2022|UN Ukraine · Kharkiv · 26.09.2022",
+    "note103": "На Харківщині понад 73 тис. людей отримали продукти. 12 тис. у цьому ж повідомленні означає кількість гігієнічних наборів. Ці показники не можна додавати.|В Харьковской области более 73 тыс. человек получили продукты. 12 тыс. в том же сообщении означает число гигиенических наборов. Эти показатели нельзя складывать.|Over 73,000 people received food in Kharkiv region. The figure of 12,000 counts hygiene kits. Adding people and kits would mix units.",
+    "targets103": [
+      "W031"
+    ],
+    "review_date": "2027-01-01",
+    "review_reference": "UN Ukraine · Kharkiv · 26.09.2022",
+    "review_url": "https://ukraine.un.org/en/201005-un-and-humanitarian-partners-step-efforts-assist-over-150000-people-impacted-recent",
+    "review_language": "en",
+    "review_availability": "opened"
   },
   {
     "id": "S074",
@@ -2087,13 +2127,23 @@
     "files": [
       "war-chronology-v4.html"
     ],
-    "status": "not_checked_this_pass",
+    "status": "reviewed_2027-01-01",
     "type": "institutional",
     "classification_basis": "URL pattern and local context; provisional",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
+    "claim_verification": "selected_finding_only",
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "title": "UN Ukraine · Kherson · 14.11.2022|UN Ukraine · Kherson · 14.11.2022|UN Ukraine · Kherson · 14.11.2022",
+    "note103": "Повідомлення від 14 листопада стосується доставки води, продовольства й медикаментів до Херсона. Для дати відновлення контролю над містом потрібне окреме джерело.|Сообщение от 14 ноября касается доставки воды, продовольствия и медикаментов в Херсон. Для даты восстановления контроля над городом нужен отдельный источник.|The 14 November update concerns delivery of water, food and medicine to Kherson. Use a separate source to date the return of Ukrainian control.",
+    "targets103": [
+      "W033"
+    ],
+    "review_date": "2027-01-01",
+    "review_reference": "UN Ukraine · Kherson · 14.11.2022",
+    "review_url": "https://ukraine.un.org/en/207300-ukraine-humanitarians-bring-water-food-medicines-and-other-essential-supplies-thousands",
+    "review_language": "en",
+    "review_availability": "indexed_only"
   },
   {
     "id": "S075",
@@ -2102,13 +2152,23 @@
     "files": [
       "war-chronology-v4.html"
     ],
-    "status": "not_checked_this_pass",
+    "status": "reviewed_2027-01-01",
     "type": "institutional",
     "classification_basis": "URL pattern and local context; provisional",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
+    "claim_verification": "selected_finding_only",
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "title": "UN Ukraine · M. Griffiths · 12.12.2022|UN Ukraine · M. Griffiths · 12.12.2022|UN Ukraine · M. Griffiths · 12.12.2022",
+    "note103": "Анонс від 12 грудня містить програму візиту на 12–15 грудня. Для підтвердження проведених зустрічей знайдіть повідомлення за їхніми підсумками.|Анонс от 12 декабря содержит программу визита на 12–15 декабря. Для подтверждения состоявшихся встреч найдите сообщения об их итогах.|The 12 December advisory lists a visit planned for 12–15 December. Check subsequent reports to establish which meetings took place.",
+    "targets103": [
+      "W036"
+    ],
+    "review_date": "2027-01-01",
+    "review_reference": "UN Ukraine · M. Griffiths · 12.12.2022",
+    "review_url": "https://ukraine.un.org/en/211101-media-advisory-humanitarian-%D1%81hief-martin-griffiths-starts-four-day-visit-ukraine",
+    "review_language": "en",
+    "review_availability": "opened"
   },
   {
     "id": "S076",
@@ -2247,13 +2307,24 @@
     "files": [
       "war-chronology-v4.html"
     ],
-    "status": "not_checked_this_pass",
+    "status": "reviewed_2027-01-01",
     "type": "institutional",
     "classification_basis": "URL pattern and local context; provisional",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
+    "claim_verification": "selected_finding_only",
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "title": "OHCHR · Occupation · 20.03.2024 · § 31|OHCHR · Occupation · 20.03.2024 · § 31|OHCHR · Occupation · 20.03.2024 · § 31",
+    "note103": "Пункт 31 описує вторгнення 24 лютого 2022 року та відступ російських військ із північного напрямку до кінця березня. Доповідь опубліковано 2024 року.|Пункт 31 описывает вторжение 24 февраля 2022 года и отступление российских войск с северного направления к концу марта. Доклад опубликован в 2024 году.|Paragraph 31 describes the invasion on 24 February 2022 and the Russian retreat from the northern front by the end of March. The report was published in 2024.",
+    "targets103": [
+      "W020",
+      "W026"
+    ],
+    "review_date": "2027-01-01",
+    "review_reference": "OHCHR · Occupation · 20.03.2024 · § 31",
+    "review_url": "https://ukraine.un.org/sites/default/files/2024-04/2024-03-20%20OHCHR%20Report%20on%20Occupation%20and%20Aftermath%20%281%29_0.pdf#page=13",
+    "review_language": "en",
+    "review_availability": "opened"
   },
   {
     "id": "S082",
@@ -2349,13 +2420,25 @@
     "files": [
       "war-chronology-v4.html"
     ],
-    "status": "not_checked_this_pass",
+    "status": "reviewed_2027-01-01",
     "type": "institutional",
     "classification_basis": "URL pattern and local context; provisional",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
+    "claim_verification": "selected_finding_only",
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "title": "Council of Europe · Special Tribunal · 2026|Council of Europe · Special Tribunal · 2026|Council of Europe · Special Tribunal · 2026",
+    "note103": "У хронології за 2026 рік розрізняйте фінансування підготовчої групи 23 січня, угоду про комітет 15 травня й підтвердження готовності Нідерландів приймати трибунал 3 липня.|В хронологии 2026 года различайте финансирование подготовительной группы 23 января, соглашение о комитете 15 мая и подтверждение готовности Нидерландов принять трибунал 3 июля.|Distinguish three steps in 2026. Funding for the advance team was agreed on 23 January, the committee agreement adopted on 15 May and the Dutch hosting offer reaffirmed on 3 July.",
+    "targets103": [
+      "W068",
+      "W071",
+      "W073"
+    ],
+    "review_date": "2027-01-01",
+    "review_reference": "Council of Europe · Special Tribunal · 2026",
+    "review_url": "https://www.coe.int/en/web/special-tribunal-ukraine",
+    "review_language": "en",
+    "review_availability": "opened"
   },
   {
     "id": "S088",
@@ -2364,13 +2447,25 @@
     "files": [
       "war-chronology-v4.html"
     ],
-    "status": "not_checked_this_pass",
+    "status": "reviewed_2027-01-01",
     "type": "institutional",
     "classification_basis": "URL pattern and local context; provisional",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
+    "claim_verification": "selected_finding_only",
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "title": "Council of Europe · Special Tribunal · 2025|Council of Europe · Special Tribunal · 2025|Council of Europe · Special Tribunal · 2025",
+    "note103": "14 травня Україна звернулася до Ради Європи. 25 червня сторони підписали угоду, 15 липня парламент її ратифікував. S087 і S088 ведуть до однієї хронології.|14 мая Украина обратилась в Совет Европы. 25 июня стороны подписали соглашение, 15 июля парламент его ратифицировал. S087 и S088 ведут к одной хронологии.|Ukraine made its request on 14 May. The parties signed on 25 June and Parliament ratified on 15 July. S087 and S088 lead to the same timeline.",
+    "targets103": [
+      "W062",
+      "W065",
+      "W066"
+    ],
+    "review_date": "2027-01-01",
+    "review_reference": "Council of Europe · Special Tribunal · 2025",
+    "review_url": "https://www.coe.int/en/web/special-tribunal-ukraine/",
+    "review_language": "en",
+    "review_availability": "opened"
   },
   {
     "id": "S089",
@@ -2379,13 +2474,23 @@
     "files": [
       "war-chronology-v4.html"
     ],
-    "status": "not_checked_this_pass",
+    "status": "reviewed_2027-01-01",
     "type": "institutional",
     "classification_basis": "URL pattern and local context; provisional",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
+    "claim_verification": "selected_finding_only",
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "title": "Council of Europe · Strasbourg · 25.06.2025|Council of Europe · Strasbourg · 25.06.2025|Council of Europe · Strasbourg · 25.06.2025",
+    "note103": "У Страсбурзі Україна та Рада Європи підписали угоду про створення спеціального трибуналу. Статут додано до угоди.|В Страсбурге Украина и Совет Европы подписали соглашение о создании специального трибунала. Устав приложен к соглашению.|Ukraine and the Council of Europe signed the agreement establishing the Special Tribunal in Strasbourg. Its statute is annexed to the agreement.",
+    "targets103": [
+      "W063"
+    ],
+    "review_date": "2027-01-01",
+    "review_reference": "Council of Europe · Strasbourg · 25.06.2025",
+    "review_url": "https://www.coe.int/en/web/special-tribunal-ukraine/-/ukraine-and-the-council-of-europe-sign-agreement-on-establishing-a-special-tribunal-for-the-crime-of-aggression-against-ukraine-1",
+    "review_language": "en",
+    "review_availability": "opened"
   },
   {
     "id": "S090",
@@ -2394,13 +2499,23 @@
     "files": [
       "war-chronology-v4.html"
     ],
-    "status": "not_checked_this_pass",
+    "status": "reviewed_2027-01-01",
     "type": "institutional",
     "classification_basis": "URL pattern and local context; provisional",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
+    "claim_verification": "selected_finding_only",
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "title": "Switzerland · Summit on Peace in Ukraine · 15–16.06.2024|Switzerland · Summit on Peace in Ukraine · 15–16.06.2024|Switzerland · Summit on Peace in Ukraine · 15–16.06.2024",
+    "note103": "Саміт у Бюргенштоці тривав два дні. Дата картки відповідає завершенню зустрічі. Для цитування спільної позиції використовуйте текст комюніке.|Саммит в Бюргенштоке длился два дня. Дата карточки соответствует завершению встречи. Для цитирования общей позиции используйте текст коммюнике.|The Bürgenstock summit lasted two days. The entry dates the close of the meeting. Use the communiqué for the agreed wording.",
+    "targets103": [
+      "W054"
+    ],
+    "review_date": "2027-01-01",
+    "review_reference": "Switzerland · Summit on Peace in Ukraine · 15–16.06.2024",
+    "review_url": "https://www.eda.admin.ch/countries/ukraine/en/home/news/news.html/content/countries/ukraine/uk/meta/news/2024/june/Summit-on-Peace-in-Ukraine-Joint-Communique-on-a-Peace-Framework",
+    "review_language": "en",
+    "review_availability": "indexed_only"
   },
   {
     "id": "S091",
@@ -2697,13 +2812,23 @@
     "files": [
       "war-chronology-v4.html"
     ],
-    "status": "not_checked_this_pass",
+    "status": "reviewed_2027-01-01",
     "type": "institutional",
     "classification_basis": "URL pattern and local context; provisional",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
+    "claim_verification": "selected_finding_only",
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "title": "UN · A/78/540 · § 9|UN · A/78/540 · § 9|UN · A/78/540 · § 9",
+    "note103": "Комісія вказує початок червня 2023 року. Збережіть точність до місяця, оскільки в пункті 9 конкретний день не вказано.|Комиссия указывает начало июня 2023 года. Сохраните точность до месяца, поскольку в пункте 9 конкретный день не указан.|The Commission refers to early June 2023. Keep month-level precision because paragraph 9 gives no exact day.",
+    "targets103": [
+      "W040"
+    ],
+    "review_date": "2027-01-01",
+    "review_reference": "UN · A/78/540 · § 9",
+    "review_url": "https://documents.un.org/doc/undoc/gen/n23/313/10/pdf/n2331310.pdf#page=4",
+    "review_language": "en",
+    "review_availability": "opened"
   },
   {
     "id": "S104",
@@ -2764,13 +2889,23 @@
     "files": [
       "war-chronology-v4.html"
     ],
-    "status": "not_checked_this_pass",
+    "status": "reviewed_2027-01-01",
     "type": "institutional",
     "classification_basis": "URL pattern and local context; provisional",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
+    "claim_verification": "selected_finding_only",
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "title": "Ukraine–US · Jeddah · 11.03.2025|Ukraine–US · Jeddah · 11.03.2025|Ukraine–US · Jeddah · 11.03.2025",
+    "note103": "Україна висловила готовність прийняти пропозицію. Перевірте дві умови щодо Росії — згоду й одночасне виконання. Дата заяви не встановлює початку перемир’я.|Украина выразила готовность принять предложение. Проверьте два условия в отношении России — согласие и одновременное выполнение. Дата заявления не устанавливает начало перемирия.|Ukraine expressed readiness to accept the proposal. Check both conditions concerning Russia, acceptance and concurrent implementation. The statement gives no actual start date for a ceasefire.",
+    "targets103": [
+      "W061"
+    ],
+    "review_date": "2027-01-01",
+    "review_reference": "Ukraine–US · Jeddah · 11.03.2025",
+    "review_url": "https://www.president.gov.ua/en/news/spilna-zayava-za-pidsumkami-zustrichi-delegacij-ukrayini-ta-96553",
+    "review_language": "en",
+    "review_availability": "opened"
   },
   {
     "id": "S107",
@@ -2779,13 +2914,23 @@
     "files": [
       "war-chronology-v4.html"
     ],
-    "status": "not_checked_this_pass",
+    "status": "reviewed_2027-01-01",
     "type": "institutional",
     "classification_basis": "URL pattern and local context; provisional",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
+    "claim_verification": "selected_finding_only",
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "title": "Verkhovna Rada · № 0399 · 25.11.2026|Verkhovna Rada · № 0399 · 25.11.2026|Verkhovna Rada · № 0399 · 25.11.2026",
+    "note103": "Повідомлення фіксує ухвалення парламентом законопроєкту № 0399 про приєднання до угоди щодо комітету. Для дати набрання чинності перевірте опублікований закон.|Сообщение фиксирует принятие парламентом законопроекта № 0399 о присоединении к соглашению о комитете. Для даты вступления в силу проверьте опубликованный закон.|Parliament reported adopting bill 0399 on accession to the committee agreement. Check the published law for its effective date.",
+    "targets103": [
+      "W074"
+    ],
+    "review_date": "2027-01-01",
+    "review_reference": "Verkhovna Rada · № 0399 · 25.11.2026",
+    "review_url": "https://www.rada.gov.ua/en/print/277056.html",
+    "review_language": "en",
+    "review_availability": "opened"
   },
   {
     "id": "S108",
@@ -2810,11 +2955,11 @@
       "war-2022-144.html",
       "war-chronology-v4.html"
     ],
-    "status": "not_checked_this_pass",
+    "status": "reviewed_2027-01-01",
     "type": "reference",
     "classification_basis": "URL pattern and local context; provisional",
     "availability": "unconfirmed",
-    "claim_verification": "not_checked",
+    "claim_verification": "selected_finding_only",
     "previous_files": [],
     "collection": "",
     "votes68": [
@@ -2884,8 +3029,21 @@
         "event": "W034"
       }
     ],
-    "title": "Голосування Генасамблеї · 2022|Голосования Генассамблеи · 2022|General Assembly votes · 2022",
-    "search68": "W023 A/RES/ES-11/1 Пункт 2 засуджує агресію Росії проти України як порушення статті 2(4) Статуту ООН. Пункт 4 вимагає негайного, повного й безумовного виведення російських військ.|Пункт 2 осуждает агрессию России против Украины как нарушение статьи 2(4) Устава ООН. Пункт 4 требует немедленного, полного и безусловного вывода российских войск.|Paragraph 2 deplores Russian aggression against Ukraine in violation of Article 2(4) of the UN Charter. Paragraph 4 demands immediate, complete and unconditional withdrawal of Russian forces. W025 A/RES/ES-11/2 У пункті 7 Генасамблея вимагає від сторін забезпечити безпечний і безперешкодний гуманітарний доступ. Для перевірки виконання потрібні звіти з місць.|В пункте 7 Генассамблея требует от сторон обеспечить безопасный и беспрепятственный гуманитарный доступ. Для проверки исполнения нужны отчёты с мест.|Paragraph 7 demands that the parties ensure safe and unhindered humanitarian access. Assessing compliance requires field reports. W028 A/RES/ES-11/3 Пункт 1 призупиняє права Росії як члена Ради ООН з прав людини. Членство Росії в самій ООН цим рішенням не припинено.|Пункт 1 приостанавливает права России как члена Совета ООН по правам человека. Членство России в самой ООН этим решением не прекращено.|Paragraph 1 suspends Russia’s membership rights in the Human Rights Council. It does not end Russia’s UN membership. W032 A/RES/ES-11/4 Пункт 4 закликає не визнавати зміни статусу Донецької, Херсонської, Луганської та Запорізької областей України, які Росія намагалася запровадити.|Пункт 4 призывает не признавать изменения статуса Донецкой, Херсонской, Луганской и Запорожской областей Украины, которые пыталась ввести Россия.|Paragraph 4 calls for non-recognition of changes Russia sought to make to the status of Ukraine’s Donetsk, Kherson, Luhansk and Zaporizhzhia regions. W034 A/RES/ES-11/5 Пункт 4 рекомендує державам спільно з Україною створити міжнародний реєстр збитків. Він не визначає суми виплат окремим людям.|Пункт 4 рекомендует государствам совместно с Украиной создать международный реестр ущерба. Он не определяет суммы выплат отдельным лицам.|Paragraph 4 recommends that states establish an international register of damage in cooperation with Ukraine. It sets no individual compensation amounts."
+    "title": "UNGA · ES-11/1–5 · 2022|UNGA · ES-11/1–5 · 2022|UNGA · ES-11/1–5 · 2022",
+    "search68": "W023 A/RES/ES-11/1 Пункт 2 засуджує агресію Росії проти України як порушення статті 2(4) Статуту ООН. Пункт 4 вимагає негайного, повного й безумовного виведення російських військ.|Пункт 2 осуждает агрессию России против Украины как нарушение статьи 2(4) Устава ООН. Пункт 4 требует немедленного, полного и безусловного вывода российских войск.|Paragraph 2 deplores Russian aggression against Ukraine in violation of Article 2(4) of the UN Charter. Paragraph 4 demands immediate, complete and unconditional withdrawal of Russian forces. W025 A/RES/ES-11/2 У пункті 7 Генасамблея вимагає від сторін забезпечити безпечний і безперешкодний гуманітарний доступ. Для перевірки виконання потрібні звіти з місць.|В пункте 7 Генассамблея требует от сторон обеспечить безопасный и беспрепятственный гуманитарный доступ. Для проверки исполнения нужны отчёты с мест.|Paragraph 7 demands that the parties ensure safe and unhindered humanitarian access. Assessing compliance requires field reports. W028 A/RES/ES-11/3 Пункт 1 призупиняє права Росії як члена Ради ООН з прав людини. Членство Росії в самій ООН цим рішенням не припинено.|Пункт 1 приостанавливает права России как члена Совета ООН по правам человека. Членство России в самой ООН этим решением не прекращено.|Paragraph 1 suspends Russia’s membership rights in the Human Rights Council. It does not end Russia’s UN membership. W032 A/RES/ES-11/4 Пункт 4 закликає не визнавати зміни статусу Донецької, Херсонської, Луганської та Запорізької областей України, які Росія намагалася запровадити.|Пункт 4 призывает не признавать изменения статуса Донецкой, Херсонской, Луганской и Запорожской областей Украины, которые пыталась ввести Россия.|Paragraph 4 calls for non-recognition of changes Russia sought to make to the status of Ukraine’s Donetsk, Kherson, Luhansk and Zaporizhzhia regions. W034 A/RES/ES-11/5 Пункт 4 рекомендує державам спільно з Україною створити міжнародний реєстр збитків. Він не визначає суми виплат окремим людям.|Пункт 4 рекомендует государствам совместно с Украиной создать международный реестр ущерба. Он не определяет суммы выплат отдельным лицам.|Paragraph 4 recommends that states establish an international register of damage in cooperation with Ukraine. It sets no individual compensation amounts.",
+    "note103": "Звірте номер резолюції та дату голосування. Для ES-11/5 голосування відбулося 14 листопада, а документ датовано 15 листопада 2022 року.|Сверьте номер резолюции и дату голосования. По ES-11/5 голосовали 14 ноября, а документ датирован 15 ноября 2022 года.|Match each resolution number to the vote date. The Assembly voted on ES-11/5 on 14 November. The document bears the date 15 November 2022.",
+    "targets103": [
+      "W023",
+      "W025",
+      "W028",
+      "W032",
+      "W034"
+    ],
+    "review_date": "2027-01-01",
+    "review_reference": "UNGA · ES-11/1–5 · 2022",
+    "review_url": "https://www.un.org/depts/dhl/resguide/remergency_table_en.html",
+    "review_language": "en",
+    "review_availability": "indexed_only"
   },
   {
     "id": "S114",
@@ -2972,13 +3130,25 @@
     "files": [
       "war-chronology-v4.html"
     ],
-    "status": "not_checked_this_pass",
+    "status": "reviewed_2027-01-01",
     "type": "reference",
     "classification_basis": "URL pattern and local context; provisional",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
+    "claim_verification": "selected_finding_only",
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "title": "UN · Black Sea Grain Initiative · FAQ|UN · Black Sea Grain Initiative · FAQ|UN · Black Sea Grain Initiative · FAQ",
+    "note103": "Ініціативу започаткували 22 липня 2022 року. Координаційний центр створили 27 липня. Дія ініціативи завершилася 17 липня 2023 року.|Инициативу запустили 22 июля 2022 года. Координационный центр создали 27 июля. Действие инициативы завершилось 17 июля 2023 года.|The initiative began on 22 July 2022. The coordination centre was set up on 27 July. The initiative expired on 17 July 2023.",
+    "targets103": [
+      "W029",
+      "W030",
+      "W044"
+    ],
+    "review_date": "2027-01-01",
+    "review_reference": "UN · Black Sea Grain Initiative · FAQ",
+    "review_url": "https://www.un.org/en/black-sea-grain-initiative/faq",
+    "review_language": "en",
+    "review_availability": "indexed_only"
   },
   {
     "id": "S118",
@@ -13717,8 +13887,8 @@
     "type": "institutional",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "indexed_only",
-    "claim_verification": "not_checked",
-    "status": "reviewed_2026-12-28",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "check": "official",
     "symbol": "A/HRC/55/66",
     "previous_files": [],
@@ -13734,7 +13904,17 @@
     "locator_basis": "Фрагмент звіту|Фрагмент отчёта|Report excerpt",
     "locator_date": "2026-12-29",
     "guide_group": "report",
-    "locator_url": "https://documents.un.org/api/symbol/access?l=en&s=A%2FHRC%2F55%2F66&t=pdf#page=3"
+    "locator_url": "https://documents.un.org/api/symbol/access?l=en&s=A%2FHRC%2F55%2F66&t=pdf#page=3",
+    "title": "UN · A/HRC/55/66 · 18.03.2024 · § 4|UN · A/HRC/55/66 · 18.03.2024 · § 4|UN · A/HRC/55/66 · 18.03.2024 · § 4",
+    "note103": "Комісія відвідала 34 населені пункти за другий мандат. Вони вже враховані в загальному показнику 90 за обидва мандати.|Комиссия посетила 34 населённых пункта за второй мандат. Они уже учтены в общем числе 90 за оба мандата.|The Commission visited 34 settlements during its second mandate. Those visits are already included in the total of 90 settlements across both mandates.",
+    "targets103": [
+      "S505"
+    ],
+    "review_date": "2027-01-01",
+    "review_reference": "UN · A/HRC/55/66 · 18.03.2024 · § 4",
+    "review_url": "https://digitallibrary.un.org/record/4048787?ln=en&v=pdf",
+    "review_language": "en",
+    "review_availability": "indexed_only"
   },
   {
     "id": "S506",
@@ -13807,8 +13987,8 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "atlas-documents-134.html",
@@ -13816,7 +13996,17 @@
       "documentary-chronology.html",
       "sources-11.html"
     ],
-    "collection": ""
+    "collection": "",
+    "title": "UN · A/49/765 · S/1994/1399|UN · A/49/765 · S/1994/1399|UN · A/49/765 · S/1994/1399",
+    "note103": "У додатку міститься меморандум від 5 грудня 1994 року. Зіставте дату підписання з датою супровідного листа, яким текст передали до ООН.|В приложении находится меморандум от 5 декабря 1994 года. Сравните дату подписания с датой сопроводительного письма, передавшего текст в ООН.|The annex contains the memorandum dated 5 December 1994. Compare the signature date with the covering letter transmitting it to the UN.",
+    "targets103": [
+      "S165"
+    ],
+    "review_date": "2027-01-01",
+    "review_reference": "UN · A/49/765 · S/1994/1399",
+    "review_url": "https://digitallibrary.un.org/record/169471/files/A_49_765_S_1994_1399-EN.pdf",
+    "review_language": "en",
+    "review_availability": "indexed_only"
   },
   {
     "id": "S508",
@@ -13825,8 +14015,8 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "atlas-documents-134.html",
@@ -13835,7 +14025,17 @@
       "sources-11.html",
       "war-documentary-atlas.html"
     ],
-    "collection": ""
+    "collection": "",
+    "title": "UN · A/HRC/52/62 · 25.09.2023|UN · A/HRC/52/62 · 25.09.2023|UN · A/HRC/52/62 · 25.09.2023",
+    "note103": "У каталозі ООН видання A/HRC/52/62 датоване 25 вересня 2023 року. Для зіставлення з доповіддю 2024 року перевірте період, за який комісія збирала матеріали.|В каталоге ООН издание A/HRC/52/62 датировано 25 сентября 2023 года. Для сравнения с докладом 2024 года проверьте период сбора материалов.|The UN catalogue dates this edition of A/HRC/52/62 to 25 September 2023. Check the evidence collection period before comparing it with the 2024 report.",
+    "targets103": [
+      "S023"
+    ],
+    "review_date": "2027-01-01",
+    "review_reference": "UN · A/HRC/52/62 · 25.09.2023",
+    "review_url": "https://digitallibrary.un.org/record/4027584?ln=en",
+    "review_language": "en",
+    "review_availability": "indexed_only"
   },
   {
     "id": "S509",
@@ -13844,8 +14044,8 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "atlas-documents-134.html",
@@ -13854,7 +14054,17 @@
       "sources-11.html",
       "war-documentary-atlas.html"
     ],
-    "collection": ""
+    "collection": "",
+    "title": "ICJ · A/78/4 · § 171|ICJ · A/78/4 · § 171|ICJ · A/78/4 · § 171",
+    "note103": "Пункт 171 річної доповіді суду описує наказ про тимчасові заходи від 16 березня 2022 року. Розрізняйте дату наказу й рік видання огляду.|Пункт 171 ежегодного доклада суда описывает постановление о временных мерах от 16 марта 2022 года. Различайте дату постановления и год издания обзора.|Paragraph 171 of the Court’s annual report describes the provisional measures order of 16 March 2022. Distinguish the date of the order from the reporting year.",
+    "targets103": [
+      "S096"
+    ],
+    "review_date": "2027-01-01",
+    "review_reference": "ICJ · A/78/4 · § 171",
+    "review_url": "https://documents.un.org/doc/undoc/gen/n23/235/33/pdf/n2323533.pdf#page=43",
+    "review_language": "en",
+    "review_availability": "opened"
   },
   {
     "id": "S510",
@@ -13863,8 +14073,8 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "atlas-documents-134.html",
@@ -13872,7 +14082,17 @@
       "documentary-chronology.html",
       "sources-11.html"
     ],
-    "collection": ""
+    "collection": "",
+    "title": "Конституція України · I · ст. 2|Конституція України · I · ст. 2|Конституція України · I · ст. 2",
+    "note103": "Стаття 2 визначає територію України в межах наявного кордону як цілісну й недоторканну. Для історичного аналізу зафіксуйте редакцію тексту.|Статья 2 закрепляет целостность и неприкосновенность территории Украины в пределах существующей границы. Для исторического анализа укажите редакцию текста.|Article 2 addresses the integrity and inviolability of Ukraine’s territory within its existing border. Identify the text version used for historical analysis.",
+    "targets103": [
+      "S126"
+    ],
+    "review_date": "2027-01-01",
+    "review_reference": "Конституція України · I · ст. 2",
+    "review_url": "https://www.president.gov.ua/ua/documents/constitution/konstituciya-ukrayini-rozdil-i",
+    "review_language": "uk",
+    "review_availability": "indexed_only"
   },
   {
     "id": "S511",
@@ -15239,8 +15459,8 @@
     "type": "reference",
     "classification_basis": "Historical edition or archival collection",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "files": [
       "atlas-documents-134.html",
       "document-library.html",
@@ -15248,7 +15468,17 @@
       "sources-11.html"
     ],
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "title": "Вісник ЦВК · № 3 (24) · 2012 · PDF 77|Вісник ЦВК · № 3 (24) · 2012 · PDF 77|Вісник ЦВК · № 3 (24) · 2012 · PDF 77",
+    "note103": "90,32 % обчислено серед учасників голосування 1 грудня 1991 року. Для розрахунку явки потрібна кількість виборців у списках.|90,32 % рассчитаны среди участников голосования 1 декабря 1991 года. Для расчёта явки нужно число избирателей в списках.|The 90.32% figure uses participants in the 1 December 1991 vote as the denominator. Turnout requires the number of registered voters.",
+    "targets103": [
+      "S558"
+    ],
+    "review_date": "2027-01-01",
+    "review_reference": "Вісник ЦВК · № 3 (24) · 2012 · PDF 77",
+    "review_url": "https://www.cvk.gov.ua/wp-content/uploads/2020/06/2012_3_Visnik_Cvk.pdf#page=77",
+    "review_language": "uk",
+    "review_availability": "opened"
   },
   {
     "id": "S560",
@@ -15942,8 +16172,8 @@
     "type": "institutional",
     "classification_basis": "Institutional publication",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "files": [
       "war-chronology-v4.html"
     ],
@@ -15954,9 +16184,18 @@
     ],
     "note63": "185 ÷ 579 × 100 ≈ 31,95 %. Це частка досліджених проб, які не відповідали нормам. Числа є в індексованому уривку МОЗ України. PDF ВООЗ не вдалося відкрити.|185 ÷ 579 × 100 ≈ 31,95 %. Это доля исследованных проб, не соответствовавших нормам. Числа есть в индексированном фрагменте Минздрава Украины. PDF ВОЗ открыть не удалось.|185 ÷ 579 × 100 ≈ 31.95%. This is the share of tested samples that failed standards. The figures appear in an indexed excerpt from Ukraine’s health ministry. The WHO PDF could not be opened.",
     "label63": "WHO · WHO-EURO-2024-9276-49048-73118",
-    "title": "WHO · WHO-EURO-2024-9276-49048-73118|WHO · WHO-EURO-2024-9276-49048-73118|WHO · WHO-EURO-2024-9276-49048-73118",
+    "title": "WHO Europe · Kakhovka · PDF 14|WHO Europe · Kakhovka · PDF 14|WHO Europe · Kakhovka · PDF 14",
     "supplement63": "https://moz.gov.ua/uk/gigienichnim-normam-ne-vidpovidajut-schonajmenshe-30-prob-vodi-vidibranih-z-poverhnevih-vodojm-%E2%80%93-igor-kuzin",
-    "supplement_status": "indexed_only"
+    "supplement_status": "indexed_only",
+    "note103": "19 червня 2023 року повідомили про 185 із 579 проб, що не відповідали нормам. Це близько 32 % відібраних проб. За цим числом неможливо визначити частку постраждалих людей.|19 июня 2023 года сообщили о 185 из 579 проб, не отвечавших нормам. Это около 32 % отобранных проб. По этому числу нельзя определить долю пострадавших людей.|On 19 June 2023, 185 of 579 samples were reported to fall short of standards. That is about 32% of samples. It cannot establish the share of people affected.",
+    "targets103": [
+      "W086"
+    ],
+    "review_date": "2027-01-01",
+    "review_reference": "WHO Europe · Kakhovka · PDF 14",
+    "review_url": "https://iris.who.int/bitstream/handle/10665/375957/WHO-EURO-2024-9276-49048-73118-eng.pdf?sequence=1#page=14",
+    "review_language": "en",
+    "review_availability": "indexed_only"
   },
   {
     "id": "S596",
@@ -16263,13 +16502,23 @@
     "type": "institutional",
     "classification_basis": "Institutional publication",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "files": [
       "war-chronology-v4.html"
     ],
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "title": "OHCHR · Energy infrastructure · PDF 4|OHCHR · Energy infrastructure · PDF 4|OHCHR · Energy infrastructure · PDF 4",
+    "note103": "За оцінкою УВКПЛ, одразу після атаки 22 березня 2024 року перебої з електроенергією зачепили близько 1,5 млн людей. Збережіть у цитаті слово «близько».|По оценке УВКПЧ, сразу после атаки 22 марта 2024 года перебои с электричеством затронули около 1,5 млн человек. Сохраните в цитате слово «около».|OHCHR estimated that immediate outages after the 22 March 2024 attack affected around 1.5 million people. Preserve the qualifier “around”.",
+    "targets103": [
+      "W098"
+    ],
+    "review_date": "2027-01-01",
+    "review_reference": "OHCHR · Energy infrastructure · PDF 4",
+    "review_url": "https://ukraine.ohchr.org/sites/default/files/2024-12/ENG_Attacks_on_Ukraine%E2%80%99s_Energy_Infrastructure_Harm_to_the_Civilian.pdf#page=4",
+    "review_language": "en",
+    "review_availability": "indexed_only"
   },
   {
     "id": "S608",
@@ -16301,13 +16550,23 @@
     "type": "institutional",
     "classification_basis": "Institutional publication",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "files": [
       "war-chronology-v4.html"
     ],
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "title": "OHCHR · V. Türk · 20.01.2026|OHCHR · V. Türk · 20.01.2026|OHCHR · V. Türk · 20.01.2026",
+    "note103": "У заяві від 20 січня згадано Київ і Одесу серед міст із перебоями в опаленні та електропостачанні. Це приклади з повідомлення, перелік може бути ширшим.|В заявлении от 20 января Киев и Одесса приведены как примеры городов с перебоями в отоплении и электроснабжении. Перечень может быть шире.|The 20 January statement cites Kyiv and Odesa as examples of cities experiencing heating and electricity disruptions. The list may extend further.",
+    "targets103": [
+      "W100"
+    ],
+    "review_date": "2027-01-01",
+    "review_reference": "OHCHR · V. Türk · 20.01.2026",
+    "review_url": "https://ukraine.ohchr.org/en/T%C3%BCrk-says-outraged-by-continued-Russian-attacks-on-energy-infrastructure",
+    "review_language": "en",
+    "review_availability": "indexed_only"
   },
   {
     "id": "S610",
