@@ -3342,13 +3342,27 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "reconciliation-15.10.html"
     ],
-    "collection": ""
+    "collection": "",
+    "title": "Alexander (2004) · Toward a Theory of Cultural Trauma|Alexander (2004) · Toward a Theory of Cultural Trauma|Alexander (2004) · Toward a Theory of Cultural Trauma",
+    "note97": "Александер досліджує, як група надає події спільного значення. З опису колективної пам’яті не можна визначити переживання кожного її учасника.|Александер исследует, как группа придаёт событию общее значение. Описание коллективной памяти не раскрывает переживания каждого участника.|Alexander examines how a group gives an event shared meaning. Collective memory cannot establish what each person experienced.",
+    "targets97": [
+      [
+        "reconciliation-15.10.html",
+        "3",
+        "8.7"
+      ]
+    ],
+    "review_date": "2027-01-01",
+    "review_reference": "Alexander (2004) · Toward a Theory of Cultural Trauma",
+    "review_url": "https://academic.oup.com/california-scholarship-online/book/20485/chapter-abstract/179667825",
+    "review_language": "en",
+    "review_availability": "opened"
   },
   {
     "id": "S136",
@@ -3536,13 +3550,27 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "reconciliation-15.15.html"
     ],
-    "collection": ""
+    "collection": "",
+    "title": "Polish-German Relations since 1945 · Symbols of reconciliation|Polish-German Relations since 1945 · Symbols of reconciliation|Polish-German Relations since 1945 · Symbols of reconciliation",
+    "note97": "У розділі про символи примирення описано лист польських єпископів 1965 року та жест Віллі Брандта у Варшаві 7 грудня 1970 року. Вони не визначають вибір кожної родини.|В главе о символах примирения описаны письмо польских епископов 1965 года и жест Вилли Брандта в Варшаве 7 декабря 1970 года. Они не определяют выбор каждой семьи.|The chapter on reconciliation symbols covers the Polish bishops’ 1965 letter and Willy Brandt’s gesture in Warsaw on 7 December 1970. Neither determines each family’s choice.",
+    "targets97": [
+      [
+        "reconciliation-15.15.html",
+        "3",
+        "8.12"
+      ]
+    ],
+    "review_date": "2027-01-01",
+    "review_reference": "Polish-German Relations since 1945 · Symbols of reconciliation",
+    "review_url": "https://bip.brpo.gov.pl/sites/default/files/Polish_German_Relations_since_1945_A_Source_of_Inspiration_for_Future_Korean_Japanese_Relations.pdf",
+    "review_language": "en",
+    "review_availability": "opened"
   },
   {
     "id": "S145",
@@ -3551,13 +3579,27 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "reconciliation-15.10.html"
     ],
-    "collection": ""
+    "collection": "",
+    "title": "Janoff-Bulman (1992) · Shattered Assumptions|Janoff-Bulman (1992) · Shattered Assumptions|Janoff-Bulman (1992) · Shattered Assumptions",
+    "note97": "Звірено опис книжки 1992 року про те, як пережите може похитнути базові уявлення про світ. Приклад бібліотеки створено для заняття.|Сверено описание книги 1992 года о том, как пережитое может поколебать базовые представления о мире. Пример библиотеки создан для занятия.|The 1992 book description concerns how traumatic events can disrupt basic assumptions about the world. The library scenario is a teaching example.",
+    "targets97": [
+      [
+        "reconciliation-15.10.html",
+        "2",
+        "8.7"
+      ]
+    ],
+    "review_date": "2027-01-01",
+    "review_reference": "Janoff-Bulman (1992) · Shattered Assumptions",
+    "review_url": "https://books.google.com/books?id=bfVGAAAAMAAJ",
+    "review_language": "en",
+    "review_availability": "opened"
   },
   {
     "id": "S146",
@@ -3904,14 +3946,34 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "reconciliation-15.16.html",
       "reconciliation-15.20.html"
     ],
-    "collection": ""
+    "collection": "",
+    "pair97": "S469",
+    "title": "UN · A/RES/60/147 · §§ 18–23|UN · A/RES/60/147 · §§ 18–23|UN · A/RES/60/147 · §§ 18–23",
+    "note97": "У додатку до A/RES/60/147 пункт 18 перелічує п’ять форм відшкодування, а пункти 19–23 пояснюють їх. S469 містить той самий документ. У вправі окремо перевірте виконання кожного заходу.|В приложении к A/RES/60/147 пункт 18 перечисляет пять форм возмещения, а пункты 19–23 поясняют их. S469 содержит тот же документ. В упражнении проверьте выполнение каждой меры отдельно.|Paragraph 18 of the annex to A/RES/60/147 lists five forms of reparation. Paragraphs 19–23 describe them. S469 points to the same document. Check delivery of each measure separately.",
+    "targets97": [
+      [
+        "reconciliation-15.16.html",
+        "6",
+        "8.13"
+      ],
+      [
+        "reconciliation-15.20.html",
+        "5",
+        "8.17"
+      ]
+    ],
+    "review_date": "2027-01-01",
+    "review_reference": "UN · A/RES/60/147 · §§ 18–23",
+    "review_url": "https://documents.un.org/api/symbol/access?l=en&s=A%2Fres%2F60%2F147&t=pdf",
+    "review_language": "en",
+    "review_availability": "opened"
   },
   {
     "id": "S160",
@@ -8763,13 +8825,27 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "reconciliation-15.15.html"
     ],
-    "collection": ""
+    "collection": "",
+    "title": "GEI · German-Polish Textbook Commission|GEI · German-Polish Textbook Commission|GEI · German-Polish Textbook Commission",
+    "note97": "Картка інституту Георга Еккерта датує роботу польсько-німецької комісії 1972 роком. Щоб оцінити зміни в підручниках, порівняйте конкретні видання.|Согласно карточке Института Георга Эккерта, польско-немецкая комиссия работает с 1972 года. Чтобы оценить изменения в учебниках, сравните конкретные издания.|The Georg Eckert Institute dates the German-Polish commission’s work to 1972. Compare actual textbook editions to assess changes.",
+    "targets97": [
+      [
+        "reconciliation-15.15.html",
+        "3",
+        "8.12"
+      ]
+    ],
+    "review_date": "2027-01-01",
+    "review_reference": "GEI · German-Polish Textbook Commission",
+    "review_url": "https://efrec.gei.de/initiatives/details/german-polish-textbook-commission",
+    "review_language": "en",
+    "review_availability": "opened"
   },
   {
     "id": "S332",
@@ -9934,13 +10010,27 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "reconciliation-15.18.html"
     ],
-    "collection": ""
+    "collection": "",
+    "title": "Mannheim · The Problem of Generations|Mannheim · The Problem of Generations|Mannheim · The Problem of Generations",
+    "note97": "У концепції Мангайма близький вік і участь у спільних подіях мають різне значення. Рік народження не визначає ставлення до минулого.|В концепции Мангейма близкий возраст и участие в общих событиях имеют разное значение. Год рождения не определяет отношение к прошлому.|Mannheim distinguishes location in a generation from participation in shared events. Birth year alone cannot establish views of the past.",
+    "targets97": [
+      [
+        "reconciliation-15.18.html",
+        "5",
+        "8.15"
+      ]
+    ],
+    "review_date": "2027-01-01",
+    "review_reference": "Mannheim · The Problem of Generations",
+    "review_url": "https://marcuse.faculty.history.ucsb.edu/classes/201/articles/27MannheimGenerations.pdf",
+    "review_language": "en",
+    "review_availability": "indexed_only"
   },
   {
     "id": "S383",
@@ -9979,13 +10069,27 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "reconciliation-15.18.html"
     ],
-    "collection": ""
+    "collection": "",
+    "title": "Oral History Association · Best Practices|Oral History Association · Best Practices|Oral History Association · Best Practices",
+    "note97": "Асоціація усної історії рекомендує документувати згоду й за можливості дати оповідачу змогу погодити матеріал до публікації. Уточніть умови доступу ще до запису.|Ассоциация устной истории рекомендует документировать согласие и по возможности дать рассказчику одобрить материал до публикации. Уточните условия доступа до записи.|The Oral History Association recommends documenting consent and, where possible, letting narrators approve material before release. Clarify access before recording.",
+    "targets97": [
+      [
+        "reconciliation-15.18.html",
+        "7",
+        "8.15"
+      ]
+    ],
+    "review_date": "2027-01-01",
+    "review_reference": "Oral History Association · Best Practices",
+    "review_url": "https://oralhistory.org/best-practices/",
+    "review_language": "en",
+    "review_availability": "opened"
   },
   {
     "id": "S386",
@@ -10100,13 +10204,27 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "reconciliation-15.7.html"
     ],
-    "collection": ""
+    "collection": "",
+    "title": "Sherif et al. (1961) · Intergroup Conflict and Cooperation: The Robbers Cave Experiment|Sherif et al. (1961) · Intergroup Conflict and Cooperation: The Robbers Cave Experiment|Sherif et al. (1961) · Intergroup Conflict and Cooperation: The Robbers Cave Experiment",
+    "note97": "Розділ 7 описує перехід від простого контакту до завдань, які групи могли виконати лише разом. Дослід у таборі не встановлює умов примирення після війни.|Глава 7 описывает переход от простого контакта к задачам, которые группы могли выполнить только вместе. Лагерный эксперимент не устанавливает условий примирения после войны.|Chapter 7 describes the shift from contact alone to tasks requiring both groups. A camp experiment cannot establish conditions for reconciliation after war.",
+    "targets97": [
+      [
+        "reconciliation-15.7.html",
+        "3",
+        "8.4"
+      ]
+    ],
+    "review_date": "2027-01-01",
+    "review_reference": "Sherif et al. (1961) · Intergroup Conflict and Cooperation: The Robbers Cave Experiment",
+    "review_url": "https://psychclassics.yorku.ca/Sherif/chap7.htm",
+    "review_language": "en",
+    "review_availability": "opened"
   },
   {
     "id": "S391",
@@ -10630,13 +10748,27 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "reconciliation-15.17.html"
     ],
-    "collection": ""
+    "collection": "",
+    "title": "UNECE · Convention on the Protection and Use of Transboundary Watercourses and International Lakes · Article 14|UNECE · Convention on the Protection and Use of Transboundary Watercourses and International Lakes · Article 14|UNECE · Convention on the Protection and Use of Transboundary Watercourses and International Lakes · Article 14",
+    "note97": "Стаття 14 передбачає невідкладне повідомлення про критичну ситуацію з можливим транскордонним впливом. Межу в 15 хвилин запроваджено лише для вправи.|Статья 14 предусматривает безотлагательное уведомление о критической ситуации с возможным трансграничным воздействием. Срок в 15 минут задан только в упражнении.|Article 14 calls for notification without delay about a critical situation that may have a transboundary impact. The 15-minute limit belongs to the exercise.",
+    "targets97": [
+      [
+        "reconciliation-15.17.html",
+        "7",
+        "8.14"
+      ]
+    ],
+    "review_date": "2027-01-01",
+    "review_reference": "UNECE · Convention on the Protection and Use of Transboundary Watercourses and International Lakes · Article 14",
+    "review_url": "https://unece.org/DAM/env/water/pdf/watercon.pdf",
+    "review_language": "en",
+    "review_availability": "indexed_only"
   },
   {
     "id": "S415",
@@ -10799,14 +10931,33 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "reconciliation-15.13.html",
       "reconciliation-15.20.html"
     ],
-    "collection": ""
+    "collection": "",
+    "title": "Lederach (2003) · Conflict Transformation|Lederach (2003) · Conflict Transformation|Lederach (2003) · Conflict Transformation",
+    "note97": "Ледерак розрізняє особисті, міжособистісні, структурні та культурні зміни. Для кожного виміру оберіть свій доказ, наприклад запис про зміну процедури доступу.|Ледерак выделяет личные, межличностные, структурные и культурные изменения. Для каждого измерения выберите своё свидетельство, например запись об изменении процедуры доступа.|Lederach distinguishes personal, relational, structural and cultural change. Choose evidence for each dimension, such as a record of a revised access procedure.",
+    "targets97": [
+      [
+        "reconciliation-15.13.html",
+        "5",
+        "8.10"
+      ],
+      [
+        "reconciliation-15.20.html",
+        "7",
+        "8.17"
+      ]
+    ],
+    "review_date": "2027-01-01",
+    "review_reference": "Lederach (2003) · Conflict Transformation",
+    "review_url": "https://www.beyondintractability.org/essay/transformation",
+    "review_language": "en",
+    "review_availability": "opened"
   },
   {
     "id": "S424",
@@ -11000,13 +11151,27 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "reconciliation-15.15.html"
     ],
-    "collection": ""
+    "collection": "",
+    "title": "France Diplomatie · Élysée Treaty and bilateral consultations|France Diplomatie · Élysée Treaty and bilateral consultations|France Diplomatie · Élysée Treaty and bilateral consultations",
+    "note97": "Єлисейський договір від 22 січня 1963 року запровадив регулярні консультації. Щоб оцінити довіру громадян, потрібні додаткові дані.|Елисейский договор от 22 января 1963 года ввёл регулярные консультации. Для оценки доверия граждан нужны дополнительные данные.|The Élysée Treaty of 22 January 1963 established regular consultations. Public trust requires separate evidence.",
+    "targets97": [
+      [
+        "reconciliation-15.15.html",
+        "2",
+        "8.12"
+      ]
+    ],
+    "review_date": "2027-01-01",
+    "review_reference": "France Diplomatie · Élysée Treaty and bilateral consultations",
+    "review_url": "https://www.diplomatie.gouv.fr/en/information-by-country/germany/political-and-economic-relations",
+    "review_language": "en",
+    "review_availability": "opened"
   },
   {
     "id": "S433",
@@ -11418,13 +11583,27 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "reconciliation-15.15.html"
     ],
-    "collection": ""
+    "collection": "",
+    "title": "ICTY · Judgement List|ICTY · Judgement List|ICTY · Judgement List",
+    "note97": "Реєстр трибуналу дає змогу зіставити рішення різних інстанцій. Перевірте ім’я, дату, стадію справи та остаточний результат щодо конкретної особи.|Реестр трибунала позволяет сопоставить решения разных инстанций. Сверьте имя, дату, стадию дела и итог для конкретного лица.|The tribunal index links decisions at different stages. Check the name, date, stage and final outcome for the individual concerned.",
+    "targets97": [
+      [
+        "reconciliation-15.15.html",
+        "7",
+        "8.12"
+      ]
+    ],
+    "review_date": "2027-01-01",
+    "review_reference": "ICTY · Judgement List",
+    "review_url": "https://www.icty.org/en/cases/judgement-list",
+    "review_language": "en",
+    "review_availability": "opened"
   },
   {
     "id": "S451",
@@ -11502,13 +11681,27 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "reconciliation-15.5.html"
     ],
-    "collection": ""
+    "collection": "",
+    "title": "Jaspers · The Question of German Guilt|Jaspers · The Question of German Guilt|Jaspers · The Question of German Guilt",
+    "note97": "Ясперс розрізняє кримінальну, політичну, моральну й метафізичну провину. Філософська класифікація сама по собі не встановлює вини конкретної людини.|Ясперс различает уголовную, политическую, моральную и метафизическую вину. Философская классификация сама по себе не устанавливает вину конкретного человека.|Jaspers distinguishes criminal, political, moral and metaphysical guilt. The philosophical categories cannot establish an individual’s guilt.",
+    "targets97": [
+      [
+        "reconciliation-15.5.html",
+        "5",
+        "8.2"
+      ]
+    ],
+    "review_date": "2027-01-01",
+    "review_reference": "Jaspers · The Question of German Guilt",
+    "review_url": "https://www.jstor.org/stable/j.ctt13wzz9w",
+    "review_language": "en",
+    "review_availability": "opened"
   },
   {
     "id": "S455",
@@ -11517,13 +11710,27 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "reconciliation-15.15.html"
     ],
-    "collection": ""
+    "collection": "",
+    "title": "South Africa · Promotion of National Unity and Reconciliation Act 34 of 1995|South Africa · Promotion of National Unity and Reconciliation Act 34 of 1995|South Africa · Promotion of National Unity and Reconciliation Act 34 of 1995",
+    "note97": "Стаття 20(1) закону Південної Африки 1995 року поєднує вимоги до заяви, політичної мети діяння та повного розкриття істотних фактів. Ці умови стосуються конкретної процедури амністії.|Статья 20(1) закона ЮАР 1995 года объединяет требования к заявлению, политической цели деяния и полному раскрытию существенных фактов. Это условия конкретной процедуры амнистии.|Section 20(1) of South Africa’s 1995 Act addresses the application, the act’s political objective and full disclosure of relevant facts. These criteria belong to that specific amnesty process.",
+    "targets97": [
+      [
+        "reconciliation-15.15.html",
+        "5",
+        "8.12"
+      ]
+    ],
+    "review_date": "2027-01-01",
+    "review_reference": "South Africa · Promotion of National Unity and Reconciliation Act 34 of 1995",
+    "review_url": "https://www.justice.gov.za/legislation/acts/1995-034.pdf",
+    "review_language": "en",
+    "review_availability": "opened"
   },
   {
     "id": "S456",
@@ -11603,13 +11810,27 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "reconciliation-15.17.html"
     ],
-    "collection": ""
+    "collection": "",
+    "title": "Karl W. Deutsch et al. (1957) · Political Community and the North Atlantic Area · excerpt|Karl W. Deutsch et al. (1957) · Political Community and the North Atlantic Area · excerpt|Karl W. Deutsch et al. (1957) · Political Community and the North Atlantic Area · excerpt",
+    "note97": "У концепції Дойча й співавторів важливе стійке очікування мирних змін. Вдалий тест системи зв’язку підтверджує лише роботу перевіреної процедури.|В концепции Дойча и соавторов важно устойчивое ожидание мирных изменений. Успешный тест системы связи подтверждает лишь работу проверенной процедуры.|Deutsch and colleagues emphasise dependable expectations of peaceful change. A successful communications test only demonstrates the procedure tested.",
+    "targets97": [
+      [
+        "reconciliation-15.17.html",
+        "5",
+        "8.14"
+      ]
+    ],
+    "review_date": "2027-01-01",
+    "review_reference": "Karl W. Deutsch et al. (1957) · Political Community and the North Atlantic Area · excerpt",
+    "review_url": "https://www.lsu.edu/faculty/lray2/teaching/7971_1s2009/deutsch1957.pdf",
+    "review_language": "en",
+    "review_availability": "indexed_only"
   },
   {
     "id": "S461",
@@ -11635,13 +11856,27 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "reconciliation-15.15.html"
     ],
-    "collection": ""
+    "collection": "",
+    "title": "Japan and Republic of Korea · Joint Press Announcement (28 December 2015)|Japan and Republic of Korea · Joint Press Announcement (28 December 2015)|Japan and Republic of Korea · Joint Press Announcement (28 December 2015)",
+    "note97": "Спільне оголошення міністрів від 28 грудня 2015 року фіксує позиції урядів Японії та Республіки Корея. Позиції постраждалих слід перевіряти за їхніми власними словами.|Совместное заявление министров от 28 декабря 2015 года фиксирует позиции правительств Японии и Республики Корея. Мнения пострадавших следует проверять по их собственным словам.|The ministers’ announcement of 28 December 2015 records the positions of Japan and the Republic of Korea. Consult the affected people’s own accounts for their views.",
+    "targets97": [
+      [
+        "reconciliation-15.15.html",
+        "7",
+        "8.12"
+      ]
+    ],
+    "review_date": "2027-01-01",
+    "review_reference": "Japan and Republic of Korea · Joint Press Announcement (28 December 2015)",
+    "review_url": "https://www.mofa.go.jp/a_o/na/kr/page4e_000364.html",
+    "review_language": "en",
+    "review_availability": "opened"
   },
   {
     "id": "S463",
@@ -11701,13 +11936,27 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "reconciliation-15.4.html"
     ],
-    "collection": ""
+    "collection": "",
+    "title": "Cohen (2001) · States of Denial: Knowing about Atrocities and Suffering · ISBN 9780745623924|Cohen (2001) · States of Denial: Knowing about Atrocities and Suffering · ISBN 9780745623924|Cohen (2001) · States of Denial: Knowing about Atrocities and Suffering · ISBN 9780745623924",
+    "note97": "Каталог NLM підтверджує автора, рік видання й ISBN 9780745623924 для м’якої обкладинки. Три форми заперечення додатково звірено за описами праці Коена.|Каталог NLM подтверждает автора, год издания и ISBN 9780745623924 для мягкой обложки. Три формы отрицания дополнительно сверены по описаниям работы Коэна.|The NLM catalogue confirms authorship, year and paperback ISBN 9780745623924. The three forms of denial were also checked against descriptions of Cohen’s work.",
+    "targets97": [
+      [
+        "reconciliation-15.4.html",
+        "2",
+        "8.1"
+      ]
+    ],
+    "review_date": "2027-01-01",
+    "review_reference": "Cohen (2001) · States of Denial: Knowing about Atrocities and Suffering · ISBN 9780745623924",
+    "review_url": "https://www.ncbi.nlm.nih.gov/nlmcatalog/101090664",
+    "review_language": "en",
+    "review_availability": "opened"
   },
   {
     "id": "S467",
@@ -11758,8 +12007,8 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "academic/law-02-en.html",
@@ -11771,7 +12020,27 @@
       "reconciliation-15.11.html",
       "reconciliation-15.8.html"
     ],
-    "collection": ""
+    "collection": "",
+    "pair97": "S159",
+    "title": "UN · A/RES/60/147 · § 22(b), (e)|UN · A/RES/60/147 · § 22(b), (e)|UN · A/RES/60/147 · § 22(b), (e)",
+    "note97": "У додатку до A/RES/60/147 пункт 22(b) застерігає від додаткової шкоди при розкритті фактів. Пункт 22(e) описує публічне вибачення з визнанням фактів і відповідальності. Див. також S159.|В приложении к A/RES/60/147 пункт 22(b) предостерегает от дополнительного вреда при раскрытии фактов. Пункт 22(e) описывает публичное извинение с признанием фактов и ответственности. См. также S159.|In the annex to A/RES/60/147, paragraph 22(b) addresses avoiding further harm when disclosing facts. Paragraph 22(e) describes a public apology acknowledging facts and accepting responsibility. See also S159.",
+    "targets97": [
+      [
+        "reconciliation-15.11.html",
+        "8",
+        "8.8"
+      ],
+      [
+        "reconciliation-15.8.html",
+        "8",
+        "8.5"
+      ]
+    ],
+    "review_date": "2027-01-01",
+    "review_reference": "UN · A/RES/60/147 · § 22(b), (e)",
+    "review_url": "https://documents.un.org/api/symbol/access?l=en&s=A%2Fres%2F60%2F147&t=pdf",
+    "review_language": "en",
+    "review_availability": "opened"
   },
   {
     "id": "S470",
@@ -12015,13 +12284,27 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "reconciliation-15.5.html"
     ],
-    "collection": ""
+    "collection": "",
+    "title": "National Center for PTSD · Moral Injury and PTSD|National Center for PTSD · Moral Injury and PTSD|National Center for PTSD · Moral Injury and PTSD",
+    "note97": "Національний центр ПТСР США пояснює поняття моральної травми. Цей термін сам по собі не є діагнозом і не встановлює відповідальності за вчинок.|Национальный центр ПТСР США объясняет понятие моральной травмы. Сам термин не является диагнозом и не устанавливает ответственности за поступок.|The US National Center for PTSD explains moral injury. The term alone provides neither a diagnosis nor a finding of responsibility for an act.",
+    "targets97": [
+      [
+        "reconciliation-15.5.html",
+        "8",
+        "8.2"
+      ]
+    ],
+    "review_date": "2027-01-01",
+    "review_reference": "National Center for PTSD · Moral Injury and PTSD",
+    "review_url": "https://www.ptsd.va.gov/apps/aboutface/moral-injury-and-ptsd/",
+    "review_language": "en",
+    "review_availability": "opened"
   },
   {
     "id": "S483",
@@ -12317,13 +12600,27 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "reconciliation-15.10.html"
     ],
-    "collection": ""
+    "collection": "",
+    "title": "WHO, War Trauma Foundation & World Vision International (2011) · Psychological first aid: Guide for field workers|WHO, War Trauma Foundation & World Vision International (2011) · Psychological first aid: Guide for field workers|WHO, War Trauma Foundation & World Vision International (2011) · Psychological first aid: Guide for field workers",
+    "note97": "Посібник ВООЗ та партнерів рекомендує не тиснути на людину, щоб вона розповіла про пережите. У вправі запропонуйте практичну допомогу й залиште вибір за людиною.|Руководство ВОЗ и партнёров рекомендует не давить на человека, чтобы он рассказал о пережитом. В упражнении предложите практическую помощь и оставьте выбор за человеком.|The WHO and partner guide advises against pressuring people to tell their story. In the exercise, offer practical help and let the person choose.",
+    "targets97": [
+      [
+        "reconciliation-15.10.html",
+        "8",
+        "8.7"
+      ]
+    ],
+    "review_date": "2027-01-01",
+    "review_reference": "WHO, War Trauma Foundation & World Vision International (2011) · Psychological first aid: Guide for field workers",
+    "review_url": "https://iris.who.int/bitstream/handle/10665/44615/9789241548205_eng.pdf",
+    "review_language": "en",
+    "review_availability": "indexed_only"
   },
   {
     "id": "S497",
