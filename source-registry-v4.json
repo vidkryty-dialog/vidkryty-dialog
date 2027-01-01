@@ -4332,7 +4332,7 @@
     ],
     "collection": "",
     "topics": [],
-    "note85": "У трьох вибірках було загалом 2 856 дорослих. Автори виявили зв’язок між підкоренням авторитету та підтримкою війни. За цим зв’язком не можна встановити мотив окремої людини.|В трёх выборках было всего 2 856 взрослых. Авторы выявили связь между подчинением авторитету и поддержкой войны. По этой связи нельзя установить мотив отдельного человека.|Three samples included 2,856 adults in total. The authors found an association between authoritarian submission and support for the war. This association cannot establish an individual’s motive.",
+    "note85": "У трьох вибірках було загалом 2 856 учасників. Автори виявили зв’язок між підкоренням авторитету та підтримкою війни. За цим зв’язком не можна встановити мотив окремої людини.|В трёх выборках было всего 2 856 участников. Авторы выявили связь между подчинением авторитету и поддержкой войны. По этой связи нельзя установить мотив отдельного человека.|Three samples included 2,856 participants in total. The authors found an association between authoritarian submission and support for the war. This association cannot establish an individual’s motive.",
     "label85": "Wollast et al. · European Journal of Social Psychology",
     "section85": "5",
     "url85": "https://bpspsychub.onlinelibrary.wiley.com/doi/full/10.1002/ejsp.3118",
@@ -4343,7 +4343,11 @@
     "review_url": "https://bpspsychub.onlinelibrary.wiley.com/doi/full/10.1002/ejsp.3118",
     "review_availability": "opened",
     "page85": "8",
-    "file85": "war-justification-v4.html"
+    "file85": "war-justification-v4.html",
+    "note93": "Таблиця 1. Три незалежні вибірки охоплювали 998, 1 025 і 833 особи. У першій вік учасників починався з 17 років. Зв’язок підкорення владі з підтримкою війни не розкриває мотивів конкретної людини.|Таблица 1. В трёх независимых выборках было 998, 1 025 и 833 человека. В первой возраст участников начинался с 17 лет. Связь подчинения власти с поддержкой войны не раскрывает мотивов конкретного человека.|Table 1 reports independent samples of 998, 1,025 and 833 people. Ages in the first sample started at 17. The association between submission to authority and war support cannot establish an individual’s motives.",
+    "target93": "war-justification-v4.html",
+    "section93": "5",
+    "method93": "indexed_only"
   },
   {
     "id": "S177",
@@ -4683,8 +4687,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "reconciliation-15.6.html"
@@ -4692,7 +4696,17 @@
     "collection": "",
     "topics": [
       "peace"
-    ]
+    ],
+    "title": "Bruneau & Saxe (2012) · The power of being heard: The benefits of perspective-giving in the context of intergroup conflict|Bruneau & Saxe (2012) · The power of being heard: The benefits of perspective-giving in the context of intergroup conflict|Bruneau & Saxe (2012) · The power of being heard: The benefits of perspective-giving in the context of intergroup conflict",
+    "note93": "У двох дослідженнях один учасник описував труднощі своєї спільноти, інший переказував почуте. Вимірювали ставлення до іншої групи. Тривалість примирення потребує окремої перевірки.|В двух исследованиях один участник описывал трудности своей общины, другой пересказывал услышанное. Измеряли отношение к другой группе. Устойчивость примирения требует отдельной проверки.|In two studies one participant described community difficulties and another summarised the account. The outcome was an attitude toward another group. Lasting reconciliation would require separate evidence.",
+    "target93": "reconciliation-15.6.html",
+    "section93": "7",
+    "method93": "indexed_only",
+    "review_date": "2027-01-01",
+    "review_reference": "Bruneau & Saxe (2012) · The power of being heard: The benefits of perspective-giving in the context of intergroup conflict",
+    "review_url": "https://doi.org/10.1016/j.jesp.2012.02.017",
+    "review_language": "en",
+    "review_availability": "indexed_only"
   },
   {
     "id": "S191",
@@ -4764,8 +4778,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "propaganda-12-04.html"
@@ -4773,7 +4787,17 @@
     "collection": "",
     "topics": [
       "media"
-    ]
+    ],
+    "title": "Rozenas & Zhukov (2019) · Mass Repression and Political Loyalty: Evidence from Stalin’s “Terror by Hunger”|Rozenas & Zhukov (2019) · Mass Repression and Political Loyalty: Evidence from Stalin’s “Terror by Hunger”|Rozenas & Zhukov (2019) · Mass Repression and Political Loyalty: Evidence from Stalin’s “Terror by Hunger”",
+    "note93": "За реальної загрози відплати постраждалі від голоду громади демонстрували більшу лояльність до Москви. Коли загроза слабшала, зростала опозиційність. Приватні погляди окремих людей залишаються невідомими.|При реальной угрозе возмездия пострадавшие от голода общины проявляли большую лояльность Москве. Когда угроза ослабевала, оппозиционность росла. Личные взгляды отдельных людей остаются неизвестными.|Famine-affected communities showed greater loyalty to Moscow under a credible threat of retaliation and more opposition as that threat receded. Local behaviour cannot reveal individual beliefs.",
+    "target93": "propaganda-12-04.html",
+    "section93": "11",
+    "method93": "indexed_only",
+    "review_date": "2027-01-01",
+    "review_reference": "Rozenas & Zhukov (2019) · Mass Repression and Political Loyalty: Evidence from Stalin’s “Terror by Hunger”",
+    "review_url": "https://doi.org/10.1017/S0003055419000066",
+    "review_language": "en",
+    "review_availability": "indexed_only"
   },
   {
     "id": "S195",
@@ -4782,8 +4806,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "propaganda-12-04.html"
@@ -4791,7 +4815,17 @@
     "collection": "",
     "topics": [
       "media"
-    ]
+    ],
+    "title": "Dinas (2014) · Why Does the Apple Fall Far from the Tree? How Early Political Socialization Prompts Parent-Child Dissimilarity|Dinas (2014) · Why Does the Apple Fall Far from the Tree? How Early Political Socialization Prompts Parent-Child Dissimilarity|Dinas (2014) · Why Does the Apple Fall Far from the Tree? How Early Political Socialization Prompts Parent-Child Dissimilarity",
+    "note93": "За панельними даними, люди, які спершу перейняли погляди батьків, могли згодом переглянути їх із набуттям власного політичного досвіду.|По панельным данным, люди, сначала перенявшие взгляды родителей, могли пересмотреть их с приобретением собственного политического опыта.|Panel data suggest that those initially most likely to adopt parental views could later diverge as they gained political experience.",
+    "target93": "propaganda-12-04.html",
+    "section93": "4",
+    "method93": "indexed_only",
+    "review_date": "2027-01-01",
+    "review_reference": "Dinas (2014) · Why Does the Apple Fall Far from the Tree? How Early Political Socialization Prompts Parent-Child Dissimilarity",
+    "review_url": "https://doi.org/10.1017/S0007123413000033",
+    "review_language": "en",
+    "review_availability": "indexed_only"
   },
   {
     "id": "S196",
@@ -5064,8 +5098,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "reconciliation-15.8.html"
@@ -5073,7 +5107,17 @@
     "collection": "",
     "topics": [
       "peace"
-    ]
+    ],
+    "title": "Dodge & Coie (1987) · Social-information-processing factors in reactive and proactive aggression in children’s peer groups|Dodge & Coie (1987) · Social-information-processing factors in reactive and proactive aggression in children’s peer groups|Dodge & Coie (1987) · Social-information-processing factors in reactive and proactive aggression in children’s peer groups",
+    "note93": "Реактивну й проактивну агресію досліджували в дітей серед однолітків. За цією класифікацією неможливо визначити мотив конкретної погрози дорослого.|Реактивную и проактивную агрессию изучали у детей среди сверстников. По этой классификации нельзя определить мотив конкретной угрозы взрослого.|Researchers studied reactive and proactive aggression in children’s peer groups. The categories alone cannot identify an adult’s motive for a threat.",
+    "target93": "reconciliation-15.8.html",
+    "section93": "2",
+    "method93": "indexed_only",
+    "review_date": "2027-01-01",
+    "review_reference": "Dodge & Coie (1987) · Social-information-processing factors in reactive and proactive aggression in children’s peer groups",
+    "review_url": "https://doi.org/10.1037/0022-3514.53.6.1146",
+    "review_language": "en",
+    "review_availability": "indexed_only"
   },
   {
     "id": "S208",
@@ -5297,8 +5341,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "reconciliation-15.8.html"
@@ -5306,7 +5350,17 @@
     "collection": "",
     "topics": [
       "peace"
-    ]
+    ],
+    "title": "Shnabel & Nadler (2008) · A needs-based model of reconciliation|Shnabel & Nadler (2008) · A needs-based model of reconciliation|Shnabel & Nadler (2008) · A needs-based model of reconciliation",
+    "note93": "Чотири дослідження міжособистісного примирення розрізняють потребу відновити контроль і потребу відновити моральну репутацію. Постраждала людина сама вирішує, чи вступати в контакт.|Четыре исследования межличностного примирения различают потребность вернуть контроль и потребность восстановить моральную репутацию. Пострадавший человек сам решает, вступать ли в контакт.|Four studies of interpersonal reconciliation distinguish restoring control from restoring moral reputation. The person harmed decides whether to engage.",
+    "target93": "reconciliation-15.8.html",
+    "section93": "7",
+    "method93": "opened",
+    "review_date": "2027-01-01",
+    "review_reference": "Shnabel & Nadler (2008) · A needs-based model of reconciliation",
+    "review_url": "https://pubmed.ncbi.nlm.nih.gov/18179322/",
+    "review_language": "en",
+    "review_availability": "opened"
   },
   {
     "id": "S218",
@@ -5617,8 +5671,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "reconciliation-15.8.html"
@@ -5626,7 +5680,17 @@
     "collection": "",
     "topics": [
       "peace"
-    ]
+    ],
+    "title": "Bandura, Ross & Ross (1961) · Transmission of aggression through imitation of aggressive models|Bandura, Ross & Ross (1961) · Transmission of aggression through imitation of aggressive models|Bandura, Ross & Ross (1961) · Transmission of aggression through imitation of aggressive models",
+    "note93": "Діти відтворювали побачені агресивні дії у грі. Для прогнозу поведінки через роки потрібне тривале спостереження.|Дети воспроизводили увиденные агрессивные действия в игре. Для прогноза поведения спустя годы нужно длительное наблюдение.|Children reproduced observed aggressive acts during play. Predicting behaviour years later would require follow-up.",
+    "target93": "reconciliation-15.8.html",
+    "section93": "3",
+    "method93": "indexed_only",
+    "review_date": "2027-01-01",
+    "review_reference": "Bandura, Ross & Ross (1961) · Transmission of aggression through imitation of aggressive models",
+    "review_url": "https://doi.org/10.1037/h0045925",
+    "review_language": "en",
+    "review_availability": "indexed_only"
   },
   {
     "id": "S230",
@@ -5691,8 +5755,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "reconciliation-15.6.html"
@@ -5700,7 +5764,17 @@
     "collection": "",
     "topics": [
       "peace"
-    ]
+    ],
+    "title": "Eyal, Steffel & Epley (2018) · Perspective mistaking: Accurately understanding the mind of another requires getting perspective, not taking perspective|Eyal, Steffel & Epley (2018) · Perspective mistaking: Accurately understanding the mind of another requires getting perspective, not taking perspective|Eyal, Steffel & Epley (2018) · Perspective mistaking: Accurately understanding the mind of another requires getting perspective, not taking perspective",
+    "note93": "У 25 експериментах прохання уявити чужу перспективу не давало стабільного виграшу в точності. Варто перевірити здогад у розмові за згодою людини.|В 25 экспериментах просьба представить чужую перспективу не давала стабильного выигрыша в точности. Стоит проверить догадку в разговоре с согласия человека.|Across 25 experiments, imagining another person’s perspective produced no consistent gain in accuracy. When welcome, ask the person to check your inference.",
+    "target93": "reconciliation-15.6.html",
+    "section93": "6",
+    "method93": "indexed_only",
+    "review_date": "2027-01-01",
+    "review_reference": "Eyal, Steffel & Epley (2018) · Perspective mistaking: Accurately understanding the mind of another requires getting perspective, not taking perspective",
+    "review_url": "https://doi.org/10.1037/pspa0000115",
+    "review_language": "en",
+    "review_availability": "indexed_only"
   },
   {
     "id": "S233",
@@ -6411,8 +6485,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "propaganda-12-04.html"
@@ -6420,7 +6494,17 @@
     "collection": "",
     "topics": [
       "media"
-    ]
+    ],
+    "title": "McDevitt & Chaffee (2002) · From Top-Down to Trickle-Up Influence: Revisiting Assumptions About the Family in Political Socialization|McDevitt & Chaffee (2002) · From Top-Down to Trickle-Up Influence: Revisiting Assumptions About the Family in Political Socialization|McDevitt & Chaffee (2002) · From Top-Down to Trickle-Up Influence: Revisiting Assumptions About the Family in Political Socialization",
+    "note93": "У моделі зворотного впливу дитина може започаткувати політичну розмову вдома. Для оцінки зміни поглядів батьків потрібні додаткові дані.|В модели обратного влияния ребёнок может начать политический разговор дома. Для оценки изменения взглядов родителей нужны дополнительные данные.|In the proposed model children can initiate political discussions at home. Assessing changes in parental views requires additional evidence.",
+    "target93": "propaganda-12-04.html",
+    "section93": "5",
+    "method93": "indexed_only",
+    "review_date": "2027-01-01",
+    "review_reference": "McDevitt & Chaffee (2002) · From Top-Down to Trickle-Up Influence: Revisiting Assumptions About the Family in Political Socialization",
+    "review_url": "https://doi.org/10.1080/01957470290055501",
+    "review_language": "en",
+    "review_availability": "indexed_only"
   },
   {
     "id": "S259",
@@ -6514,8 +6598,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "propaganda-12-06.html"
@@ -6523,7 +6607,17 @@
     "collection": "",
     "topics": [
       "media"
-    ]
+    ],
+    "title": "Hayes & Krippendorff (2007) · Answering the Call for a Standard Reliability Measure for Coding Data|Hayes & Krippendorff (2007) · Answering the Call for a Standard Reliability Measure for Coding Data|Hayes & Krippendorff (2007) · Answering the Call for a Standard Reliability Measure for Coding Data",
+    "note93": "Коефіцієнт альфа Кріппендорфа оцінює надійність кодування з поправкою на випадкову узгодженість. Навіть одностайна оцінка може бути помилковою.|Альфа Криппендорфа оценивает надёжность кодирования с поправкой на случайное согласие. Даже единодушная оценка может быть ошибочной.|Krippendorff’s alpha assesses coding reliability while accounting for chance agreement. Unanimous judgments can still be wrong.",
+    "target93": "propaganda-12-06.html",
+    "section93": "12",
+    "method93": "indexed_only",
+    "review_date": "2027-01-01",
+    "review_reference": "Hayes & Krippendorff (2007) · Answering the Call for a Standard Reliability Measure for Coding Data",
+    "review_url": "https://doi.org/10.1080/19312450709336664",
+    "review_language": "en",
+    "review_availability": "indexed_only"
   },
   {
     "id": "S264",
@@ -6628,8 +6722,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "reconciliation-15.17.html"
@@ -6637,7 +6731,17 @@
     "collection": "",
     "topics": [
       "peace"
-    ]
+    ],
+    "title": "Brewer (1999) · The Psychology of Prejudice: Ingroup Love and Outgroup Hate?|Brewer (1999) · The Psychology of Prejudice: Ingroup Love and Outgroup Hate?|Brewer (1999) · The Psychology of Prejudice: Ingroup Love and Outgroup Hate?",
+    "note93": "Бруер розглядає перевагу для своєї групи й ворожість до іншої як різні явища. Для висновку про ворожість потрібні окремі свідчення.|Бруер рассматривает предпочтение своей группы и враждебность к другой как разные явления. Для вывода о враждебности нужны отдельные свидетельства.|Brewer distinguishes ingroup preference from hostility towards outsiders. A claim of hostility requires separate evidence.",
+    "target93": "reconciliation-15.17.html",
+    "section93": "2",
+    "method93": "indexed_only",
+    "review_date": "2027-01-01",
+    "review_reference": "Brewer (1999) · The Psychology of Prejudice: Ingroup Love and Outgroup Hate?",
+    "review_url": "https://doi.org/10.1111/0022-4537.00126",
+    "review_language": "en",
+    "review_availability": "indexed_only"
   },
   {
     "id": "S270",
@@ -6763,8 +6867,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "reconciliation-15.6.html"
@@ -6772,7 +6876,17 @@
     "collection": "",
     "topics": [
       "peace"
-    ]
+    ],
+    "title": "Opotow (1990) · Moral exclusion and injustice: An introduction|Opotow (1990) · Moral exclusion and injustice: An introduction|Opotow (1990) · Moral exclusion and injustice: An introduction",
+    "note93": "Моральне виключення означає, що звичні правила справедливості перестають застосовувати до певних людей. Це поняття охоплює різні за тяжкістю вчинки.|Моральное исключение означает, что привычные правила справедливости перестают применять к определённым людям. Понятие охватывает действия разной тяжести.|Moral exclusion places people outside the scope of ordinary rules of fairness. The concept covers acts of differing severity.",
+    "target93": "reconciliation-15.6.html",
+    "section93": "5",
+    "method93": "indexed_only",
+    "review_date": "2027-01-01",
+    "review_reference": "Opotow (1990) · Moral exclusion and injustice: An introduction",
+    "review_url": "https://doi.org/10.1111/j.1540-4560.1990.tb00268.x",
+    "review_language": "en",
+    "review_availability": "indexed_only"
   },
   {
     "id": "S276",
@@ -6863,8 +6977,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "reconciliation-15.6.html"
@@ -6872,7 +6986,17 @@
     "collection": "",
     "topics": [
       "peace"
-    ]
+    ],
+    "title": "Gray, Gray & Wegner (2007) · Dimensions of mind perception|Gray, Gray & Wegner (2007) · Dimensions of mind perception|Gray, Gray & Wegner (2007) · Dimensions of mind perception",
+    "note93": "Учасники оцінювали здатність персонажів переживати й діяти. Обидва виміри описують сприйняття спостерігача.|Участники оценивали способность персонажей переживать и действовать. Оба измерения описывают восприятие наблюдателя.|Ratings of characters yielded two dimensions, experience and agency. Both describe observers’ perceptions.",
+    "target93": "reconciliation-15.6.html",
+    "section93": "2",
+    "method93": "indexed_only",
+    "review_date": "2027-01-01",
+    "review_reference": "Gray, Gray & Wegner (2007) · Dimensions of mind perception",
+    "review_url": "https://doi.org/10.1126/science.1134475",
+    "review_language": "en",
+    "review_availability": "indexed_only"
   },
   {
     "id": "S280",
@@ -7112,8 +7236,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "reconciliation-15.17.html"
@@ -7121,7 +7245,17 @@
     "collection": "",
     "topics": [
       "peace"
-    ]
+    ],
+    "title": "Morton Deutsch (1949) · A Theory of Co-operation and Competition|Morton Deutsch (1949) · A Theory of Co-operation and Competition|Morton Deutsch (1949) · A Theory of Co-operation and Competition",
+    "note93": "У теорії Дойча важливо, чи полегшує досягнення мети одним учасником успіх іншого, чи ускладнює його. Приклад зі службами є навчальним.|В теории Дойча важно, облегчает ли достижение цели одним участником успех другого или затрудняет его. Пример со службами учебный.|Deutsch’s theory asks whether one participant’s success helps or hinders another’s. The service example is a classroom illustration.",
+    "target93": "reconciliation-15.17.html",
+    "section93": "4",
+    "method93": "indexed_only",
+    "review_date": "2027-01-01",
+    "review_reference": "Morton Deutsch (1949) · A Theory of Co-operation and Competition",
+    "review_url": "https://doi.org/10.1177/001872674900200204",
+    "review_language": "en",
+    "review_availability": "indexed_only"
   },
   {
     "id": "S290",
@@ -7187,8 +7321,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "reconciliation-15.8.html"
@@ -7196,7 +7330,17 @@
     "collection": "",
     "topics": [
       "peace"
-    ]
+    ],
+    "title": "Galtung (1990) · Cultural Violence|Galtung (1990) · Cultural Violence|Galtung (1990) · Cultural Violence",
+    "note93": "Гальтунг називає культурним насильством ті аспекти культури, якими виправдовують пряме або структурне насильство. Перевіряйте, як саме використано конкретний символ.|Галтунг называет культурным насилием аспекты культуры, которыми оправдывают прямое или структурное насилие. Проверьте, как именно использован символ.|Galtung discusses aspects of culture used to legitimise direct or structural violence. Examine how a particular symbol is used.",
+    "target93": "reconciliation-15.8.html",
+    "section93": "5",
+    "method93": "indexed_only",
+    "review_date": "2027-01-01",
+    "review_reference": "Galtung (1990) · Cultural Violence",
+    "review_url": "https://doi.org/10.1177/0022343390027003005",
+    "review_language": "en",
+    "review_availability": "indexed_only"
   },
   {
     "id": "S294",
@@ -7490,8 +7634,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "reconciliation-15.6.html"
@@ -7499,7 +7643,17 @@
     "collection": "",
     "topics": [
       "peace"
-    ]
+    ],
+    "title": "Leyens et al. (2000) · The emotional side of prejudice: The attribution of secondary emotions to ingroups and outgroups|Leyens et al. (2000) · The emotional side of prejudice: The attribution of secondary emotions to ingroups and outgroups|Leyens et al. (2000) · The emotional side of prejudice: The attribution of secondary emotions to ingroups and outgroups",
+    "note93": "Автори запропонували гіпотезу про те, кому частіше приписують складні емоції. Справжні переживання людини з таких оцінок невідомі.|Авторы предложили гипотезу о том, кому чаще приписывают сложные эмоции. Настоящие переживания человека из таких оценок неизвестны.|The authors proposed an ingroup bias in attributing secondary emotions. Such judgments cannot reveal what someone actually feels.",
+    "target93": "reconciliation-15.6.html",
+    "section93": "4",
+    "method93": "indexed_only",
+    "review_date": "2027-01-01",
+    "review_reference": "Leyens et al. (2000) · The emotional side of prejudice: The attribution of secondary emotions to ingroups and outgroups",
+    "review_url": "https://doi.org/10.1207/S15327957PSPR0402_06",
+    "review_language": "en",
+    "review_availability": "indexed_only"
   },
   {
     "id": "S306",
@@ -7739,8 +7893,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "propaganda-12-06.html"
@@ -7748,7 +7902,17 @@
     "collection": "",
     "topics": [
       "media"
-    ]
+    ],
+    "title": "Da San Martino et al. (2020) · Detection of Propaganda Techniques in News Articles|Da San Martino et al. (2020) · Detection of Propaganda Techniques in News Articles|Da San Martino et al. (2020) · Detection of Propaganda Techniques in News Articles",
+    "note93": "SemEval 2020 розділяє пошук фрагмента та вибір одного з 14 прийомів. 48 карток атласу створено для цього курсу.|SemEval 2020 разделяет поиск фрагмента и выбор одного из 14 приёмов. 48 карточек атласа созданы для этого курса.|SemEval 2020 separates span detection from classification into 14 techniques. The atlas’s 48 cards belong to this course.",
+    "target93": "propaganda-12-06.html",
+    "section93": "1",
+    "method93": "opened",
+    "review_date": "2027-01-01",
+    "review_reference": "Da San Martino et al. (2020) · Detection of Propaganda Techniques in News Articles",
+    "review_url": "https://aclanthology.org/2020.semeval-1.186/",
+    "review_language": "en",
+    "review_availability": "opened"
   },
   {
     "id": "S317",
@@ -7835,8 +7999,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "reconciliation-15.17.html"
@@ -7844,7 +8008,17 @@
     "collection": "",
     "topics": [
       "peace"
-    ]
+    ],
+    "title": "Ostrom, Walker & Gardner (1992) · Covenants with and without a Sword: Self-Governance Is Possible|Ostrom, Walker & Gardner (1992) · Covenants with and without a Sword: Self-Governance Is Possible|Ostrom, Walker & Gardner (1992) · Covenants with and without a Sword: Self-Governance Is Possible",
+    "note93": "В експериментах зі спільним ресурсом порівнювали домовленості, санкції та їх поєднання. Для оцінки міжнародної угоди потрібні окремі дані.|В экспериментах с общим ресурсом сравнивали договорённости, санкции и их сочетание. Для оценки международного соглашения нужны отдельные данные.|Common-pool resource experiments compared agreements, sanctions and combinations of both. Evaluating an international agreement requires separate evidence.",
+    "target93": "reconciliation-15.17.html",
+    "section93": "6",
+    "method93": "indexed_only",
+    "review_date": "2027-01-01",
+    "review_reference": "Ostrom, Walker & Gardner (1992) · Covenants with and without a Sword: Self-Governance Is Possible",
+    "review_url": "https://doi.org/10.2307/1964229",
+    "review_language": "en",
+    "review_availability": "indexed_only"
   },
   {
     "id": "S321",
@@ -12214,7 +12388,8 @@
     "claim_verification": "selected_finding_only",
     "status": "reviewed_2027-01-01",
     "files": [
-      "research-library.html"
+      "research-library.html",
+      "war-justification-v4.html"
     ],
     "previous_files": [],
     "collection": "",
@@ -12227,7 +12402,11 @@
     "review_reference": "The relationships between internal and external threats and right-wing attitudes: A three-wave longitudinal study",
     "review_url": "https://pubmed.ncbi.nlm.nih.gov/24570118/",
     "review_language": "en",
-    "review_availability": "opened"
+    "review_availability": "opened",
+    "note93": "У трьох хвилях опитування сприйняття зовнішньої загрози й правий авторитаризм передбачали одне одного в часі. Для внутрішньої загрози статистично значущого зв’язку з правими установками в часі не виявили.|В трёх волнах опроса восприятие внешней угрозы и правый авторитаризм предсказывали друг друга во времени. Для внутренней угрозы значимой продольной связи с правыми установками не выявили.|Perceived external threat and right-wing authoritarianism predicted each other over three survey waves. Internal threat showed no significant longitudinal relationship with right-wing attitudes.",
+    "target93": "war-justification-v4.html",
+    "section93": "5",
+    "method93": "opened"
   },
   {
     "id": "S521",
