@@ -4577,7 +4577,13 @@
     "review_language": "en",
     "review_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/142C913E7FA9E121277B29E994124EC5/S2398063X18000258a.pdf/div-class-title-the-contact-hypothesis-re-evaluated-div.pdf#page=1",
     "review_scope": "selected_passage",
-    "review_availability": "opened"
+    "review_availability": "opened",
+    "note86": "Скільки дослідів зі студентами відбулося за межами США? Один із 13, у Кейптауні. Число 27 охоплює також інші групи. Перед перенесенням висновку на нову ситуацію порівняйте учасників та умови.|Сколько экспериментов со студентами прошло за пределами США? Один из 13, в Кейптауне. Число 27 охватывает и другие группы. Перед переносом вывода на новую ситуацию сравните участников и условия.|How many experiments with college students took place outside the US? One of 13, in Cape Town. The total of 27 includes other groups. Compare participants and settings before applying a finding elsewhere.",
+    "label86": "Paluck et al. · Participants",
+    "page86": "9",
+    "file86": "reconciliation-15.12.html",
+    "section86": "3",
+    "url86": "https://www.cambridge.org/core/journals/behavioural-public-policy/article/contact-hypothesis-reevaluated/142C913E7FA9E121277B29E994124EC5"
   },
   {
     "id": "S200",
@@ -6478,7 +6484,13 @@
     "review_language": "en",
     "review_url": "https://onlinelibrary.wiley.com/doi/full/10.1111/ncmr.12073",
     "review_scope": "abstract",
-    "review_availability": "opened"
+    "review_availability": "opened",
+    "note86": "Чому 755 учасників не означає 755 однакових завдань? 333 дорослих читали опис складових вибачення, а 422 студенти читали сам текст. Обидві групи оцінювали вигадану ситуацію.|Почему 755 участников не означают 755 одинаковых заданий? 333 взрослых читали описание составляющих извинения, а 422 студента читали сам текст. Обе группы оценивали вымышленную ситуацию.|Did all 755 participants do the same task? 333 adults read descriptions of apology components and 422 undergraduates read the apology itself. Both groups assessed a fictional scenario.",
+    "label86": "Lewicki et al. · Ohio State · 2016",
+    "page86": "8",
+    "file86": "reconciliation-15.11.html",
+    "section86": "5",
+    "url86": "https://news.osu.edu/the-6-elements-of-an-effective-apology-according-to-science"
   },
   {
     "id": "S278",
@@ -8399,15 +8411,27 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "reconciliation-15.16.html",
       "reconciliation-15.20.html",
       "reconciliation-15.5.html"
     ],
-    "collection": ""
+    "collection": "",
+    "note86": "Чи зникає питання відповідальності держави після рішення щодо особи? Пункт 1 визначає юрисдикцію Суду щодо фізичних осіб. Пункт 4 зберігає окремим питання відповідальності держав за міжнародним правом.|Исчезает ли вопрос об ответственности государства после решения в отношении лица? Пункт 1 определяет юрисдикцию Суда в отношении физических лиц. Пункт 4 оставляет отдельным вопрос ответственности государств по международному праву.|Does a decision about an individual settle the question of state responsibility? Paragraph 1 gives the Court jurisdiction over natural persons. Paragraph 4 leaves state responsibility under international law as a separate question.",
+    "label86": "Rome Statute · Art. 25 (1), (4)",
+    "page86": "17",
+    "file86": "reconciliation-15.20.html",
+    "section86": "4",
+    "url86": "https://legal.un.org/icc/statute/english/rome_statute%28e%29.pdf",
+    "review_reference": "Rome Statute · Art. 25 (1), (4)",
+    "review_date": "2027-01-01",
+    "review_language": "en",
+    "review_url": "https://legal.un.org/icc/statute/english/rome_statute%28e%29.pdf",
+    "review_availability": "opened",
+    "title": "Rome Statute · Art. 25 (1), (4)|Rome Statute · Art. 25 (1), (4)|Rome Statute · Art. 25 (1), (4)"
   },
   {
     "id": "S373",
@@ -9116,7 +9140,13 @@
     "review_date": "2026-12-30",
     "review_language": "en",
     "review_url": "https://ukraine.ohchr.org/en/UN-report-details-summary-executions-of-civilians-by-Russian-troops-in-northern-Ukraine-from-February-to-April",
-    "review_availability": "opened"
+    "review_availability": "opened",
+    "note86": "Які числа можна перевірити за складом групи? 54 чоловіки, 16 жінок, двоє хлопчиків і одна дівчинка. Разом 73 людини. Ще 105 повідомлень про можливі вбивства на дату публікації перевіряли.|Какие числа можно проверить по составу группы? 54 мужчины, 16 женщин, два мальчика и одна девочка. Всего 73 человека. Ещё 105 сообщений о возможных убийствах на дату публикации проверяли.|Which count can you check using the breakdown? 54 men, 16 women, two boys and one girl total 73 people. Another 105 alleged killings were still under review when the report appeared.",
+    "label86": "OHCHR · Bucha · 07.12.2022",
+    "page86": "1",
+    "file86": "reconciliation-15.4.html",
+    "section86": "4",
+    "url86": "https://ukraine.ohchr.org/en/UN-report-details-summary-executions-of-civilians-by-Russian-troops-in-northern-Ukraine-from-February-to-April"
   },
   {
     "id": "S409",
@@ -9240,13 +9270,25 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "reconciliation-15.19.html"
     ],
-    "collection": ""
+    "collection": "",
+    "note86": "Умовно 36 із 60 опитаних почуваються безпечно. Що означають 60 %? Це частка опитаних дорослих, які почуваються безпечно, коли йдуть наодинці своїм районом після настання темряви. Кількість нападів з відповідей визначити неможливо.|Условно 36 из 60 опрошенных чувствуют себя безопасно. Что означают 60 %? Это доля опрошенных взрослых, которые чувствуют себя в безопасности, когда идут одни по своему району после наступления темноты. Число нападений по ответам определить нельзя.|Suppose 36 of 60 respondents feel safe. What does 60% describe? This is the share of surveyed adults who feel safe walking alone in their neighbourhood after dark. Their responses cannot establish the number of attacks.",
+    "label86": "UN SDG 16.1.4 · Definition",
+    "page86": "16",
+    "file86": "reconciliation-15.19.html",
+    "section86": "7",
+    "url86": "https://unstats.un.org/sdgs/metadata/files/Metadata-16-01-04.pdf",
+    "review_reference": "UN SDG 16.1.4 · Definition",
+    "review_date": "2027-01-01",
+    "review_language": "en",
+    "review_url": "https://unstats.un.org/sdgs/metadata/files/Metadata-16-01-04.pdf",
+    "review_availability": "opened",
+    "title": "UN SDG 16.1.4 · Definition|UN SDG 16.1.4 · Definition|UN SDG 16.1.4 · Definition"
   },
   {
     "id": "S416",
@@ -9706,13 +9748,25 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "reconciliation-15.15.html"
     ],
-    "collection": ""
+    "collection": "",
+    "note86": "Яке джерело потрібне, щоб перевірити безперервність роботи Асамблеї? Угода визначає порядок розподілу влади. Для перевірки фактичної роботи зіставте календар засідань із рішеннями про призупинення й поновлення діяльності.|Какой источник нужен, чтобы проверить непрерывность работы Ассамблеи? Соглашение определяет порядок разделения власти. Для проверки фактической работы сопоставьте календарь заседаний с решениями о приостановке и возобновлении деятельности.|What would show whether the Assembly operated continuously? The agreement sets out power sharing. To check actual operation, compare sitting records with decisions to suspend and resume activity.",
+    "label86": "Northern Ireland Office · The Belfast Agreement",
+    "page86": "12",
+    "file86": "reconciliation-15.15.html",
+    "section86": "4",
+    "url86": "https://www.gov.uk/government/publications/the-belfast-agreement",
+    "review_reference": "Northern Ireland Office · The Belfast Agreement",
+    "review_date": "2027-01-01",
+    "review_language": "en",
+    "review_url": "https://www.gov.uk/government/publications/the-belfast-agreement",
+    "review_availability": "opened",
+    "title": "Northern Ireland Office · The Belfast Agreement|Northern Ireland Office · The Belfast Agreement|Northern Ireland Office · The Belfast Agreement"
   },
   {
     "id": "S440",
@@ -10754,13 +10808,25 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "reconciliation-15.19.html"
     ],
-    "collection": ""
+    "collection": "",
+    "note86": "Умовно 14 загиблих у грудні й 11 у січні. Чи досягнуто порога? Для однієї пари сторін ці 25 смертей припадають на два календарні роки. За наведеними даними поріг не досягнуто в жодному з них.|Условно 14 погибших в декабре и 11 в январе. Достигнут ли порог? Для одной пары сторон эти 25 смертей приходятся на два календарных года. По приведённым данным порог не достигнут ни в одном из них.|Suppose 14 battle deaths occurred in December and 11 the following January. Is the threshold met? For this pair of parties the 25 deaths span two calendar years. The figures alone do not meet the threshold in either year.",
+    "label86": "UCDP · Active conflict",
+    "page86": "16",
+    "file86": "reconciliation-15.19.html",
+    "section86": "3",
+    "url86": "https://www.uu.se/en/department/peace-and-conflict-research/research/ucdp/ucdp-definitions",
+    "review_reference": "UCDP · Active conflict",
+    "review_date": "2027-01-01",
+    "review_language": "en",
+    "review_url": "https://www.uu.se/en/department/peace-and-conflict-research/research/ucdp/ucdp-definitions",
+    "review_availability": "opened",
+    "title": "UCDP · Active conflict|UCDP · Active conflict|UCDP · Active conflict"
   },
   {
     "id": "S496",
