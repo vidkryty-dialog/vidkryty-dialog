@@ -125,13 +125,24 @@
       "academic/history-09-uk.html",
       "humanitarian-145.html"
     ],
-    "status": "not_checked_this_pass",
+    "status": "reviewed_2027-01-01",
     "type": "data",
     "classification_basis": "URL pattern and local context; provisional",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
+    "claim_verification": "selected_finding_only",
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "title": "UNHCR · Ukraine Refugee Situation|UNHCR · Ukraine Refugee Situation|UNHCR · Ukraine Refugee Situation",
+    "note99": "Для даних про біженців запишіть територію, дату й одиницю обліку. Кількість перетинів кордону може перевищувати кількість людей.|Для данных о беженцах укажите территорию, дату и единицу учёта. Число пересечений границы может превышать число людей.|Record the area, date and unit for refugee statistics. Border crossings can outnumber people.",
+    "targets99": [
+      "9:s2"
+    ],
+    "portal99": true,
+    "review_date": "2027-01-01",
+    "review_reference": "UNHCR · Ukraine Refugee Situation",
+    "review_url": "https://data.unhcr.org/en/situations/ukraine",
+    "review_language": "en",
+    "review_availability": "opened"
   },
   {
     "id": "S008",
@@ -2383,13 +2394,24 @@
       "documentary-chronology.html",
       "sources-11.html"
     ],
-    "status": "not_checked_this_pass",
+    "status": "reviewed_2027-01-01",
     "type": "reference",
     "classification_basis": "URL pattern and local context; provisional",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
+    "claim_verification": "selected_finding_only",
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "title": "Internet Encyclopedia of Ukraine|Internet Encyclopedia of Ukraine|Internet Encyclopedia of Ukraine",
+    "note99": "Це довідковий портал. Для перевірки дати оберіть конкретну статтю й зіставте її з літописом.|Это справочный портал. Для проверки даты выберите конкретную статью и сопоставьте её с летописью.|This is a reference portal. Compare a specific entry with the chronicle when dating an event.",
+    "targets99": [
+      "1:s5"
+    ],
+    "portal99": true,
+    "review_date": "2027-01-01",
+    "review_reference": "Internet Encyclopedia of Ukraine",
+    "review_url": "https://www.encyclopediaofukraine.com/",
+    "review_language": "en",
+    "review_availability": "opened"
   },
   {
     "id": "S092",
@@ -3161,13 +3183,24 @@
       "propaganda-12-14.html",
       "war-context-141.html"
     ],
-    "status": "not_checked_this_pass",
+    "status": "reviewed_2027-01-01",
     "type": "legal",
     "classification_basis": "URL pattern and local context; provisional",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
+    "claim_verification": "selected_finding_only",
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "title": "Україна та РФ · 31.05.1997 · ст. 2|Україна та РФ · 31.05.1997 · ст. 2|Україна та РФ · 31.05.1997 · ст. 2",
+    "note99": "Стаття 2 договору про дружбу закріплювала взаємну повагу до територіальної цілісності й непорушності наявних кордонів.|Статья 2 договора о дружбе закрепляла взаимное уважение территориальной целостности и нерушимости существующих границ.|Article 2 of the friendship treaty affirmed mutual respect for territorial integrity and the inviolability of existing borders.",
+    "targets99": [
+      "7:s1"
+    ],
+    "portal99": false,
+    "review_date": "2027-01-01",
+    "review_reference": "Україна та РФ · 31.05.1997 · ст. 2",
+    "review_url": "https://zakon.rada.gov.ua/laws/show/643_006#Text",
+    "review_language": "uk",
+    "review_availability": "indexed_only"
   },
   {
     "id": "S128",
@@ -3179,13 +3212,24 @@
       "academic/history-07-uk.html",
       "war-context-141.html"
     ],
-    "status": "not_checked_this_pass",
+    "status": "reviewed_2027-01-01",
     "type": "legal",
     "classification_basis": "URL pattern and local context; provisional",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
+    "claim_verification": "selected_finding_only",
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "title": "UN Treaty Collection · 28.01.2003|UN Treaty Collection · 28.01.2003|UN Treaty Collection · 28.01.2003",
+    "note99": "Договір про українсько-російський державний кордон підписано 28 січня 2003 року в Києві. Реєстрація в ООН відбулася пізніше.|Договор об украинско-российской государственной границе подписан 28 января 2003 года в Киеве. Регистрация в ООН состоялась позже.|The state border treaty was signed in Kyiv on 28 January 2003. UN registration followed later.",
+    "targets99": [
+      "7:s1"
+    ],
+    "portal99": false,
+    "review_date": "2027-01-01",
+    "review_reference": "UN Treaty Collection · 28.01.2003",
+    "review_url": "https://treaties.un.org/Pages/showDetails.aspx?clang=_en&objid=08000002803fe18a",
+    "review_language": "en",
+    "review_availability": "indexed_only"
   },
   {
     "id": "S129",
@@ -3275,15 +3319,26 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "academic/history-10-en.html",
       "academic/history-10-ru.html",
       "academic/history-10-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "title": "Census of Ukraine · 2001 · PDF 99|Census of Ukraine · 2001 · PDF 99|Census of Ukraine · 2001 · PDF 99",
+    "note99": "За переписом українці становили 77,8 % населення. Перепис не містить індивідуальних відповідей виборців на референдумі 1991 року.|По переписи украинцы составляли 77,8 % населения. Перепись не содержит индивидуальных ответов избирателей на референдуме 1991 года.|Ukrainians accounted for 77.8% of the census population. Census data do not reveal individual votes in 1991.",
+    "targets99": [
+      "10:s12"
+    ],
+    "portal99": false,
+    "review_date": "2027-01-01",
+    "review_reference": "Census of Ukraine · 2001 · PDF 99",
+    "review_url": "https://2001.ukrcensus.gov.ua/d/mono_eng.pdf#page=99",
+    "review_language": "en",
+    "review_availability": "opened"
   },
   {
     "id": "S132",
@@ -3464,8 +3519,8 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "academic/history-02-en.html",
@@ -3481,7 +3536,21 @@
       "academic/history-05-ru.html",
       "academic/history-05-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "title": "Державна архівна служба України|Державна архівна служба України|Державна архівна служба України",
+    "note99": "Портал допомагає знайти архів. Для посилання на документ потрібні назва установи, фонд, опис, справа й аркуш, якщо вони відомі.|Портал помогает найти архив. Для ссылки на документ укажите учреждение, фонд, опись, дело и лист, если они известны.|Use the portal to locate an archive. Cite the repository, fonds, inventory, file and folio where available.",
+    "targets99": [
+      "2:topic-11",
+      "3:topic-19",
+      "4:topic-32",
+      "5:topic-9"
+    ],
+    "portal99": true,
+    "review_date": "2027-01-01",
+    "review_reference": "Державна архівна служба України",
+    "review_url": "https://archium.cdiak.archives.gov.ua/",
+    "review_language": "uk",
+    "review_availability": "indexed_only"
   },
   {
     "id": "S141",
@@ -3634,15 +3703,27 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "academic/history-08-en.html",
       "academic/history-08-ru.html",
       "academic/history-08-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "title": "OSCE · 2021 Trends and Observations|OSCE · 2021 Trends and Observations|OSCE · 2021 Trends and Observations",
+    "note99": "Місія зафіксувала 93 902 порушення режиму припинення вогню у 2021 році та 134 767 у 2020 році. Зміна сум не показує ризику для кожної місцевості.|Миссия зафиксировала 93 902 нарушения режима прекращения огня в 2021 году и 134 767 в 2020 году. Изменение итогов не показывает риск для каждой местности.|The mission recorded 93,902 ceasefire violations in 2021 and 134,767 in 2020. Totals cannot establish risk at each location.",
+    "targets99": [
+      "8:s11",
+      "8:s13"
+    ],
+    "portal99": false,
+    "review_date": "2027-01-01",
+    "review_reference": "OSCE · 2021 Trends and Observations",
+    "review_url": "https://cdn.osce.org/sites/default/files/f/documents/2/a/511327.pdf#page=1",
+    "review_language": "en",
+    "review_availability": "indexed_only"
   },
   {
     "id": "S148",
@@ -3651,15 +3732,26 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "academic/history-07-en.html",
       "academic/history-07-ru.html",
       "academic/history-07-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "title": "OSCE/ODIHR · Presidential Election 2004|OSCE/ODIHR · Presidential Election 2004|OSCE/ODIHR · Presidential Election 2004",
+    "note99": "Звіт розрізняє голосування 31 жовтня, 21 листопада й 26 грудня. Остання дата стосується повторного голосування другого туру.|Отчёт различает голосования 31 октября, 21 ноября и 26 декабря. Последняя дата относится к повторному голосованию второго тура.|The report covers voting on 31 October, 21 November and 26 December. The last date was the rerun of the second round.",
+    "targets99": [
+      "7:s15"
+    ],
+    "portal99": false,
+    "review_date": "2027-01-01",
+    "review_reference": "OSCE/ODIHR · Presidential Election 2004",
+    "review_url": "https://cdn.osce.org/sites/default/files/f/documents/5/f/14673.pdf#page=4",
+    "review_language": "en",
+    "review_availability": "opened"
   },
   {
     "id": "S149",
@@ -8899,15 +8991,26 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "academic/history-07-en.html",
       "academic/history-07-ru.html",
       "academic/history-07-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "title": "European Commission · 2013 · Annex IV|European Commission · 2013 · Annex IV|European Commission · 2013 · Annex IV",
+    "note99": "У додатку IV 21 січня 2009 року позначає повне відновлення газових потоків. Дата підписання угоди потребує іншого підтвердження.|В приложении IV 21 января 2009 года означает полное восстановление потоков газа. Дату подписания соглашения нужно проверять отдельно.|Annex IV dates full restoration of gas flows to 21 January 2009. Verify the agreement’s signature date separately.",
+    "targets99": [
+      "7:s14"
+    ],
+    "portal99": false,
+    "review_date": "2027-01-01",
+    "review_reference": "European Commission · 2013 · Annex IV",
+    "review_url": "https://energy.ec.europa.eu/document/download/14bbe244-8c31-4496-81e3-53f53a6e0d08_en?filename=20130828_epcip_commission_staff_working_document.pdf#page=15",
+    "review_language": "en",
+    "review_availability": "opened"
   },
   {
     "id": "S335",
@@ -8961,8 +9064,8 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "academic/history-01-en.html",
@@ -8981,7 +9084,22 @@
       "academic/history-05-ru.html",
       "academic/history-05-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "title": "Інститут історії України НАН України|Інститут історії України НАН України|Інститут історії України НАН України",
+    "note99": "Звірено установу. Для конкретного історичного висновку вкажіть автора, назву праці та сторінку.|Сверено учреждение. Для конкретного исторического вывода укажите автора, название работы и страницу.|The institution was identified. Cite the author, work and page for a particular historical claim.",
+    "targets99": [
+      "1:s5",
+      "2:topic-11",
+      "3:topic-19",
+      "4:topic-32",
+      "5:topic-9"
+    ],
+    "portal99": true,
+    "review_date": "2027-01-01",
+    "review_reference": "Інститут історії України НАН України",
+    "review_url": "https://history.org.ua/",
+    "review_language": "uk",
+    "review_availability": "opened"
   },
   {
     "id": "S339",
@@ -9005,15 +9123,26 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "academic/history-08-en.html",
       "academic/history-08-ru.html",
       "academic/history-08-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "title": "HUDOC · European Court of Human Rights|HUDOC · European Court of Human Rights|HUDOC · European Court of Human Rights",
+    "note99": "У HUDOC відрізняйте рішення про прийнятність від рішення по суті. Для справи України та Нідерландів проти Росії звірте дату й вид документа.|В HUDOC отличайте решение о приемлемости от решения по существу. Для дела Украины и Нидерландов против России сверьте дату и тип документа.|In HUDOC distinguish admissibility from merits. Check document type and date for Ukraine and the Netherlands v. Russia.",
+    "targets99": [
+      "8:s9"
+    ],
+    "portal99": true,
+    "review_date": "2027-01-01",
+    "review_reference": "HUDOC · European Court of Human Rights",
+    "review_url": "https://hudoc.echr.coe.int/eng?i=002-14493",
+    "review_language": "en",
+    "review_availability": "indexed_only"
   },
   {
     "id": "S341",
@@ -10530,8 +10659,8 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "academic/history-08-en.html",
@@ -10541,7 +10670,19 @@
       "academic/history-09-ru.html",
       "academic/history-09-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "title": "OHCHR · Ukraine|OHCHR · Ukraine|OHCHR · Ukraine",
+    "note99": "Для даних про цивільних зазначайте період подій і дату оновлення звіту. Підтверджені випадки можуть доповнюватися пізніше.|Для данных о гражданских лицах укажите период событий и дату обновления отчёта. Подтверждённые случаи могут добавляться позднее.|Record the period covered and the report update date. Verified civilian cases may be added later.",
+    "targets99": [
+      "8:s4",
+      "9:s2"
+    ],
+    "portal99": true,
+    "review_date": "2027-01-01",
+    "review_reference": "OHCHR · Ukraine",
+    "review_url": "https://ukraine.ohchr.org/",
+    "review_language": "en",
+    "review_availability": "opened"
   },
   {
     "id": "S405",
@@ -10831,15 +10972,26 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "academic/history-09-en.html",
       "academic/history-09-ru.html",
       "academic/history-09-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "title": "UNEP · Kakhovka Dam Breach|UNEP · Kakhovka Dam Breach|UNEP · Kakhovka Dam Breach",
+    "note99": "Оцінка ЮНЕП охоплює затоплення нижче греблі та наслідки втрати води у водосховищі вище за течією. Для порівняння знімків позначте ділянку.|Оценка ЮНЕП охватывает затопление ниже плотины и последствия потери воды в водохранилище выше по течению. Укажите участок при сравнении снимков.|UNEP examines downstream flooding and the effects of upstream reservoir loss. Identify the location before comparing images.",
+    "targets99": [
+      "9:s14"
+    ],
+    "portal99": false,
+    "review_date": "2027-01-01",
+    "review_reference": "UNEP · Kakhovka Dam Breach",
+    "review_url": "https://wedocs.unep.org/server/api/core/bitstreams/d16d8f8a-ee13-463e-b051-448ddbf1577e/content#page=20",
+    "review_language": "en",
+    "review_availability": "opened"
   },
   {
     "id": "S418",
@@ -10848,15 +11000,26 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "academic/history-07-en.html",
       "academic/history-07-ru.html",
       "academic/history-07-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "title": "World Bank · WITS|World Bank · WITS|World Bank · WITS",
+    "note99": "У WITS оберіть Україну як країну звітності. Перевірте партнера, потік товарів, рік та одиниці вартості.|В WITS выберите Украину как отчитывающуюся страну. Проверьте партнёра, поток товаров, год и единицы стоимости.|Select Ukraine as the reporter in WITS. Check partner, trade flow, year and value units.",
+    "targets99": [
+      "7:s13"
+    ],
+    "portal99": true,
+    "review_date": "2027-01-01",
+    "review_reference": "World Bank · WITS",
+    "review_url": "https://wits.worldbank.org/about_wits.html",
+    "review_language": "en",
+    "review_availability": "indexed_only"
   },
   {
     "id": "S419",
@@ -10865,15 +11028,26 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "academic/history-07-en.html",
       "academic/history-07-ru.html",
       "academic/history-07-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "title": "WITS · Ukraine 2010|WITS · Ukraine 2010|WITS · Ukraine 2010",
+    "note99": "У 2010 році на РФ припадало 26,12 % експорту товарів України та 36,55 % імпорту. Знаменники різні.|В 2010 году на РФ приходилось 26,12 % товарного экспорта Украины и 36,55 % импорта. Знаменатели различаются.|Russia accounted for 26.12% of Ukrainian goods exports and 36.55% of imports in 2010. Each share has its own denominator.",
+    "targets99": [
+      "7:s13"
+    ],
+    "portal99": false,
+    "review_date": "2027-01-01",
+    "review_reference": "WITS · Ukraine 2010",
+    "review_url": "https://wits.worldbank.org/CountryProfile/en/Country/UKR/Year/2010/Summary",
+    "review_language": "en",
+    "review_availability": "opened"
   },
   {
     "id": "S420",
@@ -10882,15 +11056,26 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "academic/history-07-en.html",
       "academic/history-07-ru.html",
       "academic/history-07-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "title": "WITS · Ukraine 2013|WITS · Ukraine 2013|WITS · Ukraine 2013",
+    "note99": "У 2013 році відповідні частки становили 23,81 % експорту та 30,19 % імпорту. Для зміни вартості порівнюйте також суми в доларах.|В 2013 году доли составили 23,81 % экспорта и 30,19 % импорта. Для оценки изменения стоимости сравните также суммы в долларах.|Russia’s shares were 23.81% of exports and 30.19% of imports in 2013. Compare dollar amounts separately.",
+    "targets99": [
+      "7:s13"
+    ],
+    "portal99": false,
+    "review_date": "2027-01-01",
+    "review_reference": "WITS · Ukraine 2013",
+    "review_url": "https://wits.worldbank.org/CountryProfile/en/Country/UKR/Year/2013/Summary",
+    "review_language": "en",
+    "review_availability": "opened"
   },
   {
     "id": "S421",
@@ -11128,15 +11313,26 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "academic/history-09-en.html",
       "academic/history-09-ru.html",
       "academic/history-09-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "title": "Council of the EU · 25.06.2024|Council of the EU · 25.06.2024|Council of the EU · 25.06.2024",
+    "note99": "Перша міжурядова конференція відкрила переговори про вступ України до ЄС. Дата конференції не є датою набуття членства.|Первая межправительственная конференция открыла переговоры о вступлении Украины в ЕС. Дата конференции не является датой получения членства.|The first intergovernmental conference opened Ukraine’s EU accession negotiations. The date marks the opening of talks, not membership.",
+    "targets99": [
+      "9:s15"
+    ],
+    "portal99": false,
+    "review_date": "2027-01-01",
+    "review_reference": "Council of the EU · 25.06.2024",
+    "review_url": "https://www.consilium.europa.eu/en/press/press-releases/2024/06/25/eu-opens-accession-negotiations-with-ukraine/pdf/",
+    "review_language": "en",
+    "review_availability": "opened"
   },
   {
     "id": "S431",
@@ -11145,15 +11341,26 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "academic/history-06-en.html",
       "academic/history-06-ru.html",
       "academic/history-06-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "title": "Центральна виборча комісія України|Центральна виборча комісія України|Центральна виборча комісія України",
+    "note99": "Звірено портал ЦВК. Для обчислення частки голосів на референдумі користуйтеся таблицею результатів із чітким знаменником.|Сверен портал ЦИК. Для расчёта доли голосов на референдуме используйте таблицу результатов с указанным знаменателем.|The election commission portal was identified. Use a results table with an explicit denominator for referendum percentages.",
+    "targets99": [
+      "6:s3"
+    ],
+    "portal99": true,
+    "review_date": "2027-01-01",
+    "review_reference": "Центральна виборча комісія України",
+    "review_url": "https://www.cvk.gov.ua/",
+    "review_language": "uk",
+    "review_availability": "opened"
   },
   {
     "id": "S432",
@@ -11303,15 +11510,26 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "academic/history-08-en.html",
       "academic/history-08-ru.html",
       "academic/history-08-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "title": "Élysée · Paris Normandie Summit · 09.12.2019|Élysée · Paris Normandie Summit · 09.12.2019|Élysée · Paris Normandie Summit · 09.12.2019",
+    "note99": "У Парижі сторони заявили про зобов’язання щодо припинення вогню. Виконання перевіряйте за подальшими спостереженнями місії.|В Париже стороны заявили об обязательствах по прекращению огня. Исполнение проверяйте по последующим наблюдениям миссии.|The Paris statement records ceasefire commitments. Check subsequent monitoring reports for implementation.",
+    "targets99": [
+      "8:s10"
+    ],
+    "portal99": false,
+    "review_date": "2027-01-01",
+    "review_reference": "Élysée · Paris Normandie Summit · 09.12.2019",
+    "review_url": "https://www.elysee.fr/emmanuel-macron/2019/12/09/paris-normandie-summit.en",
+    "review_language": "en",
+    "review_availability": "opened"
   },
   {
     "id": "S438",
@@ -11362,15 +11580,26 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "academic/history-09-en.html",
       "academic/history-09-ru.html",
       "academic/history-09-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "title": "IAEA · Ukraine|IAEA · Ukraine|IAEA · Ukraine",
+    "note99": "МАГАТЕ публікує окремі оновлення щодо України. Для висновку про стан конкретної станції зафіксуйте номер і дату повідомлення.|МАГАТЭ публикует обновления по Украине. Для вывода о состоянии конкретной станции укажите номер и дату сообщения.|The IAEA publishes updates on Ukraine. Cite a dated and numbered update for conditions at a particular plant.",
+    "targets99": [
+      "9:s5"
+    ],
+    "portal99": true,
+    "review_date": "2027-01-01",
+    "review_reference": "IAEA · Ukraine",
+    "review_url": "https://www.iaea.org/",
+    "review_language": "en",
+    "review_availability": "opened"
   },
   {
     "id": "S441",
@@ -11929,15 +12158,27 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "academic/history-07-en.html",
       "academic/history-07-ru.html",
       "academic/history-07-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "title": "NATO · Bucharest · 2008 · § 23|NATO · Bucharest · 2008 · § 23|NATO · Bucharest · 2008 · § 23",
+    "note99": "Пункт 23 містить заяву про майбутнє членство України й Грузії без календарної дати вступу.|Пункт 23 содержит заявление о будущем членстве Украины и Грузии без календарной даты вступления.|Paragraph 23 refers to future membership for Ukraine and Georgia without an accession date.",
+    "targets99": [
+      "7:s16",
+      "7:task44"
+    ],
+    "portal99": false,
+    "review_date": "2027-01-01",
+    "review_reference": "NATO · Bucharest · 2008 · § 23",
+    "review_url": "https://www.nato.int/en/about-us/official-texts-and-resources/official-texts/2008/04/03/bucharest-summit-declaration",
+    "review_language": "en",
+    "review_availability": "opened"
   },
   {
     "id": "S464",
@@ -11946,15 +12187,26 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "academic/history-01-en.html",
       "academic/history-01-ru.html",
       "academic/history-01-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "title": "Natural Earth · Terms of Use|Natural Earth · Terms of Use|Natural Earth · Terms of Use",
+    "note99": "Дані Natural Earth перебувають у суспільному надбанні. Сучасна картографічна основа сама по собі не підтверджує середньовічних кордонів.|Данные Natural Earth относятся к общественному достоянию. Современная основа карты сама по себе не подтверждает средневековых границ.|Natural Earth data are in the public domain. A modern base map cannot establish medieval borders.",
+    "targets99": [
+      "1:topic-22"
+    ],
+    "portal99": false,
+    "review_date": "2027-01-01",
+    "review_reference": "Natural Earth · Terms of Use",
+    "review_url": "https://www.naturalearthdata.com/about/terms-of-use/",
+    "review_language": "en",
+    "review_availability": "opened"
   },
   {
     "id": "S465",
@@ -12203,15 +12455,26 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "academic/history-08-en.html",
       "academic/history-08-ru.html",
       "academic/history-08-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "title": "OSCE|OSCE|OSCE",
+    "note99": "Для перевірки числа порушень перейдіть від порталу ОБСЄ до датованих звітів S477 і S147. У них різні періоди спостереження.|Чтобы проверить число нарушений, перейдите от портала ОБСЕ к датированным отчётам S477 и S147. Периоды наблюдения различаются.|Use dated reports S477 and S147 for violation counts. The OSCE reports cover different periods.",
+    "targets99": [
+      "8:s11"
+    ],
+    "portal99": true,
+    "review_date": "2027-01-01",
+    "review_reference": "OSCE",
+    "review_url": "https://www.osce.org/",
+    "review_language": "en",
+    "review_availability": "opened"
   },
   {
     "id": "S477",
@@ -12220,15 +12483,27 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "academic/history-08-en.html",
       "academic/history-08-ru.html",
       "academic/history-08-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "title": "OSCE · Daily Report 178/2020|OSCE · Daily Report 178/2020|OSCE · Daily Report 178/2020",
+    "note99": "За звітний проміжок місія зафіксувала 111 порушень у Донецькій області. До них уже входить 21 вибух.|За отчётный период миссия зафиксировала 111 нарушений в Донецкой области. В них уже включён 21 взрыв.|The mission recorded 111 violations in Donetsk region during the reporting period. These included 21 explosions.",
+    "targets99": [
+      "8:s11",
+      "8:s13"
+    ],
+    "portal99": false,
+    "review_date": "2027-01-01",
+    "review_reference": "OSCE · Daily Report 178/2020",
+    "review_url": "https://www.osce.org/sites/default/files/2020-07-28%20Daily%20Report.pdf#page=1",
+    "review_language": "en",
+    "review_availability": "opened"
   },
   {
     "id": "S478",
@@ -12684,15 +12959,26 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "academic/history-09-en.html",
       "academic/history-09-ru.html",
       "academic/history-09-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "title": "World Bank · Ukraine · RDNA5|World Bank · Ukraine · RDNA5|World Bank · Ukraine · RDNA5",
+    "note99": "На сторінці Світового банку є посилання на RDNA5. Для числа в таблиці вкажіть редакцію звіту, дату оцінки й сторінку.|На странице Всемирного банка есть ссылка на RDNA5. Для числа в таблице укажите версию отчёта, дату оценки и страницу.|The World Bank page links to RDNA5. Cite the edition, assessment date and page for a table value.",
+    "targets99": [
+      "9:s16"
+    ],
+    "portal99": true,
+    "review_date": "2027-01-01",
+    "review_reference": "World Bank · Ukraine · RDNA5",
+    "review_url": "https://www.worldbank.org/en/country/ukraine",
+    "review_language": "en",
+    "review_availability": "opened"
   },
   {
     "id": "S498",
@@ -12716,15 +13002,26 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "academic/history-06-en.html",
       "academic/history-06-ru.html",
       "academic/history-06-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "title": "Україна · № 1543-XII · 12.09.1991|Україна · № 1543-XII · 12.09.1991|Україна · № 1543-XII · 12.09.1991",
+    "note99": "Стаття 5 закону про правонаступництво стосується державного кордону України. Для зіставлення з декларацією 1990 року перевірте дати обох актів.|Статья 5 закона о правопреемстве касается государственной границы Украины. Сопоставляя её с декларацией 1990 года, проверьте даты обоих актов.|Article 5 of the succession law addresses Ukraine’s state border. Check both dates when comparing it with the 1990 declaration.",
+    "targets99": [
+      "6:topic-32"
+    ],
+    "portal99": false,
+    "review_date": "2027-01-01",
+    "review_reference": "Україна · № 1543-XII · 12.09.1991",
+    "review_url": "https://zakon.rada.gov.ua/laws/show/1543-12#Text",
+    "review_language": "uk",
+    "review_availability": "indexed_only"
   },
   {
     "id": "S500",
@@ -12838,15 +13135,26 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "academic/history-07-en.html",
       "academic/history-07-ru.html",
       "academic/history-07-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "title": "Кабінет Міністрів України · № 905-р · 21.11.2013|Кабінет Міністрів України · № 905-р · 21.11.2013|Кабінет Міністрів України · № 905-р · 21.11.2013",
+    "note99": "Розпорядження стосувалося призупинення підготовки до укладення Угоди про асоціацію з ЄС. Воно не встановлювало строків вступу до НАТО.|Распоряжение касалось приостановки подготовки к заключению Соглашения об ассоциации с ЕС. Оно не устанавливало сроков вступления в НАТО.|The order suspended preparations for concluding the EU Association Agreement. It set no NATO accession timetable.",
+    "targets99": [
+      "7:s16"
+    ],
+    "portal99": false,
+    "review_date": "2027-01-01",
+    "review_reference": "Кабінет Міністрів України · № 905-р · 21.11.2013",
+    "review_url": "https://zakon.rada.gov.ua/laws/show/905-2013-%D1%80#Text",
+    "review_language": "uk",
+    "review_availability": "indexed_only"
   },
   {
     "id": "S505",
@@ -14087,8 +14395,8 @@
     "type": "reference",
     "classification_basis": "Historical edition or archival collection",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "record_reviewed",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "files": [
       "atlas-documents-134.html",
       "document-library.html",
@@ -14105,7 +14413,19 @@
     "locator": "Шукайте ім’я «Опізо» під 6763 [1255] роком. Це місце розповіді в перекладі. Дату коронації 1253 року подано за «Енциклопедією українознавства».|Ищите имя «Опізо» под 6763 [1255] годом. Так расположен рассказ в переводе. Дата коронации 1253 года дана по «Енциклопедії українознавства».|Search for “Опізо” under 6763 [1255] in the translation. The entry heading differs from the coronation date of 1253 given in the Encyclopedia of Ukrainian Studies.",
     "locator_basis": "Фрагмент видання|Фрагмент издания|Published excerpt",
     "locator_date": "2026-12-29",
-    "locator_url": "https://litopys.org.ua/encycl/euii321.htm"
+    "locator_url": "https://litopys.org.ua/encycl/euii321.htm",
+    "title": "Літопис руський · 1245–1260|Літопис руський · 1245–1260|Літопис руський · 1245–1260",
+    "note99": "Розповідь про корону подано під 6763 [1255] роком. Примітка про перебування Опізо в Дорогичині вказує на грудень 1253 року.|Рассказ о короне помещён под 6763 [1255] годом. Примечание о пребывании Опизо в Дорогичине указывает на декабрь 1253 года.|The crown narrative appears under 6763 [1255]. An editorial note dates Opizo’s presence in Dorohychyn to December 1253.",
+    "targets99": [
+      "1:s4",
+      "1:task44"
+    ],
+    "portal99": false,
+    "review_date": "2027-01-01",
+    "review_reference": "Літопис руський · 1245–1260",
+    "review_url": "https://litopys.org.ua/litop/lit24.htm",
+    "review_language": "uk",
+    "review_availability": "indexed_only"
   },
   {
     "id": "S550",
@@ -16525,8 +16845,8 @@
     "type": "reference",
     "classification_basis": "Supporting record for S549",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "files": [
       "academic/history-01-en.html",
       "academic/history-01-ru.html",
@@ -16537,7 +16857,18 @@
     "previous_files": [],
     "collection": "",
     "topics": [],
-    "supports": "S549"
+    "supports": "S549",
+    "title": "Енциклопедія українознавства · Данило|Енциклопедія українознавства · Данило|Енциклопедія українознавства · Данило",
+    "note99": "Стаття датує коронацію Данила 1253 роком. Зіставте її із заголовком і приміткою до літопису S549.|Статья датирует коронацию Даниила 1253 годом. Сравните с заголовком и примечанием к летописи S549.|The entry dates the coronation to 1253. Compare the heading and note in chronicle S549.",
+    "targets99": [
+      "1:s4"
+    ],
+    "portal99": false,
+    "review_date": "2027-01-01",
+    "review_reference": "Енциклопедія українознавства · Данило",
+    "review_url": "https://litopys.org.ua/encycl/euii321.htm",
+    "review_language": "uk",
+    "review_availability": "indexed_only"
   },
   {
     "id": "S650",
@@ -16546,8 +16877,8 @@
     "type": "reference",
     "classification_basis": "Supporting record for S551",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "files": [
       "academic/history-02-en.html",
       "academic/history-02-ru.html",
@@ -16558,7 +16889,18 @@
     "previous_files": [],
     "collection": "",
     "topics": [],
-    "supports": "S551"
+    "supports": "S551",
+    "title": "ЦДІАК · 05.04.1710|ЦДІАК · 05.04.1710|ЦДІАК · 05.04.1710",
+    "note99": "Опис архіву подає угоду та присягу Пилипа Орлика. Документ містить вступ і 16 пунктів. Для оцінки виконання потрібні інші свідчення.|Архив описывает соглашение и присягу Пилипа Орлика. Документ содержит введение и 16 пунктов. Для оценки исполнения нужны другие свидетельства.|The archive describes the agreement and Pylyp Orlyk’s oath. The document has an introduction and 16 articles. Implementation needs separate evidence.",
+    "targets99": [
+      "2:s7"
+    ],
+    "portal99": false,
+    "review_date": "2027-01-01",
+    "review_reference": "ЦДІАК · 05.04.1710",
+    "review_url": "https://cdiak.archives.gov.ua/v_do_Dnya_Konstytucii.php",
+    "review_language": "uk",
+    "review_availability": "indexed_only"
   },
   {
     "id": "S651",
@@ -16567,8 +16909,8 @@
     "type": "reference",
     "classification_basis": "Supporting record for S503",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "files": [
       "academic/history-06-en.html",
       "academic/history-06-ru.html",
@@ -16579,7 +16921,18 @@
     "previous_files": [],
     "collection": "",
     "topics": [],
-    "supports": "S503"
+    "supports": "S503",
+    "title": "Архіви України · Декларація 1990 року|Архіви України · Декларація 1990 року|Архіви України · Декларація 1990 року",
+    "note99": "Архівна публікація відтворює Декларацію про державний суверенітет України. Розділ V звіряйте окремо від Акта 1991 року.|Архивная публикация воспроизводит Декларацию о государственном суверенитете Украины. Раздел V сопоставляйте отдельно с Актом 1991 года.|The archival publication reproduces Ukraine’s Declaration of State Sovereignty. Distinguish its section V from the 1991 Act.",
+    "targets99": [
+      "6:s1"
+    ],
+    "portal99": false,
+    "review_date": "2027-01-01",
+    "review_reference": "Архіви України · Декларація 1990 року",
+    "review_url": "https://old.archives.gov.ua/Publicat/AU/AU_3_4_2010/15.pdf#page=9",
+    "review_language": "uk",
+    "review_availability": "opened"
   },
   {
     "id": "S652",
@@ -16606,8 +16959,8 @@
     "type": "reference",
     "classification_basis": "Supporting record for S165",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "files": [
       "academic/history-07-en.html",
       "academic/history-07-ru.html",
@@ -16618,7 +16971,18 @@
     "previous_files": [],
     "collection": "",
     "topics": [],
-    "supports": "S165"
+    "supports": "S165",
+    "title": "UN · A/49/765 · S/1994/1399|UN · A/49/765 · S/1994/1399|UN · A/49/765 · S/1994/1399",
+    "note99": "У додатку I міститься меморандум від 5 грудня 1994 року. Супровідний лист датований 7 грудня. Це дві дати для різних дій.|Приложение I содержит меморандум от 5 декабря 1994 года. Сопроводительное письмо датировано 7 декабря. Это даты разных действий.|Annex I contains the memorandum of 5 December 1994. The covering letter is dated 7 December. The dates record different actions.",
+    "targets99": [
+      "7:s1"
+    ],
+    "portal99": false,
+    "review_date": "2027-01-01",
+    "review_reference": "UN · A/49/765 · S/1994/1399",
+    "review_url": "https://digitallibrary.un.org/record/169471",
+    "review_language": "en",
+    "review_availability": "indexed_only"
   },
   {
     "id": "S654",
@@ -16802,13 +17166,13 @@
   {
     "id": "S662",
     "url": "https://old.uinp.gov.ua/publication/zborivskii-dogovir",
-    "title": "Зборівський договір|Зборовский договор|Treaty of Zboriv",
+    "title": "УІНП · Зборівський договір · 1649|УІНП · Зборівський договір · 1649|УІНП · Зборівський договір · 1649",
     "host": "old.uinp.gov.ua",
     "type": "institutional",
     "classification_basis": "History exercises",
     "availability": "indexed_only",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "files": [
       "academic/history-02-uk.html",
       "academic/history-02-ru.html",
@@ -16816,18 +17180,28 @@
     ],
     "previous_files": [],
     "collection": "",
-    "topics": []
+    "topics": [],
+    "note99": "Умови Зборівської угоди стосувалися Київського, Брацлавського та Чернігівського воєводств. Порівняйте з умовами 1651 року.|Условия Зборовского соглашения касались Киевского, Брацлавского и Черниговского воеводств. Сравните с условиями 1651 года.|The Zboriv agreement covered Kyiv, Bratslav and Chernihiv voivodeships. Compare the 1651 terms.",
+    "targets99": [
+      "2:task44"
+    ],
+    "portal99": false,
+    "review_date": "2027-01-01",
+    "review_reference": "УІНП · Зборівський договір · 1649",
+    "review_url": "https://old.uinp.gov.ua/publication/zborivskii-dogovir",
+    "review_language": "uk",
+    "review_availability": "indexed_only"
   },
   {
     "id": "S663",
     "url": "https://www.encyclopediaofukraine.com/pages%5CB%5CI%5CBilaTserkvaTreatyof.htm",
-    "title": "Білоцерківський договір|Белоцерковский договор|Treaty of Bila Tserkva",
+    "title": "Encyclopedia of Ukraine · Bila Tserkva · 1651|Encyclopedia of Ukraine · Bila Tserkva · 1651|Encyclopedia of Ukraine · Bila Tserkva · 1651",
     "host": "www.encyclopediaofukraine.com",
     "type": "academic",
     "classification_basis": "History exercises",
     "availability": "indexed_only",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "files": [
       "academic/history-02-uk.html",
       "academic/history-02-ru.html",
@@ -16835,18 +17209,28 @@
     ],
     "previous_files": [],
     "collection": "",
-    "topics": []
+    "topics": [],
+    "note99": "За умовами договору автономія залишалася лише в Київському воєводстві. Виконання угоди в конкретному місті потребує окремої перевірки.|По условиям договора автономия сохранялась только в Киевском воеводстве. Исполнение в конкретном городе требует отдельной проверки.|The treaty limited autonomy to Kyiv voivodeship. Local implementation must be checked separately.",
+    "targets99": [
+      "2:task44"
+    ],
+    "portal99": false,
+    "review_date": "2027-01-01",
+    "review_reference": "Encyclopedia of Ukraine · Bila Tserkva · 1651",
+    "review_url": "https://www.encyclopediaofukraine.com/pages%5CB%5CI%5CBilaTserkvaTreatyof.htm",
+    "review_language": "en",
+    "review_availability": "opened"
   },
   {
     "id": "S664",
     "url": "https://www.encyclopediaofukraine.com/pages/E/M/EmsUkase.htm",
-    "title": "Емський указ|Эмский указ|Ems Ukase",
+    "title": "Encyclopedia of Ukraine · Ems Ukase|Encyclopedia of Ukraine · Ems Ukase|Encyclopedia of Ukraine · Ems Ukase",
     "host": "www.encyclopediaofukraine.com",
     "type": "academic",
     "classification_basis": "History exercises",
     "availability": "indexed_only",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "files": [
       "academic/history-03-uk.html",
       "academic/history-03-ru.html",
@@ -16854,7 +17238,17 @@
     ],
     "previous_files": [],
     "collection": "",
-    "topics": []
+    "topics": [],
+    "note99": "Указ 1876 року обмежував друк і поширення україномовних видань. Перевіряйте конкретні заборони та винятки.|Указ 1876 года ограничивал печать и распространение изданий на украинском языке. Проверяйте конкретные запреты и исключения.|The 1876 decree restricted printing and distribution of Ukrainian-language publications. Check the specific restrictions and exceptions.",
+    "targets99": [
+      "3:task44"
+    ],
+    "portal99": false,
+    "review_date": "2027-01-01",
+    "review_reference": "Encyclopedia of Ukraine · Ems Ukase",
+    "review_url": "https://www.encyclopediaofukraine.com/pages/E/M/EmsUkase.htm",
+    "review_language": "en",
+    "review_availability": "opened"
   },
   {
     "id": "S665",
@@ -16886,13 +17280,13 @@
   {
     "id": "S666",
     "url": "https://src-h.slav.hokudai.ac.jp/coe21/publish/no20_ses/SES20-24_39.pdf#page=16",
-    "title": "Крим · референдум 1991, таблиця|Крым · референдум 1991, таблица|Crimea · 1991 referendum table",
+    "title": "Hokkaido University · Крим · 01.12.1991|Hokkaido University · Крим · 01.12.1991|Hokkaido University · Крим · 01.12.1991",
     "host": "src-h.slav.hokudai.ac.jp",
     "type": "academic",
     "classification_basis": "History exercises",
     "availability": "indexed_only",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "files": [
       "academic/history-06-uk.html",
       "academic/history-06-ru.html",
@@ -16900,18 +17294,28 @@
     ],
     "previous_files": [],
     "collection": "",
-    "topics": []
+    "topics": [],
+    "note99": "561 498 голосів за підтвердження Акта становлять близько 54,2 % від 1 036 190 учасників і 36,6 % від 1 535 154 виборців із правом голосу.|561 498 голосов за подтверждение Акта составляют около 54,2 % от 1 036 190 участников и 36,6 % от 1 535 154 избирателей с правом голоса.|The 561,498 votes in favour represented about 54.2% of 1,036,190 participants and 36.6% of 1,535,154 eligible voters.",
+    "targets99": [
+      "6:task44"
+    ],
+    "portal99": false,
+    "review_date": "2027-01-01",
+    "review_reference": "Hokkaido University · Крим · 01.12.1991",
+    "review_url": "https://src-h.slav.hokudai.ac.jp/coe21/publish/no20_ses/SES20-24_39.pdf#page=16",
+    "review_language": "ru",
+    "review_availability": "indexed_only"
   },
   {
     "id": "S667",
     "url": "https://nato.int/en/about-us/official-texts-and-resources/official-texts/2021/06/14/brussels-summit-communique",
-    "title": "Брюссельське комюніке, 2021|Брюссельское коммюнике, 2021|Brussels Summit Communiqué, 2021",
+    "title": "NATO · Brussels Summit Communiqué · 2021|NATO · Brussels Summit Communiqué · 2021|NATO · Brussels Summit Communiqué · 2021",
     "host": "nato.int",
     "type": "institutional",
     "classification_basis": "History exercises",
     "availability": "indexed_only",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "files": [
       "academic/history-07-uk.html",
       "academic/history-07-ru.html",
@@ -16919,6 +17323,16 @@
     ],
     "previous_files": [],
     "collection": "",
-    "topics": []
+    "topics": [],
+    "note99": "Брюссельське комюніке знову посилається на рішення Бухарестського саміту про майбутнє членство України. Конкретної дати вступу не названо.|Брюссельское коммюнике вновь ссылается на решение Бухарестского саммита о будущем членстве Украины. Дата вступления не названа.|The Brussels communiqué reiterates the Bucharest decision on Ukraine’s future membership. It gives no accession date.",
+    "targets99": [
+      "7:task44"
+    ],
+    "portal99": false,
+    "review_date": "2027-01-01",
+    "review_reference": "NATO · Brussels Summit Communiqué · 2021",
+    "review_url": "https://nato.int/en/about-us/official-texts-and-resources/official-texts/2021/06/14/brussels-summit-communique",
+    "review_language": "en",
+    "review_availability": "opened"
   }
 ]
