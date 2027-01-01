@@ -778,12 +778,14 @@
     "id": "S030",
     "url": "https://doi.org/10.1016/j.tics.2018.06.001",
     "host": "doi.org",
-    "files": [],
-    "status": "not_checked_this_pass",
+    "files": [
+      "research-library.html"
+    ],
+    "status": "reviewed_2027-01-01",
     "type": "academic",
     "classification_basis": "URL pattern and local context; provisional",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
+    "claim_verification": "selected_finding_only",
     "bibliography": {
       "title": "Collective Memory from a Psychological Perspective",
       "authors": [
@@ -806,7 +808,17 @@
       "collective-memory.html"
     ],
     "collection": "",
-    "topics": []
+    "topics": [],
+    "title": "Hirst et al. · 2018 · Erratum|Hirst et al. · 2018 · Erratum|Hirst et al. · 2018 · Erratum",
+    "target92": "S029",
+    "doi92": "10.1016/j.tics.2018.06.001",
+    "pmid92": "29908765",
+    "note92": "Сторінка 737 містить виправлення. Оригінал огляду має PMID 29678236. Не рахуйте ці записи як два незалежні дослідження.|На странице 737 опубликовано исправление. PMID исходного обзора — 29678236. Не считайте эти записи двумя независимыми исследованиями.|Page 737 contains a correction. The original review has PMID 29678236. Count these as one review.",
+    "review_date": "2027-01-01",
+    "review_reference": "Hirst et al. · 2018 · Erratum",
+    "review_url": "https://pubmed.ncbi.nlm.nih.gov/29908765/",
+    "review_language": "en",
+    "review_availability": "indexed_only"
   },
   {
     "id": "S031",
@@ -1630,30 +1642,50 @@
     "files": [
       "research-library.html"
     ],
-    "status": "not_checked_this_pass",
+    "status": "reviewed_2027-01-01",
     "type": "academic",
     "classification_basis": "URL pattern and local context; provisional",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
+    "claim_verification": "selected_finding_only",
     "previous_files": [],
     "collection": "",
-    "topics": []
+    "topics": [],
+    "title": "Replicating Milgram: Would people still obey today?|Replicating Milgram: Would people still obey today?|Replicating Milgram: Would people still obey today?",
+    "target92": "S034",
+    "doi92": "10.1037/a0010932",
+    "pmid92": "19209958",
+    "note92": "У частковій реплікації брали участь 70 дорослих. Процедура зупинялася на позначці 150 В, тому подальшу поведінку безпосередньо не спостерігали.|В частичной репликации участвовали 70 взрослых. Процедура завершалась на отметке 150 В, поэтому дальнейшее поведение напрямую не наблюдали.|The partial replication involved 70 adults. It stopped at the 150 V mark, so later behaviour was not directly observed.",
+    "review_date": "2027-01-01",
+    "review_reference": "Replicating Milgram: Would people still obey today?",
+    "review_url": "https://pubmed.ncbi.nlm.nih.gov/19209958/",
+    "review_language": "en",
+    "review_availability": "opened"
   },
   {
     "id": "S056",
     "url": "https://pubmed.ncbi.nlm.nih.gov/19209960/",
     "host": "pubmed.ncbi.nlm.nih.gov",
     "files": [],
-    "status": "not_checked_this_pass",
+    "status": "reviewed_2027-01-01",
     "type": "academic",
     "classification_basis": "URL pattern and local context; provisional",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
+    "claim_verification": "selected_finding_only",
     "previous_files": [
       "institutions-148.html"
     ],
     "collection": "",
-    "topics": []
+    "topics": [],
+    "title": "Miller · 2009 · Reflections on Replicating Milgram|Miller · 2009 · Reflections on Replicating Milgram|Miller · 2009 · Reflections on Replicating Milgram",
+    "target92": "identity-02",
+    "doi92": "10.1037/a0014407",
+    "pmid92": "19209960",
+    "note92": "Коментар розглядає методичні й етичні наслідки зупинки досліду на позначці 150 В. Дані реплікації наведено в статті Бургера.|Комментарий рассматривает методические и этические последствия остановки опыта на отметке 150 В. Данные репликации привёл Бургер.|This commentary discusses the methodological and ethical implications of stopping at 150 V. Burger reported the replication data.",
+    "review_date": "2027-01-01",
+    "review_reference": "Miller · 2009 · Reflections on Replicating Milgram",
+    "review_url": "https://pubmed.ncbi.nlm.nih.gov/19209960/",
+    "review_language": "en",
+    "review_availability": "indexed_only"
   },
   {
     "id": "S057",
@@ -4527,8 +4559,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "academic/media-04-en.html",
@@ -4538,7 +4570,17 @@
     "collection": "",
     "topics": [
       "media"
-    ]
+    ],
+    "title": "Brashier et al. · 2020|Brashier et al. · 2020|Brashier et al. · 2020",
+    "target92": "media-04",
+    "doi92": "10.1016/j.cognition.2019.104054",
+    "pmid92": "31473395",
+    "note92": "Оцінювання точності під час першого читання усувало ефект повторення лише тоді, коли учасники мали відповідні знання.|Оценка точности при первом чтении устраняла эффект повторения лишь при наличии соответствующих знаний.|Judging accuracy at first exposure eliminated the repetition effect only when participants had relevant knowledge.",
+    "review_date": "2027-01-01",
+    "review_reference": "Brashier et al. · 2020",
+    "review_url": "https://pubmed.ncbi.nlm.nih.gov/31473395/",
+    "review_language": "en",
+    "review_availability": "indexed_only"
   },
   {
     "id": "S186",
@@ -4547,8 +4589,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "propaganda-12-05.html"
@@ -4556,7 +4598,17 @@
     "collection": "",
     "topics": [
       "media"
-    ]
+    ],
+    "title": "Simchon et al. · 2026|Simchon et al. · 2026|Simchon et al. · 2026",
+    "target92": "p05-8",
+    "doi92": "10.1016/j.copsyc.2025.102194",
+    "pmid92": "41151144",
+    "note92": "Повторний аналіз 33 експериментів охопив 37 025 учасників. Поліпшилося розрізнення достовірних і ненадійних новин без загального зсуву до недовіри.|Повторный анализ 33 экспериментов охватил 37 025 участников. Различение надёжных и ненадёжных новостей улучшилось без общего сдвига к недоверию.|A reanalysis of 33 experiments with 37,025 participants found better discrimination between reliable and unreliable news without a general shift toward scepticism.",
+    "review_date": "2027-01-01",
+    "review_reference": "Simchon et al. · 2026",
+    "review_url": "https://pubmed.ncbi.nlm.nih.gov/41151144/",
+    "review_language": "en",
+    "review_availability": "opened"
   },
   {
     "id": "S187",
@@ -4585,8 +4637,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "propaganda-12-10.html"
@@ -4594,7 +4646,17 @@
     "collection": "",
     "topics": [
       "media"
-    ]
+    ],
+    "title": "Yang et al. · 2021|Yang et al. · 2021|Yang et al. · 2021",
+    "target92": "p10-10",
+    "doi92": "10.1016/j.jarmac.2020.10.002",
+    "pmid92": "",
+    "note92": "У п’яти дослідженнях обрізання вертикальної осі збільшувало сприйману різницю між стовпчиками. Числові значення при цьому не змінювалися.|В пяти исследованиях усечение вертикальной оси увеличивало воспринимаемую разницу между столбцами. Числовые значения оставались прежними.|Across five studies, truncating the vertical axis made differences between bars look larger without changing the values.",
+    "review_date": "2027-01-01",
+    "review_reference": "Yang et al. · 2021",
+    "review_url": "https://www.sciencedirect.com/science/article/abs/pii/S2211368120300978",
+    "review_language": "en",
+    "review_availability": "indexed_only"
   },
   {
     "id": "S189",
@@ -5207,8 +5269,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "visual-data-lab.html"
@@ -5216,7 +5278,17 @@
     "collection": "",
     "topics": [
       "mind"
-    ]
+    ],
+    "title": "Weaver et al. · 2007|Weaver et al. · 2007|Weaver et al. · 2007",
+    "target92": "lab",
+    "doi92": "10.1037/0022-3514.92.5.821",
+    "pmid92": "17484607",
+    "note92": "Шість експериментів показали, що повторення думки однією людиною може створити враження її поширеності в групі.|Шесть экспериментов показали, что повторение мнения одним человеком может создавать впечатление его распространённости в группе.|Six experiments showed how repetition by a single speaker can make an opinion seem widespread.",
+    "review_date": "2027-01-01",
+    "review_reference": "Weaver et al. · 2007",
+    "review_url": "https://pubmed.ncbi.nlm.nih.gov/17484607/",
+    "review_language": "en",
+    "review_availability": "indexed_only"
   },
   {
     "id": "S217",
@@ -5404,8 +5476,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "academic/identity-02-en.html",
@@ -5415,7 +5487,17 @@
     "collection": "",
     "topics": [
       "identity"
-    ]
+    ],
+    "title": "Miller · 2009 · Reflections on Replicating Milgram|Miller · 2009 · Reflections on Replicating Milgram|Miller · 2009 · Reflections on Replicating Milgram",
+    "target92": "identity-02",
+    "doi92": "10.1037/a0014407",
+    "pmid92": "19209960",
+    "note92": "Коментар розглядає методичні й етичні наслідки зупинки досліду на позначці 150 В. Дані реплікації наведено в статті Бургера.|Комментарий рассматривает методические и этические последствия остановки опыта на отметке 150 В. Данные репликации привёл Бургер.|This commentary discusses the methodological and ethical implications of stopping at 150 V. Burger reported the replication data.",
+    "review_date": "2027-01-01",
+    "review_reference": "Miller · 2009 · Reflections on Replicating Milgram",
+    "review_url": "https://pubmed.ncbi.nlm.nih.gov/19209960/",
+    "review_language": "en",
+    "review_availability": "indexed_only"
   },
   {
     "id": "S225",
@@ -6153,8 +6235,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "academic/media-06-en.html",
@@ -6164,7 +6246,17 @@
     "collection": "",
     "topics": [
       "media"
-    ]
+    ],
+    "title": "Brady et al. · 2017|Brady et al. · 2017|Brady et al. · 2017",
+    "target92": "media-06",
+    "doi92": "10.1073/pnas.1618923114",
+    "pmid92": "28652356",
+    "note92": "У масиві з 563 312 повідомлень морально-емоційна лексика була сильніше пов’язана з поширенням усередині ідеологічних груп, ніж між ними.|В массиве из 563 312 сообщений морально-эмоциональная лексика сильнее ассоциировалась с распространением внутри идеологических групп, чем между ними.|Across 563,312 messages, moral-emotional language was more strongly associated with diffusion within ideological groups than across them.",
+    "review_date": "2027-01-01",
+    "review_reference": "Brady et al. · 2017",
+    "review_url": "https://pubmed.ncbi.nlm.nih.gov/28652356/",
+    "review_language": "en",
+    "review_availability": "indexed_only"
   },
   {
     "id": "S253",
@@ -6789,8 +6881,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "academic/media-10-en.html",
@@ -6800,7 +6892,17 @@
     "collection": "",
     "topics": [
       "media"
-    ]
+    ],
+    "title": "Bakshy et al. · 2015|Bakshy et al. · 2015|Bakshy et al. · 2015",
+    "target92": "media-10",
+    "doi92": "10.1126/science.aaa1160",
+    "pmid92": "25953820",
+    "note92": "У цій вибірці Facebook вибір користувачів сильніше обмежував перегляд матеріалів з іншими поглядами, ніж алгоритмічне ранжування.|В этой выборке Facebook выбор пользователей сильнее ограничивал просмотр материалов с другими взглядами, чем алгоритмическое ранжирование.|In this Facebook sample, users’ choices limited exposure to opposing views more than algorithmic ranking did.",
+    "review_date": "2027-01-01",
+    "review_reference": "Bakshy et al. · 2015",
+    "review_url": "https://pubmed.ncbi.nlm.nih.gov/25953820/",
+    "review_language": "en",
+    "review_availability": "opened"
   },
   {
     "id": "S281",
@@ -6837,8 +6939,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "academic/media-10-en.html",
@@ -6848,7 +6950,17 @@
     "collection": "",
     "topics": [
       "media"
-    ]
+    ],
+    "title": "Guess et al. · 2023|Guess et al. · 2023|Guess et al. · 2023",
+    "target92": "media-10",
+    "doi92": "10.1126/science.abp9364",
+    "pmid92": "37498999",
+    "note92": "Перехід до зворотної хронології змінив час користування та склад стрічки. За період досліду статистично значущої зміни поляризації не виявили.|Переход к обратной хронологии изменил время использования и состав ленты. За время опыта статистически значимого изменения поляризации не обнаружили.|Reverse chronology changed time spent and feed content. The experiment detected no statistically significant change in polarisation during the study.",
+    "review_date": "2027-01-01",
+    "review_reference": "Guess et al. · 2023",
+    "review_url": "https://pubmed.ncbi.nlm.nih.gov/37498999/",
+    "review_language": "en",
+    "review_availability": "opened"
   },
   {
     "id": "S283",
@@ -7290,8 +7402,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "propaganda-12-13.html"
@@ -7299,7 +7411,17 @@
     "collection": "",
     "topics": [
       "media"
-    ]
+    ],
+    "title": "Nightingale et al. · 2017|Nightingale et al. · 2017|Nightingale et al. · 2017",
+    "target92": "p13-9",
+    "doi92": "10.1186/s41235-017-0067-2",
+    "pmid92": "28776002",
+    "note92": "У двох експериментах люди, які правильно помічали втручання у фотографію, часто не могли вказати змінене місце.|В двух экспериментах люди, верно заметившие вмешательство в фотографию, часто не могли указать изменённое место.|In two experiments, people who correctly detected photo manipulation often could not locate the edit.",
+    "review_date": "2027-01-01",
+    "review_reference": "Nightingale et al. · 2017",
+    "review_url": "https://pubmed.ncbi.nlm.nih.gov/28776002/",
+    "review_language": "en",
+    "review_availability": "opened"
   },
   {
     "id": "S303",
@@ -7308,8 +7430,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "academic/media-04-en.html",
@@ -7319,7 +7441,17 @@
     "collection": "",
     "topics": [
       "media"
-    ]
+    ],
+    "title": "Ecker et al. · 2020|Ecker et al. · 2020|Ecker et al. · 2020",
+    "target92": "media-04",
+    "doi92": "10.1186/s41235-020-00241-6",
+    "pmid92": "32844338",
+    "note92": "У трьох онлайн-експериментах згадка раніше незнайомої хиби у спростуванні не посилила її прийняття порівняно з контролем.|В трёх онлайн-экспериментах упоминание ранее незнакомой ошибки в опровержении не усилило веру в неё по сравнению с контролем.|In three online experiments, corrections mentioning unfamiliar false claims did not increase endorsement relative to controls.",
+    "review_date": "2027-01-01",
+    "review_reference": "Ecker et al. · 2020",
+    "review_url": "https://pubmed.ncbi.nlm.nih.gov/32844338/",
+    "review_language": "en",
+    "review_availability": "indexed_only"
   },
   {
     "id": "S304",
@@ -7328,8 +7460,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "academic/media-06-en.html",
@@ -7339,7 +7471,17 @@
     "collection": "",
     "topics": [
       "media"
-    ]
+    ],
+    "title": "Martel et al. · 2020|Martel et al. · 2020|Martel et al. · 2020",
+    "target92": "media-06",
+    "doi92": "10.1186/s41235-020-00252-3",
+    "pmid92": "33026546",
+    "note92": "Коли учасників просили спиратися на емоції, вони більше вірили вигаданим новинам. Аналогічного ефекту для справжніх новин не виявили.|Когда участников просили полагаться на эмоции, они больше верили вымышленным новостям. Аналогичного эффекта для настоящих новостей не обнаружили.|Encouraging reliance on emotion increased belief in fabricated stories. The researchers did not detect a comparable effect for real news.",
+    "review_date": "2027-01-01",
+    "review_reference": "Martel et al. · 2020",
+    "review_url": "https://pubmed.ncbi.nlm.nih.gov/33026546/",
+    "review_language": "en",
+    "review_availability": "indexed_only"
   },
   {
     "id": "S305",
@@ -7664,8 +7806,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "propaganda-12-05.html"
@@ -7673,7 +7815,18 @@
     "collection": "",
     "topics": [
       "media"
-    ]
+    ],
+    "title": "Lu et al. · 2023 / 2025|Lu et al. · 2023 / 2025|Lu et al. · 2023 / 2025",
+    "target92": "p05-9",
+    "doi92": "10.2196/49255",
+    "pmid92": "37560816",
+    "note92": "У 42 дослідженнях оцінки достовірності дезінформації знизилися. Для наміру поширювати її довірчий інтервал охоплював нуль. Виправлення 2025 року уточнює методику.|В 42 исследованиях оценки достоверности дезинформации снизились. Для намерения распространять её доверительный интервал включал ноль. Исправление 2025 года уточняет методику.|Across 42 studies, perceived credibility of misinformation fell. The confidence interval for intention to share misinformation included zero. The 2025 correction clarifies the methods.",
+    "review_date": "2027-01-01",
+    "review_reference": "Lu et al. · 2023 / 2025",
+    "review_url": "https://www.jmir.org/2023/1/e49255/",
+    "review_language": "en",
+    "review_availability": "opened",
+    "correction92": "https://www.jmir.org/2025/1/e80134/"
   },
   {
     "id": "S320",
@@ -9298,7 +9451,7 @@
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
     "claim_verification": "selected_finding_only",
-    "status": "reviewed_2026-12-30",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "academic/identity-02-en.html",
@@ -9308,15 +9461,19 @@
     ],
     "collection": "",
     "same_work_as": "S214",
-    "title": "Міжгруповий контакт|Межгрупповой контакт|Intergroup contact",
+    "title": "A meta-analytic test of intergroup contact theory|A meta-analytic test of intergroup contact theory|A meta-analytic test of intergroup contact theory",
     "review57": "У метааналізі 515 досліджень із 713 незалежними вибірками контакт загалом був пов’язаний із меншими упередженнями. S391 і S214 ведуть до тієї самої праці через PubMed і DOI.|В метаанализе 515 исследований с 713 независимыми выборками контакт в целом был связан с меньшими предубеждениями. S391 и S214 ведут к одной и той же работе через PubMed и DOI.|Across 515 studies with 713 independent samples, contact generally correlated with lower prejudice. S391 and S214 refer to the same publication via PubMed and DOI.",
-    "review_reference": "Pettigrew & Tropp · 2006",
+    "review_reference": "A meta-analytic test of intergroup contact theory",
     "related57": "S214",
-    "review_date": "2026-12-30",
+    "review_date": "2027-01-01",
     "review_language": "en",
     "review_url": "https://pubmed.ncbi.nlm.nih.gov/16737372/",
     "review_scope": "abstract",
-    "review_availability": "opened"
+    "review_availability": "indexed_only",
+    "target92": "S214",
+    "doi92": "10.1037/0022-3514.90.5.751",
+    "pmid92": "16737372",
+    "note92": "Метааналіз охопив 713 незалежних вибірок із 515 досліджень. Одне дослідження могло дати кілька вибірок.|Метаанализ охватил 713 независимых выборок из 515 исследований. Одно исследование могло включать несколько выборок.|The meta-analysis covered 713 independent samples from 515 studies. A study could contribute multiple samples."
   },
   {
     "id": "S392",
@@ -9325,15 +9482,25 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "academic/history-10-en.html",
       "academic/history-10-ru.html",
       "academic/history-10-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "title": "Fazio & Sherry · 2020|Fazio & Sherry · 2020|Fazio & Sherry · 2020",
+    "target92": "history-10",
+    "doi92": "10.1177/0956797620939534",
+    "pmid92": "32857670",
+    "note92": "У дослідженні було по 24 дитини віком 5 і 10 років та 32 дорослих. Повторення підвищувало оцінки правдивості в усіх трьох групах.|В исследовании было по 24 ребёнка в возрасте 5 и 10 лет и 32 взрослых. Повторение повышало оценки правдивости во всех трёх группах.|The sample comprised 24 five-year-olds, 24 ten-year-olds and 32 adults. Repetition increased truth ratings in all three groups.",
+    "review_date": "2027-01-01",
+    "review_reference": "Fazio & Sherry · 2020",
+    "review_url": "https://pubmed.ncbi.nlm.nih.gov/32857670/",
+    "review_language": "en",
+    "review_availability": "opened"
   },
   {
     "id": "S393",
@@ -9342,15 +9509,25 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "academic/history-10-en.html",
       "academic/history-10-ru.html",
       "academic/history-10-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "title": "McGrew · 2024 · Teaching lateral reading|McGrew · 2024 · Teaching lateral reading|McGrew · 2024 · Teaching lateral reading",
+    "target92": "history-10",
+    "doi92": "10.1016/j.copsyc.2023.101737",
+    "pmid92": "38039950",
+    "note92": "Огляд описує, як читачі перевіряють незнайомий сайт за допомогою інших джерел. Тривалість навчання й підготовка викладачів потребують подальшого вивчення.|Обзор описывает проверку незнакомого сайта по другим источникам. Продолжительность обучения и подготовка преподавателей требуют дальнейшего изучения.|The review examines how readers check unfamiliar sites using outside sources. Programme length and teacher training warrant further study.",
+    "review_date": "2027-01-01",
+    "review_reference": "McGrew · 2024 · Teaching lateral reading",
+    "review_url": "https://pubmed.ncbi.nlm.nih.gov/38039950/",
+    "review_language": "en",
+    "review_availability": "indexed_only"
   },
   {
     "id": "S394",
@@ -11805,13 +11982,23 @@
     "type": "academic",
     "classification_basis": "PubMed record",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "files": [
       "research-library.html"
     ],
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "title": "Moral disengagement in the perpetration of inhumanities|Moral disengagement in the perpetration of inhumanities|Moral disengagement in the perpetration of inhumanities",
+    "target92": "S042",
+    "doi92": "10.1207/s15327957pspr0303_3",
+    "pmid92": "15661671",
+    "note92": "Бандура описує способи, якими людина може послабити моральні обмеження власної поведінки. Це теоретична модель.|Бандура описывает способы ослабления моральных ограничений собственного поведения. Это теоретическая модель.|Bandura describes mechanisms through which people can disengage moral restraints on their conduct. This is a theoretical account.",
+    "review_date": "2027-01-01",
+    "review_reference": "Moral disengagement in the perpetration of inhumanities",
+    "review_url": "https://pubmed.ncbi.nlm.nih.gov/15661671/",
+    "review_language": "en",
+    "review_availability": "indexed_only"
   },
   {
     "id": "S512",
@@ -11820,13 +12007,23 @@
     "type": "academic",
     "classification_basis": "PubMed record",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "files": [
       "research-library.html"
     ],
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "title": "The case for motivated reasoning|The case for motivated reasoning|The case for motivated reasoning",
+    "target92": "S031",
+    "doi92": "10.1037/0033-2909.108.3.480",
+    "pmid92": "2270237",
+    "note92": "Огляд розрізняє прагнення точності та бажання дійти певного висновку. Мета може впливати на добір аргументів.|Обзор различает стремление к точности и желание прийти к определённому выводу. Цель может влиять на выбор аргументов.|The review distinguishes a goal of accuracy from a preference for a particular conclusion. Goals can shape which arguments people use.",
+    "review_date": "2027-01-01",
+    "review_reference": "The case for motivated reasoning",
+    "review_url": "https://pubmed.ncbi.nlm.nih.gov/2270237/",
+    "review_language": "en",
+    "review_availability": "indexed_only"
   },
   {
     "id": "S513",
@@ -11835,13 +12032,23 @@
     "type": "academic",
     "classification_basis": "PubMed record",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "files": [
       "research-library.html"
     ],
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "title": "Knowledge does not protect against illusory truth|Knowledge does not protect against illusory truth|Knowledge does not protect against illusory truth",
+    "target92": "S038",
+    "doi92": "10.1037/xge0000098",
+    "pmid92": "26301795",
+    "note92": "Повторення могло підвищити оцінку правдивості навіть тоді, коли учасники знали правильну відповідь.|Повторение могло повысить оценку правдивости, даже когда участники знали правильный ответ.|Repetition could raise truth ratings even when participants knew the correct answer.",
+    "review_date": "2027-01-01",
+    "review_reference": "Knowledge does not protect against illusory truth",
+    "review_url": "https://pubmed.ncbi.nlm.nih.gov/26301795/",
+    "review_language": "en",
+    "review_availability": "indexed_only"
   },
   {
     "id": "S514",
@@ -11850,13 +12057,24 @@
     "type": "academic",
     "classification_basis": "PubMed record",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "files": [
       "research-library.html"
     ],
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "title": "Collective Memory from a Psychological Perspective|Collective Memory from a Psychological Perspective|Collective Memory from a Psychological Perspective",
+    "target92": "S029",
+    "doi92": "10.1016/j.tics.2018.02.010",
+    "pmid92": "29678236",
+    "note92": "Огляд зіставляє суспільні уявлення про минуле й когнітивні процеси пам’яті. До статті оприлюднено окреме виправлення S030.|Обзор сопоставляет общественные представления о прошлом и когнитивные процессы памяти. К статье опубликовано исправление S030.|The review connects social representations of history with cognitive memory processes. S030 is a separate correction notice.",
+    "review_date": "2027-01-01",
+    "review_reference": "Collective Memory from a Psychological Perspective",
+    "review_url": "https://pubmed.ncbi.nlm.nih.gov/29678236/",
+    "review_language": "en",
+    "review_availability": "indexed_only",
+    "correction92": "https://pubmed.ncbi.nlm.nih.gov/29908765/"
   },
   {
     "id": "S515",
@@ -11865,13 +12083,23 @@
     "type": "academic",
     "classification_basis": "PubMed record",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "files": [
       "research-library.html"
     ],
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "title": "The framing of decisions and the psychology of choice|The framing of decisions and the psychology of choice|The framing of decisions and the psychology of choice",
+    "target92": "S040",
+    "doi92": "10.1126/science.7455683",
+    "pmid92": "7455683",
+    "note92": "Автори змінювали опис рівнозначних варіантів і спостерігали зміну переваг учасників.|Авторы меняли описание равноценных вариантов и наблюдали изменение предпочтений участников.|Different descriptions of equivalent choices produced shifts in preferences.",
+    "review_date": "2027-01-01",
+    "review_reference": "The framing of decisions and the psychology of choice",
+    "review_url": "https://pubmed.ncbi.nlm.nih.gov/7455683/",
+    "review_language": "en",
+    "review_availability": "opened"
   },
   {
     "id": "S516",
@@ -11908,13 +12136,23 @@
     "type": "academic",
     "classification_basis": "PubMed record",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "files": [
       "research-library.html"
     ],
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "title": "Dehumanization: An integrative review|Dehumanization: An integrative review|Dehumanization: An integrative review",
+    "target92": "S043",
+    "doi92": "10.1207/s15327957pspr1003_4",
+    "pmid92": "16859440",
+    "note92": "Огляд пропонує дві форми дегуманізації залежно від того, які людські якості заперечують.|Обзор предлагает две формы дегуманизации в зависимости от того, какие человеческие качества отрицают.|The review proposes two forms of dehumanisation based on which human attributes are denied.",
+    "review_date": "2027-01-01",
+    "review_reference": "Dehumanization: An integrative review",
+    "review_url": "https://pubmed.ncbi.nlm.nih.gov/16859440/",
+    "review_language": "en",
+    "review_availability": "opened"
   },
   {
     "id": "S518",
@@ -11923,13 +12161,23 @@
     "type": "academic",
     "classification_basis": "PubMed record",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "files": [
       "research-library.html"
     ],
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "title": "When group membership gets personal: A theory of identity fusion|When group membership gets personal: A theory of identity fusion|When group membership gets personal: A theory of identity fusion",
+    "target92": "S035",
+    "doi92": "10.1037/a0028589",
+    "pmid92": "22642548",
+    "note92": "Автори описують злиття ідентичності як відчуття єдності з групою. За одним висловом неможливо виміряти силу цього зв’язку.|Авторы описывают слияние идентичности как чувство единства с группой. По одной фразе нельзя измерить силу этой связи.|The authors describe identity fusion as a felt oneness with a group. A single remark cannot measure its strength.",
+    "review_date": "2027-01-01",
+    "review_reference": "When group membership gets personal: A theory of identity fusion",
+    "review_url": "https://pubmed.ncbi.nlm.nih.gov/22642548/",
+    "review_language": "en",
+    "review_availability": "opened"
   },
   {
     "id": "S519",
@@ -11938,13 +12186,23 @@
     "type": "academic",
     "classification_basis": "PubMed record",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "files": [
       "research-library.html"
     ],
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "title": "Moral disengagement among children and youth: A meta-analytic review of links to aggressive behavior|Moral disengagement among children and youth: A meta-analytic review of links to aggressive behavior|Moral disengagement among children and youth: A meta-analytic review of links to aggressive behavior",
+    "target92": "S173",
+    "doi92": "10.1002/ab.21502",
+    "pmid92": "24037754",
+    "note92": "У метааналізі 17 776 учасників віком 8–18 років. Кореляція між моральним самовиправданням та агресією становила 0,28. Напрям причинності залишається відкритим.|В метаанализе 17 776 участников в возрасте 8–18 лет. Корреляция морального самооправдания и агрессии составила 0,28. Направление причинности остаётся открытым.|The meta-analysis covered 17,776 participants aged 8–18. Moral disengagement and aggression correlated at 0.28. The causal direction remains open.",
+    "review_date": "2027-01-01",
+    "review_reference": "Moral disengagement among children and youth: A meta-analytic review of links to aggressive behavior",
+    "review_url": "https://pubmed.ncbi.nlm.nih.gov/24037754/",
+    "review_language": "en",
+    "review_availability": "indexed_only"
   },
   {
     "id": "S520",
@@ -11953,13 +12211,23 @@
     "type": "academic",
     "classification_basis": "PubMed record",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "files": [
       "research-library.html"
     ],
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "title": "The relationships between internal and external threats and right-wing attitudes: A three-wave longitudinal study|The relationships between internal and external threats and right-wing attitudes: A three-wave longitudinal study|The relationships between internal and external threats and right-wing attitudes: A three-wave longitudinal study",
+    "target92": "S516",
+    "doi92": "10.1177/0146167214524256",
+    "pmid92": "24570118",
+    "note92": "Три хвилі опитування 800 людей виявили двобічний зв’язок між відчуттям зовнішньої загрози й правим авторитаризмом.|Три волны опроса 800 человек показали двустороннюю связь между ощущением внешней угрозы и правым авторитаризмом.|Three waves of data from 800 people showed a bidirectional association between perceived external threat and right-wing authoritarianism.",
+    "review_date": "2027-01-01",
+    "review_reference": "The relationships between internal and external threats and right-wing attitudes: A three-wave longitudinal study",
+    "review_url": "https://pubmed.ncbi.nlm.nih.gov/24570118/",
+    "review_language": "en",
+    "review_availability": "opened"
   },
   {
     "id": "S521",
@@ -11968,13 +12236,23 @@
     "type": "academic",
     "classification_basis": "PubMed record",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "files": [
       "research-library.html"
     ],
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "title": "Prior exposure increases perceived accuracy of fake news|Prior exposure increases perceived accuracy of fake news|Prior exposure increases perceived accuracy of fake news",
+    "target92": "S238",
+    "doi92": "10.1037/xge0000465",
+    "pmid92": "30247057",
+    "note92": "Одне попереднє пред’явлення вигаданого заголовка могло підвищити оцінку його точності навіть через тиждень.|Однократный показ вымышленного заголовка мог повысить оценку его точности даже через неделю.|A single prior exposure to a fabricated headline could increase perceived accuracy even a week later.",
+    "review_date": "2027-01-01",
+    "review_reference": "Prior exposure increases perceived accuracy of fake news",
+    "review_url": "https://pubmed.ncbi.nlm.nih.gov/30247057/",
+    "review_language": "en",
+    "review_availability": "opened"
   },
   {
     "id": "S522",
@@ -11983,13 +12261,25 @@
     "type": "academic",
     "classification_basis": "PubMed record",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "files": [
-      "research-library.html"
+      "research-library.html",
+      "propaganda-12-16.html"
     ],
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "title": "A digital media literacy intervention increases discernment between mainstream and false news in the United States and India|A digital media literacy intervention increases discernment between mainstream and false news in the United States and India|A digital media literacy intervention increases discernment between mainstream and false news in the United States and India",
+    "target92": "S255",
+    "doi92": "10.1073/pnas.1920498117",
+    "pmid92": "32571950",
+    "note92": "У переважно сільській вибірці на півночі Індії ефекту не виявили. У виправленні 2023 року уточнено назву категорії відповідей щодо звичайних новин.|В преимущественно сельской выборке на севере Индии эффект не обнаружили. В исправлении 2023 года уточнили название категории ответов об обычных новостях.|No effect was detected in the largely rural northern Indian sample. A 2023 correction clarified the response category for mainstream news.",
+    "review_date": "2027-01-01",
+    "review_reference": "A digital media literacy intervention increases discernment between mainstream and false news in the United States and India",
+    "review_url": "https://pubmed.ncbi.nlm.nih.gov/32571950/",
+    "review_language": "en",
+    "review_availability": "indexed_only",
+    "correction92": "https://doi.org/10.1073/pnas.2221752120"
   },
   {
     "id": "S523",
@@ -11998,13 +12288,23 @@
     "type": "academic",
     "classification_basis": "PubMed record",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "files": [
       "research-library.html"
     ],
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "title": "The global effectiveness of fact-checking: Evidence from simultaneous experiments in Argentina, Nigeria, South Africa, and the United Kingdom|The global effectiveness of fact-checking: Evidence from simultaneous experiments in Argentina, Nigeria, South Africa, and the United Kingdom|The global effectiveness of fact-checking: Evidence from simultaneous experiments in Argentina, Nigeria, South Africa, and the United Kingdom",
+    "target92": "S257",
+    "doi92": "10.1073/pnas.2104235118",
+    "pmid92": "34507996",
+    "note92": "У чотирьох країнах дослідили 22 перевірки фактів. Лише дві з них тестували в усіх чотирьох країнах.|В четырёх странах изучили 22 проверки фактов. Только две из них тестировали во всех четырёх странах.|Researchers evaluated 22 fact-checks across four countries. Only two were tested in all four.",
+    "review_date": "2027-01-01",
+    "review_reference": "The global effectiveness of fact-checking: Evidence from simultaneous experiments in Argentina, Nigeria, South Africa, and the United Kingdom",
+    "review_url": "https://pubmed.ncbi.nlm.nih.gov/34507996/",
+    "review_language": "en",
+    "review_availability": "opened"
   },
   {
     "id": "S524",
@@ -12013,13 +12313,23 @@
     "type": "academic",
     "classification_basis": "PubMed record",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "files": [
       "research-library.html"
     ],
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "title": "Accuracy prompts are a replicable and generalizable approach for reducing the spread of misinformation|Accuracy prompts are a replicable and generalizable approach for reducing the spread of misinformation|Accuracy prompts are a replicable and generalizable approach for reducing the spread of misinformation",
+    "target92": "S240",
+    "doi92": "10.1038/s41467-022-30073-5",
+    "pmid92": "35484277",
+    "note92": "Узагальнено 20 експериментів однієї дослідницької групи. Основний внесок у результат дало зниження наміру поширювати неправдиві заголовки.|Обобщены 20 экспериментов одной исследовательской группы. Основной вклад в результат внесло снижение намерения делиться ложными заголовками.|This synthesis covers 20 experiments by one research group. Lower intentions to share false headlines drove most of the improvement.",
+    "review_date": "2027-01-01",
+    "review_reference": "Accuracy prompts are a replicable and generalizable approach for reducing the spread of misinformation",
+    "review_url": "https://pubmed.ncbi.nlm.nih.gov/35484277/",
+    "review_language": "en",
+    "review_availability": "opened"
   },
   {
     "id": "S525",
@@ -12028,13 +12338,23 @@
     "type": "academic",
     "classification_basis": "PubMed record",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "files": [
       "research-library.html"
     ],
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "title": "Psychological inoculation improves resilience against misinformation on social media|Psychological inoculation improves resilience against misinformation on social media|Psychological inoculation improves resilience against misinformation on social media",
+    "target92": "S278",
+    "doi92": "10.1126/sciadv.abo6254",
+    "pmid92": "36001675",
+    "note92": "Шість рандомізованих досліджень і польове дослідження на YouTube перевіряли розпізнавання прийомів маніпуляції.|Шесть рандомизированных исследований и полевое исследование на YouTube проверяли распознавание приёмов манипуляции.|Six randomised studies and one YouTube field study tested recognition of manipulation techniques.",
+    "review_date": "2027-01-01",
+    "review_reference": "Psychological inoculation improves resilience against misinformation on social media",
+    "review_url": "https://pubmed.ncbi.nlm.nih.gov/36001675/",
+    "review_language": "en",
+    "review_availability": "indexed_only"
   },
   {
     "id": "S526",
@@ -12043,13 +12363,23 @@
     "type": "academic",
     "classification_basis": "PubMed record",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "files": [
       "research-library.html"
     ],
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "title": "The paradox of group-based guilt: Modes of national identification, conflict vehemence, and reactions to the in-group’s moral violations|The paradox of group-based guilt: Modes of national identification, conflict vehemence, and reactions to the in-group’s moral violations|The paradox of group-based guilt: Modes of national identification, conflict vehemence, and reactions to the in-group’s moral violations",
+    "target92": "S215",
+    "doi92": "10.1037/0022-3514.91.4.698",
+    "pmid92": "17014294",
+    "note92": "У дослідженнях за участю ізраїльських студентів окремо вимірювали прихильність до групи та її звеличення.|В исследованиях с участием израильских студентов отдельно измеряли привязанность к группе и её возвеличивание.|The studies of Israeli students distinguished attachment to the group from glorification of the group.",
+    "review_date": "2027-01-01",
+    "review_reference": "The paradox of group-based guilt: Modes of national identification, conflict vehemence, and reactions to the in-group’s moral violations",
+    "review_url": "https://pubmed.ncbi.nlm.nih.gov/17014294/",
+    "review_language": "en",
+    "review_availability": "indexed_only"
   },
   {
     "id": "S527",
@@ -12058,13 +12388,23 @@
     "type": "academic",
     "classification_basis": "PubMed record",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "files": [
       "research-library.html"
     ],
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "title": "What happens when groups say sorry: The effect of intergroup apologies on their recipients|What happens when groups say sorry: The effect of intergroup apologies on their recipients|What happens when groups say sorry: The effect of intergroup apologies on their recipients",
+    "target92": "S296",
+    "doi92": "10.1177/0146167207311283",
+    "pmid92": "18340033",
+    "note92": "Учасники бачили більше каяття після вибачення, проте це не посилило готовності пробачити групу.|Участники видели больше раскаяния после извинения, однако готовность простить группу не возросла.|An apology increased perceived remorse without increasing forgiveness of the group.",
+    "review_date": "2027-01-01",
+    "review_reference": "What happens when groups say sorry: The effect of intergroup apologies on their recipients",
+    "review_url": "https://pubmed.ncbi.nlm.nih.gov/18340033/",
+    "review_language": "en",
+    "review_availability": "indexed_only"
   },
   {
     "id": "S528",
@@ -12073,13 +12413,23 @@
     "type": "academic",
     "classification_basis": "PubMed record",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "files": [
       "research-library.html"
     ],
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "title": "The contact caveat: Negative contact predicts increased prejudice more than positive contact predicts reduced prejudice|The contact caveat: Negative contact predicts increased prejudice more than positive contact predicts reduced prejudice|The contact caveat: Negative contact predicts increased prejudice more than positive contact predicts reduced prejudice",
+    "target92": "S297",
+    "doi92": "10.1177/0146167212457953",
+    "pmid92": "22941796",
+    "note92": "У досліджених вибірках негативний досвід контакту сильніше передбачав упередження. Важливо враховувати якість контакту.|В изученных выборках отрицательный опыт контакта сильнее предсказывал предубеждение. Важно учитывать качество контакта.|Negative contact was the stronger predictor of prejudice in these samples. The quality of contact matters.",
+    "review_date": "2027-01-01",
+    "review_reference": "The contact caveat: Negative contact predicts increased prejudice more than positive contact predicts reduced prejudice",
+    "review_url": "https://pubmed.ncbi.nlm.nih.gov/22941796/",
+    "review_language": "en",
+    "review_availability": "indexed_only"
   },
   {
     "id": "S529",
@@ -12088,13 +12438,23 @@
     "type": "academic",
     "classification_basis": "PubMed record",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "files": [
       "research-library.html"
     ],
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "title": "Reconciling after civil conflict increases social capital but decreases individual well-being|Reconciling after civil conflict increases social capital but decreases individual well-being|Reconciling after civil conflict increases social capital but decreases individual well-being",
+    "target92": "S281",
+    "doi92": "10.1126/science.aad9682",
+    "pmid92": "27174981",
+    "note92": "У 200 селах Сьєрра-Леоне зібрали дані 2 383 людей. Зміцнення соціальних зв’язків супроводжувалося погіршенням психологічного самопочуття.|В 200 деревнях Сьерра-Леоне собрали данные 2 383 человек. Укрепление социальных связей сопровождалось ухудшением психологического самочувствия.|Data from 2,383 people in 200 Sierra Leonean villages showed stronger social ties alongside poorer psychological well-being.",
+    "review_date": "2027-01-01",
+    "review_reference": "Reconciling after civil conflict increases social capital but decreases individual well-being",
+    "review_url": "https://pubmed.ncbi.nlm.nih.gov/27174981/",
+    "review_language": "en",
+    "review_availability": "opened"
   },
   {
     "id": "S530",
@@ -12103,13 +12463,23 @@
     "type": "academic",
     "classification_basis": "PubMed record",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "files": [
       "research-library.html"
     ],
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "title": "Collective trauma and the social construction of meaning|Collective trauma and the social construction of meaning|Collective trauma and the social construction of meaning",
+    "target92": "S325",
+    "doi92": "10.3389/fpsyg.2018.01441",
+    "pmid92": "30147669",
+    "note92": "Стаття розглядає колективну травму як кризу спільних смислів. У ній немає оцінки поширеності клінічного розладу серед усіх членів групи.|Статья рассматривает коллективную травму как кризис общих смыслов. В ней нет оценки распространённости клинического расстройства среди всех членов группы.|The article treats collective trauma as a crisis of shared meaning. It does not estimate the prevalence of a clinical disorder across the group.",
+    "review_date": "2027-01-01",
+    "review_reference": "Collective trauma and the social construction of meaning",
+    "review_url": "https://pubmed.ncbi.nlm.nih.gov/30147669/",
+    "review_language": "en",
+    "review_availability": "indexed_only"
   },
   {
     "id": "S531",
@@ -12118,13 +12488,23 @@
     "type": "academic",
     "classification_basis": "PubMed record",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "files": [
       "research-library.html"
     ],
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "title": "Intergenerational transmission of trauma effects: Putative role of epigenetic mechanisms|Intergenerational transmission of trauma effects: Putative role of epigenetic mechanisms|Intergenerational transmission of trauma effects: Putative role of epigenetic mechanisms",
+    "target92": "S178",
+    "doi92": "10.1002/wps.20568",
+    "pmid92": "30192087",
+    "note92": "На час огляду дослідження людей не довели епігенетичного успадкування наслідків травми. Авторки розглянули кілька можливих механізмів.|На момент обзора исследования людей не доказали эпигенетическое наследование последствий травмы. Авторы рассмотрели несколько возможных механизмов.|At the time of the review, human studies had not established epigenetic inheritance of trauma effects. The authors examined several possible mechanisms.",
+    "review_date": "2027-01-01",
+    "review_reference": "Intergenerational transmission of trauma effects: Putative role of epigenetic mechanisms",
+    "review_url": "https://pubmed.ncbi.nlm.nih.gov/30192087/",
+    "review_language": "en",
+    "review_availability": "indexed_only"
   },
   {
     "id": "S532",
