@@ -983,11 +983,11 @@
       "academic/identity-02-uk.html",
       "conformity.html"
     ],
-    "status": "not_checked_this_pass",
+    "status": "reviewed_2027-01-01",
     "type": "academic",
     "classification_basis": "URL pattern and local context; provisional",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
+    "claim_verification": "selected_finding_only",
     "bibliography": {
       "title": "Behavioral study of obedience",
       "authors": [
@@ -1007,7 +1007,19 @@
     "collection": "",
     "topics": [
       "identity"
-    ]
+    ],
+    "note85": "У цій групі 26 із 40 учасників дійшли до останнього перемикача, 14 зупинилися раніше. Дослідник фіксував дію кожного учасника.|В этой группе 26 из 40 участников дошли до последнего переключателя, 14 остановились раньше. Исследователь фиксировал действие каждого участника.|In this group, 26 of 40 participants reached the final switch and 14 stopped earlier. The researcher recorded each participant’s action.",
+    "label85": "Milgram · 1963 · Behavioral Study of Obedience",
+    "section85": "6",
+    "url85": "https://www.columbia.edu/cu/psychology/terrace/w1001/readings/milgram.pdf#page=1",
+    "title": "Milgram · 1963 · Behavioral Study of Obedience|Milgram · 1963 · Behavioral Study of Obedience|Milgram · 1963 · Behavioral Study of Obedience",
+    "review_reference": "Milgram · 1963 · Behavioral Study of Obedience",
+    "review_date": "2027-01-01",
+    "review_language": "en",
+    "review_url": "https://www.columbia.edu/cu/psychology/terrace/w1001/readings/milgram.pdf#page=1",
+    "review_availability": "opened",
+    "page85": "5",
+    "file85": "conformity.html"
   },
   {
     "id": "S037",
@@ -1088,7 +1100,14 @@
     "audit_note": "Повторення підвищувало правдоподібність навіть тих хибних тверджень, для яких учасники знали правильну відповідь.|Повторение повышало правдоподобие ложных утверждений даже при знании верного ответа.|Repetition increased perceived truth even when participants knew the correct answer.",
     "audit_date": "2026-12-29",
     "audit_basis": "bibliographic_record_and_abstract_or_excerpt",
-    "citation": "Fazio, L. K., Brashier, N. M., Payne, B. K., & Marsh, E. J. (2015). Journal of Experimental Psychology: General, 144(5), 993–1002."
+    "citation": "Fazio, L. K., Brashier, N. M., Payne, B. K., & Marsh, E. J. (2015). Journal of Experimental Psychology: General, 144(5), 993–1002.",
+    "note84": "Знання перевіряли після оцінювання тверджень. Повторення впливало на оцінку правдивості навіть тоді, коли учасники могли дати правильну відповідь на запитання про факт.|Знания проверяли после оценки утверждений. Повторение влияло на оценку правдивости даже тогда, когда участники могли правильно ответить на вопрос о факте.|The knowledge test followed the truth ratings. Repetition affected ratings even when participants could answer the corresponding factual question correctly.",
+    "label84": "Fazio et al. · 2015 · Experiment 1",
+    "section84": "6",
+    "url84": "https://bear.warrington.ufl.edu/brenner/mar7588/Papers/fazio-jepgen2015.pdf#page=1",
+    "title": "Fazio et al. · 2015 · Experiment 1|Fazio et al. · 2015 · Experiment 1|Fazio et al. · 2015 · Experiment 1",
+    "page84": "1",
+    "file84": "scientific-foundations.html"
   },
   {
     "id": "S039",
@@ -3966,7 +3985,15 @@
     "audit_date": "2026-12-29",
     "metadata_verification": "title_doi_year",
     "audit_basis": "bibliographic_record_and_abstract_or_excerpt",
-    "citation": "Gini, G., Pozzoli, T., & Hymel, S. (2014). Aggressive Behavior, 40(1), 56–68."
+    "citation": "Gini, G., Pozzoli, T., & Hymel, S. (2014). Aggressive Behavior, 40(1), 56–68.",
+    "note85": "У 27 вибірках було 17 776 учасників віком 8–18 років. Автори оцінили кореляцію між моральним дистанціюванням та агресивною поведінкою у 0,28 з 95 % довірчим інтервалом від 0,23 до 0,32.|В 27 выборках было 17 776 участников в возрасте 8–18 лет. Авторы оценили корреляцию между моральным дистанцированием и агрессивным поведением в 0,28 с 95 % доверительным интервалом от 0,23 до 0,32.|Across 27 samples of 17,776 participants aged 8–18, the estimated correlation between moral disengagement and aggressive behaviour was 0.28, with a 95% confidence interval of 0.23 to 0.32.",
+    "label85": "Gini, Pozzoli & Hymel · 2014 · Abstract",
+    "section85": "6",
+    "url85": "https://pubmed.ncbi.nlm.nih.gov/24037754/",
+    "title": "Gini, Pozzoli & Hymel · 2014 · Abstract|Gini, Pozzoli & Hymel · 2014 · Abstract|Gini, Pozzoli & Hymel · 2014 · Abstract",
+    "page85": "7",
+    "file85": "moral-disengagement.html",
+    "review_availability85": "search_excerpt"
   },
   {
     "id": "S174",
@@ -4022,14 +4049,26 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "war-justification-v4.html"
     ],
     "collection": "",
-    "topics": []
+    "topics": [],
+    "note85": "У трьох вибірках було загалом 2 856 дорослих. Автори виявили зв’язок між підкоренням авторитету та підтримкою війни. За цим зв’язком не можна встановити мотив окремої людини.|В трёх выборках было всего 2 856 взрослых. Авторы выявили связь между подчинением авторитету и поддержкой войны. По этой связи нельзя установить мотив отдельного человека.|Three samples included 2,856 adults in total. The authors found an association between authoritarian submission and support for the war. This association cannot establish an individual’s motive.",
+    "label85": "Wollast et al. · European Journal of Social Psychology",
+    "section85": "5",
+    "url85": "https://bpspsychub.onlinelibrary.wiley.com/doi/full/10.1002/ejsp.3118",
+    "title": "Wollast et al. · European Journal of Social Psychology|Wollast et al. · European Journal of Social Psychology|Wollast et al. · European Journal of Social Psychology",
+    "review_reference": "Wollast et al. · European Journal of Social Psychology",
+    "review_date": "2027-01-01",
+    "review_language": "en",
+    "review_url": "https://bpspsychub.onlinelibrary.wiley.com/doi/full/10.1002/ejsp.3118",
+    "review_availability": "opened",
+    "page85": "8",
+    "file85": "war-justification-v4.html"
   },
   {
     "id": "S177",
@@ -5136,8 +5175,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-31",
     "previous_files": [],
     "files": [
       "cognition-149.html",
@@ -5146,7 +5185,19 @@
     "collection": "",
     "topics": [
       "mind"
-    ]
+    ],
+    "note84": "У середньому учасники частіше обирали інформацію, узгоджену з їхніми поглядами. Автори подали стандартизовану різницю d = 0,36.|В среднем участники чаще выбирали информацию, согласующуюся с их взглядами. Авторы сообщили стандартизованную разницу d = 0,36.|On average, participants preferred information consistent with their views. The authors reported a standardized difference of d = 0.36.",
+    "label84": "Hart et al. · 2009 · Meta-analysis",
+    "section84": "6",
+    "url84": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4797953/",
+    "title": "Hart et al. · 2009 · Meta-analysis|Hart et al. · 2009 · Meta-analysis|Hart et al. · 2009 · Meta-analysis",
+    "review_reference": "Hart et al. · 2009 · Meta-analysis",
+    "review_date": "2026-12-31",
+    "review_language": "en",
+    "review_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4797953/",
+    "review_availability": "opened",
+    "page84": "2",
+    "file84": "cognition-149.html"
   },
   {
     "id": "S226",
@@ -5205,8 +5256,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-31",
     "previous_files": [],
     "files": [
       "motivated-reasoning.html"
@@ -5214,7 +5265,19 @@
     "collection": "",
     "topics": [
       "mind"
-    ]
+    ],
+    "note84": "У кожній умові аналізували відповіді 20 учасників. Середні оцінки цікавості завдань становили −0,45 у контролі, +1,35 за один долар і −0,05 за двадцять.|В каждой группе анализировали ответы 20 участников. Средние оценки интереса к заданиям составили −0,45 в контроле, +1,35 за один доллар и −0,05 за двадцать.|Each group contributed 20 responses. Mean enjoyment ratings were −0.45 for controls, +1.35 for the one-dollar group and −0.05 for the twenty-dollar group.",
+    "label84": "Festinger & Carlsmith · 1959 · Results",
+    "section84": "5",
+    "url84": "https://psychclassics.yorku.ca/Festinger/",
+    "title": "Festinger & Carlsmith · 1959 · Results|Festinger & Carlsmith · 1959 · Results|Festinger & Carlsmith · 1959 · Results",
+    "review_reference": "Festinger & Carlsmith · 1959 · Results",
+    "review_date": "2026-12-31",
+    "review_language": "en",
+    "review_url": "https://psychclassics.yorku.ca/Festinger/",
+    "review_availability": "opened",
+    "page84": "4",
+    "file84": "motivated-reasoning.html"
   },
   {
     "id": "S229",
@@ -5749,8 +5812,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2026-12-31",
     "previous_files": [],
     "files": [
       "cognitive-mechanisms-atlas.html"
@@ -5758,7 +5821,19 @@
     "collection": "",
     "topics": [
       "mind"
-    ]
+    ],
+    "note84": "Із 192 учасників 54 % помітили несподівану подію. За легшого завдання її помітили 64 %, за складнішого — 45 %.|Из 192 участников 54 % заметили неожиданное событие. При более лёгком задании его заметили 64 %, при более сложном — 45 %.|Across 192 observers, 54% noticed the unexpected event. Detection rates were 64% in the easier task and 45% in the harder task.",
+    "label84": "Simons & Chabris · 1999 · Results",
+    "section84": "2",
+    "url84": "https://www.chabris.com/Simons1999.pdf#page=10",
+    "title": "Simons & Chabris · 1999 · Results|Simons & Chabris · 1999 · Results|Simons & Chabris · 1999 · Results",
+    "review_reference": "Simons & Chabris · 1999 · Results",
+    "review_date": "2026-12-31",
+    "review_language": "en",
+    "review_url": "https://www.chabris.com/Simons1999.pdf#page=10",
+    "review_availability": "opened",
+    "page84": "3",
+    "file84": "cognitive-mechanisms-atlas.html"
   },
   {
     "id": "S250",
@@ -5813,7 +5888,14 @@
     "review_language": "en",
     "review_url": "https://pubmed.ncbi.nlm.nih.gov/27357678/",
     "review_scope": "abstract",
-    "review_availability": "opened"
+    "review_availability": "opened",
+    "note85": "У досліді взяли участь 140 людей, по десять за сеанс. Структура розмов у групі впливала на те, наскільки подібними ставали спогади.|В исследовании участвовали 140 человек, по десять за сеанс. Структура разговоров в группе влияла на то, насколько похожими становились воспоминания.|The study involved 140 participants in sessions of ten. The pattern of conversations influenced how similar group members’ memories became.",
+    "label85": "Coman et al. · 2016 · PNAS",
+    "section85": "4",
+    "url85": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4961177/",
+    "page85": "6",
+    "file85": "collective-memory.html",
+    "review_availability85": "search_excerpt"
   },
   {
     "id": "S252",
@@ -7447,7 +7529,13 @@
     "review_language": "en",
     "review_url": "https://pubmed.ncbi.nlm.nih.gov/25076880/?dopt=Abstract",
     "review_scope": "abstract",
-    "review_availability": "opened"
+    "review_availability": "opened",
+    "note85": "Автори розрізняють загальну схильність відповідати впевнено й здатність за власною впевненістю відрізняти правильні відповіді від хибних.|Авторы различают общую склонность отвечать уверенно и способность по своей уверенности различать верные и ошибочные ответы.|The authors distinguish a general tendency to express confidence from the ability to discriminate correct from incorrect answers using confidence.",
+    "label85": "Fleming & Lau · 2014 · How to measure metacognition",
+    "section85": "2",
+    "url85": "https://www.frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2014.00443/full",
+    "page85": "9",
+    "file85": "cognitive-autonomy.html"
   },
   {
     "id": "S325",
