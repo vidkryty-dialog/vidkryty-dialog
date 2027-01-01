@@ -4079,15 +4079,26 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "academic/economy-01-en.html",
       "academic/economy-01-ru.html",
       "academic/economy-01-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "title": "World Bank · Difference-in-Differences|World Bank · Difference-in-Differences|World Bank · Difference-in-Differences",
+    "note98": "Перевірте, чи час у дорозі в обох містах змінювався подібно до відкриття мосту. Таке порівняння допомагає оцінити правдоподібність припущення про паралельні тенденції.|Проверьте, сходным ли образом менялось время в пути в обоих городах до открытия моста. Это помогает оценить правдоподобие предположения о параллельных трендах.|Compare travel time trends in both towns before the bridge opened. Similar earlier trends support the plausibility of the parallel trends assumption.",
+    "target98": "academic/economy-01-en.html",
+    "sections98": [
+      "s11"
+    ],
+    "review_date": "2027-01-01",
+    "review_reference": "World Bank · Difference-in-Differences",
+    "review_url": "https://dimewiki.worldbank.org/Difference-in-Differences",
+    "review_language": "en",
+    "review_availability": "indexed_only"
   },
   {
     "id": "S165",
@@ -11630,7 +11641,17 @@
     "review_date": "2026-12-31",
     "review_language": "en",
     "review_url": "https://www.imf.org/-/media/files/data/cpi/cpi-manual-concepts-and-methods.pdf#page=73",
-    "review_availability": "opened"
+    "review_availability": "opened",
+    "extra98": [
+      [
+        "ИПЦ · 12.2024",
+        "https://cbr.ru/analytics/dkp/dinamic/CPD_2024-12/"
+      ],
+      [
+        "ИПЦ · 12.2025",
+        "https://www.cbr.ru/analytics/dkp/dinamic/CPD_2025-12/"
+      ]
+    ]
   },
   {
     "id": "S452",
@@ -11664,15 +11685,27 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "academic/economy-02-en.html",
       "academic/economy-02-ru.html",
       "academic/economy-02-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "title": "IMF · GFSM 2014 · §§ 3.152–3.168, Ch. 4|IMF · GFSM 2014 · §§ 3.152–3.168, Ch. 4|IMF · GFSM 2014 · §§ 3.152–3.168, Ch. 4",
+    "note98": "Для консолідації дивіться пункти 3.152–3.168. У прикладі 8 млн грн передано між бюджетами, а 11,4 млн грн сплачено підряднику. Додавання цих сум завищує спільні витрати.|Для консолидации см. пункты 3.152–3.168. В примере 8 млн грн переданы между бюджетами, а 11,4 млн грн уплачены подрядчику. Сложение этих сумм завышает общие расходы.|See paragraphs 3.152–3.168 for consolidation. In the example, UAH 8 million moved between budgets and UAH 11.4 million went to a contractor. Adding the two overstates combined spending.",
+    "target98": "academic/economy-02-en.html",
+    "sections98": [
+      "s4",
+      "s12"
+    ],
+    "review_date": "2027-01-01",
+    "review_reference": "IMF · GFSM 2014 · §§ 3.152–3.168, Ch. 4",
+    "review_url": "https://www.imf.org/external/pubs/ft/gfs/manual/2014/gfsfinal.pdf",
+    "review_language": "en",
+    "review_availability": "indexed_only"
   },
   {
     "id": "S454",
@@ -11839,15 +11872,26 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "academic/economy-02-en.html",
       "academic/economy-02-ru.html",
       "academic/economy-02-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "title": "Мінфін України · 08.04.2025|Мінфін України · 08.04.2025|Мінфін України · 08.04.2025",
+    "note98": "Звіт за 2024 рік. Доходи становили 3,12 трлн грн, зокрема 473,9 млрд грн грантів. Із 4,49 трлн грн видатків на безпеку й оборону припало 2,97 трлн грн.|Отчёт за 2024 год. Доходы составили 3,12 трлн грн, включая 473,9 млрд грн грантов. Из 4,49 трлн грн расходов на безопасность и оборону пришлось 2,97 трлн грн.|In 2024, revenue of UAH 3.12 trillion included UAH 473.9 billion in grants. Security and defence accounted for UAH 2.97 trillion of UAH 4.49 trillion in spending.",
+    "target98": "academic/economy-02-en.html",
+    "sections98": [
+      "s3"
+    ],
+    "review_date": "2027-01-01",
+    "review_reference": "Мінфін України · 08.04.2025",
+    "review_url": "https://www.mof.gov.ua/uk/news/uriad_skhvaliv_zvit_pro_vikonannia_derzhavnogo_biudzhetu_na_2024_rik_vidatki_na_oboronu_ta_bezpeku_stanovili_297_trln_griven-5097",
+    "review_language": "uk",
+    "review_availability": "opened"
   },
   {
     "id": "S462",
@@ -11919,15 +11963,26 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "academic/economy-02-en.html",
       "academic/economy-02-ru.html",
       "academic/economy-02-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "title": "Nakamura & Steinsson · NBER 17391|Nakamura & Steinsson · NBER 17391|Nakamura & Steinsson · NBER 17391",
+    "note98": "Оцінку близько 1,5 отримано з відмінностей між регіонами США у змінах військових закупівель. З неї не можна обчислити вплив усього військового бюджету Росії на її ВВП.|Оценка около 1,5 получена из различий в изменении военных закупок между регионами США. По ней нельзя вычислить влияние всего военного бюджета России на её ВВП.|The estimate of about 1.5 draws on differences in procurement changes across US regions. It cannot quantify the GDP effect of Russia’s entire military budget.",
+    "target98": "academic/economy-02-en.html",
+    "sections98": [
+      "s6"
+    ],
+    "review_date": "2027-01-01",
+    "review_reference": "Nakamura & Steinsson · NBER 17391",
+    "review_url": "https://www.nber.org/papers/w17391",
+    "review_language": "en",
+    "review_availability": "indexed_only"
   },
   {
     "id": "S466",
@@ -12678,15 +12733,26 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "academic/economy-02-en.html",
       "academic/economy-02-ru.html",
       "academic/economy-02-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "title": "Бюджетний кодекс України · ст. 2, ч. 1, п. 21|Бюджетний кодекс України · ст. 2, ч. 1, п. 21|Бюджетний кодекс України · ст. 2, ч. 1, п. 21",
+    "note98": "Визначення дефіциту враховує різницю між наданими й повернутими бюджетними кредитами. Для перевірки суми звірте обидва потоки за той самий рік.|Определение дефицита учитывает разницу между выданными и возвращёнными бюджетными кредитами. Сверьте оба потока за один и тот же год.|The deficit definition accounts for budget loans issued less repayments received. Check both flows for the same year.",
+    "target98": "academic/economy-02-en.html",
+    "sections98": [
+      "s4"
+    ],
+    "review_date": "2027-01-01",
+    "review_reference": "Бюджетний кодекс України · ст. 2, ч. 1, п. 21",
+    "review_url": "https://zakon.rada.gov.ua/laws/show/2456-17#Text",
+    "review_language": "uk",
+    "review_availability": "indexed_only"
   },
   {
     "id": "S501",
@@ -15430,15 +15496,26 @@
     "type": "institutional",
     "classification_basis": "Publication host, block IV",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "files": [
       "academic/economy-08-en.html",
       "academic/economy-08-ru.html",
       "academic/economy-08-uk.html"
     ],
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "title": "НБУ · 01.2023 · с. 14|НБУ · 01.2023 · с. 14|НБУ · 01.2023 · с. 14",
+    "note98": "НБУ наводить відповіді учасників опитування ЄБА про генератори (86 %), зміну графіка (66 %) і скорочення виробництва (40 %). Одне підприємство могло вжити кількох заходів.|НБУ приводит ответы участников опроса ЕБА о генераторах (86 %), изменении графика (66 %) и сокращении производства (40 %). Одно предприятие могло принять несколько мер.|The NBU reports EBA survey responses on generators (86%), schedule changes (66%) and production cuts (40%). A firm could take several measures.",
+    "target98": "academic/economy-08-en.html",
+    "sections98": [
+      "s7"
+    ],
+    "review_date": "2027-01-01",
+    "review_reference": "НБУ · 01.2023 · с. 14",
+    "review_url": "https://bank.gov.ua/admin_uploads/article/MM_2023-01.pdf#page=14",
+    "review_language": "uk",
+    "review_availability": "indexed_only"
   },
   {
     "id": "S613",
@@ -15581,15 +15658,26 @@
     "type": "academic",
     "classification_basis": "Publication host, block IV",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "files": [
       "academic/economy-09-en.html",
       "academic/economy-09-ru.html",
       "academic/economy-09-uk.html"
     ],
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "title": "Trojanek & Głuszak · Finance Research Letters|Trojanek & Głuszak · Finance Research Letters|Trojanek & Głuszak · Finance Research Letters",
+    "note98": "У березні й квітні 2022 року запитувана орендна плата зросла приблизно на 16,5 % у Кракові й на 14 % у Варшаві. Дані оголошень не показують остаточної ціни кожного договору.|В марте и апреле 2022 года запрашиваемая аренда выросла примерно на 16,5 % в Кракове и на 14 % в Варшаве. Объявления не показывают итоговую цену каждого договора.|In March and April 2022 asking rents rose by about 16.5% in Kraków and 14% in Warsaw. Listings cannot establish the final price of each lease.",
+    "target98": "academic/economy-09-en.html",
+    "sections98": [
+      "s6"
+    ],
+    "review_date": "2027-01-01",
+    "review_reference": "Trojanek & Głuszak · Finance Research Letters",
+    "review_url": "https://doi.org/10.1016/j.frl.2022.103236",
+    "review_language": "en",
+    "review_availability": "indexed_only"
   },
   {
     "id": "S619",
@@ -15598,15 +15686,26 @@
     "type": "academic",
     "classification_basis": "Publication host, block IV",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "files": [
       "academic/economy-10-en.html",
       "academic/economy-10-ru.html",
       "academic/economy-10-uk.html"
     ],
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "title": "Miguel & Roland · The Long-Run Impact of Bombing Vietnam|Miguel & Roland · The Long-Run Impact of Bombing Vietnam|Miguel & Roland · The Long-Run Impact of Bombing Vietnam",
+    "note98": "Дослідники зіставили 584 райони В’єтнаму. Для низки показників до 2002 року вони не виявили стійкого негативного ефекту. Дані районів не відтворюють життєвого шляху кожного мешканця.|Авторы сопоставили 584 района Вьетнама. По ряду показателей до 2002 года они не обнаружили устойчивого отрицательного эффекта. Данные районов не описывают судьбу каждого жителя.|The authors compared 584 Vietnamese districts. They found no robust negative effect for several outcomes through 2002. District data cannot trace each resident’s experience.",
+    "target98": "academic/economy-10-en.html",
+    "sections98": [
+      "s6"
+    ],
+    "review_date": "2027-01-01",
+    "review_reference": "Miguel & Roland · The Long-Run Impact of Bombing Vietnam",
+    "review_url": "https://doi.org/10.1016/j.jdeveco.2010.07.004",
+    "review_language": "en",
+    "review_availability": "indexed_only"
   },
   {
     "id": "S620",
@@ -15670,15 +15769,26 @@
     "type": "academic",
     "classification_basis": "Publication host, block IV",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "files": [
       "academic/economy-08-en.html",
       "academic/economy-08-ru.html",
       "academic/economy-08-uk.html"
     ],
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "title": "Allcott, Collard-Wexler & O’Connell · AER 2016|Allcott, Collard-Wexler & O’Connell · AER 2016|Allcott, Collard-Wexler & O’Connell · AER 2016",
+    "note98": "Для індійських підприємств оцінені втрати виручки та надлишку виробника становили 5–10 %. Втрати продуктивності були меншими. Ці показники не взаємозамінні.|Для индийских предприятий оценённые потери выручки и излишка производителя составили 5–10 %. Потери производительности были меньше. Показатели не взаимозаменяемы.|Estimated losses in revenue and producer surplus averaged 5–10% for Indian plants. Productivity losses were smaller. The measures are distinct.",
+    "target98": "academic/economy-08-en.html",
+    "sections98": [
+      "s8"
+    ],
+    "review_date": "2027-01-01",
+    "review_reference": "Allcott, Collard-Wexler & O’Connell · AER 2016",
+    "review_url": "https://www.aeaweb.org/articles?id=10.1257/aer.20140389",
+    "review_language": "en",
+    "review_availability": "opened"
   },
   {
     "id": "S623",
@@ -15687,15 +15797,26 @@
     "type": "academic",
     "classification_basis": "Publication host, block IV",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "files": [
       "academic/economy-07-en.html",
       "academic/economy-07-ru.html",
       "academic/economy-07-uk.html"
     ],
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "title": "Ganong & Noel · AER 2019|Ganong & Noel · AER 2019|Ganong & Noel · AER 2019",
+    "note98": "За знеособленими банківськими даними США витрати різко падали після вичерпання права на виплати з безробіття. Дослідження стосується конкретної системи страхування.|По обезличенным банковским данным США расходы резко падали после исчерпания права на пособие по безработице. Исследование касается конкретной системы страхования.|US bank records showed a sharp spending drop when unemployment benefits ran out. The study concerns a specific insurance system.",
+    "target98": "academic/economy-07-en.html",
+    "sections98": [
+      "s4"
+    ],
+    "review_date": "2027-01-01",
+    "review_reference": "Ganong & Noel · AER 2019",
+    "review_url": "https://www.aeaweb.org/articles?id=10.1257/aer.20170537",
+    "review_language": "en",
+    "review_availability": "opened"
   },
   {
     "id": "S624",
@@ -15731,15 +15852,26 @@
     "type": "institutional",
     "classification_basis": "Publication host, block IV",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "files": [
       "academic/economy-09-en.html",
       "academic/economy-09-ru.html",
       "academic/economy-09-uk.html"
     ],
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "title": "IOM · Protracted Displacement and Precarious Housing · 10.2025|IOM · Protracted Displacement and Precarious Housing · 10.2025|IOM · Protracted Displacement and Precarious Housing · 10.2025",
+    "note98": "82 % стосується внутрішньо переміщених осіб, які активно шукали орендоване житло. Для оцінки потреб усіх ВПО потрібні також відповіді тих, хто житла не шукав.|82 % относится к внутренне перемещённым лицам, активно искавшим жильё для аренды. Для оценки нужд всех переселенцев нужны также ответы тех, кто жильё не искал.|The 82% figure concerns internally displaced people actively looking for rental housing. Assessing needs across all displaced people also requires responses from those outside that group.",
+    "target98": "academic/economy-09-en.html",
+    "sections98": [
+      "s3"
+    ],
+    "review_date": "2027-01-01",
+    "review_reference": "IOM · Protracted Displacement and Precarious Housing · 10.2025",
+    "review_url": "https://dtm.iom.int/sites/g/files/tmzbdl1461/files/reports/IOM_UKR_Protracted%20Displacement%20and%20Precarious%20Housing_Oct%202025.pdf#page=14",
+    "review_language": "en",
+    "review_availability": "indexed_only"
   },
   {
     "id": "S626",
@@ -15748,15 +15880,26 @@
     "type": "institutional",
     "classification_basis": "Publication host, block IV",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "files": [
       "academic/economy-07-en.html",
       "academic/economy-07-ru.html",
       "academic/economy-07-uk.html"
     ],
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "title": "Eurostat · ilc_mdes04|Eurostat · ilc_mdes04|Eurostat · ilc_mdes04",
+    "note98": "Частка населення ЄС, що не могла покрити непередбачену витрату, становила 30,0 % у 2024 році та 29,2 % у 2025 році. Різниця дорівнює 0,8 відсоткового пункту.|Доля населения ЕС, которое не могло покрыть непредвиденный расход, составила 30,0 % в 2024 году и 29,2 % в 2025 году. Разница равна 0,8 процентного пункта.|The share of the EU population unable to meet an unexpected expense fell from 30.0% in 2024 to 29.2% in 2025, a drop of 0.8 percentage points.",
+    "target98": "academic/economy-07-en.html",
+    "sections98": [
+      "s7"
+    ],
+    "review_date": "2027-01-01",
+    "review_reference": "Eurostat · ilc_mdes04",
+    "review_url": "https://ec.europa.eu/eurostat/en/web/products-eurostat-news/w/ddn-20261111-1",
+    "review_language": "en",
+    "review_availability": "opened"
   },
   {
     "id": "S627",
@@ -15810,7 +15953,13 @@
     "review_date": "2026-12-31",
     "review_language": "en",
     "review_url": "https://ec.europa.eu/eurostat/en/web/products-eurostat-news/w/ddn-20260210-1",
-    "review_availability": "opened"
+    "review_availability": "opened",
+    "extra98": [
+      [
+        "Eurostat · 4 353 015 · PDF 16",
+        "https://ec.europa.eu/eurostat/documents/7870049/24010214/KS-01-26-048-EN-N.pdf/e6e4ebca-9c87-b19a-6741-821beb760a35?download=true&t=1784539262079&version=2.0#page=16"
+      ]
+    ]
   },
   {
     "id": "S629",
@@ -15819,15 +15968,26 @@
     "type": "institutional",
     "classification_basis": "Publication host, block IV",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "files": [
       "academic/economy-09-en.html",
       "academic/economy-09-ru.html",
       "academic/economy-09-uk.html"
     ],
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "title": "Eurostat · Housing cost overburden rate|Eurostat · Housing cost overburden rate|Eurostat · Housing cost overburden rate",
+    "note98": "Поріг перевищено, коли житлові витрати становлять понад 40 % наявного доходу. Житлову допомогу віднімають з обох сум. Частку обчислюють за кількістю людей.|Порог превышен при расходах на жильё свыше 40 % располагаемого дохода. Жилищное пособие вычитают из обеих сумм. Долю считают по числу людей.|Housing costs must exceed 40% of disposable income. Both amounts exclude housing allowances. The rate counts people living in the affected households.",
+    "target98": "academic/economy-09-en.html",
+    "sections98": [
+      "s7"
+    ],
+    "review_date": "2027-01-01",
+    "review_reference": "Eurostat · Housing cost overburden rate",
+    "review_url": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Glossary%3AHousing_cost_overburden_rate",
+    "review_language": "en",
+    "review_availability": "indexed_only"
   },
   {
     "id": "S630",
@@ -16131,7 +16291,13 @@
     "review_date": "2026-12-31",
     "review_language": "en",
     "review_url": "https://www.consilium.europa.eu/en/press/press-releases/2024/10/23/immobilised-assets-council-greenlights-up-to-35-billion-in-macro-financial-assistance-to-ukraine-and-new-loan-mechanism-implementing-g7-commitment/",
-    "review_availability": "opened"
+    "review_availability": "opened",
+    "extra98": [
+      [
+        "Єврокомісія · 13.11.2025 ↗",
+        "https://enlargement.ec.europa.eu/news/eu-steps-support-ukraine-almost-eur6-billion-cover-its-financial-needs-2025-11-13_en"
+      ]
+    ]
   },
   {
     "id": "S641",
@@ -16140,15 +16306,26 @@
     "type": "institutional",
     "classification_basis": "Publication host, block IV",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "files": [
       "academic/economy-08-en.html",
       "academic/economy-08-ru.html",
       "academic/economy-08-uk.html"
     ],
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "title": "EIA · Electric Power Annual · Table 11.1|EIA · Electric Power Annual · Table 11.1|EIA · Electric Power Annual · Table 11.1",
+    "note98": "SAIDI вимірює сумарну тривалість перерв у хвилинах на споживача, SAIFI — їх кількість на споживача. У таблиці EIA наведено річні показники, у вправі — один тиждень.|SAIDI измеряет суммарную длительность перерывов в минутах на потребителя, SAIFI — число перерывов на потребителя. Таблица EIA охватывает год, упражнение — одну неделю.|SAIDI measures total interruption minutes per customer and SAIFI counts interruptions per customer. EIA reports annual indices. The exercise covers one week.",
+    "target98": "academic/economy-08-en.html",
+    "sections98": [
+      "s4"
+    ],
+    "review_date": "2027-01-01",
+    "review_reference": "EIA · Electric Power Annual · Table 11.1",
+    "review_url": "https://www.eia.gov/electricity/annual/html/epa_11_01.html",
+    "review_language": "en",
+    "review_availability": "opened"
   },
   {
     "id": "S642",
