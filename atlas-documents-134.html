@@ -81,16 +81,16 @@ function show(i){
  for(let r of data.filter(r=>r.cat===k))add(g,'option',r.date+' · '+t(r.title)+' · '+r.id).value=r.id
  }}
  put('how','Як читати мапи|Как читать карты|Reading the maps');put('method','Позначка міста може стосуватися події, установи або місця видання. Сітка через 4° довготи та 2° широти. Масштаб залежить від широти. Історичних кордонів не показано.|Метка города может относиться к событию, учреждению или месту издания. Сетка через 4° долготы и 2° широты. Масштаб зависит от широты. Исторические границы не показаны.|A city may locate an event, institution or place of publication. Grid spacing is 4° longitude and 2° latitude. Scale varies by latitude. Historical borders are omitted.');el('method').textContent+=' Natural Earth 1:10m · QGIS.';
- let nav=el('navlinks');nav.textContent='';for(let [link,label] of [['atlas-07.html#'+l,'Історичний атлас|Исторический атлас|Historical atlas'],['war-documentary-atlas.html#'+l,'Атлас війни|Атлас войны|War atlas'],['document-library.html#'+l,'Хронологія|Хронология|Timeline'],['sources-11.html#'+l,'Першоджерела|Первоисточники|Sources'],['documentary-photo-catalog.html#'+l,'Фотодокументи →|Фотодокументы →|Photo records →']])add(nav,'a',t(label),link);
+ let nav=el('navlinks');nav.textContent='';for(let [link,label] of [['atlas-07.html#'+l,'Історичний атлас|Исторический атлас|Historical atlas'],['war-documentary-atlas.html#'+l,'Атлас війни|Атлас войны|War atlas'],['documentary-chronology.html#'+l,'10.2 · Хронологія|10.2 · Хронология|10.2 · Timeline'],['sources-11.html#'+l,'Першоджерела|Первоисточники|Sources'],['documentary-photo-catalog.html#'+l,'Фотодокументи →|Фотодокументы →|Photo records →']])add(nav,'a',t(label),link);
  draw()
 }
-el('preset').onchange=e=>{pair=pairs[+e.target.value][0].slice();update()};
+el('preset').onchange=e=>{if(!pairs[+e.target.value])return;pair=pairs[+e.target.value][0].slice();update()};
 el('swap').onclick=()=>{pair.reverse();update()};
 for(let [i,k] of ['a','b'].entries())el(k).onchange=e=>{let id=e.target.value;if(rec(id)&&id!==pair[1-i])pair[i]=id;update()};
 function route(h=location.hash){
  let [l,x,y]=h.slice(1).split('-'),i=langs.indexOf(l);
  if(i<0)try{i=Number(localStorage.getItem('od09lang'))}catch(e){}
- if(rec(x)){let match=pairs.find(p=>p[0].includes(x));pair=[x,rec(y)&&x!==y?y:match?match[0].find(id=>id!==x):rec(x).pair|| (x==='S116'?'S125':'S116')]}
+ x=(x||'').toUpperCase();y=(y||'').toUpperCase();if(rec(x)){let match=pairs.find(p=>p[0].includes(x));pair=[x,rec(y)&&x!==y?y:match?match[0].find(id=>id!==x):rec(x).pair|| (x==='S116'?'S125':'S116')]}
  show(langs[i]?i:0)
 }
 onhashchange=()=>route();route()</script></body></html>

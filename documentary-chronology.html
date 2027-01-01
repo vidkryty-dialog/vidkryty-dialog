@@ -1,7 +1,7 @@
 <!doctype html><html lang="uk"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>10.2 · Документальна хронологія</title>
 <style>
 *{box-sizing:border-box}body{margin:auto;max-width:940px;padding:16px;background:#f2f5f3;color:#183447;font:17px/1.55 system-ui,Arial,"DejaVu Sans",sans-serif;overflow-wrap:anywhere}header,article,aside{background:white;border-radius:16px;padding:clamp(16px,4vw,32px);margin:16px 0}header{background:#14364c;color:white}header b{color:#ffd488}h1{font: bold clamp(30px,5vw,46px)/1.15 Georgia;margin:14px 0}h2{font-size:1.35em;line-height:1.25;margin:12px 0}nav,footer,form{display:flex;gap:10px;align-items:center;flex-wrap:wrap}nav>a{margin-right:auto}a,summary{color:#05615e;font-weight:600}button,input,select,.link{font:inherit;min-height:44px;border:1px solid #61938d;background:white;color:#075955;border-radius:9px;padding:9px;max-width:100%}button,summary{cursor:pointer}button[aria-pressed=true],.link{background:#075955;color:white;text-decoration:none}input{flex:1;min-width:160px}select{min-width:130px}small{color:#526979}details{padding:14px;background:#e9f4f1;border-left:4px solid #167670;margin:16px 0}article:target{outline:3px solid #ae7017}footer a{padding:7px}article{scroll-margin:12px}#count{font-weight:600}hr{border:0;border-top:1px solid #ceded9}a:focus-visible,button:focus-visible{outline:3px solid #d59232;outline-offset:3px}
-#practice>div{padding:18px;background:white;border-radius:16px}button,form>*{margin:3px}footer a{margin:3px 0}.format{font-weight:bold;color:#075955;margin:6px 0}select{min-width:0}article{border-left:5px solid #277b77}article h2{margin:6px 0 14px}h3{font: bold 26px Georgia;color:#075955;margin:20px 0 0}.task{background:#fff3dc;padding:15px;border-radius:12px;margin-bottom:14px}.task p{margin:6px 0}.task button[aria-pressed=true]{background:#17485c}.date{font-weight:bold;color:#904319}form input{flex-basis:230px}@media(max-width:600px){form input{flex-basis:100%}form select{flex:1 1 140px}article{padding:14px}} details.locator41{padding:.8em;margin:.8em 0;background:#edf6f4;color:#153747;border-left:4px solid #11665f;overflow-wrap:anywhere}details.locator41 *{color:#153747}details.locator41 summary,details.locator41 a{cursor:pointer;color:#075955;font-weight:bold}</style><body><nav><a href="index.html" id="home"></a><button>UA</button><button>RU</button><button>EN</button></nav><header><b id="level"></b><h1>10.2 · Документальна хронологія</h1><div id="intro"></div><details id="library30"></details></header><footer id="links"></footer><aside><form><input type="search" id="q"><select id="year"></select><select id="cat"></select><button type="button" id="reset"></button></form><div role="status" id="count"></div></aside><main></main><div id="practice"></div><button id="more"></button><p><a href="#" id="toplink"></a></p><noscript>Увімкніть JavaScript · Включите JavaScript · Enable JavaScript</noscript>
+#practice>div{padding:18px;background:white;border-radius:16px}button,form>*{margin:3px}footer a{margin:3px 0}.format{font-weight:bold;color:#075955;margin:6px 0}select{min-width:0}article{border-left:5px solid #277b77}article h2{margin:6px 0 14px}h3{font: bold 26px Georgia;color:#075955;margin:20px 0 0}.task{background:#fff3dc;padding:15px;border-radius:12px;margin-bottom:14px}.task p{margin:6px 0}.task button[aria-pressed=true]{background:#17485c}.date{font-weight:bold;color:#904319}form input{flex-basis:230px}@media(max-width:600px){form input{flex-basis:100%}form select{flex:1 1 140px}article{padding:14px}} details.locator41{padding:.8em;margin:.8em 0;background:#edf6f4;color:#153747;border-left:4px solid #11665f;overflow-wrap:anywhere}details.locator41 *{color:#153747}details.locator41 summary,details.locator41 a{cursor:pointer;color:#075955;font-weight:bold}</style><body><nav><a href="index.html" id="home"></a><button>UA</button><button>RU</button><button>EN</button></nav><header><b id="level"></b><h1>10.2 · Документальна хронологія</h1><div id="intro"></div><details id="library30"></details></header><footer id="links"></footer><aside><form><input type="search" id="q"><select id="year"></select><select id="cat"></select><button type="button" id="reset"></button></form><p id="hint88" style="font-size:.94em;overflow-wrap:anywhere"></p><div role="status" id="count"></div></aside><main></main><div id="practice"></div><button id="more"></button><p><a href="#" id="toplink"></a></p><noscript>Увімкніть JavaScript · Включите JavaScript · Enable JavaScript</noscript>
 <script>
 function libraryMenu(l){
  const box=document.getElementById('library30'),names=["document-library.html", "documentary-chronology.html", "sources-11.html", "research-library.html", "source-registry-v4.html", "atlas-07.html", "war-documentary-atlas.html", "atlas-documents-134.html", "documentary-photo-catalog.html", "war-chronology-v4.html"],labels={"uk": ["10.1 · Документальна бібліотека", "10.2 · Документальна хронологія", "10.3 · Бібліотека першоджерел", "10.4 · Наукова бібліотека", "10.5 · Реєстр джерел", "10.6 · Історичний атлас", "10.7 · Історико-документальний атлас", "10.8 · Атлас документів", "10.9 · Каталог фотодокументів", "10.10 · Хронологія російсько-української війни 2014–2026"], "ru": ["10.1 · Документальная библиотека", "10.2 · Документальная хронология", "10.3 · Библиотека первоисточников", "10.4 · Научная библиотека", "10.5 · Реестр источников", "10.6 · Исторический атлас", "10.7 · Историко-документальный атлас", "10.8 · Атлас документов", "10.9 · Каталог фотодокументов", "10.10 · Хронология российско-украинской войны 2014–2026"], "en": ["10.1 · Document library", "10.2 · Documentary chronology", "10.3 · Primary source library", "10.4 · Research library", "10.5 · Source registry", "10.6 · Historical atlas", "10.7 · Historical documentary atlas", "10.8 · Document atlas", "10.9 · Documentary image catalogue", "10.10 · Russo-Ukrainian War timeline 2014–2026"]};
@@ -14,9 +14,12 @@ function libraryMenu(l){
  })
 }
 
-function normal30(value){return value.toLowerCase().normalize('NFC').replace(/[’‘ʼ`']/g,"'").replace(/[‐‑–—]/g,'-').trim()}
+function normal30(value){return String(value).normalize('NFC').toLowerCase().replace(/[’‘ʼ`']/g,"'").replace(/[‐‑–—−]/g,'-').replace(/\s+/g,' ').trim()}
+function query88(value){
+ return normal30(value).replace(/(^|\s)(\d{1,2})[./](\d{1,2})[./](\d{4})(?=\s|$)/g,(_,space,d,m,y)=>space+y+'-'+m.padStart(2,'0')+'-'+d.padStart(2,'0')).replace(/(^|\s)([sw])\s*(\d{1,3})(?=\s|$)/g,(_,space,p,n)=>space+p+n.padStart(3,'0'))
+}
 function match30(id,terms,query){
- const term=normal30(query);
+ const term=query88(query);
  if(/^s\d{3}$/.test(term))return id.toLowerCase()===term;
  const text=normal30(terms.join(' '));
  return term.split(/\s+/).every(word=>text.includes(word))
@@ -41,7 +44,7 @@ const dates51={
 function render(){
  el("practice").textContent="";
  let v=cat.value,s=q.value.trim().toLowerCase();
- let list=data.filter(r=>(year.value==='all'||year.value===r.date.slice(0,4))&&(v==='all'||(v==='quiz'&&r.quiz)||v===r.cat||(v==='history'&&r.form&&r.date.slice(0,4)<='1991')||(v==='doi'&&r.host==='doi.org')||(v==='featured'&&r.paper)||(r.topics&&r.topics.includes(v))||v===r.type||(v==='collection'&&r.collection)||(v==='active'&&r.files.length)||(v==='old'&&!r.files.length))&&match30(r.id,[dates51[r.id]||"",r.locator,r.locator_basis,r.quiz,r.id,r.url,r.cite,r.paper,r.pmid,r.symbol,r.title,r.form,r.note,r.q,r.answer,r.date,r.collection,r.files,r.previous_files,r.mod,types[r.cat||r.type]],s));
+ const day88=query88(s);let list=data.filter(r=>(!/^\d{4}-\d{2}-\d{2}$/.test(day88)||r.date===day88)&&(year.value==='all'||year.value===r.date.slice(0,4))&&(v==='all'||(v==='quiz'&&r.quiz)||v===r.cat||(v==='history'&&r.form&&r.date.slice(0,4)<='1991')||(v==='doi'&&r.host==='doi.org')||(v==='featured'&&r.paper)||(r.topics&&r.topics.includes(v))||v===r.type||(v==='collection'&&r.collection)||(v==='active'&&r.files.length)||(v==='old'&&!r.files.length))&&match30(r.id,[dates51[r.id]||"",r.locator,r.locator_basis,r.quiz,r.id,r.url,r.cite,r.paper,r.pmid,r.symbol,r.title,r.form,r.note,r.q,r.answer,r.date,r.collection,r.files,r.previous_files,r.mod,types[r.cat||r.type]],s));
  main.textContent='';el('count').textContent=list.length?list.length+' / '+data.length:t('Збігів немає. Змініть запит або скиньте фільтр.|Нет совпадений. Измените запрос или сбросьте фильтр.|No matches. Change the query or reset the filter.');
  let prev='';
  for(const r of list.slice(0,limit)){
@@ -98,7 +101,7 @@ function render(){
 
 }
 function show(i){
- lang=i;document.documentElement.lang=code();libraryMenu(document.documentElement.lang);document.title=document.querySelector('h1').textContent='10.2 · '+t(titles[mode]);
+ lang=i;document.documentElement.lang=code();libraryMenu(document.documentElement.lang);document.getElementById('hint88').textContent=({uk:'Назва, дата або S125. Приклад пошуку',ru:'Название, дата или S125. Пример поиска',en:'Title, date or S125. Sample search'})[document.documentElement.lang]+' · 24.08.1991';document.title=document.querySelector('h1').textContent='10.2 · '+t(titles[mode]);
  try{localStorage.setItem('od09lang',String(i));localStorage.setItem('od09last',names[mode])}catch(e){}
  el('home').textContent=t('← Головна|← Главная|← Home');
  el('level').textContent=t('Відкритий діалог · Рівень II|Открытый диалог · Уровень II|Open Dialogue · Level II');
@@ -112,16 +115,16 @@ function show(i){
  year.value=y||'all';
  delete types.law;let v=cat.value;cat.textContent='';Object.keys(types).forEach(k=>node(cat,'option',t(types[k])).value=k);cat.value=v||'all';cat.setAttribute('aria-label',t(types.all));
  el('reset').textContent=t('Скинути|Сбросить|Reset');el('more').textContent=t('Показати ще|Показать ещё|Show more');el('toplink').textContent=t('До початку ↑|К началу ↑|Back to top ↑');
- document.querySelectorAll('nav button').forEach((b,j)=>{b.setAttribute('aria-pressed',String(i===j));b.onclick=()=>{location.hash=langs[j]+(location.hash.match(/-S\d+$/)||[''])[0]}});
+ document.querySelectorAll('nav button').forEach((b,j)=>{b.setAttribute('aria-pressed',String(i===j));b.onclick=()=>{location.hash=langs[j]+(location.hash.match(/-S\d+$/i)||[''])[0]}});
  render()
 }
 function route(){
  let [l,id]=location.hash.slice(1).split('-'),i=langs.indexOf(l);
  if(i<0)try{i=Number(localStorage.getItem('od09lang'))}catch(e){}
- if(id&&data.some(x=>x.id===id)){q.value=id;year.value=cat.value='all'}
+ if(id)id=id.toUpperCase();if(id&&data.some(x=>x.id===id)){q.value=id;year.value=cat.value='all'}
  show(langs[i]?i:0);
  let a=el(code()+'-'+id);if(a)a.scrollIntoView();else window.scrollTo(0,0)
 }
-function search(){if(location.hash.includes('-S'))try{history.replaceState(null,'','#'+code())}catch(e){};limit=data.length;render()}
+function search(){if(/-s/i.test(location.hash))try{history.replaceState(null,'','#'+code())}catch(e){};limit=data.length;render()}
 year.onchange=q.oninput=cat.onchange=search;el('reset').onclick=()=>{q.value='';year.value=cat.value='all';search();q.focus()};el('more').onclick=()=>{limit+=30;render()};document.querySelector('form').onsubmit=e=>e.preventDefault();onhashchange=route;route()
 </script></body></html>

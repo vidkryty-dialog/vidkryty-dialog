@@ -50,7 +50,9 @@ function draw(){
  g.querySelector('text').textContent=tr(places[c][2]);g.setAttribute('aria-label',tr(places[c][2]))
  })
 }
-function select(i){current=i;draw()}
+function atlas88(){return '-A'+String(current+1).padStart(2,'0')+(era<0?'':'-E'+era)}
+function remember88(){try{history.replaceState(null,'','#'+langs[lang]+atlas88())}catch(e){}}
+function select(i){if(!visible.includes(i))return;current=i;draw();remember88()}
 function list(){
  visible=data.map((r,i)=>i).filter(i=>era<0||data[i].era===era);
  if(!visible.includes(current))current=visible[0];
@@ -77,7 +79,7 @@ function quizRender(){
 }
 function show(i){
  lang=i;let l=langs[i];document.documentElement.lang=l;libraryMenu(document.documentElement.lang);document.title=document.querySelector('h1').textContent='10.6 · '+tr(labels[0]);
- document.querySelectorAll('nav button').forEach((b,j)=>{b.setAttribute('aria-pressed',String(i===j));b.onclick=()=>location.hash=langs[j]});
+ document.querySelectorAll('nav button').forEach((b,j)=>{b.setAttribute('aria-pressed',String(i===j));b.onclick=()=>location.hash=langs[j]+atlas88()});
  try{localStorage.setItem('od09lang',String(i));localStorage.setItem('od09last','atlas-07.html');localStorage.setItem('atlas07lang',String(i))}catch(e){}
  el('home').textContent='← '+tr(labels[9]);set('level','Відкритий діалог · Рівень II|Открытый диалог · Уровень II|Open Dialogue · Level II');
  set('intro','Оберіть місто або дату. Повторне натискання на місто відкриває наступну пов’язану подію.|Выберите город или дату. Повторное нажатие на город открывает следующее связанное событие.|Choose a city or date. Select a city again to cycle through its events.');
@@ -90,9 +92,12 @@ function show(i){
  let f=el('navlinks');f.textContent='';node(f,'a',tr('Першоджерела|Первоисточники|Sources'),'sources-11.html#'+l);node(f,'a',tr('Документи|Документы|Documents'),'document-library.html#'+l);node(f,'a',tr('Історико-документальний атлас →|Историко-документальный атлас →|Historical documentary atlas →'),'war-documentary-atlas.html#'+l);
  list();quizRender()
 }
-el('era').onchange=e=>{era=Number(e.target.value);list()};
+el('era').onchange=e=>{era=Number(e.target.value);list();remember88()};
 el('slide').oninput=e=>select(visible[Number(e.target.value)]);
 el('back').onclick=()=>select(visible[visible.indexOf(current)-1]);el('next').onclick=()=>select(visible[visible.indexOf(current)+1]);
-function route(){let i=langs.indexOf(location.hash.slice(1));try{if(i<0)i=Number(localStorage.getItem('od09lang')||localStorage.getItem('atlas07lang'))}catch(e){}show(langs[i]?i:0)}
+function route(){let [l,key,period]=location.hash.slice(1).split('-'),i=langs.indexOf(l);
+ const k=/^A\d{2}$/.test(key)?Number(key.slice(1))-1:data.findIndex(r=>r.id===key);
+ if(data[k]){current=k;era=period==='E'+data[k].era?data[k].era:-1}
+ try{if(i<0)i=Number(localStorage.getItem('od09lang')||localStorage.getItem('atlas07lang'))}catch(e){}show(langs[i]?i:0)}
 onhashchange=route;route()
 </script></body></html>

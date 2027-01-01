@@ -4,7 +4,7 @@
 main{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(340px,100%),1fr));gap:16px}article{margin:0;border-top:5px solid #13736b;padding:20px;min-width:0}article.scan{border-color:#ad562c}article p{margin:10px 0}article small{display:block}form>*{min-width:0}form input{flex:1 1 280px}form select{flex:1 1 140px}@media(max-width:620px){form input{flex-basis:100%}}#count{display:block;margin-top:12px}nav{margin-bottom:10px}footer{gap:4px}details p{font-size:16px}#bottom{margin:18px 0}
 </style><body><nav><a id="home" href="index.html"></a><button>UA</button><button>RU</button><button>EN</button></nav>
 <header><b id="level"></b><h1></h1><div id="intro"></div><details id="library30"></details></header>
-<aside><form><input id="q" type="search"><select id="kind"></select><button type="button" id="reset"></button></form><div id="count" role="status"></div></aside>
+<aside><form><input id="q" type="search"><select id="kind"></select><button type="button" id="reset"></button></form><p id="hint88" style="font-size:.94em;overflow-wrap:anywhere"></p><div id="count" role="status"></div></aside>
 <main></main><footer id="bottom"></footer><noscript>Увімкніть JavaScript · Включите JavaScript · Enable JavaScript</noscript>
 <script>
 function libraryMenu(l){
@@ -18,9 +18,12 @@ function libraryMenu(l){
  })
 }
 
-function normal30(value){return value.toLowerCase().normalize('NFC').replace(/[’‘ʼ`']/g,"'").replace(/[‐‑–—]/g,'-').trim()}
+function normal30(value){return String(value).normalize('NFC').toLowerCase().replace(/[’‘ʼ`']/g,"'").replace(/[‐‑–—−]/g,'-').replace(/\s+/g,' ').trim()}
+function query88(value){
+ return normal30(value).replace(/(^|\s)(\d{1,2})[./](\d{1,2})[./](\d{4})(?=\s|$)/g,(_,space,d,m,y)=>space+y+'-'+m.padStart(2,'0')+'-'+d.padStart(2,'0')).replace(/(^|\s)([sw])\s*(\d{1,3})(?=\s|$)/g,(_,space,p,n)=>space+p+n.padStart(3,'0'))
+}
 function match30(id,terms,query){
- const term=normal30(query);
+ const term=query88(query);
  if(/^s\d{3}$/.test(term))return id.toLowerCase()===term;
  const text=normal30(terms.join(' '));
  return term.split(/\s+/).every(word=>text.includes(word))
@@ -34,7 +37,7 @@ function render(){
  for(let [id,cat,date,lic,author,name,question,answer,url,src] of rows){
  let rights=lic==='PD'?t('Суспільне надбання|Общественное достояние|Public domain'):lic==='SA'?'CC BY-SA 4.0':'CC BY 4.0';
  let terms=[id,date,author,name,rights,question,answer,src];
- if((+kind.value&&+kind.value!==cat)||!(match30(id,terms,q.value)||normal30(q.value)===src.toLowerCase()))continue;
+ if((+kind.value&&+kind.value!==cat)||!(match30(id,terms,q.value)||query88(q.value)===src.toLowerCase()))continue;
  let a=add(main,'article','');a.id=l+'-'+id;if(cat===2)a.className='scan';
  add(a,'b',id+' · '+t(types[cat]));add(a,'h2',t(name));
  const fields=add(a,'dl','');
@@ -50,9 +53,9 @@ function render(){
 }
 function show(){
  let i=langs.indexOf(location.hash.slice(1).split('-')[0]);if(i<0)try{i=Number(localStorage.getItem('od09lang'))}catch(e){}
- lang=langs[i]?i:0;let l=langs[lang];document.documentElement.lang=l;libraryMenu(document.documentElement.lang);
+ lang=langs[i]?i:0;let l=langs[lang];document.documentElement.lang=l;libraryMenu(document.documentElement.lang);document.getElementById('hint88').textContent=({uk:'Дата, S578 або код джерела. Приклад пошуку',ru:'Дата, S578 или код источника. Пример поиска',en:'Date, S578 or source ID. Sample search'})[document.documentElement.lang]+' · 17.03.2022';
  try{localStorage.setItem('od09lang',String(lang));localStorage.setItem('od09last','documentary-photo-catalog.html')}catch(e){}
- document.querySelectorAll('nav button').forEach((b,j)=>{b.onclick=()=>location.hash=langs[j]+(location.hash.match(/-S\d+$/)||[''])[0];b.setAttribute('aria-pressed',String(j===lang))});
+ document.querySelectorAll('nav button').forEach((b,j)=>{b.onclick=()=>location.hash=langs[j]+(location.hash.match(/-S\d+$/i)||[''])[0];b.setAttribute('aria-pressed',String(j===lang))});
  document.title=el('h1').textContent='10.9 · '+t('Каталог фотодокументів|Каталог фотодокументов|Documentary image catalogue');
  el('#level').textContent=t('Відкритий діалог · Рівень II|Открытый диалог · Уровень II|Open Dialogue · Level II');
  el('#home').textContent=t('← Головна|← Главная|← Home');
@@ -64,11 +67,11 @@ function show(){
  for(let [u,s] of [['atlas-documents-134','← Атлас документів|← Атлас документов|← Document atlas'],['sources-11','Бібліотека|Библиотека|Library'],['source-registry-v4','Реєстр|Реестр|Registry']])add(b,'a',t(s),u+'.html#'+l);
  render()
 }
-el('form').onsubmit=e=>e.preventDefault();function detach30(){if(location.hash.includes('-S'))try{history.replaceState(null,'','#'+langs[lang])}catch(e){}}
+el('form').onsubmit=e=>e.preventDefault();function detach30(){if(/-s/i.test(location.hash))try{history.replaceState(null,'','#'+langs[lang])}catch(e){}}
 q.oninput=kind.onchange=()=>{detach30();render()};
 el('#reset').onclick=()=>{q.value='';detach30();kind.value='0';render();q.focus()};
 function route30(){
- const key=location.hash.split('-')[1];
+ const key=(location.hash.split('-')[1]||'').toUpperCase();
  if(rows.some(r=>r[0]===key||r[9]===key)){q.value=key;kind.value='0'}
  show()
 }

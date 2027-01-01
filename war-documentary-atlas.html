@@ -37,7 +37,7 @@ function map(slot,i){
  el('map'+slot).innerHTML='<svg viewBox="0 0 480 360" role="img" aria-label="'+t(name)+'"><path fill="#f6f0dd" stroke="#598b94" stroke-width="1.6" d="'+d+'"/><g stroke="#577c8c" opacity=".32" stroke-dasharray="4 6">'+lines+'</g><circle cx="'+x+'" cy="'+y+'" r="20" fill="'+c+'" opacity=".17"/><circle cx="'+x+'" cy="'+y+'" r="10" fill="'+c+'" stroke="white" stroke-width="3"/><text x="'+x+'" y="'+(y<70?y+51:y-25)+'" font-size="26" font-weight="bold" text-anchor="middle" fill="'+c+'" stroke="#fff" stroke-width="5" paint-order="stroke">'+t(name)+'</text><text x="451" y="32" font-size="21" text-anchor="middle" fill="#234852">↑ N</text></svg>';
  el('coords'+slot).textContent=t(name)+' · '+lat.toFixed(2)+'°N '+Math.abs(lon).toFixed(2)+'°'+(lon<0?'W':'E')
 }
-function choose(r){selected=r;draw();try{history.replaceState(null,'','#'+langs[lang]+'-'+r.id)}catch(e){}}
+function choose(r){if(!visible.includes(r))return;selected=r;draw();try{history.replaceState(null,'','#'+langs[lang]+'-'+r.id)}catch(e){}}
 function draw(){
  const r=selected,l=langs[lang],pos=visible.indexOf(r),y=r.date.slice(0,4);
  const years=el('years'),records=el('records');years.textContent=records.textContent='';
@@ -49,7 +49,7 @@ function draw(){
  }
  el('prev').disabled=pos===0;el('next').disabled=pos===visible.length-1;
  el('position').textContent=r.date+' · '+(pos+1)+' / '+visible.length;
- put('title',r.title);put('stamp',bodies[r.body]);put('reason',notes[r.area]);put('note',r.note);put('q',r.q);put('answer',r.answer);
+ put('title',r.title);el('position').textContent+=' · '+r.id;put('stamp',bodies[r.body]);put('reason',notes[r.area]);put('note',r.note);put('q',r.q);put('answer',r.answer);
  el('q').parentElement.open=false;
  put('left',r.area==='minsk'?'Місце домовленостей|Место договорённостей|Location of talks':'Географічний орієнтир|Географический ориентир|Geographic reference');
  put('right',r.body==='rd'?'Місце в пресрелізі|Место в пресс-релизе|Press release dateline':'Місце роботи установи|Место работы учреждения|Institution location');
@@ -96,5 +96,5 @@ function show(i){
 }
 el('filter').onchange=e=>{filter=e.target.value;visible=data.filter(v=>filter==='all'||v.cat===filter);choose(visible.includes(selected)?selected:visible[0])};
 el('prev').onclick=()=>choose(visible[visible.indexOf(selected)-1]);el('next').onclick=()=>choose(visible[visible.indexOf(selected)+1]);
-function route(hash=location.hash){let [l,id]=hash.slice(1).split('-'),i=langs.indexOf(l),r=data.find(v=>v.id===id);if(r){selected=r;if(!visible.includes(r)){filter='all';visible=data}}try{if(i<0)i=Number(localStorage.getItem('od09lang'))}catch(e){}show(langs[i]?i:0)}
+function route(hash=location.hash){let [l,id]=hash.slice(1).split('-'),i=langs.indexOf(l),r=data.find(v=>v.id===(id||'').toUpperCase());if(r){selected=r;if(!visible.includes(r)){filter='all';visible=data}}try{if(i<0)i=Number(localStorage.getItem('od09lang'))}catch(e){}show(langs[i]?i:0)}
 onhashchange=()=>route();route()</script></body></html>

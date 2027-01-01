@@ -5,7 +5,7 @@ article{border-left:5px solid #14746e;padding:18px}article h2{font-size:1.13em;m
 #topics div{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}#topics details{margin-bottom:0}#topics{padding:16px}#topics button{font-size:16px} </style><body><nav><a id="home" href="index.html"></a><button>UA</button><button>RU</button><button>EN</button></nav>
 <header><b id="level"></b><h1></h1><div id="intro"></div><details id="library30"></details></header><footer id="nav"></footer>
 <details id="stats"><summary></summary><div></div></details>
-<aside id="topics"></aside><aside><form><input id="q" type="search"><select id="year"></select><select id="cat"></select><button type="button" id="reset"></button></form><div role="status" id="count"></div></aside><main></main><footer><a id="top" href="#home"></a></footer><noscript>Увімкніть JavaScript · Включите JavaScript · Enable JavaScript</noscript>
+<aside id="topics"></aside><aside><form><input id="q" type="search"><select id="year"></select><select id="cat"></select><button type="button" id="reset"></button></form><p id="hint88" style="font-size:.94em;overflow-wrap:anywhere"></p><div role="status" id="count"></div></aside><main></main><footer><a id="top" href="#home"></a></footer><noscript>Увімкніть JavaScript · Включите JavaScript · Enable JavaScript</noscript>
 <script>
 function libraryMenu(l){
  const box=document.getElementById('library30'),names=["document-library.html", "documentary-chronology.html", "sources-11.html", "research-library.html", "source-registry-v4.html", "atlas-07.html", "war-documentary-atlas.html", "atlas-documents-134.html", "documentary-photo-catalog.html", "war-chronology-v4.html"],labels={"uk": ["10.1 · Документальна бібліотека", "10.2 · Документальна хронологія", "10.3 · Бібліотека першоджерел", "10.4 · Наукова бібліотека", "10.5 · Реєстр джерел", "10.6 · Історичний атлас", "10.7 · Історико-документальний атлас", "10.8 · Атлас документів", "10.9 · Каталог фотодокументів", "10.10 · Хронологія російсько-української війни 2014–2026"], "ru": ["10.1 · Документальная библиотека", "10.2 · Документальная хронология", "10.3 · Библиотека первоисточников", "10.4 · Научная библиотека", "10.5 · Реестр источников", "10.6 · Исторический атлас", "10.7 · Историко-документальный атлас", "10.8 · Атлас документов", "10.9 · Каталог фотодокументов", "10.10 · Хронология российско-украинской войны 2014–2026"], "en": ["10.1 · Document library", "10.2 · Documentary chronology", "10.3 · Primary source library", "10.4 · Research library", "10.5 · Source registry", "10.6 · Historical atlas", "10.7 · Historical documentary atlas", "10.8 · Document atlas", "10.9 · Documentary image catalogue", "10.10 · Russo-Ukrainian War timeline 2014–2026"]};
@@ -45,11 +45,15 @@ function drawTopics(){
  if(topic){let d=add(box,'details','');add(d,'summary',t(guides[topic][1]));add(d,'p',t(guides[topic][2]))}
 }
 
+function normal30(value){return String(value).normalize('NFC').toLowerCase().replace(/[’‘ʼ`']/g,"'").replace(/[‐‑–—−]/g,'-').replace(/\s+/g,' ').trim()}
+function query88(value){
+ return normal30(value).replace(/(^|\s)(\d{1,2})[./](\d{1,2})[./](\d{4})(?=\s|$)/g,(_,space,d,m,y)=>space+y+'-'+m.padStart(2,'0')+'-'+d.padStart(2,'0')).replace(/(^|\s)([sw])\s*(\d{1,3})(?=\s|$)/g,(_,space,p,n)=>space+p+n.padStart(3,'0'))
+}
 function render(){
- main.textContent='';let l=langs[lang],terms=q.value.toLowerCase().trim().split(/\s+/);
+ main.textContent='';let l=langs[lang],terms=query88(q.value).split(/\s+/);
  for(let r of rows){
- let hay=[r.topic==='Children'?'діти дети':r.topic==='Civil'?'цивільна інфраструктура гражданская инфраструктура civilian infrastructure':'',r.topic?guides[r.topic][0]:'',r.id,r.date,r.question,r.answer,r.search68,r.source67,r.source66,r.source65,r.source64,r.source63,r.dateNote62,r.text,r.doc,r.title,r.links].join(' ').toLowerCase();
- if((topic&&r.topic!==topic)||(focusId&&focusId!==r.id)||(year.value!=='all'&&!r.date.startsWith(year.value))||(cat.value!=='all'&&cat.value!==r.cat)||!terms.every(x=>hay.includes(x)))continue;
+ let hay=normal30([r.topic==='Children'?'діти дети':r.topic==='Civil'?'цивільна інфраструктура гражданская инфраструктура civilian infrastructure':'',r.topic?guides[r.topic][0]:'',r.id,r.date,r.question,r.answer,r.search68,r.source67,r.source66,r.source65,r.source64,r.source63,r.dateNote62,r.text,r.doc,r.title,r.links].join(' '));
+ if((topic&&r.topic!==topic)||(focusId&&focusId!==r.id)||(year.value!=='all'&&!r.date.startsWith(year.value))||(cat.value!=='all'&&cat.value!==r.cat)||!terms.every(x=>/^w\d{3}$/.test(x)?x===r.id.toLowerCase():/^\d{4}-\d\d-\d\d$/.test(x)?r.date===x:hay.includes(x)))continue;
  let a=add(main,'article','');a.id=r.id;
  add(a,'small',r.id+' · '+t(types[r.cat]));add(a,'h2',t(r.title)+(r.id==='W077'?t(' · Дані за січень–листопад 2026| · Данные за январь–ноябрь 2026| · January–November 2026 data'):''));add(a,'p',t(r.text));
  if(r.dateNote62){
@@ -84,7 +88,7 @@ let w=({W093:'W094',W094:'W093',W081:'W082',W082:'W083',W083:'W035',W035:'W083',
  el('count').textContent=main.children.length?main.children.length+' / '+rows.length:t('Збігів немає. Скиньте фільтри.|Совпадений нет. Сбросьте фильтры.|No matches. Reset the filters.')
 }
 function show(){
- let l=langs[lang];document.documentElement.lang=l;libraryMenu(document.documentElement.lang);document.title=document.querySelector('h1').textContent='10.10 · '+t("Хронологія російсько-української війни 2014–2026|Хронология российско-украинской войны 2014–2026|Russo-Ukrainian War timeline 2014–2026");
+ let l=langs[lang];document.documentElement.lang=l;libraryMenu(document.documentElement.lang);document.getElementById('hint88').textContent=({uk:'Дата події, W020 або S025. Приклад пошуку',ru:'Дата события, W020 или S025. Пример поиска',en:'Event date, W020 or S025. Sample search'})[document.documentElement.lang]+' · 24.02.2022';document.title=document.querySelector('h1').textContent='10.10 · '+t("Хронологія російсько-української війни 2014–2026|Хронология российско-украинской войны 2014–2026|Russo-Ukrainian War timeline 2014–2026");
  try{localStorage.setItem('od09last','war-chronology-v4.html');localStorage.setItem('od09lang',String(lang))}catch(e){}
  document.querySelectorAll('nav button').forEach((b,i)=>{b.setAttribute('aria-pressed',String(lang===i));b.onclick=()=>location.hash=langs[i]+(focusId||topic?'-'+(focusId||topic):'')});
  el('level').textContent=t('Бібліотека джерел · Рівень II|Библиотека источников · Уровень II|Source library · Level II');
@@ -100,7 +104,8 @@ function show(){
 function clearFilters(){year.value=cat.value='all';q.value=''}
 function route(h=location.hash){
  let [l,id]=h.slice(1).split('-'),i=langs.indexOf(l);if(i<0)try{i=Number(localStorage.getItem('od09lang'))}catch(e){}
- lang=langs[i]?i:0;focusId=rows.some(x=>x.id===id)?id:'';topic=Object.keys(guides).includes(id)?id:'';if(focusId||topic)clearFilters();show();drawTopics();if(focusId)el(focusId).scrollIntoView();else if(id||window.scrollY>el('topics').offsetTop)el('topics').scrollIntoView()
+ const previous88=topic;if(/^w\d{3}$/i.test(id))id=id.toUpperCase();
+ lang=langs[i]?i:0;focusId=rows.some(x=>x.id===id)?id:'';topic=Object.keys(guides).includes(id)?id:'';if(focusId||topic!==previous88)clearFilters();show();drawTopics();if(focusId&&el(focusId))el(focusId).scrollIntoView();else if(id||window.scrollY>el('topics').offsetTop)el('topics').scrollIntoView()
 }
 function search(){if(focusId){focusId='';history.replaceState(null,'','#'+langs[lang])}render()}
 el('reset').onclick=()=>{topic=focusId='';clearFilters();history.replaceState(null,'','#'+langs[lang]);drawTopics();render();q.focus()};q.oninput=year.onchange=cat.onchange=search;document.querySelector('form').onsubmit=e=>e.preventDefault();onhashchange=()=>route();route()
