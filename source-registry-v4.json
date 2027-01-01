@@ -1459,11 +1459,11 @@
       "academic/identity-01-uk.html",
       "propaganda-12-08.html"
     ],
-    "status": "not_checked_this_pass",
+    "status": "reviewed_2027-01-01",
     "type": "academic",
     "classification_basis": "URL pattern and local context; provisional",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
+    "claim_verification": "selected_finding_only",
     "bibliography": {
       "title": "Collective Memory and Cultural Identity",
       "authors": [
@@ -1482,7 +1482,17 @@
     "topics": [
       "media",
       "identity"
-    ]
+    ],
+    "title": "J. Assmann · Collective Memory and Cultural Identity · 1995|J. Assmann · Collective Memory and Cultural Identity · 1995|J. Assmann · Collective Memory and Cultural Identity · 1995",
+    "note100": "Ассман розрізняє пам’ять повсякденного спілкування та культурну пам’ять, яку підтримують тексти, обряди й установи. Спільний ритуал допускає різні особисті тлумачення.|Ассман различает память повседневного общения и культурную память, которую поддерживают тексты, обряды и учреждения. Общий ритуал допускает разные личные толкования.|Assmann distinguishes memory sustained by everyday conversation from cultural memory maintained through texts, rituals and institutions. People can interpret a shared ritual differently.",
+    "targets100": [
+      "identity-01:s8"
+    ],
+    "review_date": "2027-01-01",
+    "review_reference": "J. Assmann · Collective Memory and Cultural Identity · 1995",
+    "review_url": "https://pconfl.biu.ac.il/sites/pconfl/files/shared/assmann_1995-_collective_memory.pdf",
+    "review_language": "en",
+    "review_availability": "opened"
   },
   {
     "id": "S046",
@@ -1561,13 +1571,23 @@
       "academic/law-04-ru.html",
       "academic/law-04-uk.html"
     ],
-    "status": "not_checked_this_pass",
+    "status": "reviewed_2027-01-01",
     "type": "legal",
     "classification_basis": "URL pattern and local context; provisional",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
+    "claim_verification": "selected_finding_only",
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "title": "ICRC · Protocol I · 8 June 1977|ICRC · Protocol I · 8 June 1977|ICRC · Protocol I · 8 June 1977",
+    "note100": "8 червня 1977 року ухвалено Протокол I. Для конкретної події окремо перевірте участь держав і дату набрання чинності для кожної з них.|8 июня 1977 года принят Протокол I. Для конкретного события отдельно проверьте участие государств и дату вступления в силу для каждого из них.|Protocol I was adopted on 8 June 1977. For a particular event, check party status and entry into force for each State concerned.",
+    "targets100": [
+      "law-04:s3"
+    ],
+    "review_date": "2027-01-01",
+    "review_reference": "ICRC · Protocol I · 8 June 1977",
+    "review_url": "https://ihl-databases.icrc.org/en/ihl-treaties/api-1977",
+    "review_language": "en",
+    "review_availability": "indexed_only"
   },
   {
     "id": "S050",
@@ -3347,8 +3367,8 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "academic/identity-01-en.html",
@@ -3358,7 +3378,18 @@
       "academic/identity-02-ru.html",
       "academic/identity-02-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "title": "AAPOR · Best Practices for Survey Research|AAPOR · Best Practices for Survey Research|AAPOR · Best Practices for Survey Research",
+    "note100": "Ставте одне запитання за раз. Уникайте підказок і відрізняйте пропуск відповіді від відповіді «ні».|Задавайте по одному вопросу за раз. Избегайте подсказок и отличайте пропуск ответа от ответа «нет».|Ask about one concept at a time. Avoid leading questions and keep missing responses separate from “no” answers.",
+    "targets100": [
+      "identity-01:s12",
+      "identity-02:s11"
+    ],
+    "review_date": "2027-01-01",
+    "review_reference": "AAPOR · Best Practices for Survey Research",
+    "review_url": "https://aapor.org/standards-and-ethics/best-practices/",
+    "review_language": "en",
+    "review_availability": "opened"
   },
   {
     "id": "S133",
@@ -9208,15 +9239,27 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "academic/law-01-en.html",
       "academic/law-01-ru.html",
       "academic/law-01-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "title": "ICRC · Protocol I · Arts. 51, 52, 57|ICRC · Protocol I · Arts. 51, 52, 57|ICRC · Protocol I · Arts. 51, 52, 57",
+    "note100": "Стаття 51 захищає цивільне населення. Для оцінки об’єкта застосуйте критерії статті 52, а для перевірки запобіжних заходів під час нападу зверніться до статті 57.|Статья 51 защищает гражданское население. Для оценки объекта примените критерии статьи 52, а для проверки мер предосторожности при нападении обратитесь к статье 57.|Article 51 protects civilians. Use article 52 to assess whether an object qualifies as a military objective and article 57 to examine precautions in attack.",
+    "targets100": [
+      "law-01:s4",
+      "law-01:s5",
+      "law-01:s9"
+    ],
+    "review_date": "2027-01-01",
+    "review_reference": "ICRC · Protocol I · Arts. 51, 52, 57",
+    "review_url": "https://ihl-databases.icrc.org/assets/treaties/470-AP-I-EN.pdf",
+    "review_language": "en",
+    "review_availability": "indexed_only"
   },
   {
     "id": "S345",
@@ -9485,15 +9528,25 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "academic/law-02-en.html",
       "academic/law-02-ru.html",
       "academic/law-02-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "title": "ICRC · GC IV · Art. 4 · Commentary 2025|ICRC · GC IV · Art. 4 · Commentary 2025|ICRC · GC IV · Art. 4 · Commentary 2025",
+    "note100": "Коментар 2025 року пояснює статтю 4 Конвенції 1949 року. Щоб з’ясувати, чи має цивільна особа захист саме за цією статтею, перевірте, під чиєю владою вона перебуває, її громадянство й винятки.|Комментарий 2025 года поясняет статью 4 Конвенции 1949 года. Для определения статуса гражданского лица по этой статье проверьте, в чьей власти оно находится, его гражданство и исключения.|The 2025 commentary explains article 4 of the 1949 Convention. To assess a civilian’s protected status under this provision, check whose power they are in, nationality and exceptions.",
+    "targets100": [
+      "law-02:s4"
+    ],
+    "review_date": "2027-01-01",
+    "review_reference": "ICRC · GC IV · Art. 4 · Commentary 2025",
+    "review_url": "https://ihl-databases.icrc.org/en/ihl-treaties/gciv-1949/article-4/commentary/2025",
+    "review_language": "en",
+    "review_availability": "indexed_only"
   },
   {
     "id": "S356",
@@ -9951,15 +10004,25 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "academic/law-02-en.html",
       "academic/law-02-ru.html",
       "academic/law-02-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "title": "ILC · State Responsibility · 2001|ILC · State Responsibility · 2001|ILC · State Responsibility · 2001",
+    "note100": "Статті 2 і 4 допомагають визначити, чи можна приписати діяння державі й яке зобов’язання порушено. Статті 30–31 та 34–37 стосуються припинення порушення й відшкодування. Проєкт статей не є окремим договором.|Статьи 2 и 4 помогают установить, можно ли отнести деяние к государству и какое обязательство нарушено. Статьи 30–31 и 34–37 касаются прекращения нарушения и возмещения. Проект статей не является отдельным договором.|Articles 2 and 4 guide analysis of attribution to a State and breach of an obligation. Articles 30–31 and 34–37 address cessation and reparation. The draft articles are not a separate treaty.",
+    "targets100": [
+      "law-02:s14"
+    ],
+    "review_date": "2027-01-01",
+    "review_reference": "ILC · State Responsibility · 2001",
+    "review_url": "https://legal.un.org/ilc/texts/instruments/english/commentaries/9_6_2001.pdf",
+    "review_language": "en",
+    "review_availability": "opened"
   },
   {
     "id": "S374",
@@ -10800,15 +10863,25 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "academic/law-02-en.html",
       "academic/law-02-ru.html",
       "academic/law-02-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "title": "OHCHR · Ukraine · 20.03.2024|OHCHR · Ukraine · 20.03.2024|OHCHR · Ukraine · 20.03.2024",
+    "note100": "УВКПЛ описує нав’язування російської навчальної програми на окупованих територіях. Понад 2300 інтерв’ю стосуються всієї доповіді. За цим числом неможливо обчислити частку охоплених шкіл.|УВКПЧ описывает навязывание российской учебной программы на оккупированных территориях. Более 2300 интервью относятся ко всему докладу. По их числу нельзя вычислить долю затронутых школ.|OHCHR describes the imposition of the Russian curriculum in occupied areas. The more than 2,300 interviews underpin the entire report. Their number cannot establish the proportion of schools affected.",
+    "targets100": [
+      "law-02:s7"
+    ],
+    "review_date": "2027-01-01",
+    "review_reference": "OHCHR · Ukraine · 20.03.2024",
+    "review_url": "https://ukraine.ohchr.org/en/un-report-details-climate-of-fear-in-occupied-areas",
+    "review_language": "en",
+    "review_availability": "opened"
   },
   {
     "id": "S410",
@@ -11789,15 +11862,26 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "academic/law-02-en.html",
       "academic/law-02-ru.html",
       "academic/law-02-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "title": "ICRC · Occupation|ICRC · Occupation|ICRC · Occupation",
+    "note100": "Дослідіть, чи здійснюють іноземні сили ефективний контроль над територією без згоди держави. Окупація не передає суверенітету.|Выясните, осуществляют ли иностранные силы эффективный контроль над территорией без согласия государства. Оккупация не передаёт суверенитет.|Examine whether foreign forces exercise effective control over territory without the State’s consent. Occupation does not transfer sovereignty.",
+    "targets100": [
+      "law-02:s2",
+      "law-02:s3"
+    ],
+    "review_date": "2027-01-01",
+    "review_reference": "ICRC · Occupation",
+    "review_url": "https://www.icrc.org/en/document/occupation",
+    "review_language": "en",
+    "review_availability": "opened"
   },
   {
     "id": "S449",
@@ -11806,15 +11890,26 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "academic/law-01-en.html",
       "academic/law-01-ru.html",
       "academic/law-01-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "title": "ICRC · Jus ad bellum / jus in bello|ICRC · Jus ad bellum / jus in bello|ICRC · Jus ad bellum / jus in bello",
+    "note100": "Правомірність застосування сили й дотримання правил ведення бойових дій оцінюють окремо. Гуманітарне право діє для всіх сторін незалежно від причин конфлікту.|Правомерность применения силы и соблюдение правил ведения боевых действий оценивают отдельно. Гуманитарное право действует для всех сторон независимо от причин конфликта.|Assess the lawfulness of resorting to force separately from compliance with rules on conduct of hostilities. Humanitarian law applies to all parties regardless of the causes of conflict.",
+    "targets100": [
+      "law-01:s1",
+      "law-01:s4"
+    ],
+    "review_date": "2027-01-01",
+    "review_reference": "ICRC · Jus ad bellum / jus in bello",
+    "review_url": "https://www.icrc.org/en/document/what-are-jus-ad-bellum-and-jus-bello-0",
+    "review_language": "en",
+    "review_availability": "opened"
   },
   {
     "id": "S450",
@@ -12297,15 +12392,25 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "academic/law-01-en.html",
       "academic/law-01-ru.html",
       "academic/law-01-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "title": "CCPR/C/GC/36 · § 64|CCPR/C/GC/36 · § 64|CCPR/C/GC/36 · § 64",
+    "note100": "Комітет ООН з прав людини пояснює, що стаття 6 Пакту діє і під час збройного конфлікту. Гуманітарне право й міжнародне право прав людини доповнюють одне одного.|Комитет ООН по правам человека поясняет, что статья 6 Пакта действует и во время вооружённого конфликта. Гуманитарное право и международное право прав человека дополняют друг друга.|The Human Rights Committee explains that article 6 of the Covenant continues to apply in armed conflict. Humanitarian law and international human rights law complement each other.",
+    "targets100": [
+      "law-01:s6"
+    ],
+    "review_date": "2027-01-01",
+    "review_reference": "CCPR/C/GC/36 · § 64",
+    "review_url": "https://www.ohchr.org/Documents/HRBodies/CCPR/CCPR_C_GC_36.pdf#page=15",
+    "review_language": "en",
+    "review_availability": "indexed_only"
   },
   {
     "id": "S469",
@@ -12372,15 +12477,26 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "academic/law-04-en.html",
       "academic/law-04-ru.html",
       "academic/law-04-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "title": "OHCHR · Minnesota Protocol (2016)|OHCHR · Minnesota Protocol (2016)|OHCHR · Minnesota Protocol (2016)",
+    "note100": "Протокол стосується розслідування потенційно незаконної смерті. У навчальній вправі застосуйте принцип поінформованої згоди. Згода на розмову сама собою не дає дозволу оприлюднювати ім’я.|Протокол касается расследования потенциально незаконной смерти. В учебном задании примените принцип информированного согласия. Согласие на беседу само по себе не даёт разрешения публиковать имя.|The protocol addresses investigations of potentially unlawful death. Apply informed consent in the exercise. Agreeing to an interview alone does not authorize publication of a name.",
+    "targets100": [
+      "law-04:s6",
+      "law-04:s7"
+    ],
+    "review_date": "2027-01-01",
+    "review_reference": "OHCHR · Minnesota Protocol (2016)",
+    "review_url": "https://www.ohchr.org/sites/default/files/Documents/Publications/MinnesotaProtocol.pdf",
+    "review_language": "en",
+    "review_availability": "indexed_only"
   },
   {
     "id": "S472",
@@ -12389,15 +12505,26 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "academic/law-01-en.html",
       "academic/law-01-ru.html",
       "academic/law-01-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "title": "ICCPR · Arts. 4, 6, 7|ICCPR · Arts. 4, 6, 7|ICCPR · Arts. 4, 6, 7",
+    "note100": "Стаття 4(2) забороняє відступ від статей 6 і 7 навіть за надзвичайного стану. Пункт 3 визначає порядок повідомлення через Генерального секретаря ООН.|Статья 4(2) запрещает отступление от статей 6 и 7 даже при чрезвычайном положении. Пункт 3 определяет порядок уведомления через Генерального секретаря ООН.|Article 4(2) bars derogation from articles 6 and 7 even during a public emergency. Paragraph 3 addresses notification through the UN Secretary-General.",
+    "targets100": [
+      "law-01:s6",
+      "law-01:s9"
+    ],
+    "review_date": "2027-01-01",
+    "review_reference": "ICCPR · Arts. 4, 6, 7",
+    "review_url": "https://www.ohchr.org/sites/default/files/ccpr.pdf",
+    "review_language": "en",
+    "review_availability": "indexed_only"
   },
   {
     "id": "S473",
@@ -12421,8 +12548,8 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "academic/law-03-en.html",
@@ -12430,7 +12557,21 @@
       "academic/law-04-en.html",
       "academic/law-04-ru.html"
     ],
-    "collection": ""
+    "collection": "",
+    "title": "UN · A/HRC/52/62 · EN|UN · A/HRC/52/62 · EN|UN · A/HRC/52/62 · EN",
+    "note100": "Англомовна версія доповіді Комісії. У пункті 6 знайдіть критерій достатніх підстав для висновку. У пункті 7 перевірте, як Комісія добирала випадки.|Англоязычная версия доклада Комиссии. В пункте 6 найдите критерий достаточных оснований для вывода. В пункте 7 проверьте, как Комиссия отбирала случаи.|English version of the Commission’s report. Find the reasonable grounds standard in paragraph 6. Check how the Commission selected cases in paragraph 7.",
+    "targets100": [
+      "law-03:s10",
+      "law-04:s2",
+      "law-04:s3",
+      "law-04:s7"
+    ],
+    "review_date": "2027-01-01",
+    "review_reference": "UN · A/HRC/52/62 · EN",
+    "review_url": "https://documents.un.org/api/symbol/access?l=en&s=a%2Fhrc%2F52%2F62&t=pdf",
+    "review_language": "en",
+    "review_availability": "opened",
+    "pair100": "S475"
   },
   {
     "id": "S475",
@@ -12439,14 +12580,28 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "academic/law-03-uk.html",
       "academic/law-04-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "title": "UN · A/HRC/52/62 · UK|UN · A/HRC/52/62 · UK|UN · A/HRC/52/62 · UK",
+    "note100": "Українська версія тієї самої доповіді, що й S474. Випадки з пункту 7 ілюструють закономірності. Для оцінки поширеності порушень серед усього населення потрібні додаткові дані.|Украинская версия того же доклада, что и S474. Случаи из пункта 7 иллюстрируют закономерности. Для оценки распространённости нарушений среди всего населения нужны дополнительные данные.|Ukrainian version of the report in S474. Paragraph 7 explains the use of cases to illustrate patterns. Population prevalence estimates require additional data.",
+    "targets100": [
+      "law-03:s10",
+      "law-04:s2",
+      "law-04:s3",
+      "law-04:s7"
+    ],
+    "review_date": "2027-01-01",
+    "review_reference": "UN · A/HRC/52/62 · UK",
+    "review_url": "https://documents.un.org/api/symbol/access?l=en&s=a%2Fhrc%2F52%2F62&t=pdf",
+    "review_language": "en",
+    "review_availability": "opened",
+    "pair100": "S474"
   },
   {
     "id": "S476",
