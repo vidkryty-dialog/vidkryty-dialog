@@ -38,13 +38,22 @@
       "war-chronology-v4.html",
       "war-documentary-atlas.html"
     ],
-    "status": "not_checked_this_pass",
+    "status": "reviewed_2027-01-01",
     "type": "legal",
     "classification_basis": "URL pattern and local context; provisional",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
+    "claim_verification": "selected_finding_only",
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "note91": "Суд визнав, що може розглянути вимогу України про відсутність достовірних доказів вчинення нею геноциду в Донецькій та Луганській областях. Питання доказів по суті на цій стадії залишилося відкритим.|Суд признал, что может рассмотреть требование Украины об отсутствии достоверных доказательств совершения ею геноцида в Донецкой и Луганской областях. Оценка доказательств по существу на этой стадии оставалась открытой.|The Court could hear Ukraine’s request for a declaration that there was no credible evidence it had committed genocide in the Donetsk and Luhansk regions. The merits remained open at this stage.",
+    "target91": "W049",
+    "court91": "ICJ",
+    "review_reference": "ICJ · 182 · 02.02.2024",
+    "review_url": "https://api.icj-cij.org/sites/default/files/case-related/182/182-20240202-sum-01-00-en.pdf#page=14",
+    "review_date": "2027-01-01",
+    "review_language": "en",
+    "review_availability": "indexed_only",
+    "title": "Міжнародний суд ООН · 182 · 02.02.2024|Международный суд ООН · 182 · 02.02.2024|ICJ · 182 · 02.02.2024"
   },
   {
     "id": "S003",
@@ -1474,13 +1483,17 @@
       "documentary-chronology.html",
       "sources-11.html",
       "war-2014-142.html",
-      "war-documentary-atlas.html"
+      "war-documentary-atlas.html",
+      "academic/history-08-uk.html",
+      "academic/history-08-ru.html",
+      "academic/history-08-en.html",
+      "war-chronology-v4.html"
     ],
-    "status": "official_record_located",
+    "status": "reviewed_2027-01-01",
     "type": "legal",
     "classification_basis": "URL pattern and local context; provisional",
     "availability": "indexed_only",
-    "claim_verification": "not_checked",
+    "claim_verification": "selected_finding_only",
     "previous_files": [],
     "collection": "ЄСПЛ · Україна та Нідерланди проти Росії|ЕСПЧ · Украина и Нидерланды против России|ECtHR · Ukraine and the Netherlands v. Russia",
     "check": "official",
@@ -1488,7 +1501,15 @@
     "locator": "У тексті рішення шукайте «MH17» і «17 July 2014». Відокремте виклад подій від висновків Суду в кінці рішення. Дата 9 липня 2025 року стосується рішення Великої палати.|В тексте решения найдите «MH17» и «17 July 2014». Отделите описание событий от выводов Суда в конце решения. Дата 9 июля 2025 года относится к решению Большой палаты.|Search the judgment for “MH17” and “17 July 2014”. Separate the account of events from the Court’s conclusions at the end. The Grand Chamber judgment is dated 9 July 2025.",
     "locator_basis": "Фрагмент рішення|Фрагмент решения|Judgment excerpt",
     "locator_date": "2026-12-29",
-    "guide_group": "judgment"
+    "guide_group": "judgment",
+    "note91": "У справі «Україна та Нідерланди проти Росії» об’єднано чотири заяви. Перевірте номери 8019/16, 43800/14, 28525/20 і 11055/22 у заголовку рішення.|В деле «Украина и Нидерланды против России» объединены четыре жалобы. Сверьте номера 8019/16, 43800/14, 28525/20 и 11055/22 в заголовке решения.|Ukraine and the Netherlands v. Russia joined four applications. Check numbers 8019/16, 43800/14, 28525/20 and 11055/22 in the judgment heading.",
+    "target91": "W064",
+    "court91": "ECHR",
+    "review_reference": "ECHR · 09.07.2025 · HUDOC 001-244292",
+    "review_url": "https://hudoc.echr.coe.int/?i=001-244292",
+    "review_date": "2027-01-01",
+    "review_language": "en",
+    "review_availability": "indexed_only"
   },
   {
     "id": "S049",
@@ -2361,15 +2382,24 @@
     "url": "https://www.icc-cpi.int/sites/default/files/Publications/Rome-Statute.pdf",
     "host": "www.icc-cpi.int",
     "files": [],
-    "status": "not_checked_this_pass",
+    "status": "reviewed_2027-01-01",
     "type": "legal",
     "classification_basis": "URL pattern and local context; provisional",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
+    "claim_verification": "selected_finding_only",
     "previous_files": [
       "legal-concepts.html"
     ],
-    "collection": ""
+    "collection": "",
+    "note91": "Діє презумпція невинуватості. Тягар доказування лежить на прокуророві. Для засудження Суд має переконатися у винуватості поза розумним сумнівом.|Действует презумпция невиновности. Бремя доказывания лежит на прокуроре. Для осуждения Суд должен убедиться в виновности вне разумных сомнений.|The accused is presumed innocent. The prosecutor bears the burden of proof. Conviction requires proof of guilt beyond reasonable doubt.",
+    "target91": "4.5",
+    "court91": "ICC",
+    "review_reference": "ICC · Rome Statute · Art. 66",
+    "review_url": "https://legal.un.org/icc/statute/english/rome_statute(e).pdf#page=37",
+    "review_date": "2027-01-01",
+    "review_language": "en",
+    "review_availability": "opened",
+    "title": "МКС · Rome Statute · Art. 66|МУС · Rome Statute · Art. 66|ICC · Rome Statute · Art. 66"
   },
   {
     "id": "S094",
@@ -2433,13 +2463,14 @@
       "document-library.html",
       "documentary-chronology.html",
       "sources-11.html",
-      "war-documentary-atlas.html"
+      "war-documentary-atlas.html",
+      "war-chronology-v4.html"
     ],
-    "status": "reviewed_2026-12-28",
+    "status": "reviewed_2027-01-01",
     "type": "institutional",
     "classification_basis": "URL pattern and local context; provisional",
     "availability": "unconfirmed",
-    "claim_verification": "not_checked",
+    "claim_verification": "selected_finding_only",
     "previous_files": [],
     "collection": "Міжнародний суд ООН · справа № 182|Международный суд ООН · дело № 182|International Court of Justice · case 182",
     "check": "official",
@@ -2448,22 +2479,39 @@
     "locator_basis": "Резюме Суду|Резюме Суда|Court summary",
     "locator_date": "2026-12-29",
     "guide_group": "summary",
-    "locator_url": "https://api.icj-cij.org/sites/default/files/case-related/182/182-20220316-SUM-01-00-EN.pdf#page=8"
+    "locator_url": "https://api.icj-cij.org/sites/default/files/case-related/182/182-20220316-SUM-01-00-EN.pdf#page=8",
+    "note91": "Наказ про тимчасові заходи вимагав від РФ негайно зупинити військові операції, які вона розпочала в Україні 24 лютого 2022 року. Формулювання відтворено в рішенні 2024 року.|Приказ о временных мерах требовал от РФ немедленно приостановить военные операции, начатые ею в Украине 24 февраля 2022 года. Формулировка приведена в решении 2024 года.|The provisional measures order required Russia to suspend immediately the military operations it began in Ukraine on 24 February 2022. The 2024 judgment reproduces that language.",
+    "target91": "W024",
+    "court91": "ICJ",
+    "review_reference": "ICJ · 182 · 16.03.2022",
+    "review_url": "https://api.icj-cij.org/sites/default/files/case-related/182/182-20240202-jud-01-00-en.pdf#page=23",
+    "review_date": "2027-01-01",
+    "review_language": "en",
+    "review_availability": "indexed_only"
   },
   {
     "id": "S097",
     "url": "https://www.icj-cij.org/statute",
     "host": "www.icj-cij.org",
     "files": [],
-    "status": "not_checked_this_pass",
+    "status": "reviewed_2027-01-01",
     "type": "legal",
     "classification_basis": "URL pattern and local context; provisional",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
+    "claim_verification": "selected_finding_only",
     "previous_files": [
       "legal-concepts.html"
     ],
-    "collection": ""
+    "collection": "",
+    "note91": "Стаття 59 обмежує обов’язкову силу рішення сторонами конкретної справи та предметом вирішеного спору. Для іншої справи окремо перевірте факти й правову підставу.|Статья 59 ограничивает обязательную силу решения сторонами конкретного дела и предметом разрешённого спора. Для другого дела отдельно проверьте факты и правовое основание.|Article 59 limits a decision’s binding force to the parties and the particular case decided. Check the facts and legal basis separately in another case.",
+    "target91": "4.4",
+    "court91": "ICJ",
+    "review_reference": "ICJ · Statute · Art. 59",
+    "review_url": "https://api.icj-cij.org/sites/default/files/documents/handbook-of-the-court-en.pdf#page=78",
+    "review_date": "2027-01-01",
+    "review_language": "en",
+    "review_availability": "indexed_only",
+    "title": "Міжнародний суд ООН · Statute · Art. 59|Международный суд ООН · Statute · Art. 59|ICJ · Statute · Art. 59"
   },
   {
     "id": "S098",
@@ -3274,15 +3322,24 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "academic/law-02-en.html",
       "academic/law-02-ru.html",
       "academic/law-02-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "note91": "Суд визнав Уганду окупаційною державою в Ітурі. Для поширення цього висновку на інші райони потрібні окремі докази здійснення влади.|Суд признал Уганду оккупирующей державой в Итури. Для распространения вывода на другие районы нужны отдельные доказательства осуществления власти.|The Court found Uganda to be an occupying power in Ituri. Extending that finding to other areas would require separate evidence of authority there.",
+    "target91": "2.13",
+    "court91": "ICJ",
+    "review_reference": "ICJ · 116 · 19.12.2005 · § 178",
+    "review_url": "https://api.icj-cij.org/sites/default/files/case-related/116/116-20051219-JUD-01-00-EN.pdf#page=67",
+    "review_date": "2027-01-01",
+    "review_language": "en",
+    "review_availability": "indexed_only",
+    "title": "Міжнародний суд ООН · 116 · 19.12.2005 · § 178|Международный суд ООН · 116 · 19.12.2005 · § 178|ICJ · 116 · 19.12.2005 · § 178"
   },
   {
     "id": "S138",
@@ -3291,15 +3348,24 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "academic/law-01-en.html",
       "academic/law-01-ru.html",
       "academic/law-01-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "note91": "Суд не знайшов підстав приписати розглянуті напади ДР Конго. За встановлених обставин Уганда не мала підстав посилатися на самооборону проти ДР Конго.|Суд не нашёл оснований приписать рассматриваемые нападения ДР Конго. При установленных обстоятельствах Уганда не могла ссылаться на самооборону против ДР Конго.|The evidence did not establish that the attacks were attributable to the DRC. The circumstances did not support Uganda’s claim of self-defence against the DRC.",
+    "target91": "1.7",
+    "court91": "ICJ",
+    "review_reference": "ICJ · 116 · 19.12.2005 · §§ 146–147",
+    "review_url": "https://api.icj-cij.org/sites/default/files/case-related/116/116-20051219-JUD-01-00-EN.pdf#page=59",
+    "review_date": "2027-01-01",
+    "review_language": "en",
+    "review_availability": "indexed_only",
+    "title": "Міжнародний суд ООН · 116 · 19.12.2005 · §§ 146–147|Международный суд ООН · 116 · 19.12.2005 · §§ 146–147|ICJ · 116 · 19.12.2005 · §§ 146–147"
   },
   {
     "id": "S139",
@@ -3308,15 +3374,24 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "academic/law-02-en.html",
       "academic/law-02-ru.html",
       "academic/law-02-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "note91": "Суд присудив ДР Конго 225 млн доларів США за шкоду людям, 40 млн за шкоду майну та 60 млн за шкоду природним ресурсам. Загалом 325 млн доларів.|Суд присудил ДР Конго 225 млн долларов США за вред людям, 40 млн за имущественный ущерб и 60 млн за ущерб природным ресурсам. Всего 325 млн долларов.|The Court awarded the DRC US$225 million for harm to persons, $40 million for property damage and $60 million for damage to natural resources. The total was $325 million.",
+    "target91": "2.13",
+    "court91": "ICJ",
+    "review_reference": "ICJ · 116 · 09.02.2022 · 2022/3",
+    "review_url": "https://api.icj-cij.org/sites/default/files/case-related/116/116-20220209-PRE-01-00-EN.pdf",
+    "review_date": "2027-01-01",
+    "review_language": "en",
+    "review_availability": "indexed_only",
+    "title": "Міжнародний суд ООН · 116 · 09.02.2022 · 2022/3|Международный суд ООН · 116 · 09.02.2022 · 2022/3|ICJ · 116 · 09.02.2022 · 2022/3"
   },
   {
     "id": "S140",
@@ -8042,15 +8117,24 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "academic/law-02-en.html",
       "academic/law-02-ru.html",
       "academic/law-02-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "note91": "В офіційному повідомленні щодо Криму вказано заяви № 20958/14 і 38334/18. Суд установив, зокрема, порушення статей 2, 3 і 5 Конвенції.|В официальном сообщении о Крыме указаны жалобы № 20958/14 и 38334/18. Суд установил, в частности, нарушения статей 2, 3 и 5 Конвенции.|The Court’s Crimea release lists applications 20958/14 and 38334/18. The Court found violations including those of Articles 2, 3 and 5 of the Convention.",
+    "target91": "2.8",
+    "court91": "ECHR",
+    "review_reference": "ECHR · 25.06.2024 · ECHR 166 (2024)",
+    "review_url": "https://hudoc.echr.coe.int/app/conversion/pdf/?filename=Grand+Chamber+judgment+-+multiple+violations+in+case+brought+by+Ukraine+against+Russia+concerning+Crimea.pdf&id=003-7981802-11134245&library=ECHR",
+    "review_date": "2027-01-01",
+    "review_language": "en",
+    "review_availability": "opened",
+    "title": "ЄСПЛ · 25.06.2024 · ECHR 166 (2024)|ЕСПЧ · 25.06.2024 · ECHR 166 (2024)|ECtHR · 25.06.2024 · ECHR 166 (2024)"
   },
   {
     "id": "S342",
@@ -8778,15 +8862,24 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "academic/law-04-en.html",
       "academic/law-04-ru.html",
       "academic/law-04-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "note91": "Незалежність розслідування оцінюють і за організаційними зв’язками, і за реальною незалежністю слідчих від осіб, причетних до подій.|Независимость расследования оценивают и по организационным связям, и по фактической независимости следователей от лиц, причастных к событиям.|Independence depends on institutional relationships and whether investigators are independent in practice from those implicated in the events.",
+    "target91": "4.6",
+    "court91": "ECHR",
+    "review_reference": "ECHR · Art. 2 · Guide · PDF 39",
+    "review_url": "https://ks.echr.coe.int/documents/d/echr-ks/guide_art_2_eng-pdf#page=39",
+    "review_date": "2027-01-01",
+    "review_language": "en",
+    "review_availability": "opened",
+    "title": "ЄСПЛ · Art. 2 · Guide · PDF 39|ЕСПЧ · Art. 2 · Guide · PDF 39|ECtHR · Art. 2 · Guide · PDF 39"
   },
   {
     "id": "S372",
@@ -10098,15 +10191,24 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "academic/law-02-en.html",
       "academic/law-02-ru.html",
       "academic/law-02-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "note91": "Стаття 3 забороняє катування, нелюдське або таке, що принижує гідність, поводження чи покарання. Стаття 15(2) виключає відступ від цієї заборони.|Статья 3 запрещает пытки, бесчеловечное или унижающее достоинство обращение либо наказание. Статья 15(2) исключает отступление от этого запрета.|Article 3 prohibits torture and inhuman or degrading treatment or punishment. Article 15(2) excludes derogation from this prohibition.",
+    "target91": "2.12",
+    "court91": "ECHR",
+    "review_reference": "ECHR · Convention · Arts. 3, 15(2)",
+    "review_url": "https://www.echr.coe.int/documents/d/echr/convention_eng#page=9",
+    "review_date": "2027-01-01",
+    "review_language": "en",
+    "review_availability": "opened",
+    "title": "ЄСПЛ · Convention · Arts. 3, 15(2)|ЕСПЧ · Convention · Arts. 3, 15(2)|ECtHR · Convention · Arts. 3, 15(2)"
   },
   {
     "id": "S435",
@@ -10115,8 +10217,8 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "academic/history-08-en.html",
@@ -10126,7 +10228,16 @@
       "academic/law-02-ru.html",
       "academic/law-02-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "note91": "У кримській міждержавній справі Суд установив численні порушення Конвенції. Рішення про прийнятність і рішення про порушення відповідають на різні питання.|В межгосударственном деле о Крыме Суд установил многочисленные нарушения Конвенции. Решение о приемлемости и решение о нарушениях отвечают на разные вопросы.|The Court found multiple Convention violations in the Crimea inter-State case. Admissibility and the finding of violations answer different questions.",
+    "target91": "2.8",
+    "court91": "ECHR",
+    "review_reference": "ECHR · Ukraine v. Russia (re Crimea) · 25.06.2024",
+    "review_url": "https://www.echr.coe.int/w/grand-chamber-judgment-in-an-inter-state-case",
+    "review_date": "2027-01-01",
+    "review_language": "en",
+    "review_availability": "opened",
+    "title": "ЄСПЛ · Ukraine v. Russia (re Crimea) · 25.06.2024|ЕСПЧ · Ukraine v. Russia (re Crimea) · 25.06.2024|ECtHR · Ukraine v. Russia (re Crimea) · 25.06.2024"
   },
   {
     "id": "S436",
@@ -10135,8 +10246,8 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "academic/history-08-en.html",
@@ -10147,7 +10258,16 @@
       "academic/history-09-uk.html",
       "war-chronology-v4.html"
     ],
-    "collection": ""
+    "collection": "",
+    "note91": "ЄСПЛ визнав Росію відповідальною за порушення права на життя внаслідок збиття рейсу MH17. Суд оцінював відповідальність держави за Конвенцією. Питання кримінальної вини окремої людини потребує іншого провадження.|ЕСПЧ признал Россию ответственной за нарушение права на жизнь в результате уничтожения рейса MH17. Суд оценивал ответственность государства по Конвенции. Уголовная вина конкретного человека требует другого производства.|The Court held Russia responsible for violating the right to life by shooting down flight MH17. It examined state responsibility under the Convention. Individual criminal guilt requires separate proceedings.",
+    "target91": "W064",
+    "court91": "ECHR",
+    "review_reference": "ECHR · Ukraine and the Netherlands v. Russia · 09.07.2025",
+    "review_url": "https://www.echr.coe.int/w/grand-chamber-judgment-in-an-inter-state-case-1",
+    "review_date": "2027-01-01",
+    "review_language": "en",
+    "review_availability": "opened",
+    "title": "ЄСПЛ · Ukraine and the Netherlands v. Russia · 09.07.2025|ЕСПЧ · Ukraine and the Netherlands v. Russia · 09.07.2025|ECtHR · Ukraine and the Netherlands v. Russia · 09.07.2025"
   },
   {
     "id": "S437",
@@ -10273,8 +10393,8 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "academic/law-03-en.html",
@@ -10282,9 +10402,19 @@
       "academic/law-03-uk.html",
       "academic/law-04-en.html",
       "academic/law-04-ru.html",
-      "academic/law-04-uk.html"
+      "academic/law-04-uk.html",
+      "war-chronology-v4.html"
     ],
-    "collection": ""
+    "collection": "",
+    "note91": "Для ордера потрібні розумні підстави вважати, що особа вчинила злочин у юрисдикції Суду, та необхідність арешту. Для затвердження обвинувачень потрібні істотні підстави. Винуватість доводять поза розумним сумнівом.|Для ордера нужны разумные основания полагать, что лицо совершило преступление под юрисдикцией Суда, и необходимость ареста. Для утверждения обвинений нужны существенные основания. Виновность доказывают вне разумных сомнений.|A warrant requires reasonable grounds to believe the person committed a crime within the Court’s jurisdiction and a need for arrest. Confirmation of charges requires substantial grounds. Conviction requires proof beyond reasonable doubt.",
+    "target91": "4.5",
+    "court91": "ICC",
+    "review_reference": "ICC · Rome Statute · Arts. 58, 61, 66",
+    "review_url": "https://legal.un.org/icc/statute/english/rome_statute(e).pdf#page=31",
+    "review_date": "2027-01-01",
+    "review_language": "en",
+    "review_availability": "opened",
+    "title": "МКС · Rome Statute · Arts. 58, 61, 66|МУС · Rome Statute · Arts. 58, 61, 66|ICC · Rome Statute · Arts. 58, 61, 66"
   },
   {
     "id": "S444",
@@ -10293,15 +10423,24 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "academic/law-03-en.html",
       "academic/law-03-ru.html",
       "academic/law-03-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "note91": "Серед елементів цього злочину є знання про очікувану явно надмірну побічну шкоду. Кількість постраждалих сама по собі не встановлює, що особа знала на момент рішення.|Среди элементов этого преступления есть знание об ожидаемом явно чрезмерном сопутствующем вреде. Число пострадавших само по себе не устанавливает, что лицо знало в момент решения.|The elements include knowledge of the expected clearly excessive incidental harm. Casualty figures alone cannot establish what the person knew at the time.",
+    "target91": "3.9",
+    "court91": "ICC",
+    "review_reference": "ICC · Elements of Crimes · Art. 8(2)(b)(iv)",
+    "review_url": "https://www.icc-cpi.int/sites/default/files/ElementsOfCrimesEng.pdf#page=25",
+    "review_date": "2027-01-01",
+    "review_language": "en",
+    "review_availability": "indexed_only",
+    "title": "МКС · Elements of Crimes · Art. 8(2)(b)(iv)|МУС · Elements of Crimes · Art. 8(2)(b)(iv)|ICC · Elements of Crimes · Art. 8(2)(b)(iv)"
   },
   {
     "id": "S445",
@@ -10310,8 +10449,8 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "academic/history-09-en.html",
@@ -10321,9 +10460,19 @@
       "document-library.html",
       "documentary-chronology.html",
       "sources-11.html",
-      "war-documentary-atlas.html"
+      "war-documentary-atlas.html",
+      "war-chronology-v4.html"
     ],
-    "collection": ""
+    "collection": "",
+    "note91": "17 березня 2023 року МКС видав ордери щодо Володимира Путіна та Марії Львової-Бєлової, 5 березня 2024 року — щодо Сергія Кобилаша та Віктора Соколова. На кожній із цих дат ідеться про ордери, які не встановлюють винуватості.|17 марта 2023 года МУС выдал ордера в отношении Владимира Путина и Марии Львовой-Беловой, 5 марта 2024 года — Сергея Кобылаша и Виктора Соколова. Эти ордера не устанавливают виновности.|The ICC issued warrants for Vladimir Putin and Maria Lvova-Belova on 17 March 2023 and for Sergei Kobylash and Viktor Sokolov on 5 March 2024. The warrants do not determine guilt.",
+    "target91": "W039",
+    "court91": "ICC",
+    "review_reference": "ICC · Ukraine · 17.03.2023 / 05.03.2024",
+    "review_url": "https://www.icc-cpi.int/victims/ukraine",
+    "review_date": "2027-01-01",
+    "review_language": "en",
+    "review_availability": "indexed_only",
+    "title": "МКС · Ukraine · 17.03.2023 / 05.03.2024|МУС · Ukraine · 17.03.2023 / 05.03.2024|ICC · Ukraine · 17.03.2023 / 05.03.2024"
   },
   {
     "id": "S446",
@@ -10332,15 +10481,24 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "academic/law-02-en.html",
       "academic/law-02-ru.html",
       "academic/law-02-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "note91": "У рішенні 2005 року Суд установив порушення. У рішенні 2022 року він визначив суми відшкодування. Присуджену суму слід відрізняти від фактично сплаченої.|В решении 2005 года Суд установил нарушения. В решении 2022 года он определил суммы возмещения. Присуждённую сумму следует отличать от фактически выплаченной.|The 2005 judgment established breaches. The 2022 judgment determined compensation. An award alone does not establish how much was paid.",
+    "target91": "2.13",
+    "court91": "ICJ",
+    "review_reference": "ICJ · 116 · 2005 / 2022",
+    "review_url": "https://api.icj-cij.org/sites/default/files/case-related/116/116-20220209-PRE-01-00-EN.pdf",
+    "review_date": "2027-01-01",
+    "review_language": "en",
+    "review_availability": "indexed_only",
+    "title": "Міжнародний суд ООН · 116 · 2005 / 2022|Международный суд ООН · 116 · 2005 / 2022|ICJ · 116 · 2005 / 2022"
   },
   {
     "id": "S447",
@@ -10349,15 +10507,24 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "academic/law-02-en.html",
       "academic/law-02-ru.html",
       "academic/law-02-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "note91": "У консультативному висновку про стіну Суд пояснив, що захист за договорами про права людини продовжує діяти під час збройного конфлікту з урахуванням допустимих відступів.|В консультативном заключении о стене Суд пояснил, что защита по договорам о правах человека продолжает действовать во время вооружённого конфликта с учётом допустимых отступлений.|In its Wall advisory opinion the Court explained that human rights treaty protection continues in armed conflict, subject to permissible derogations.",
+    "target91": "2.12",
+    "court91": "ICJ",
+    "review_reference": "ICJ · 131 · 09.07.2004 · § 106",
+    "review_url": "https://legal.un.org/avl/studymaterials/rcil-africa/2015/book7.pdf#page=183",
+    "review_date": "2027-01-01",
+    "review_language": "en",
+    "review_availability": "indexed_only",
+    "title": "Міжнародний суд ООН · 131 · 09.07.2004 · § 106|Международный суд ООН · 131 · 09.07.2004 · § 106|ICJ · 131 · 09.07.2004 · § 106"
   },
   {
     "id": "S448",
@@ -15012,16 +15179,26 @@
     "type": "reference",
     "classification_basis": "Supporting record for S096",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "files": [
       "document-library.html",
-      "sources-11.html"
+      "sources-11.html",
+      "war-chronology-v4.html"
     ],
     "previous_files": [],
     "collection": "",
     "topics": [],
-    "supports": "S096"
+    "supports": "S096",
+    "note91": "Зіставте дві дати. 24 лютого позначає початок зазначених операцій, 16 березня — дату наказу про тимчасові заходи.|Сопоставьте две даты. 24 февраля обозначает начало указанных операций, 16 марта — дату приказа о временных мерах.|Compare the dates. The operations began on 24 February. The Court issued its provisional measures order on 16 March.",
+    "target91": "W024",
+    "court91": "ICJ",
+    "review_reference": "ICJ · 182 · 16.03.2022 · § 86(1)",
+    "review_url": "https://api.icj-cij.org/sites/default/files/case-related/182/182-20240202-jud-01-00-en.pdf#page=23",
+    "review_date": "2027-01-01",
+    "review_language": "en",
+    "review_availability": "indexed_only",
+    "title": "Міжнародний суд ООН · 182 · 16.03.2022 · § 86(1)|Международный суд ООН · 182 · 16.03.2022 · § 86(1)|ICJ · 182 · 16.03.2022 · § 86(1)"
   },
   {
     "id": "S659",
@@ -15030,16 +15207,26 @@
     "type": "reference",
     "classification_basis": "Supporting record for S545",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "files": [
       "document-library.html",
-      "sources-11.html"
+      "sources-11.html",
+      "war-chronology-v4.html"
     ],
     "previous_files": [],
     "collection": "",
     "topics": [],
-    "supports": "S545"
+    "supports": "S545",
+    "note91": "Щодо вимоги (b) Суд підтвердив юрисдикцію і прийнятність. Щодо вимог (c) та (d) про застосування сили та визнання так званих «ДНР» і «ЛНР» Суд не встановив юрисдикції за цією Конвенцією.|По требованию (b) Суд подтвердил юрисдикцию и приемлемость. По требованиям (c) и (d) о применении силы и признании так называемых «ДНР» и «ЛНР» Суд не установил юрисдикции по этой Конвенции.|The Court found jurisdiction and admissibility for submission (b). It lacked jurisdiction under this Convention over submissions (c) and (d) concerning the use of force and recognition of the purported Donetsk and Luhansk republics.",
+    "target91": "W049",
+    "court91": "ICJ",
+    "review_reference": "ICJ · 182 · 02.02.2024 · 2024/10",
+    "review_url": "https://api.icj-cij.org/sites/default/files/case-related/182/182-20240202-pre-01-00-en.pdf#page=1",
+    "review_date": "2027-01-01",
+    "review_language": "en",
+    "review_availability": "indexed_only",
+    "title": "Міжнародний суд ООН · 182 · 02.02.2024 · 2024/10|Международный суд ООН · 182 · 02.02.2024 · 2024/10|ICJ · 182 · 02.02.2024 · 2024/10"
   },
   {
     "id": "S660",
