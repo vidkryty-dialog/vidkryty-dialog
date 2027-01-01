@@ -3467,15 +3467,26 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "academic/media-09-en.html",
       "academic/media-09-ru.html",
-      "academic/media-09-uk.html"
+      "academic/media-09-uk.html",
+      "visual-data-lab.html"
     ],
-    "collection": ""
+    "collection": "",
+    "pair95": "S284",
+    "note95": "У дослідах вимірювали, наскільки значною здавалася різниця. Позначка про обрізання осі не завжди усувала вплив масштабу. Запис arXiv посилається на публікацію S284.|В опытах измеряли, насколько значительной казалась разница. Отметка об обрезке оси не всегда устраняла влияние масштаба. Запись arXiv ссылается на публикацию S284.|The experiments measured perceived effect size. Marking a truncated axis did not always remove the effect of scale. The arXiv record links to publication S284.",
+    "target95": "academic/media-09-en.html",
+    "section95": "5",
+    "review_date": "2027-01-01",
+    "review_reference": "Correll, Bertini & Franconeri · Truncating the Y-Axis (arXiv)",
+    "review_url": "https://arxiv.org/abs/1907.02035",
+    "review_language": "en",
+    "review_availability": "opened",
+    "title": "Correll, Bertini & Franconeri · Truncating the Y-Axis (arXiv)|Correll, Bertini & Franconeri · Truncating the Y-Axis (arXiv)|Correll, Bertini & Franconeri · Truncating the Y-Axis (arXiv)"
   },
   {
     "id": "S142",
@@ -4648,8 +4659,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "academic/media-08-en.html",
@@ -4659,7 +4670,16 @@
     "collection": "",
     "topics": [
       "media"
-    ]
+    ],
+    "note95": "У восьми конфліктних ситуаціях точними були 32 % прогнозів експертів без спеціальної процедури та 46 % прогнозів зі структурованими аналогіями. Різниця становить 14 відсоткових пунктів.|В восьми конфликтных ситуациях точными оказались 32 % прогнозов экспертов без специальной процедуры и 46 % прогнозов со структурированными аналогиями. Разница составляет 14 процентных пунктов.|Across eight conflict situations, 32% of unaided expert forecasts and 46% of structured-analogy forecasts were accurate. The difference is 14 percentage points.",
+    "target95": "academic/media-08-en.html",
+    "section95": "9",
+    "review_date": "2027-01-01",
+    "review_reference": "Green & Armstrong (2007) · Structured Analogies for Forecasting",
+    "review_url": "https://doi.org/10.1016/j.ijforecast.2007.05.005",
+    "review_language": "en",
+    "review_availability": "indexed_only",
+    "title": "Green & Armstrong (2007) · Structured Analogies for Forecasting|Green & Armstrong (2007) · Structured Analogies for Forecasting|Green & Armstrong (2007) · Structured Analogies for Forecasting"
   },
   {
     "id": "S188",
@@ -4870,8 +4890,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "propaganda-12-15.html"
@@ -4879,7 +4899,16 @@
     "collection": "",
     "topics": [
       "media"
-    ]
+    ],
+    "note95": "Списковий формат може підвищити поріг, за якого учасник виражає підтримку. Різницю з прямим запитанням не можна автоматично зарахувати до приховування позиції.|Списочный формат может повысить порог, при котором участник выражает поддержку. Разницу с прямым вопросом нельзя автоматически приписать сокрытию позиции.|A list format can raise the threshold for reporting support. A gap relative to direct questioning cannot automatically be attributed to concealment.",
+    "target95": "propaganda-12-15.html",
+    "section95": "9",
+    "review_date": "2027-01-01",
+    "review_reference": "The Threshold Effect · Preference Falsification Versus Weak Preferences",
+    "review_url": "https://doi.org/10.1017/S0007123426101768",
+    "review_language": "en",
+    "review_availability": "indexed_only",
+    "title": "The Threshold Effect · Preference Falsification Versus Weak Preferences|The Threshold Effect · Preference Falsification Versus Weak Preferences|The Threshold Effect · Preference Falsification Versus Weak Preferences"
   },
   {
     "id": "S197",
@@ -5198,8 +5227,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "academic/media-03-en.html",
@@ -5209,7 +5238,16 @@
     "collection": "",
     "topics": [
       "media"
-    ]
+    ],
+    "note95": "Студенти вважали, що звичаї вживання алкоголю в кампусі непокоять їх більше, ніж пересічного студента. Власну позицію й уявлення про інших вимірювали окремо.|Студенты считали, что обычаи употребления алкоголя в кампусе беспокоят их больше, чем среднего студента. Свою позицию и представления о других измеряли отдельно.|Students thought they were more uncomfortable with campus drinking practices than the average student. The studies separated personal attitudes from estimates of others’ attitudes.",
+    "target95": "academic/media-03-en.html",
+    "section95": "5",
+    "review_date": "2027-01-01",
+    "review_reference": "Prentice & Miller (1993) · Pluralistic ignorance and alcohol use on campus",
+    "review_url": "https://pubmed.ncbi.nlm.nih.gov/8433272/",
+    "review_language": "en",
+    "review_availability": "opened",
+    "title": "Prentice & Miller (1993) · Pluralistic ignorance and alcohol use on campus|Prentice & Miller (1993) · Pluralistic ignorance and alcohol use on campus|Prentice & Miller (1993) · Pluralistic ignorance and alcohol use on campus"
   },
   {
     "id": "S210",
@@ -5290,8 +5328,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "academic/media-06-en.html",
@@ -5301,7 +5339,16 @@
     "collection": "",
     "topics": [
       "media"
-    ]
+    ],
+    "note95": "Страх пов’язували з песимістичнішими оцінками ризику й обережністю, гнів — з оптимістичнішими оцінками та більшою готовністю ризикувати. Це групові закономірності.|Страх связывали с более пессимистичными оценками риска и осторожностью, гнев — с более оптимистичными оценками и большей готовностью рисковать. Это групповые закономерности.|Fear was associated with more pessimistic risk estimates and cautious choices, anger with more optimistic estimates and risk-taking. These are group patterns.",
+    "target95": "academic/media-06-en.html",
+    "section95": "3",
+    "review_date": "2027-01-01",
+    "review_reference": "Lerner & Keltner (2001) · Fear, Anger, and Risk",
+    "review_url": "https://pubmed.ncbi.nlm.nih.gov/11474720/",
+    "review_language": "en",
+    "review_availability": "opened",
+    "title": "Lerner & Keltner (2001) · Fear, Anger, and Risk|Lerner & Keltner (2001) · Fear, Anger, and Risk|Lerner & Keltner (2001) · Fear, Anger, and Risk"
   },
   {
     "id": "S214",
@@ -6650,8 +6697,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "academic/media-05-en.html",
@@ -6661,7 +6708,16 @@
     "collection": "",
     "topics": [
       "media"
-    ]
+    ],
+    "note95": "Коли науковець або політик наводив аргументи за і проти, учасники вище оцінювали його компетентність. Оцінка джерела не визначає доказову силу кожного аргументу.|Когда учёный или политик приводил доводы за и против, участники выше оценивали его компетентность. Оценка источника не определяет доказательную силу каждого довода.|Participants rated both scientists and politicians as more expert when they presented arguments on both sides. Perceived expertise cannot establish the evidential weight of either argument.",
+    "target95": "academic/media-05-en.html",
+    "section95": "2",
+    "review_date": "2027-01-01",
+    "review_reference": "Hendriks et al. · Balance as Credibility?",
+    "review_url": "https://pubmed.ncbi.nlm.nih.gov/35980101/",
+    "review_language": "en",
+    "review_availability": "opened",
+    "title": "Hendriks et al. · Balance as Credibility?|Hendriks et al. · Balance as Credibility?|Hendriks et al. · Balance as Credibility?"
   },
   {
     "id": "S262",
@@ -6752,8 +6808,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "academic/media-02-en.html",
@@ -6763,7 +6819,16 @@
     "collection": "",
     "topics": [
       "media"
-    ]
+    ],
+    "note95": "Автори зіставили пріоритети виборців із висвітленням тем у медіа. Сам збіг пріоритетів не встановлює напрям впливу.|Авторы сопоставили приоритеты избирателей с освещением тем в СМИ. Само совпадение приоритетов не устанавливает направление влияния.|The authors compared voter priorities with media coverage. Agreement alone cannot establish the direction of influence.",
+    "target95": "academic/media-02-en.html",
+    "section95": "2",
+    "review_date": "2027-01-01",
+    "review_reference": "McCombs & Shaw (1972) · The Agenda-Setting Function of Mass Media",
+    "review_url": "https://doi.org/10.1086/267990",
+    "review_language": "en",
+    "review_availability": "indexed_only",
+    "title": "McCombs & Shaw (1972) · The Agenda-Setting Function of Mass Media|McCombs & Shaw (1972) · The Agenda-Setting Function of Mass Media|McCombs & Shaw (1972) · The Agenda-Setting Function of Mass Media"
   },
   {
     "id": "S266",
@@ -6772,8 +6837,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "academic/media-05-en.html",
@@ -6783,7 +6848,16 @@
     "collection": "",
     "topics": [
       "media"
-    ]
+    ],
+    "note95": "Автори показали, що розкриття конфлікту інтересів іноді має небажані наслідки. Після повідомлення про оплату варто перевірити й розрахунок експерта.|Авторы показали, что раскрытие конфликта интересов иногда имеет нежелательные последствия. После сообщения об оплате стоит проверить и расчёт эксперта.|Disclosing a conflict of interest can have unintended adverse effects. After reading the disclosure, check the expert’s calculation too.",
+    "target95": "academic/media-05-en.html",
+    "section95": "9",
+    "review_date": "2027-01-01",
+    "review_reference": "Cain, Loewenstein & Moore (2005) · The Dirt on Coming Clean",
+    "review_url": "https://doi.org/10.1086/426699",
+    "review_language": "en",
+    "review_availability": "indexed_only",
+    "title": "Cain, Loewenstein & Moore (2005) · The Dirt on Coming Clean|Cain, Loewenstein & Moore (2005) · The Dirt on Coming Clean|Cain, Loewenstein & Moore (2005) · The Dirt on Coming Clean"
   },
   {
     "id": "S267",
@@ -6810,8 +6884,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "academic/identity-01-en.html",
@@ -6821,7 +6895,16 @@
     "collection": "",
     "topics": [
       "identity"
-    ]
+    ],
+    "note95": "Зв’язок між показниками територій може відрізнятися від зв’язку між ознаками людей. Для прикладу з бібліотеками потрібні парні відповіді кожного відвідувача.|Связь показателей территорий может отличаться от связи признаков людей. Для примера с библиотеками нужны парные ответы каждого посетителя.|Correlations across areas can differ from correlations among individuals. The library example requires paired responses from each visitor.",
+    "target95": "academic/identity-01-en.html",
+    "section95": "10",
+    "review_date": "2027-01-01",
+    "review_reference": "Robinson (1950/2009) · Ecological Correlations and the Behavior of Individuals",
+    "review_url": "https://doi.org/10.1093/ije/dyn357",
+    "review_language": "en",
+    "review_availability": "indexed_only",
+    "title": "Robinson (1950/2009) · Ecological Correlations and the Behavior of Individuals|Robinson (1950/2009) · Ecological Correlations and the Behavior of Individuals|Robinson (1950/2009) · Ecological Correlations and the Behavior of Individuals"
   },
   {
     "id": "S269",
@@ -6943,8 +7026,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "academic/media-01-en.html",
@@ -6955,7 +7038,16 @@
     "collection": "",
     "topics": [
       "media"
-    ]
+    ],
+    "note95": "Фреймінг робить окремі аспекти події помітнішими. Перевірте, яку проблему виділяє заголовок і кому приписує її причину.|Фрейминг делает отдельные аспекты события заметнее. Проверьте, какую проблему выделяет заголовок и кому приписывает её причину.|Framing makes selected aspects of an event more salient. Check which problem the headline highlights and whom it holds responsible.",
+    "target95": "academic/media-01-en.html",
+    "section95": "5",
+    "review_date": "2027-01-01",
+    "review_reference": "Entman (1993) · Framing",
+    "review_url": "https://doi.org/10.1111/j.1460-2466.1993.tb01304.x",
+    "review_language": "en",
+    "review_availability": "indexed_only",
+    "title": "Entman (1993) · Framing|Entman (1993) · Framing|Entman (1993) · Framing"
   },
   {
     "id": "S274",
@@ -6964,8 +7056,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "academic/media-08-en.html",
@@ -6975,7 +7067,16 @@
     "collection": "",
     "topics": [
       "media"
-    ]
+    ],
+    "note95": "Коли оповідач вибірково пригадував матеріал, слухач міг гірше пам’ятати пов’язані з ним, але не згадані деталі. Пропуск сам по собі не свідчить про умисел.|При избирательном воспоминании рассказчика слушатель мог хуже помнить связанные, но не упомянутые детали. Сам пропуск не свидетельствует об умысле.|Selective recall by a speaker could reduce a listener’s recall of related, unmentioned material. An omission alone cannot establish intent.",
+    "target95": "academic/media-08-en.html",
+    "section95": "6",
+    "review_date": "2027-01-01",
+    "review_reference": "Cuc, Koppel & Hirst (2007) · Silence Is Not Golden",
+    "review_url": "https://doi.org/10.1111/j.1467-9280.2007.01967.x",
+    "review_language": "en",
+    "review_availability": "indexed_only",
+    "title": "Cuc, Koppel & Hirst (2007) · Silence Is Not Golden|Cuc, Koppel & Hirst (2007) · Silence Is Not Golden|Cuc, Koppel & Hirst (2007) · Silence Is Not Golden"
   },
   {
     "id": "S275",
@@ -7012,8 +7113,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "academic/media-09-en.html",
@@ -7023,7 +7124,16 @@
     "collection": "",
     "topics": [
       "media"
-    ]
+    ],
+    "note95": "Сімпсон розглянув труднощі об’єднання даних у таблицях. У прикладі з рейсами порівняйте частки всередині груп і вагу кожної групи в загальному результаті.|Симпсон рассмотрел трудности объединения данных в таблицах. В примере с рейсами сравните доли внутри групп и вес каждой группы в общем результате.|Simpson examined difficulties in combining tabulated data. In the transport example, compare rates within groups and each group’s weight in the overall result.",
+    "target95": "academic/media-09-en.html",
+    "section95": "9",
+    "review_date": "2027-01-01",
+    "review_reference": "Simpson (1951) · The Interpretation of Interaction in Contingency Tables",
+    "review_url": "https://doi.org/10.1111/j.2517-6161.1951.tb00088.x",
+    "review_language": "en",
+    "review_availability": "indexed_only",
+    "title": "Simpson (1951) · The Interpretation of Interaction in Contingency Tables|Simpson (1951) · The Interpretation of Interaction in Contingency Tables|Simpson (1951) · The Interpretation of Interaction in Contingency Tables"
   },
   {
     "id": "S277",
@@ -7241,8 +7351,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "visual-data-lab.html"
@@ -7250,7 +7360,17 @@
     "collection": "",
     "topics": [
       "mind"
-    ]
+    ],
+    "pair95": "S141",
+    "note95": "Цей DOI вказано в записі препринту S141. Обидва посилання ведуть до версій однієї праці. Рахуйте її один раз, коли оцінюєте кількість незалежних досліджень.|Этот DOI указан в записи препринта S141. Обе ссылки ведут к версиям одной работы. Учитывайте её один раз при подсчёте независимых исследований.|This DOI appears in preprint record S141. Both links refer to versions of the same paper. Count the paper once when assessing independent evidence.",
+    "target95": "visual-data-lab.html",
+    "section95": "1",
+    "review_date": "2027-01-01",
+    "review_reference": "Correll, Bertini & Franconeri (2020) · Truncating the Y-Axis",
+    "review_url": "https://arxiv.org/abs/1907.02035",
+    "review_language": "en",
+    "review_availability": "opened",
+    "title": "Correll, Bertini & Franconeri (2020) · Truncating the Y-Axis|Correll, Bertini & Franconeri (2020) · Truncating the Y-Axis|Correll, Bertini & Franconeri (2020) · Truncating the Y-Axis"
   },
   {
     "id": "S285",
@@ -7493,8 +7613,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "academic/media-03-en.html",
@@ -7504,7 +7624,16 @@
     "collection": "",
     "topics": [
       "media"
-    ]
+    ],
+    "note95": "У 66 дослідженнях за участю понад 27 000 людей середня кореляція між сприйнятою підтримкою та висловленням політичної думки становила 0,10. Частку людей, які промовчали, з неї не обчислити.|В 66 исследованиях с участием более 27 000 человек средняя корреляция между воспринимаемой поддержкой и выражением политического мнения составила 0,10. Долю промолчавших из неё не вычислить.|Across 66 studies with over 27,000 participants, perceived support correlated with political opinion expression at r = .10. This does not give the proportion who stayed silent.",
+    "target95": "academic/media-03-en.html",
+    "section95": "6",
+    "review_date": "2027-01-01",
+    "review_reference": "Matthes, Knoll & von Sikorski (2018) · The Spiral of Silence Revisited",
+    "review_url": "https://journals.sagepub.com/doi/full/10.1177/0093650217745429",
+    "review_language": "en",
+    "review_availability": "opened",
+    "title": "Matthes, Knoll & von Sikorski (2018) · The Spiral of Silence Revisited|Matthes, Knoll & von Sikorski (2018) · The Spiral of Silence Revisited|Matthes, Knoll & von Sikorski (2018) · The Spiral of Silence Revisited"
   },
   {
     "id": "S296",
@@ -7955,18 +8084,28 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "academic/media-09-en.html",
       "academic/media-09-ru.html",
-      "academic/media-09-uk.html"
+      "academic/media-09-uk.html",
+      "visual-data-lab.html"
     ],
     "collection": "",
     "topics": [
       "media"
-    ]
+    ],
+    "note95": "У цьому експерименті контекст вплинув на ставлення до тенденції. Статистично значущого впливу типу графіка на оцінку приросту не виявили. В іншому дизайні результат може відрізнятися.|В этом эксперименте контекст повлиял на отношение к тенденции. Статистически значимого влияния типа графика на оценку прироста не выявили. При другом дизайне результат может отличаться.|In this experiment context affected opinions about the trend. Chart type had no statistically significant effect on numerical estimates of the increase. Other designs may yield different results.",
+    "target95": "academic/media-09-en.html",
+    "section95": "5",
+    "review_date": "2027-01-01",
+    "review_reference": "Driessen et al. (2022) · Misleading Graphs in Context",
+    "review_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0265823",
+    "review_language": "en",
+    "review_availability": "opened",
+    "title": "Driessen et al. (2022) · Misleading Graphs in Context|Driessen et al. (2022) · Misleading Graphs in Context|Driessen et al. (2022) · Misleading Graphs in Context"
   },
   {
     "id": "S313",
@@ -8095,8 +8234,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "academic/media-05-en.html",
@@ -8106,7 +8245,16 @@
     "collection": "",
     "topics": [
       "media"
-    ]
+    ],
+    "note95": "Фактчекери відкривали інші вкладки для перевірки сайту. Пошук незалежних відомостей про видавця допомагає оцінити джерело до докладного читання.|Фактчекеры открывали другие вкладки для проверки сайта. Независимые сведения об издателе помогают оценить источник до подробного чтения.|Fact-checkers opened other tabs to investigate a site. Independent information about its publisher can help assess the source before reading closely.",
+    "target95": "academic/media-05-en.html",
+    "section95": "4",
+    "review_date": "2027-01-01",
+    "review_reference": "Wineburg & McGrew · Lateral Reading (SSRN)",
+    "review_url": "https://doi.org/10.2139/ssrn.3048994",
+    "review_language": "en",
+    "review_availability": "indexed_only",
+    "title": "Wineburg & McGrew · Lateral Reading (SSRN)|Wineburg & McGrew · Lateral Reading (SSRN)|Wineburg & McGrew · Lateral Reading (SSRN)"
   },
   {
     "id": "S319",
@@ -10567,15 +10715,24 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "academic/media-02-en.html",
       "academic/media-02-ru.html",
       "academic/media-02-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "note95": "У двох експериментах зміни в теленовинах впливали на те, які проблеми глядачі вважали важливими та які враховували, оцінюючи президента США.|В двух экспериментах изменения в теленовостях влияли на то, какие проблемы зрители считали важными и учитывали при оценке президента США.|In two experiments, television coverage influenced which issues viewers considered important and which they used to evaluate the US president.",
+    "target95": "academic/media-02-en.html",
+    "section95": "9",
+    "review_date": "2027-01-01",
+    "review_reference": "Iyengar, Peters & Kinder (1982) · Television news experiments",
+    "review_url": "https://www.cambridge.org/core/journals/american-political-science-review/article/abs/experimental-demonstrations-of-the-notsominimal-consequences-of-television-news-programs/6E79DF36E1637BB0E94F8A03DB4EA57B",
+    "review_language": "en",
+    "review_availability": "indexed_only",
+    "title": "Iyengar, Peters & Kinder (1982) · Television news experiments|Iyengar, Peters & Kinder (1982) · Television news experiments|Iyengar, Peters & Kinder (1982) · Television news experiments"
   },
   {
     "id": "S429",
