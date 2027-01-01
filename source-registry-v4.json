@@ -3618,15 +3618,26 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "academic/media-08-en.html",
       "academic/media-08-ru.html",
       "academic/media-08-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "title": "Yale · Avalon · Secret Additional Protocol · 23.08.1939|Yale · Avalon · Secret Additional Protocol · 23.08.1939|Yale · Avalon · Secret Additional Protocol · 23.08.1939",
+    "note101": "У пункті 2 сторони окреслили приблизну межу сфер впливу вздовж Нареву, Вісли й Сяну. Для відтворення перебігу вторгнень потрібна окрема хронологія.|В пункте 2 стороны наметили примерную границу сфер влияния вдоль Нарева, Вислы и Сана. Для описания вторжений нужна отдельная хронология.|Paragraph 2 outlines an approximate boundary between spheres of influence along the Narew, Vistula and San. Use a separate chronology to trace the invasions.",
+    "targets101": [
+      "media-08:s3",
+      "media-08:s4"
+    ],
+    "review_date": "2027-01-01",
+    "review_reference": "Yale · Avalon · Secret Additional Protocol · 23.08.1939",
+    "review_url": "https://avalon.law.yale.edu/20th_century/addsepro.asp",
+    "review_language": "en",
+    "review_availability": "opened"
   },
   {
     "id": "S143",
@@ -8988,15 +8999,26 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "academic/media-08-en.html",
       "academic/media-08-ru.html",
       "academic/media-08-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "title": "USHMM · Invasion of Poland, Fall 1939|USHMM · Invasion of Poland, Fall 1939|USHMM · Invasion of Poland, Fall 1939",
+    "note101": "Німеччина вторглася в Польщу 1 вересня 1939 року. СРСР вторгся зі сходу 17 вересня. Зазначте суб’єкта кожної дії.|Германия вторглась в Польшу 1 сентября 1939 года. СССР вторгся с востока 17 сентября. Назовите участника каждого действия.|Germany invaded Poland on 1 September 1939. The Soviet Union invaded from the east on 17 September. Identify the actor for each event.",
+    "targets101": [
+      "media-08:s3",
+      "media-08:s4"
+    ],
+    "review_date": "2027-01-01",
+    "review_reference": "USHMM · Invasion of Poland, Fall 1939",
+    "review_url": "https://encyclopedia.ushmm.org/content/en/article/invasion-of-poland-fall-1939",
+    "review_language": "en",
+    "review_availability": "opened"
   },
   {
     "id": "S333",
@@ -9005,15 +9027,25 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "academic/media-08-en.html",
       "academic/media-08-ru.html",
       "academic/media-08-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "title": "USHMM · Invasion of the Soviet Union, June 1941|USHMM · Invasion of the Soviet Union, June 1941|USHMM · Invasion of the Soviet Union, June 1941",
+    "note101": "22 червня 1941 року нацистська Німеччина напала на СРСР. Хронологія від цієї дати залишає поза увагою вторгнення в Польщу 1939 року.|22 июня 1941 года нацистская Германия напала на СССР. Хронология с этой даты оставляет за рамками вторжения в Польшу в 1939 году.|Nazi Germany invaded the Soviet Union on 22 June 1941. Starting the timeline here leaves out the invasions of Poland in 1939.",
+    "targets101": [
+      "media-08:s3"
+    ],
+    "review_date": "2027-01-01",
+    "review_reference": "USHMM · Invasion of the Soviet Union, June 1941",
+    "review_url": "https://encyclopedia.ushmm.org/content/en/article/invasion-of-the-soviet-union-june-1941",
+    "review_language": "en",
+    "review_availability": "opened"
   },
   {
     "id": "S334",
@@ -10890,13 +10922,25 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "academic/media-07-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "title": "УВКПЛ · Буча · 07.12.2022 · UK|УВКПЛ · Буча · 07.12.2022 · UK|УВКПЛ · Буча · 07.12.2022 · UK",
+    "note101": "На 31 жовтня 2022 року УВКПЛ задокументувало вбивства 73 цивільних осіб у Бучі. Перевірка ще 105 повідомлень тривала. Вкажіть дату зрізу й статус кожної групи.|К 31 октября 2022 года УВКПЧ задокументировало убийства 73 гражданских лиц в Буче. Проверка ещё 105 сообщений продолжалась. Укажите дату среза и статус каждой группы.|By 31 October 2022 OHCHR had documented the killings of 73 civilians in Bucha. It was still checking 105 further reports. Record the cut-off date and status of each group.",
+    "targets101": [
+      "media-07:s9",
+      "media-07:s10"
+    ],
+    "review_date": "2027-01-01",
+    "review_reference": "УВКПЛ · Буча · 07.12.2022 · UK",
+    "review_url": "https://ukraine.ohchr.org/sites/default/files/2025-07/2022-12-07%20OHCHR%20Thematic%20Report%20Killings%20-%20UKR.pdf",
+    "review_language": "uk",
+    "review_availability": "opened",
+    "pair101": "S470"
   },
   {
     "id": "S411",
@@ -10956,15 +11000,25 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "academic/media-09-en.html",
       "academic/media-09-ru.html",
       "academic/media-09-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "title": "ММПЛУ · Україна · 2025 · 12.01.2026|ММПЛУ · Україна · 2025 · 12.01.2026|ММПЛУ · Україна · 2025 · 12.01.2026",
+    "note101": "У повідомленні за 2025 рік 31 % стосується суми загиблих і поранених цивільних порівняно з 2024 роком. Зростання кількості загиблих окремо становило близько 20,4 %.|В сообщении за 2025 год 31 % относится к сумме погибших и раненых гражданских лиц по сравнению с 2024 годом. Число погибших отдельно выросло примерно на 20,4 %.|The reported 31% increase from 2024 to 2025 refers to civilians killed and injured combined. Deaths alone rose by about 20.4%.",
+    "targets101": [
+      "media-09:s11"
+    ],
+    "review_date": "2027-01-01",
+    "review_reference": "ММПЛУ · Україна · 2025 · 12.01.2026",
+    "review_url": "https://ukraine.ohchr.org/uk/2025-deadliest-year-for-civilians-in-Ukraine-since-2022-UN-human-rights-monitors-find",
+    "review_language": "uk",
+    "review_availability": "opened"
   },
   {
     "id": "S414",
@@ -11681,15 +11735,25 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "academic/media-08-en.html",
       "academic/media-08-ru.html",
       "academic/media-08-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "title": "The War Illustrated · 25.05.1945 · 9 May|The War Illustrated · 25.05.1945 · 9 May|The War Illustrated · 25.05.1945 · 9 May",
+    "note101": "Запис за 9 травня датує повідомлення московського радіо про капітуляцію в Берліні. 25 травня вийшов номер журналу. Час припинення бойових дій звірте за актом.|Запись за 9 мая датирует сообщение московского радио о капитуляции в Берлине. 25 мая вышел номер журнала. Время прекращения боевых действий сверьте по акту.|The 9 May entry dates the Moscow radio announcement of the surrender in Berlin. The issue appeared on 25 May. Check the instrument of surrender for the time hostilities were to cease.",
+    "targets101": [
+      "media-08:s5"
+    ],
+    "review_date": "2027-01-01",
+    "review_reference": "The War Illustrated · 25.05.1945 · 9 May",
+    "review_url": "https://www.ibiblio.org/pha/TWI/TWI-45-05-25.pdf#page=13",
+    "review_language": "en",
+    "review_availability": "indexed_only"
   },
   {
     "id": "S442",
@@ -12461,14 +12525,26 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "academic/media-07-en.html",
       "academic/media-07-ru.html"
     ],
-    "collection": ""
+    "collection": "",
+    "title": "OHCHR · Bucha · 07.12.2022 · EN|OHCHR · Bucha · 07.12.2022 · EN|OHCHR · Bucha · 07.12.2022 · EN",
+    "note101": "У доповіді докладно описано 24 із 73 задокументованих убивств цивільних у Бучі. Додавання цих чисел призвело б до повторного підрахунку.|В докладе подробно описаны 24 из 73 задокументированных убийств гражданских лиц в Буче. Сложение этих чисел привело бы к двойному счёту.|The report describes 24 of the 73 documented killings of civilians in Bucha in detail. Adding the two figures would double-count those cases.",
+    "targets101": [
+      "media-07:s9",
+      "media-07:s10"
+    ],
+    "review_date": "2027-01-01",
+    "review_reference": "OHCHR · Bucha · 07.12.2022 · EN",
+    "review_url": "https://www.ohchr.org/sites/default/files/documents/countries/ukraine/2022/2022-12-07-OHCHR-Thematic-Report-Killings-EN.pdf#page=12",
+    "review_language": "en",
+    "review_availability": "indexed_only",
+    "pair101": "S410"
   },
   {
     "id": "S471",
@@ -13024,15 +13100,25 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "academic/media-04-en.html",
       "academic/media-04-ru.html",
       "academic/media-04-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "title": "UN · Black Sea Grain Initiative|UN · Black Sea Grain Initiative|UN · Black Sea Grain Initiative",
+    "note101": "Понад 32 млн тонн зерна й продовольства відправили до 45 країн. До цього обсягу входить понад 725 тис. тонн пшениці для гуманітарних операцій ВПП.|В 45 стран отправили более 32 млн тонн зерна и продовольствия. В этот объём входит более 725 тыс. тонн пшеницы для гуманитарных операций ВПП.|More than 32 million tonnes of grain and foodstuffs went to 45 countries. This includes over 725,000 tonnes of wheat for WFP humanitarian operations.",
+    "targets101": [
+      "media-04:s8"
+    ],
+    "review_date": "2027-01-01",
+    "review_reference": "UN · Black Sea Grain Initiative",
+    "review_url": "https://www.un.org/en/node/185720",
+    "review_language": "en",
+    "review_availability": "indexed_only"
   },
   {
     "id": "S494",
@@ -13041,15 +13127,25 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "academic/media-06-en.html",
       "academic/media-06-ru.html",
       "academic/media-06-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "title": "UNESCO · Ukraine · 22.12.2026|UNESCO · Ukraine · 22.12.2026|UNESCO · Ukraine · 22.12.2026",
+    "note101": "У зрізі за 22 грудня 2026 року серед 591 пошкодженого культурного об’єкта є 45 музеїв. Щоб з’ясувати стан експонатів, потрібні окремі відомості про колекції.|В сводке за 22 декабря 2026 года среди 591 повреждённого объекта культуры указаны 45 музеев. Для оценки состояния экспонатов нужны отдельные сведения о коллекциях.|The 22 December 2026 snapshot lists 45 museums among 591 damaged cultural sites. Assessing the condition of exhibits requires separate information about collections.",
+    "targets101": [
+      "media-06:s9"
+    ],
+    "review_date": "2027-01-01",
+    "review_reference": "UNESCO · Ukraine · 22.12.2026",
+    "review_url": "https://www.unesco.org/en/ukraine-war/damaged-cultural-sites",
+    "review_language": "en",
+    "review_availability": "opened"
   },
   {
     "id": "S495",
