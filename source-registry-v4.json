@@ -920,11 +920,11 @@
       "cognition-149.html",
       "cognitive-lab.html"
     ],
-    "status": "not_checked_this_pass",
+    "status": "reviewed_2027-01-01",
     "type": "academic",
     "classification_basis": "URL pattern and local context; provisional",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
+    "claim_verification": "selected_finding_only",
     "bibliography": {
       "title": "Confirmation Bias: A Ubiquitous Phenomenon in Many Guises",
       "authors": [
@@ -942,7 +942,16 @@
     "collection": "",
     "topics": [
       "mind"
-    ]
+    ],
+    "note94": "Нікерсон розрізняє упереджений пошук і тлумачення свідчень. Перевірте окремо, які джерела людина вибрала і як оцінила їхній зміст.|Никерсон различает предвзятый поиск и толкование свидетельств. Отдельно проверьте выбор источников и оценку их содержания.|Nickerson reviews bias in both seeking and interpreting evidence. Examine the choice of sources and the evaluation of their content separately.",
+    "target94": "cognition-149.html",
+    "section94": "5",
+    "review_date": "2027-01-01",
+    "review_reference": "Nickerson (1998) · Confirmation bias",
+    "review_url": "https://doi.org/10.1037/1089-2680.2.2.175",
+    "review_language": "en",
+    "review_availability": "indexed_only",
+    "title": "Nickerson (1998) · Confirmation bias|Nickerson (1998) · Confirmation bias|Nickerson (1998) · Confirmation bias"
   },
   {
     "id": "S034",
@@ -4277,8 +4286,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "cognitive-mechanisms-atlas.html"
@@ -4286,7 +4295,16 @@
     "collection": "",
     "topics": [
       "mind"
-    ]
+    ],
+    "note94": "Серед учасників, які обговорювали подію, 71 % згодом помилково згадали деталі, про які дізналися під час розмови. Одиницею підрахунку була людина.|Среди участников, обсуждавших событие, 71 % позже ошибочно вспомнили детали, о которых узнали в разговоре. Единицей подсчёта был человек.|Among witnesses who discussed the event, 71% later misremembered items acquired in conversation. The unit counted was a witness.",
+    "target94": "cognitive-mechanisms-atlas.html",
+    "section94": "3",
+    "review_date": "2027-01-01",
+    "review_reference": "Gabbert, Memon & Allan (2003) · Memory conformity",
+    "review_url": "https://onlinelibrary.wiley.com/doi/10.1002/acp.885",
+    "review_language": "en",
+    "review_availability": "opened",
+    "title": "Gabbert, Memon & Allan (2003) · Memory conformity|Gabbert, Memon & Allan (2003) · Memory conformity|Gabbert, Memon & Allan (2003) · Memory conformity"
   },
   {
     "id": "S175",
@@ -4517,8 +4535,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "cognitive-lab.html"
@@ -4526,7 +4544,16 @@
     "collection": "",
     "topics": [
       "mind"
-    ]
+    ],
+    "note94": "Калібрування порівнює заявлену ймовірність із часткою правильних відповідей на цьому рівні впевненості. Загальні середні можуть збігатися попри помилки в окремих групах.|Калибровка сопоставляет заявленную вероятность с долей верных ответов на этом уровне уверенности. Общие средние могут совпадать при ошибках в отдельных группах.|Calibration compares a stated probability with the proportion correct at that confidence level. Matching overall averages can hide errors within groups.",
+    "target94": "cognitive-lab.html",
+    "section94": "5",
+    "review_date": "2027-01-01",
+    "review_reference": "Lichtenstein & Fischhoff (1977) · Do those who know more also know more about how much they know?",
+    "review_url": "https://doi.org/10.1016/0030-5073(77)90001-0",
+    "review_language": "en",
+    "review_availability": "indexed_only",
+    "title": "Lichtenstein & Fischhoff (1977) · Do those who know more also know more about how much they know?|Lichtenstein & Fischhoff (1977) · Do those who know more also know more about how much they know?|Lichtenstein & Fischhoff (1977) · Do those who know more also know more about how much they know?"
   },
   {
     "id": "S184",
@@ -4742,8 +4769,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "propaganda-12-19.html"
@@ -4751,7 +4778,16 @@
     "collection": "",
     "topics": [
       "media"
-    ]
+    ],
+    "note94": "У третій частині роботи відкриті до незгоди репліки редакторів Вікіпедії рідше супроводжувалися особистими нападками у відповідь. Сам цей зв’язок не доводить причинності.|В третьей части работы открытые к несогласию реплики редакторов Википедии реже сопровождались личными нападками в ответ. Сама эта связь не доказывает причинности.|In Study 3, Wikipedia editors who wrote more receptive posts were less likely to receive personal attacks in reply. This association alone cannot establish causality.",
+    "target94": "propaganda-12-19.html",
+    "section94": "5",
+    "review_date": "2027-01-01",
+    "review_reference": "Yeomans et al. · Conversational receptiveness",
+    "review_url": "https://doi.org/10.1016/j.obhdp.2020.03.011",
+    "review_language": "en",
+    "review_availability": "indexed_only",
+    "title": "Yeomans et al. · Conversational receptiveness|Yeomans et al. · Conversational receptiveness|Yeomans et al. · Conversational receptiveness"
   },
   {
     "id": "S193",
@@ -5003,8 +5039,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "propaganda-12-14.html",
@@ -5014,7 +5050,16 @@
     "topics": [
       "media",
       "mind"
-    ]
+    ],
+    "note94": "Вісім істориків і вісім старшокласників міркували вголос над текстами та зображеннями про битву при Лексингтоні. Це дає змогу порівняти способи читання джерел.|Восемь историков и восемь старшеклассников рассуждали вслух о текстах и изображениях битвы при Лексингтоне. Так можно сравнить способы чтения источников.|Eight historians and eight high school seniors thought aloud about texts and images of the Battle of Lexington. The task allowed comparison of how they read sources.",
+    "target94": "propaganda-12-14.html",
+    "section94": "2",
+    "review_date": "2027-01-01",
+    "review_reference": "S. S. Wineburg (1991) · Historical Problem Solving · Journal of Educational Psychology 83(1), 73–87 · DOI 10.1037/0022-0663.83.1.73",
+    "review_url": "https://doi.org/10.1037/0022-0663.83.1.73",
+    "review_language": "en",
+    "review_availability": "indexed_only",
+    "title": "S. S. Wineburg (1991) · Historical Problem Solving · Journal of Educational Psychology 83(1), 73–87 · DOI 10.1037/0022-0663.83.1.73|S. S. Wineburg (1991) · Historical Problem Solving · Journal of Educational Psychology 83(1), 73–87 · DOI 10.1037/0022-0663.83.1.73|S. S. Wineburg (1991) · Historical Problem Solving · Journal of Educational Psychology 83(1), 73–87 · DOI 10.1037/0022-0663.83.1.73"
   },
   {
     "id": "S204",
@@ -5023,8 +5068,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "cognition-149.html",
@@ -5033,7 +5078,16 @@
     "collection": "",
     "topics": [
       "mind"
-    ]
+    ],
+    "note94": "48 студентів оцінювали описи двох досліджень про смертну кару. Вони прихильніше оцінювали сумісні з власною позицією результати. За іншої теми ефект слід перевірити окремо.|48 студентов оценивали описания двух исследований о смертной казни. Они благосклоннее оценивали результаты, совпадавшие с их позицией. Для другой темы эффект нужно проверить отдельно.|Forty-eight students evaluated two purported studies of capital punishment. They rated evidence consistent with their own views more favourably. Generalising to another issue requires further testing.",
+    "target94": "cognition-149.html",
+    "section94": "7",
+    "review_date": "2027-01-01",
+    "review_reference": "Lord, Ross & Lepper (1979) · Biased assimilation and attitude polarization",
+    "review_url": "https://doi.org/10.1037/0022-3514.37.11.2098",
+    "review_language": "en",
+    "review_availability": "indexed_only",
+    "title": "Lord, Ross & Lepper (1979) · Biased assimilation and attitude polarization|Lord, Ross & Lepper (1979) · Biased assimilation and attitude polarization|Lord, Ross & Lepper (1979) · Biased assimilation and attitude polarization"
   },
   {
     "id": "S205",
@@ -5453,8 +5507,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "cognition-149.html"
@@ -5462,7 +5516,16 @@
     "collection": "",
     "topics": [
       "mind"
-    ]
+    ],
+    "note94": "Клейман і Ха пояснюють, коли корисно перевіряти випадки, де очікуєш збігу. Чи відрізняється прогноз конкуруючої гіпотези для обраного випадку?|Клейман и Ха объясняют, когда полезно проверять случаи, где ожидаешь совпадения. Даёт ли конкурирующая гипотеза иной прогноз для выбранного случая?|Klayman and Ha discuss when testing a predicted positive case can be informative. Would a rival hypothesis predict a different result for that case?",
+    "target94": "cognition-149.html",
+    "section94": "4",
+    "review_date": "2027-01-01",
+    "review_reference": "Klayman & Ha (1987) · Confirmation, disconfirmation, and information in hypothesis testing",
+    "review_url": "https://doi.org/10.1037/0033-295X.94.2.211",
+    "review_language": "en",
+    "review_availability": "indexed_only",
+    "title": "Klayman & Ha (1987) · Confirmation, disconfirmation, and information in hypothesis testing|Klayman & Ha (1987) · Confirmation, disconfirmation, and information in hypothesis testing|Klayman & Ha (1987) · Confirmation, disconfirmation, and information in hypothesis testing"
   },
   {
     "id": "S222",
@@ -5622,8 +5685,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "propaganda-12-16.html",
@@ -5632,7 +5695,16 @@
     "collection": "",
     "topics": [
       "media"
-    ]
+    ],
+    "note94": "Після шести занять по 50 хвилин учні експериментальних класів показали більший прогрес в оцінюванні достовірності онлайн-матеріалів, ніж їхні однолітки з контрольних класів. Внесок одного заняття окремо не вимірювали.|После шести занятий по 50 минут ученики экспериментальных классов больше продвинулись в оценке достоверности материалов в сети, чем ученики контрольных классов. Вклад одного занятия отдельно не измеряли.|After six 50-minute lessons, students in intervention classes improved more than controls at judging online credibility. The comparison does not isolate the effect of one lesson.",
+    "target94": "propaganda-12-16.html",
+    "section94": "5",
+    "review_date": "2027-01-01",
+    "review_reference": "Wineburg et al. (2022) · Lateral reading on the open Internet",
+    "review_url": "https://doi.org/10.1037/edu0000740",
+    "review_language": "en",
+    "review_availability": "indexed_only",
+    "title": "Wineburg et al. (2022) · Lateral reading on the open Internet|Wineburg et al. (2022) · Lateral reading on the open Internet|Wineburg et al. (2022) · Lateral reading on the open Internet"
   },
   {
     "id": "S228",
@@ -5783,8 +5855,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "propaganda-12-19.html"
@@ -5792,7 +5864,16 @@
     "collection": "",
     "topics": [
       "media"
-    ]
+    ],
+    "note94": "Перший експеримент використовував відеосцену, три наступні — живе спілкування. Вивчали, як якість слухання впливає на осмислення позиції та її крайність.|В первом эксперименте использовали видеосцену, в трёх следующих — живое общение. Изучали, как качество слушания влияет на осмысление позиции и её крайность.|The first experiment used a video vignette and the next three used live interactions. Researchers examined how listening quality affected reflection and attitude extremity.",
+    "target94": "propaganda-12-19.html",
+    "section94": "4",
+    "review_date": "2027-01-01",
+    "review_reference": "Itzchakov et al. · Listening to understand",
+    "review_url": "https://pubmed.ncbi.nlm.nih.gov/37917499/",
+    "review_language": "en",
+    "review_availability": "opened",
+    "title": "Itzchakov et al. · Listening to understand|Itzchakov et al. · Listening to understand|Itzchakov et al. · Listening to understand"
   },
   {
     "id": "S234",
@@ -6542,8 +6623,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "propaganda-12-05.html"
@@ -6551,7 +6632,16 @@
     "collection": "",
     "topics": [
       "media"
-    ]
+    ],
+    "note94": "Метааналіз 54 випадків перевіряв стійкість позиції до подальшого переконання. Щоб оцінити розпізнавання дезінформації, потрібні також завдання з правдивими повідомленнями.|Метаанализ 54 случаев проверял устойчивость позиции к последующему убеждению. Для оценки распознавания дезинформации нужны также задания с правдивыми сообщениями.|The meta-analysis examined resistance to persuasion across 54 cases. Testing whether readers distinguish misinformation also requires true messages.",
+    "target94": "propaganda-12-05.html",
+    "section94": "2",
+    "review_date": "2027-01-01",
+    "review_reference": "Banas & Rains (2010) · A Meta-Analysis of Research on Inoculation Theory",
+    "review_url": "https://doi.org/10.1080/03637751003758193",
+    "review_language": "en",
+    "review_availability": "indexed_only",
+    "title": "Banas & Rains (2010) · A Meta-Analysis of Research on Inoculation Theory|Banas & Rains (2010) · A Meta-Analysis of Research on Inoculation Theory|Banas & Rains (2010) · A Meta-Analysis of Research on Inoculation Theory"
   },
   {
     "id": "S261",
@@ -6580,8 +6670,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "cognition-149.html"
@@ -6589,7 +6679,16 @@
     "collection": "",
     "topics": [
       "mind"
-    ]
+    ],
+    "note94": "Із 29 учасників шестеро назвали правильне правило без попередніх хибних висновків. Кожен міг випробувати кілька трійок чисел до першої відповіді.|Из 29 участников шестеро назвали правильное правило без предыдущих ошибочных выводов. До первого ответа каждый мог проверить несколько троек чисел.|Six of 29 participants reached the correct rule without a prior incorrect conclusion. They could test several number triples before stating a rule.",
+    "target94": "cognition-149.html",
+    "section94": "3",
+    "review_date": "2027-01-01",
+    "review_reference": "Wason (1960) · On the failure to eliminate hypotheses in a conceptual task",
+    "review_url": "https://doi.org/10.1080/17470216008416717",
+    "review_language": "en",
+    "review_availability": "indexed_only",
+    "title": "Wason (1960) · On the failure to eliminate hypotheses in a conceptual task|Wason (1960) · On the failure to eliminate hypotheses in a conceptual task|Wason (1960) · On the failure to eliminate hypotheses in a conceptual task"
   },
   {
     "id": "S263",
@@ -6626,8 +6725,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "propaganda-12-03.html"
@@ -6635,7 +6734,16 @@
     "collection": "",
     "topics": [
       "media"
-    ]
+    ],
+    "note94": "Кац розглянув гіпотезу про поширення ідей від медіа через лідерів думок. Для конкретного повідомлення встановіть, хто справді був посередником.|Кац рассмотрел гипотезу распространения идей от медиа через лидеров мнений. Для конкретного сообщения выясните, кто действительно был посредником.|Katz reviewed the hypothesis that ideas travel from media through opinion leaders. Identify who actually relayed a specific message.",
+    "target94": "propaganda-12-03.html",
+    "section94": "3",
+    "review_date": "2027-01-01",
+    "review_reference": "Katz (1957) · The Two-Step Flow of Communication",
+    "review_url": "https://doi.org/10.1086/266687",
+    "review_language": "en",
+    "review_availability": "indexed_only",
+    "title": "Katz (1957) · The Two-Step Flow of Communication|Katz (1957) · The Two-Step Flow of Communication|Katz (1957) · The Two-Step Flow of Communication"
   },
   {
     "id": "S265",
@@ -6808,8 +6916,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "propaganda-12-03.html"
@@ -6817,7 +6925,16 @@
     "collection": "",
     "topics": [
       "media"
-    ]
+    ],
+    "note94": "Огляд розрізняє вибір важливих тем, спосіб подання проблеми та критерії подальшої оцінки. Кожне питання потребує свого показника.|Обзор различает выбор важных тем, подачу проблемы и критерии последующей оценки. Каждому вопросу нужен свой показатель.|The review distinguishes issue salience, how a problem is framed and the criteria used in subsequent judgments. Each question needs its own measure.",
+    "target94": "propaganda-12-03.html",
+    "section94": "2",
+    "review_date": "2027-01-01",
+    "review_reference": "Scheufele & Tewksbury (2007) · Framing, Agenda Setting, and Priming",
+    "review_url": "https://doi.org/10.1111/j.0021-9916.2007.00326.x",
+    "review_language": "en",
+    "review_availability": "indexed_only",
+    "title": "Scheufele & Tewksbury (2007) · Framing, Agenda Setting, and Priming|Scheufele & Tewksbury (2007) · Framing, Agenda Setting, and Priming|Scheufele & Tewksbury (2007) · Framing, Agenda Setting, and Priming"
   },
   {
     "id": "S273",
@@ -7349,8 +7466,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "propaganda-12-03.html"
@@ -7358,7 +7475,16 @@
     "collection": "",
     "topics": [
       "media"
-    ]
+    ],
+    "note94": "Схожі люди можуть обирати одне одного для спілкування. За самою подібністю пов’язаних людей складно відокремити цей добір від взаємного впливу.|Похожие люди могут выбирать друг друга для общения. По одному сходству связанных людей трудно отделить этот отбор от взаимного влияния.|Similar people may choose to associate. Similarity among connected people alone cannot separate this selection process from social influence.",
+    "target94": "propaganda-12-03.html",
+    "section94": "8",
+    "review_date": "2027-01-01",
+    "review_reference": "Shalizi & Thomas (2011) · Homophily and Contagion Are Generically Confounded in Observational Social Network Studies",
+    "review_url": "https://pubmed.ncbi.nlm.nih.gov/22523436/",
+    "review_language": "en",
+    "review_availability": "opened",
+    "title": "Shalizi & Thomas (2011) · Homophily and Contagion Are Generically Confounded in Observational Social Network Studies|Shalizi & Thomas (2011) · Homophily and Contagion Are Generically Confounded in Observational Social Network Studies|Shalizi & Thomas (2011) · Homophily and Contagion Are Generically Confounded in Observational Social Network Studies"
   },
   {
     "id": "S295",
@@ -7444,19 +7570,29 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "cognitive-mechanisms-atlas.html",
       "media-lab-10.html",
-      "propaganda-12-12.html"
+      "propaganda-12-12.html",
+      "propaganda-12-16.html"
     ],
     "collection": "",
     "topics": [
       "media",
       "mind"
-    ]
+    ],
+    "note94": "Дослідники спостерігали за 10 істориками, 10 фактчекерами та 25 студентами. Фактчекери виходили за межі сайту, щоб дізнатися, хто за ним стоїть.|Исследователи наблюдали за 10 историками, 10 фактчекерами и 25 студентами. Фактчекеры покидали сайт, чтобы выяснить, кто за ним стоит.|Researchers observed 10 historians, 10 fact-checkers and 25 undergraduates. Fact-checkers left the site to investigate who was behind it.",
+    "target94": "cognitive-mechanisms-atlas.html",
+    "section94": "7",
+    "review_date": "2027-01-01",
+    "review_reference": "Wineburg & McGrew (2019) · Lateral reading and the nature of expertise",
+    "review_url": "https://doi.org/10.1177/016146811912101102",
+    "review_language": "en",
+    "review_availability": "indexed_only",
+    "title": "Wineburg & McGrew (2019) · Lateral reading and the nature of expertise|Wineburg & McGrew (2019) · Lateral reading and the nature of expertise|Wineburg & McGrew (2019) · Lateral reading and the nature of expertise"
   },
   {
     "id": "S299",
@@ -7743,8 +7879,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "propaganda-12-03.html"
@@ -7752,7 +7888,16 @@
     "collection": "",
     "topics": [
       "media"
-    ]
+    ],
+    "note94": "Дослідники порівнювали структуру близько мільярда подій поширення у Twitter. За однакового охоплення повідомлення могло йти від одного джерела або ланцюгами передачі.|Исследователи сравнивали структуру около миллиарда событий распространения в Twitter. При одинаковом охвате сообщение могло идти от одного источника или по цепочкам.|Researchers analysed roughly a billion diffusion events on Twitter. Similar reach can result from a single broadcast or chains of person-to-person sharing.",
+    "target94": "propaganda-12-03.html",
+    "section94": "6",
+    "review_date": "2027-01-01",
+    "review_reference": "Goel et al. (2016) · The Structural Virality of Online Diffusion",
+    "review_url": "https://cs.stanford.edu/~ashton/pubs/twiral.pdf",
+    "review_language": "en",
+    "review_availability": "opened",
+    "title": "Goel et al. (2016) · The Structural Virality of Online Diffusion|Goel et al. (2016) · The Structural Virality of Online Diffusion|Goel et al. (2016) · The Structural Virality of Online Diffusion"
   },
   {
     "id": "S310",
