@@ -194,13 +194,21 @@
     "files": [
       "war-2022-144.html"
     ],
-    "status": "not_checked_this_pass",
+    "status": "reviewed_2027-01-01",
     "type": "institutional",
     "classification_basis": "URL pattern and local context; provisional",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
+    "claim_verification": "selected_finding_only",
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "note90": "141 держава проголосувала за, 5 проти, 35 утрималися, 12 не голосували. Утримання і неучасть обліковано окремо.|141 государство проголосовало за, 5 против, 35 воздержались, 12 не голосовали. Воздержание и неучастие учтены отдельно.|141 voted in favour, 5 against, 35 abstained and 12 did not vote. Abstentions and non-participation are separate categories.",
+    "target90": "W023",
+    "review_reference": "A/RES/ES-11/1 · 02.03.2022",
+    "review_url": "https://digitallibrary.un.org/record/3959039?ln=en",
+    "review_date": "2027-01-01",
+    "review_language": "en",
+    "review_availability": "indexed_only",
+    "title": "A/RES/ES-11/1 · 02.03.2022|A/RES/ES-11/1 · 02.03.2022|A/RES/ES-11/1 · 02.03.2022"
   },
   {
     "id": "S012",
@@ -214,13 +222,21 @@
       "war-2022-144.html",
       "war-documentary-atlas.html"
     ],
-    "status": "not_checked_this_pass",
+    "status": "reviewed_2027-01-01",
     "type": "institutional",
     "classification_basis": "URL pattern and local context; provisional",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
+    "claim_verification": "selected_finding_only",
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "note90": "Пункт 2 засуджує агресію РФ проти України. Пункти 3 і 4 вимагають негайно припинити застосування сили та негайно, повністю й безумовно вивести війська.|Пункт 2 осуждает агрессию РФ против Украины. Пункты 3 и 4 требуют немедленно прекратить применение силы и немедленно, полностью и безоговорочно вывести войска.|Paragraph 2 deplores Russian aggression against Ukraine. Paragraphs 3 and 4 demand an immediate end to the use of force and immediate, complete and unconditional withdrawal of troops.",
+    "target90": "W023",
+    "review_reference": "A/RES/ES-11/1 · 02.03.2022 · §§ 2–4",
+    "review_url": "https://documents.un.org/doc/undoc/gen/n22/293/36/pdf/n2229336.pdf",
+    "review_date": "2027-01-01",
+    "review_language": "en",
+    "review_availability": "opened",
+    "title": "A/RES/ES-11/1 · 02.03.2022 · §§ 2–4|A/RES/ES-11/1 · 02.03.2022 · §§ 2–4|A/RES/ES-11/1 · 02.03.2022 · §§ 2–4"
   },
   {
     "id": "S013",
@@ -437,13 +453,21 @@
       "sources-11.html",
       "war-documentary-atlas.html"
     ],
-    "status": "not_checked_this_pass",
+    "status": "reviewed_2027-01-01",
     "type": "institutional",
     "classification_basis": "URL pattern and local context; provisional",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
+    "claim_verification": "selected_finding_only",
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "note90": "Генасамблея вказала, що референдум 16 березня 2014 року не має юридичної сили й не може бути підставою для зміни статусу Криму та Севастополя. Пункт 6 закликає не визнавати такої зміни.|Генассамблея указала, что референдум 16 марта 2014 года не имеет юридической силы и не может служить основанием для изменения статуса Крыма и Севастополя. Пункт 6 призывает не признавать такое изменение.|The Assembly found that the 16 March 2014 referendum had no validity and could not justify a change in the status of Crimea or Sevastopol. Paragraph 6 calls for non-recognition of such a change.",
+    "target90": "W003",
+    "review_reference": "A/RES/68/262 · 27.03.2014 · §§ 5–6",
+    "review_url": "https://documents.un.org/doc/undoc/gen/n13/455/17/pdf/n1345517.pdf",
+    "review_date": "2027-01-01",
+    "review_language": "en",
+    "review_availability": "opened",
+    "title": "A/RES/68/262 · 27.03.2014 · §§ 5–6|A/RES/68/262 · 27.03.2014 · §§ 5–6|A/RES/68/262 · 27.03.2014 · §§ 5–6"
   },
   {
     "id": "S021",
@@ -453,13 +477,21 @@
       "war-context-141.html",
       "war-evidence-14.html"
     ],
-    "status": "not_checked_this_pass",
+    "status": "reviewed_2027-01-01",
     "type": "institutional",
     "classification_basis": "URL pattern and local context; provisional",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
+    "claim_verification": "selected_finding_only",
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "note90": "Генасамблея вказала, що референдум 16 березня 2014 року не має юридичної сили й не може бути підставою для зміни статусу Криму та Севастополя. Пункт 6 закликає не визнавати такої зміни.|Генассамблея указала, что референдум 16 марта 2014 года не имеет юридической силы и не может служить основанием для изменения статуса Крыма и Севастополя. Пункт 6 призывает не признавать такое изменение.|The Assembly found that the 16 March 2014 referendum had no validity and could not justify a change in the status of Crimea or Sevastopol. Paragraph 6 calls for non-recognition of such a change.",
+    "target90": "W003",
+    "review_reference": "A/RES/68/262 · 27.03.2014 · §§ 5–6",
+    "review_url": "https://documents.un.org/doc/undoc/gen/n13/455/17/pdf/n1345517.pdf",
+    "review_date": "2027-01-01",
+    "review_language": "en",
+    "review_availability": "opened",
+    "title": "A/RES/68/262 · 27.03.2014 · §§ 5–6|A/RES/68/262 · 27.03.2014 · §§ 5–6|A/RES/68/262 · 27.03.2014 · §§ 5–6"
   },
   {
     "id": "S022",
@@ -473,13 +505,21 @@
       "sources-11.html",
       "war-documentary-atlas.html"
     ],
-    "status": "not_checked_this_pass",
+    "status": "reviewed_2027-01-01",
     "type": "institutional",
     "classification_basis": "URL pattern and local context; provisional",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
+    "claim_verification": "selected_finding_only",
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "note90": "17 лютого 2015 року Рада Безпеки одностайно ухвалила резолюцію 2202. У протоколі 7384-го засідання зафіксовано 15 голосів за.|17 февраля 2015 года Совет Безопасности единогласно принял резолюцию 2202. В протоколе 7384-го заседания зафиксировано 15 голосов за.|On 17 February 2015 the Security Council unanimously adopted resolution 2202. The record of meeting 7384 reports 15 votes in favour.",
+    "target90": "W007",
+    "review_reference": "S/RES/2202 (2015) · S/PV.7384",
+    "review_url": "https://documents.un.org/doc/undoc/pro/n15/043/31/pdf/n1504331.pdf",
+    "review_date": "2027-01-01",
+    "review_language": "en",
+    "review_availability": "opened",
+    "title": "S/RES/2202 (2015) · S/PV.7384|S/RES/2202 (2015) · S/PV.7384|S/RES/2202 (2015) · S/PV.7384"
   },
   {
     "id": "S023",
@@ -1516,13 +1556,21 @@
     "files": [
       "war-context-141.html"
     ],
-    "status": "not_checked_this_pass",
+    "status": "reviewed_2027-01-01",
     "type": "legal",
     "classification_basis": "URL pattern and local context; provisional",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
+    "claim_verification": "selected_finding_only",
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "note90": "Заклик про невизнання адресовано всім державам, міжнародним організаціям і спеціалізованим установам. Перевірте перелік адресатів у пункті 6.|Призыв о непризнании адресован всем государствам, международным организациям и специализированным учреждениям. Сверьте список адресатов в пункте 6.|Paragraph 6 addresses all states, international organisations and specialised agencies. Check the recipients of the call for non-recognition.",
+    "target90": "W003",
+    "review_reference": "A/RES/68/262 · § 6",
+    "review_url": "https://documents.un.org/doc/undoc/gen/n13/455/17/pdf/n1345517.pdf",
+    "review_date": "2027-01-01",
+    "review_language": "en",
+    "review_availability": "opened",
+    "title": "A/RES/68/262 · § 6|A/RES/68/262 · § 6|A/RES/68/262 · § 6"
   },
   {
     "id": "S053",
@@ -2719,15 +2767,23 @@
     "url": "https://www.un.org/en/about-us/un-charter/chapter-5",
     "host": "www.un.org",
     "files": [],
-    "status": "not_checked_this_pass",
+    "status": "reviewed_2027-01-01",
     "type": "legal",
     "classification_basis": "URL pattern and local context; provisional",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
+    "claim_verification": "selected_finding_only",
     "previous_files": [
       "international-law-lab.html"
     ],
-    "collection": ""
+    "collection": "",
+    "note90": "Члени ООН поклали на Раду Безпеки головну відповідальність за підтримання міжнародного миру й безпеки.|Члены ООН возложили на Совет Безопасности главную ответственность за поддержание международного мира и безопасности.|UN members gave the Security Council primary responsibility for maintaining international peace and security.",
+    "target90": "S116",
+    "review_reference": "UN Charter · Art. 24(1)",
+    "review_url": "https://legal.un.org/repertory/art24.shtml",
+    "review_date": "2027-01-01",
+    "review_language": "en",
+    "review_availability": "opened",
+    "title": "Статут ООН · ст. 24(1)|Устав ООН · ст. 24(1)|UN Charter · Art. 24(1)"
   },
   {
     "id": "S116",
@@ -2747,11 +2803,11 @@
       "document-library.html",
       "sources-11.html"
     ],
-    "status": "reviewed_2026-12-28",
+    "status": "reviewed_2027-01-01",
     "type": "legal",
     "classification_basis": "URL pattern and local context; provisional",
     "availability": "unconfirmed",
-    "claim_verification": "not_checked",
+    "claim_verification": "selected_finding_only",
     "previous_files": [],
     "collection": "Статут ООН|Устав ООН|UN Charter",
     "check": "official",
@@ -2759,7 +2815,15 @@
     "locator": "Розділ I, стаття 2 · Пункт 3 стосується мирного вирішення міжнародних спорів, пункт 4 — утримання від погрози силою або її застосування. Випишіть, кого стосуються обидва приписи.|Глава I, статья 2 · Пункт 3 касается мирного разрешения международных споров, пункт 4 — воздержания от угрозы силой или её применения. На кого распространяются оба требования?|Chapter I, Article 2 · Paragraph 3 covers peaceful settlement of international disputes. Paragraph 4 addresses refraining from the threat or use of force. Who is bound by both provisions?",
     "locator_basis": "Фрагмент документа|Фрагмент документа|Document excerpt",
     "locator_date": "2026-12-29",
-    "locator_url": "https://www.un.org/about-us/un-charter/chapter-1"
+    "locator_url": "https://www.un.org/about-us/un-charter/chapter-1",
+    "note90": "Члени ООН мають вирішувати міжнародні спори мирними засобами. Окремо пункт 4 вимагає утримуватися в міжнародних відносинах від погрози силою або її застосування проти територіальної цілісності чи політичної незалежності держав або в інший спосіб, несумісний із цілями ООН.|Члены ООН должны разрешать международные споры мирными средствами. Отдельно пункт 4 требует воздерживаться в международных отношениях от угрозы силой или её применения против территориальной целостности или политической независимости государств либо иным образом, несовместимым с целями ООН.|UN members must settle international disputes peacefully. Paragraph 4 separately addresses the prohibition of threats or use of force in international relations against a state’s territorial integrity or political independence or otherwise contrary to UN purposes.",
+    "target90": "S116",
+    "review_reference": "UN Charter · Art. 2(3–4)",
+    "review_url": "https://legal.un.org/repertory/art2.shtml",
+    "review_date": "2027-01-01",
+    "review_language": "en",
+    "review_availability": "opened",
+    "title": "Статут ООН · ст. 2(3–4)|Устав ООН · ст. 2(3–4)|UN Charter · Art. 2(3–4)"
   },
   {
     "id": "S117",
@@ -3453,13 +3517,21 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "propaganda-12-07.html"
     ],
-    "collection": ""
+    "collection": "",
+    "note90": "Стенограма 9011-го засідання Ради Безпеки містить виступи про Бучу. Перш ніж цитувати, установіть, хто саме говорить і від чийого імені.|Стенограмма 9011-го заседания Совета Безопасности содержит выступления о Буче. Прежде чем цитировать, уточните, кто говорит и от чьего имени.|The record of Security Council meeting 9011 contains statements about Bucha. Identify the speaker and whom they represent before quoting.",
+    "target90": "P7",
+    "review_reference": "S/PV.9011 · 05.04.2022",
+    "review_url": "https://documents.un.org/doc/undoc/pro/n22/309/35/pdf/n2230935.pdf",
+    "review_date": "2027-01-01",
+    "review_language": "en",
+    "review_availability": "opened",
+    "title": "S/PV.9011 · 05.04.2022|S/PV.9011 · 05.04.2022|S/PV.9011 · 05.04.2022"
   },
   {
     "id": "S151",
@@ -3468,8 +3540,8 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "academic/history-09-en.html",
@@ -3477,7 +3549,15 @@
       "academic/history-09-uk.html",
       "propaganda-12-11.html"
     ],
-    "collection": ""
+    "collection": "",
+    "note90": "141 держава проголосувала за, 5 проти, 35 утрималися, 12 не голосували. Утримання і неучасть обліковано окремо.|141 государство проголосовало за, 5 против, 35 воздержались, 12 не голосовали. Воздержание и неучастие учтены отдельно.|141 voted in favour, 5 against, 35 abstained and 12 did not vote. Abstentions and non-participation are separate categories.",
+    "target90": "W023",
+    "review_reference": "A/RES/ES-11/1 · 02.03.2022",
+    "review_url": "https://digitallibrary.un.org/record/3959039?ln=en",
+    "review_date": "2027-01-01",
+    "review_language": "en",
+    "review_availability": "indexed_only",
+    "title": "A/RES/ES-11/1 · 02.03.2022|A/RES/ES-11/1 · 02.03.2022|A/RES/ES-11/1 · 02.03.2022"
   },
   {
     "id": "S152",
@@ -3519,13 +3599,21 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "propaganda-12-07.html"
     ],
-    "collection": ""
+    "collection": "",
+    "note90": "Представник РФ передав Генеральному секретарю звернення з посиланням на статтю 51. Реєстрація листа засвідчує позицію відправника. Вона не встановлює правомірності застосування сили.|Представитель РФ передал Генеральному секретарю обращение со ссылкой на статью 51. Регистрация письма фиксирует позицию отправителя. Она не устанавливает правомерности применения силы.|Russia’s representative transmitted an address invoking Article 51 to the Secretary-General. Registration records the sender’s position. It does not establish the lawfulness of the use of force.",
+    "target90": "W020",
+    "review_reference": "S/2022/154 · 24.02.2022",
+    "review_url": "https://documents.un.org/doc/undoc/gen/n22/268/16/pdf/n2226816.pdf",
+    "review_date": "2027-01-01",
+    "review_language": "en",
+    "review_availability": "opened",
+    "title": "S/2022/154 · 24.02.2022|S/2022/154 · 24.02.2022|S/2022/154 · 24.02.2022"
   },
   {
     "id": "S154",
@@ -3560,8 +3648,8 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "academic/law-01-en.html",
@@ -3577,7 +3665,15 @@
       "academic/media-10-ru.html",
       "academic/media-10-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "note90": "Пункт 2 засуджує агресію РФ проти України. Пункти 3 і 4 вимагають негайно припинити застосування сили та негайно, повністю й безумовно вивести війська.|Пункт 2 осуждает агрессию РФ против Украины. Пункты 3 и 4 требуют немедленно прекратить применение силы и немедленно, полностью и безоговорочно вывести войска.|Paragraph 2 deplores Russian aggression against Ukraine. Paragraphs 3 and 4 demand an immediate end to the use of force and immediate, complete and unconditional withdrawal of troops.",
+    "target90": "W023",
+    "review_reference": "A/RES/ES-11/1 · 02.03.2022 · §§ 2–4",
+    "review_url": "https://documents.un.org/doc/undoc/gen/n22/293/36/pdf/n2229336.pdf",
+    "review_date": "2027-01-01",
+    "review_language": "en",
+    "review_availability": "opened",
+    "title": "A/RES/ES-11/1 · 02.03.2022 · §§ 2–4|A/RES/ES-11/1 · 02.03.2022 · §§ 2–4|A/RES/ES-11/1 · 02.03.2022 · §§ 2–4"
   },
   {
     "id": "S156",
@@ -3644,8 +3740,8 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "atlas-documents-134.html",
@@ -3655,7 +3751,15 @@
       "sources-11.html",
       "war-documentary-atlas.html"
     ],
-    "collection": ""
+    "collection": "",
+    "note90": "Пункт 5 повторює вимогу негайного, повного й безумовного виведення російських військ із території України та закликає припинити бойові дії.|Пункт 5 повторяет требование немедленного, полного и безоговорочного вывода российских войск с территории Украины и призывает прекратить боевые действия.|Paragraph 5 repeats the demand for immediate, complete and unconditional withdrawal of Russian forces from Ukraine and calls for a cessation of hostilities.",
+    "target90": "W037",
+    "review_reference": "A/RES/ES-11/6 · 23.02.2023 · § 5",
+    "review_url": "https://documents.un.org/doc/undoc/gen/n23/063/07/pdf/n2306307.pdf",
+    "review_date": "2027-01-01",
+    "review_language": "en",
+    "review_availability": "opened",
+    "title": "A/RES/ES-11/6 · 23.02.2023 · § 5|A/RES/ES-11/6 · 23.02.2023 · § 5|A/RES/ES-11/6 · 23.02.2023 · § 5"
   },
   {
     "id": "S159",
@@ -3680,13 +3784,21 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "propaganda-12-19.html"
     ],
-    "collection": ""
+    "collection": "",
+    "note90": "100 держав проголосували за, 11 проти, 58 утрималися, 24 не голосували. Разом 193.|100 государств проголосовали за, 11 против, 58 воздержались, 24 не голосовали. Всего 193.|100 voted in favour, 11 against, 58 abstained and 24 did not vote. Total membership was 193.",
+    "target90": "W003",
+    "review_reference": "A/RES/68/262 · 27.03.2014",
+    "review_url": "https://digitallibrary.un.org/record/767565?ln=en",
+    "review_date": "2027-01-01",
+    "review_language": "en",
+    "review_availability": "indexed_only",
+    "title": "A/RES/68/262 · 27.03.2014|A/RES/68/262 · 27.03.2014|A/RES/68/262 · 27.03.2014"
   },
   {
     "id": "S161",
@@ -3695,15 +3807,23 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "academic/law-04-en.html",
       "academic/law-04-ru.html",
       "academic/law-04-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "note90": "Генасамблея вказала, що референдум 16 березня 2014 року не має юридичної сили й не може бути підставою для зміни статусу Криму та Севастополя. Пункт 6 закликає не визнавати такої зміни.|Генассамблея указала, что референдум 16 марта 2014 года не имеет юридической силы и не может служить основанием для изменения статуса Крыма и Севастополя. Пункт 6 призывает не признавать такое изменение.|The Assembly found that the 16 March 2014 referendum had no validity and could not justify a change in the status of Crimea or Sevastopol. Paragraph 6 calls for non-recognition of such a change.",
+    "target90": "W003",
+    "review_reference": "A/RES/68/262 · 27.03.2014 · §§ 5–6",
+    "review_url": "https://documents.un.org/doc/undoc/gen/n13/455/17/pdf/n1345517.pdf",
+    "review_date": "2027-01-01",
+    "review_language": "en",
+    "review_availability": "opened",
+    "title": "A/RES/68/262 · 27.03.2014 · §§ 5–6|A/RES/68/262 · 27.03.2014 · §§ 5–6|A/RES/68/262 · 27.03.2014 · §§ 5–6"
   },
   {
     "id": "S162",
@@ -3712,13 +3832,21 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "propaganda-12-19.html"
     ],
-    "collection": ""
+    "collection": "",
+    "note90": "Генасамблея вказала, що референдум 16 березня 2014 року не має юридичної сили й не може бути підставою для зміни статусу Криму та Севастополя. Пункт 6 закликає не визнавати такої зміни.|Генассамблея указала, что референдум 16 марта 2014 года не имеет юридической силы и не может служить основанием для изменения статуса Крыма и Севастополя. Пункт 6 призывает не признавать такое изменение.|The Assembly found that the 16 March 2014 referendum had no validity and could not justify a change in the status of Crimea or Sevastopol. Paragraph 6 calls for non-recognition of such a change.",
+    "target90": "W003",
+    "review_reference": "A/RES/68/262 · 27.03.2014 · §§ 5–6",
+    "review_url": "https://documents.un.org/doc/undoc/gen/n13/455/17/pdf/n1345517.pdf",
+    "review_date": "2027-01-01",
+    "review_language": "en",
+    "review_availability": "opened",
+    "title": "A/RES/68/262 · 27.03.2014 · §§ 5–6|A/RES/68/262 · 27.03.2014 · §§ 5–6|A/RES/68/262 · 27.03.2014 · §§ 5–6"
   },
   {
     "id": "S163",
@@ -3805,8 +3933,8 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "academic/history-08-en.html",
@@ -3816,7 +3944,15 @@
       "academic/history-10-ru.html",
       "academic/history-10-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "note90": "Генасамблея вказала, що референдум 16 березня 2014 року не має юридичної сили й не може бути підставою для зміни статусу Криму та Севастополя. Пункт 6 закликає не визнавати такої зміни.|Генассамблея указала, что референдум 16 марта 2014 года не имеет юридической силы и не может служить основанием для изменения статуса Крыма и Севастополя. Пункт 6 призывает не признавать такое изменение.|The Assembly found that the 16 March 2014 referendum had no validity and could not justify a change in the status of Crimea or Sevastopol. Paragraph 6 calls for non-recognition of such a change.",
+    "target90": "W003",
+    "review_reference": "A/RES/68/262 · 27.03.2014 · §§ 5–6",
+    "review_url": "https://documents.un.org/doc/undoc/gen/n13/455/17/pdf/n1345517.pdf",
+    "review_date": "2027-01-01",
+    "review_language": "en",
+    "review_availability": "opened",
+    "title": "A/RES/68/262 · 27.03.2014 · §§ 5–6|A/RES/68/262 · 27.03.2014 · §§ 5–6|A/RES/68/262 · 27.03.2014 · §§ 5–6"
   },
   {
     "id": "S167",
@@ -3825,8 +3961,8 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "academic/history-09-en.html",
@@ -3834,7 +3970,15 @@
       "academic/history-09-uk.html",
       "war-justification-v4.html"
     ],
-    "collection": ""
+    "collection": "",
+    "note90": "Пункт 2 засуджує агресію РФ проти України. Пункти 3 і 4 вимагають негайно припинити застосування сили та негайно, повністю й безумовно вивести війська.|Пункт 2 осуждает агрессию РФ против Украины. Пункты 3 и 4 требуют немедленно прекратить применение силы и немедленно, полностью и безоговорочно вывести войска.|Paragraph 2 deplores Russian aggression against Ukraine. Paragraphs 3 and 4 demand an immediate end to the use of force and immediate, complete and unconditional withdrawal of troops.",
+    "target90": "W023",
+    "review_reference": "A/RES/ES-11/1 · 02.03.2022 · §§ 2–4",
+    "review_url": "https://documents.un.org/doc/undoc/gen/n22/293/36/pdf/n2229336.pdf",
+    "review_date": "2027-01-01",
+    "review_language": "en",
+    "review_availability": "opened",
+    "title": "A/RES/ES-11/1 · 02.03.2022 · §§ 2–4|A/RES/ES-11/1 · 02.03.2022 · §§ 2–4|A/RES/ES-11/1 · 02.03.2022 · §§ 2–4"
   },
   {
     "id": "S168",
@@ -3843,15 +3987,23 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "academic/history-08-en.html",
       "academic/history-08-ru.html",
       "academic/history-08-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "note90": "У пункті 1 Рада Безпеки схвалила Комплекс заходів від 12 лютого 2015 року. Текст Комплексу вміщено в додатку I.|В пункте 1 Совет Безопасности одобрил Комплекс мер от 12 февраля 2015 года. Текст Комплекса помещён в приложении I.|In paragraph 1 the Security Council endorsed the Package of Measures of 12 February 2015. Annex I contains the text.",
+    "target90": "W007",
+    "review_reference": "S/RES/2202 (2015) · § 1",
+    "review_url": "https://digitallibrary.un.org/record/787968/files/S_RES_2202%282015%29-EN.pdf?ln=en",
+    "review_date": "2027-01-01",
+    "review_language": "en",
+    "review_availability": "indexed_only",
+    "title": "S/RES/2202 (2015) · § 1|S/RES/2202 (2015) · § 1|S/RES/2202 (2015) · § 1"
   },
   {
     "id": "S169",
@@ -3860,13 +4012,21 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "reconciliation-15.13.html"
     ],
-    "collection": ""
+    "collection": "",
+    "note90": "Декларація пов’язує культуру миру з повагою до життя та розвитком ненасильства через освіту, діалог і співпрацю.|Декларация связывает культуру мира с уважением к жизни и развитием ненасилия через образование, диалог и сотрудничество.|The Declaration links a culture of peace to respect for life and fostering non-violence through education, dialogue and cooperation.",
+    "target90": "R10",
+    "review_reference": "A/RES/53/243 A · 13.09.1999 · Art. 1(a)",
+    "review_url": "https://documents.un.org/doc/undoc/gen/n99/774/43/pdf/n9977443.pdf",
+    "review_date": "2027-01-01",
+    "review_language": "en",
+    "review_availability": "opened",
+    "title": "A/RES/53/243 A · 13.09.1999 · Art. 1(a)|A/RES/53/243 A · 13.09.1999 · Art. 1(a)|A/RES/53/243 A · 13.09.1999 · Art. 1(a)"
   },
   {
     "id": "S170",
@@ -3875,15 +4035,23 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "reconciliation-15.17.html",
       "reconciliation-15.19.html",
       "reconciliation-15.20.html"
     ],
-    "collection": ""
+    "collection": "",
+    "note90": "Пункт 2 засуджує агресію РФ проти України. Пункти 3 і 4 вимагають негайно припинити застосування сили та негайно, повністю й безумовно вивести війська.|Пункт 2 осуждает агрессию РФ против Украины. Пункты 3 и 4 требуют немедленно прекратить применение силы и немедленно, полностью и безоговорочно вывести войска.|Paragraph 2 deplores Russian aggression against Ukraine. Paragraphs 3 and 4 demand an immediate end to the use of force and immediate, complete and unconditional withdrawal of troops.",
+    "target90": "W023",
+    "review_reference": "A/RES/ES-11/1 · 02.03.2022 · §§ 2–4",
+    "review_url": "https://documents.un.org/doc/undoc/gen/n22/293/36/pdf/n2229336.pdf",
+    "review_date": "2027-01-01",
+    "review_language": "en",
+    "review_availability": "opened",
+    "title": "A/RES/ES-11/1 · 02.03.2022 · §§ 2–4|A/RES/ES-11/1 · 02.03.2022 · §§ 2–4|A/RES/ES-11/1 · 02.03.2022 · §§ 2–4"
   },
   {
     "id": "S171",
@@ -8673,15 +8841,23 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "academic/law-01-en.html",
       "academic/law-01-ru.html",
       "academic/law-01-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "note90": "Генеральна Асамблея може обговорювати питання в межах Статуту та, з урахуванням статті 12, надавати рекомендації членам ООН і Раді Безпеки.|Генеральная Ассамблея может обсуждать вопросы в рамках Устава и с учётом статьи 12 давать рекомендации членам ООН и Совету Безопасности.|The General Assembly may discuss matters within the Charter and, subject to Article 12, make recommendations to UN members and the Security Council.",
+    "target90": "S116",
+    "review_reference": "UN Charter · Art. 10",
+    "review_url": "https://legal.un.org/repertory/art10.shtml",
+    "review_date": "2027-01-01",
+    "review_language": "en",
+    "review_availability": "opened",
+    "title": "Статут ООН · ст. 10|Устав ООН · ст. 10|UN Charter · Art. 10"
   },
   {
     "id": "S375",
@@ -8690,15 +8866,23 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "academic/law-01-en.html",
       "academic/law-01-ru.html",
       "academic/law-01-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "note90": "Члени ООН мають вирішувати міжнародні спори мирними засобами. Окремо пункт 4 вимагає утримуватися в міжнародних відносинах від погрози силою або її застосування проти територіальної цілісності чи політичної незалежності держав або в інший спосіб, несумісний із цілями ООН.|Члены ООН должны разрешать международные споры мирными средствами. Отдельно пункт 4 требует воздерживаться в международных отношениях от угрозы силой или её применения против территориальной целостности или политической независимости государств либо иным образом, несовместимым с целями ООН.|UN members must settle international disputes peacefully. Paragraph 4 separately addresses the prohibition of threats or use of force in international relations against a state’s territorial integrity or political independence or otherwise contrary to UN purposes.",
+    "target90": "S116",
+    "review_reference": "UN Charter · Art. 2(3–4)",
+    "review_url": "https://legal.un.org/repertory/art2.shtml",
+    "review_date": "2027-01-01",
+    "review_language": "en",
+    "review_availability": "opened",
+    "title": "Статут ООН · ст. 2(3–4)|Устав ООН · ст. 2(3–4)|UN Charter · Art. 2(3–4)"
   },
   {
     "id": "S376",
@@ -8707,15 +8891,23 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "academic/law-04-en.html",
       "academic/law-04-ru.html",
       "academic/law-04-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "note90": "Члени ООН погодилися приймати й виконувати рішення Ради Безпеки відповідно до Статуту. У конкретному документі знайдіть формулювання рішення.|Члены ООН согласились принимать и выполнять решения Совета Безопасности согласно Уставу. Найдите формулировку решения в конкретном документе.|Members agree to accept and carry out Security Council decisions under the Charter. Identify the wording of the decision in the document concerned.",
+    "target90": "S116",
+    "review_reference": "UN Charter · Art. 25",
+    "review_url": "https://legal.un.org/repertory/art25.shtml",
+    "review_date": "2027-01-01",
+    "review_language": "en",
+    "review_availability": "opened",
+    "title": "Статут ООН · ст. 25|Устав ООН · ст. 25|UN Charter · Art. 25"
   },
   {
     "id": "S377",
@@ -8724,15 +8916,23 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "academic/law-01-en.html",
       "academic/law-01-ru.html",
       "academic/law-01-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "note90": "Стаття стосується повноважень Ради Безпеки, якщо вона вважає заходи статті 41 недостатніми або вони вже виявилися недостатніми.|Статья касается полномочий Совета Безопасности, если он считает меры статьи 41 недостаточными или они уже оказались недостаточными.|Article 42 concerns Security Council powers when the Council considers Article 41 measures inadequate or they have proved inadequate.",
+    "target90": "S116",
+    "review_reference": "UN Charter · Art. 42",
+    "review_url": "https://legal.un.org/repertory/art42.shtml",
+    "review_date": "2027-01-01",
+    "review_language": "en",
+    "review_availability": "opened",
+    "title": "Статут ООН · ст. 42|Устав ООН · ст. 42|UN Charter · Art. 42"
   },
   {
     "id": "S378",
@@ -8741,15 +8941,23 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "academic/law-01-en.html",
       "academic/law-01-ru.html",
       "academic/law-01-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "note90": "Стаття визнає право на індивідуальну або колективну самооборону в разі збройного нападу на члена ООН. Про вжиті заходи слід негайно повідомити Раду Безпеки.|Статья признаёт право на индивидуальную или коллективную самооборону при вооружённом нападении на члена ООН. О принятых мерах необходимо немедленно сообщить Совету Безопасности.|Article 51 recognises individual or collective self-defence if a UN member suffers an armed attack. Measures taken must be reported immediately to the Security Council.",
+    "target90": "S116",
+    "review_reference": "UN Charter · Art. 51",
+    "review_url": "https://legal.un.org/repertory/art51.shtml",
+    "review_date": "2027-01-01",
+    "review_language": "en",
+    "review_availability": "opened",
+    "title": "Статут ООН · ст. 51|Устав ООН · ст. 51|UN Charter · Art. 51"
   },
   {
     "id": "S379",
@@ -8790,15 +8998,23 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "academic/history-08-en.html",
       "academic/history-08-ru.html",
       "academic/history-08-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "note90": "Заклик про невизнання адресовано всім державам, міжнародним організаціям і спеціалізованим установам. Перевірте перелік адресатів у пункті 6.|Призыв о непризнании адресован всем государствам, международным организациям и специализированным учреждениям. Сверьте список адресатов в пункте 6.|Paragraph 6 addresses all states, international organisations and specialised agencies. Check the recipients of the call for non-recognition.",
+    "target90": "W003",
+    "review_reference": "A/RES/68/262 · § 6",
+    "review_url": "https://documents.un.org/doc/undoc/gen/n13/455/17/pdf/n1345517.pdf",
+    "review_date": "2027-01-01",
+    "review_language": "en",
+    "review_availability": "opened",
+    "title": "A/RES/68/262 · § 6|A/RES/68/262 · § 6|A/RES/68/262 · § 6"
   },
   {
     "id": "S382",
@@ -8893,15 +9109,23 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "academic/history-08-en.html",
       "academic/history-08-ru.html",
       "academic/history-08-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "note90": "Додаток розрізняє припинення вогню з 15 лютого, відведення важкого озброєння та перевірку виконання. Сам текст не засвідчує фактичного виконання.|Приложение различает прекращение огня с 15 февраля, отвод тяжёлых вооружений и проверку исполнения. Сам текст не подтверждает исполнения.|The annex distinguishes the ceasefire from 15 February, withdrawal of heavy weapons and verification. The text alone cannot establish compliance.",
+    "target90": "W007",
+    "review_reference": "S/RES/2202 (2015) · Annex I · §§ 1–3",
+    "review_url": "https://digitallibrary.un.org/record/787968/files/S_RES_2202%282015%29-EN.pdf?ln=en",
+    "review_date": "2027-01-01",
+    "review_language": "en",
+    "review_availability": "indexed_only",
+    "title": "S/RES/2202 (2015) · Annex I · §§ 1–3|S/RES/2202 (2015) · Annex I · §§ 1–3|S/RES/2202 (2015) · Annex I · §§ 1–3"
   },
   {
     "id": "S388",
@@ -10904,15 +11128,23 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "document-library.html",
       "propaganda-12-09.html",
       "sources-11.html"
     ],
-    "collection": ""
+    "collection": "",
+    "note90": "Члени ООН мають вирішувати міжнародні спори мирними засобами. Окремо пункт 4 вимагає утримуватися в міжнародних відносинах від погрози силою або її застосування проти територіальної цілісності чи політичної незалежності держав або в інший спосіб, несумісний із цілями ООН.|Члены ООН должны разрешать международные споры мирными средствами. Отдельно пункт 4 требует воздерживаться в международных отношениях от угрозы силой или её применения против территориальной целостности или политической независимости государств либо иным образом, несовместимым с целями ООН.|UN members must settle international disputes peacefully. Paragraph 4 separately addresses the prohibition of threats or use of force in international relations against a state’s territorial integrity or political independence or otherwise contrary to UN purposes.",
+    "target90": "S116",
+    "review_reference": "UN Charter · Art. 2(3–4)",
+    "review_url": "https://legal.un.org/repertory/art2.shtml",
+    "review_date": "2027-01-01",
+    "review_language": "en",
+    "review_availability": "opened",
+    "title": "Статут ООН · ст. 2(3–4)|Устав ООН · ст. 2(3–4)|UN Charter · Art. 2(3–4)"
   },
   {
     "id": "S489",
@@ -10921,8 +11153,8 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "academic/identity-01-en.html",
@@ -10934,7 +11166,15 @@
       "reconciliation-15.20.html",
       "sources-11.html"
     ],
-    "collection": ""
+    "collection": "",
+    "note90": "Члени ООН мають вирішувати міжнародні спори мирними засобами. Окремо пункт 4 вимагає утримуватися в міжнародних відносинах від погрози силою або її застосування проти територіальної цілісності чи політичної незалежності держав або в інший спосіб, несумісний із цілями ООН.|Члены ООН должны разрешать международные споры мирными средствами. Отдельно пункт 4 требует воздерживаться в международных отношениях от угрозы силой или её применения против территориальной целостности или политической независимости государств либо иным образом, несовместимым с целями ООН.|UN members must settle international disputes peacefully. Paragraph 4 separately addresses the prohibition of threats or use of force in international relations against a state’s territorial integrity or political independence or otherwise contrary to UN purposes.",
+    "target90": "S116",
+    "review_reference": "UN Charter · Art. 2(3–4)",
+    "review_url": "https://legal.un.org/repertory/art2.shtml",
+    "review_date": "2027-01-01",
+    "review_language": "en",
+    "review_availability": "opened",
+    "title": "Статут ООН · ст. 2(3–4)|Устав ООН · ст. 2(3–4)|UN Charter · Art. 2(3–4)"
   },
   {
     "id": "S490",
@@ -10943,15 +11183,23 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "academic/law-04-en.html",
       "academic/law-04-ru.html",
       "academic/law-04-uk.html"
     ],
-    "collection": ""
+    "collection": "",
+    "note90": "Генеральна Асамблея може обговорювати питання в межах Статуту та, з урахуванням статті 12, надавати рекомендації членам ООН і Раді Безпеки.|Генеральная Ассамблея может обсуждать вопросы в рамках Устава и с учётом статьи 12 давать рекомендации членам ООН и Совету Безопасности.|The General Assembly may discuss matters within the Charter and, subject to Article 12, make recommendations to UN members and the Security Council.",
+    "target90": "S116",
+    "review_reference": "UN Charter · Art. 10",
+    "review_url": "https://legal.un.org/repertory/art10.shtml",
+    "review_date": "2027-01-01",
+    "review_language": "en",
+    "review_availability": "opened",
+    "title": "Статут ООН · ст. 10|Устав ООН · ст. 10|UN Charter · Art. 10"
   },
   {
     "id": "S491",
@@ -11753,8 +12001,8 @@
     "type": "legal",
     "classification_basis": "Official document or catalogue",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "files": [
       "atlas-documents-134.html",
       "document-library.html",
@@ -11763,7 +12011,15 @@
       "war-documentary-atlas.html"
     ],
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "note90": "Генасамблея закликає Російську Федерацію забезпечити міжнародним правозахисним місіям безперешкодний доступ до Криму.|Генассамблея призывает Российскую Федерацию обеспечить международным правозащитным миссиям беспрепятственный доступ в Крым.|The Assembly urges the Russian Federation to allow international human rights monitoring missions unhindered access to Crimea.",
+    "target90": "W009",
+    "review_reference": "A/RES/71/205 · 19.12.2016 · § 4",
+    "review_url": "https://documents.un.org/doc/undoc/gen/n16/455/74/pdf/n1645574.pdf",
+    "review_date": "2027-01-01",
+    "review_language": "en",
+    "review_availability": "opened",
+    "title": "A/RES/71/205 · 19.12.2016 · § 4|A/RES/71/205 · 19.12.2016 · § 4|A/RES/71/205 · 19.12.2016 · § 4"
   },
   {
     "id": "S534",
@@ -11807,8 +12063,8 @@
     "type": "legal",
     "classification_basis": "Official document or catalogue",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "files": [
       "atlas-documents-134.html",
       "document-library.html",
@@ -11817,7 +12073,15 @@
       "war-documentary-atlas.html"
     ],
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "note90": "Пункт 2 засуджує незаконне запровадження російських законів та юрисдикції в окупованому Криму.|Пункт 2 осуждает незаконное введение российских законов и юрисдикции в оккупированном Крыму.|Paragraph 2 condemns the unlawful imposition of Russian laws and jurisdiction in occupied Crimea.",
+    "target90": "W010",
+    "review_reference": "A/RES/72/190 · 19.12.2017 · § 2",
+    "review_url": "https://documents.un.org/doc/undoc/gen/n17/462/64/pdf/n1746264.pdf",
+    "review_date": "2027-01-01",
+    "review_language": "en",
+    "review_availability": "opened",
+    "title": "A/RES/72/190 · 19.12.2017 · § 2|A/RES/72/190 · 19.12.2017 · § 2|A/RES/72/190 · 19.12.2017 · § 2"
   },
   {
     "id": "S536",
@@ -11861,8 +12125,8 @@
     "type": "legal",
     "classification_basis": "Official document or catalogue",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "files": [
       "atlas-documents-134.html",
       "document-library.html",
@@ -11871,7 +12135,15 @@
       "war-documentary-atlas.html"
     ],
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "note90": "Застосування сили проти трьох українських військових суден датоване 25 листопада 2018 року. Резолюцію ухвалено 17 грудня.|Применение силы против трёх украинских военных судов датировано 25 ноября 2018 года. Резолюцию приняли 17 декабря.|The text dates the use of force against three Ukrainian naval vessels to 25 November 2018. The Assembly adopted the resolution on 17 December.",
+    "target90": "W013",
+    "review_reference": "A/RES/73/194 · 17.12.2018",
+    "review_url": "https://documents.un.org/doc/undoc/gen/n18/451/02/pdf/n1845102.pdf",
+    "review_date": "2027-01-01",
+    "review_language": "en",
+    "review_availability": "opened",
+    "title": "A/RES/73/194 · 17.12.2018|A/RES/73/194 · 17.12.2018|A/RES/73/194 · 17.12.2018"
   },
   {
     "id": "S538",
@@ -11915,8 +12187,8 @@
     "type": "legal",
     "classification_basis": "Official document or catalogue",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "files": [
       "atlas-documents-134.html",
       "document-library.html",
@@ -11925,7 +12197,15 @@
       "war-documentary-atlas.html"
     ],
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "note90": "У преамбулі є посилання на резолюцію 73/194 від 17 грудня 2018 року. Саму резолюцію 74/17 ухвалено 9 грудня 2019 року.|Преамбула ссылается на резолюцию 73/194 от 17 декабря 2018 года. Резолюцию 74/17 приняли 9 декабря 2019 года.|The preamble recalls resolution 73/194 of 17 December 2018. The Assembly adopted resolution 74/17 on 9 December 2019.",
+    "target90": "W015",
+    "review_reference": "A/RES/74/17 · 09.12.2019",
+    "review_url": "https://documents.un.org/doc/undoc/gen/n19/400/94/pdf/n1940094.pdf",
+    "review_date": "2027-01-01",
+    "review_language": "en",
+    "review_availability": "opened",
+    "title": "A/RES/74/17 · 09.12.2019|A/RES/74/17 · 09.12.2019|A/RES/74/17 · 09.12.2019"
   },
   {
     "id": "S540",
@@ -11969,8 +12249,8 @@
     "type": "legal",
     "classification_basis": "Official document or catalogue",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "files": [
       "atlas-documents-134.html",
       "document-library.html",
@@ -11979,7 +12259,15 @@
       "war-documentary-atlas.html"
     ],
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "note90": "Дата ухвалення в заголовку — 16 грудня. Дата розповсюдження у верхній частині першої сторінки — 28 грудня 2020 року.|Дата принятия в заголовке — 16 декабря. Дата распространения вверху первой страницы — 28 декабря 2020 года.|The heading gives 16 December as the adoption date. The distribution date at the top of the first page is 28 December 2020.",
+    "target90": "W017",
+    "review_reference": "A/RES/75/192 · 16.12.2020",
+    "review_url": "https://documents.un.org/doc/undoc/gen/n20/373/94/pdf/n2037394.pdf",
+    "review_date": "2027-01-01",
+    "review_language": "en",
+    "review_availability": "opened",
+    "title": "A/RES/75/192 · 16.12.2020|A/RES/75/192 · 16.12.2020|A/RES/75/192 · 16.12.2020"
   },
   {
     "id": "S542",
@@ -12023,8 +12311,8 @@
     "type": "legal",
     "classification_basis": "Official document or catalogue",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "files": [
       "atlas-documents-134.html",
       "document-library.html",
@@ -12033,7 +12321,15 @@
       "war-documentary-atlas.html"
     ],
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "note90": "У документі згадано звільнення утримуваних осіб 29 грудня 2019 та 16 квітня 2020 року й окремо заклик до РФ звільнити незаконно утримуваних громадян України.|В документе упомянуто освобождение удерживаемых лиц 29 декабря 2019 и 16 апреля 2020 года и отдельно призыв к РФ освободить незаконно удерживаемых граждан Украины.|The text recalls releases on 29 December 2019 and 16 April 2020 and separately calls on Russia to release unlawfully held Ukrainian citizens.",
+    "target90": "W018",
+    "review_reference": "A/RES/76/179 · 16.12.2021",
+    "review_url": "https://documents.un.org/doc/undoc/gen/n21/404/00/pdf/n2140400.pdf",
+    "review_date": "2027-01-01",
+    "review_language": "en",
+    "review_availability": "opened",
+    "title": "A/RES/76/179 · 16.12.2021|A/RES/76/179 · 16.12.2021|A/RES/76/179 · 16.12.2021"
   },
   {
     "id": "S544",
@@ -12042,8 +12338,8 @@
     "type": "legal",
     "classification_basis": "Official document or catalogue",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "files": [
       "atlas-documents-134.html",
       "document-library.html",
@@ -12052,7 +12348,15 @@
       "war-documentary-atlas.html"
     ],
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "note90": "Генасамблея рекомендувала державам-членам спільно з Україною створити міжнародний реєстр збитків. Пункт 4 не встановлює розміру індивідуальної компенсації.|Генассамблея рекомендовала государствам-членам совместно с Украиной создать международный реестр ущерба. Пункт 4 не определяет индивидуальные выплаты.|The Assembly recommended that member states establish an international register of damage with Ukraine. Paragraph 4 sets no individual compensation amounts.",
+    "target90": "W034",
+    "review_reference": "A/RES/ES-11/5 · 14.11.2022 · § 4",
+    "review_url": "https://documents.un.org/doc/undoc/gen/n22/693/55/pdf/n2269355.pdf",
+    "review_date": "2027-01-01",
+    "review_language": "en",
+    "review_availability": "opened",
+    "title": "A/RES/ES-11/5 · 14.11.2022 · § 4|A/RES/ES-11/5 · 14.11.2022 · § 4|A/RES/ES-11/5 · 14.11.2022 · § 4"
   },
   {
     "id": "S545",
@@ -12144,8 +12448,8 @@
     "type": "legal",
     "classification_basis": "Official document or catalogue",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "files": [
       "atlas-documents-134.html",
       "document-library.html",
@@ -12154,7 +12458,15 @@
       "war-documentary-atlas.html"
     ],
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "note90": "Пункт 1 закликає до негайного, повного й безумовного припинення вогню між РФ та Україною. Пункт 2 стосується всеосяжного, справедливого й тривалого миру.|Пункт 1 призывает к немедленному, полному и безоговорочному прекращению огня между РФ и Украиной. Пункт 2 касается всеобъемлющего, справедливого и прочного мира.|Paragraph 1 calls for an immediate, full and unconditional ceasefire between Russia and Ukraine. Paragraph 2 concerns a comprehensive, just and lasting peace.",
+    "target90": "W070",
+    "review_reference": "A/RES/ES-11/10 · 24.02.2026 · §§ 1–2",
+    "review_url": "https://documents.un.org/doc/undoc/gen/n26/036/57/pdf/n2603657.pdf",
+    "review_date": "2027-01-01",
+    "review_language": "en",
+    "review_availability": "opened",
+    "title": "A/RES/ES-11/10 · 24.02.2026 · §§ 1–2|A/RES/ES-11/10 · 24.02.2026 · §§ 1–2|A/RES/ES-11/10 · 24.02.2026 · §§ 1–2"
   },
   {
     "id": "S548",
