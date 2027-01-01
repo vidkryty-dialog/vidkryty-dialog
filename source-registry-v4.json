@@ -1405,11 +1405,11 @@
     "files": [
       "reconciliation-15.18.html"
     ],
-    "status": "not_checked_this_pass",
+    "status": "reviewed_2027-01-01",
     "type": "academic",
     "classification_basis": "URL pattern and local context; provisional",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
+    "claim_verification": "selected_finding_only",
     "bibliography": {
       "title": "Communicative and Cultural Memory",
       "authors": [
@@ -1427,7 +1427,16 @@
     "collection": "",
     "topics": [
       "peace"
-    ]
+    ],
+    "note96": "У виданні A Companion to Cultural Memory Studies (2010) розділ Яна Ассмана займає сторінки 109–118. У вправі простежте шлях від родинної розмови до музейного запису.|В издании A Companion to Cultural Memory Studies (2010) глава Яна Ассмана занимает страницы 109–118. Проследите путь от семейного разговора до музейной записи.|Jan Assmann’s chapter appears on pages 109–118 of A Companion to Cultural Memory Studies (2010). Trace the path from a family conversation to a museum record.",
+    "target96": "reconciliation-15.18.html",
+    "section96": "2",
+    "review_date": "2027-01-01",
+    "review_reference": "Jan Assmann (2010) · Communicative and Cultural Memory · A Companion to Cultural Memory Studies · 109–118",
+    "review_url": "https://doi.org/10.1515/9783110207262.2.109",
+    "review_language": "en",
+    "review_availability": "indexed_only",
+    "title": "Jan Assmann (2010) · Communicative and Cultural Memory · A Companion to Cultural Memory Studies · 109–118|Jan Assmann (2010) · Communicative and Cultural Memory · A Companion to Cultural Memory Studies · 109–118|Jan Assmann (2010) · Communicative and Cultural Memory · A Companion to Cultural Memory Studies · 109–118"
   },
   {
     "id": "S045",
@@ -4471,8 +4480,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "reconciliation-15.11.html"
@@ -4480,7 +4489,16 @@
     "collection": "",
     "topics": [
       "peace"
-    ]
+    ],
+    "note96": "Огляд розрізняє рішення про подальшу поведінку та зміну почуттів. Рішення утриматися від помсти сумісне з гнівом і з відмовою від спілкування.|Обзор различает решение о дальнейшем поведении и изменение чувств. Решение воздержаться от мести совместимо с гневом и отказом от общения.|The review distinguishes a decision about behaviour from emotional change. Deciding against revenge can coexist with anger and declining contact.",
+    "target96": "reconciliation-15.11.html",
+    "section96": "3",
+    "review_date": "2027-01-01",
+    "review_reference": "Worthington et al. (2007) · Forgiveness, health, and well-being",
+    "review_url": "https://pubmed.ncbi.nlm.nih.gov/17453329/",
+    "review_language": "en",
+    "review_availability": "opened",
+    "title": "Worthington et al. (2007) · Forgiveness, health, and well-being|Worthington et al. (2007) · Forgiveness, health, and well-being|Worthington et al. (2007) · Forgiveness, health, and well-being"
   },
   {
     "id": "S181",
@@ -4716,8 +4734,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "reconciliation-15.14.html"
@@ -4725,7 +4743,16 @@
     "collection": "",
     "topics": [
       "peace"
-    ]
+    ],
+    "note96": "У чотирьох експериментах вивчали, як уявлення ідеального майбутнього впливало на енергійність. За цими дослідами не можна оцінити шанси конкретної мирної угоди.|В четырёх экспериментах изучали влияние представлений об идеальном будущем на энергичность. Эти опыты не позволяют оценить шансы конкретного мирного соглашения.|Four experiments examined how idealised fantasies affected energy. They cannot estimate the prospects of a specific peace agreement.",
+    "target96": "reconciliation-15.14.html",
+    "section96": "6",
+    "review_date": "2027-01-01",
+    "review_reference": "Kappes & Oettingen (2011) · Positive Fantasies About Idealized Futures Sap Energy",
+    "review_url": "https://doi.org/10.1016/j.jesp.2011.02.003",
+    "review_language": "en",
+    "review_availability": "indexed_only",
+    "title": "Kappes & Oettingen (2011) · Positive Fantasies About Idealized Futures Sap Energy|Kappes & Oettingen (2011) · Positive Fantasies About Idealized Futures Sap Energy|Kappes & Oettingen (2011) · Positive Fantasies About Idealized Futures Sap Energy"
   },
   {
     "id": "S190",
@@ -4816,8 +4843,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "reconciliation-15.16.html"
@@ -4825,7 +4852,16 @@
     "collection": "",
     "topics": [
       "peace"
-    ]
+    ],
+    "note96": "Вокер аналізує моральні відносини після заподіяння шкоди. У музейному прикладі варто окремо перевірити, хто визнав порушення і хто фактично повернув фотографії.|Уокер анализирует моральные отношения после причинения вреда. В примере с музеем отдельно проверьте, кто признал нарушение и кто действительно вернул фотографии.|Walker examines moral relations after wrongdoing. In the museum example, check separately who acknowledged the breach and who returned the photographs.",
+    "target96": "reconciliation-15.16.html",
+    "section96": "2",
+    "review_date": "2027-01-01",
+    "review_reference": "Walker (2006) · Moral Repair: Reconstructing Moral Relations after Wrongdoing",
+    "review_url": "https://doi.org/10.1017/CBO9780511618024",
+    "review_language": "en",
+    "review_availability": "indexed_only",
+    "title": "Walker (2006) · Moral Repair: Reconstructing Moral Relations after Wrongdoing|Walker (2006) · Moral Repair: Reconstructing Moral Relations after Wrongdoing|Walker (2006) · Moral Repair: Reconstructing Moral Relations after Wrongdoing"
   },
   {
     "id": "S194",
@@ -4917,8 +4953,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "reconciliation-15.13.html"
@@ -4926,7 +4962,16 @@
     "collection": "",
     "topics": [
       "peace"
-    ]
+    ],
+    "note96": "Фортна досліджувала тривалість миру та умови угод, зокрема гарантії й комісії з розгляду спорів. Тривалість не вимірює справедливості угоди.|Фортна изучала продолжительность мира и условия соглашений, включая гарантии и комиссии по спорам. Продолжительность не измеряет справедливость соглашения.|Fortna examined peace duration and provisions such as guarantees and dispute commissions. Duration cannot measure the fairness of an agreement.",
+    "target96": "reconciliation-15.13.html",
+    "section96": "4",
+    "review_date": "2027-01-01",
+    "review_reference": "Fortna (2003) · Scraps of Paper? Agreements and the Durability of Peace",
+    "review_url": "https://doi.org/10.1017/S0020818303572046",
+    "review_language": "en",
+    "review_availability": "indexed_only",
+    "title": "Fortna (2003) · Scraps of Paper? Agreements and the Durability of Peace|Fortna (2003) · Scraps of Paper? Agreements and the Durability of Peace|Fortna (2003) · Scraps of Paper? Agreements and the Durability of Peace"
   },
   {
     "id": "S198",
@@ -4996,8 +5041,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "reconciliation-15.14.html"
@@ -5005,7 +5050,16 @@
     "collection": "",
     "topics": [
       "peace"
-    ]
+    ],
+    "note96": "Можливі образи себе можуть спрямовувати поведінку й впливати на теперішню самооцінку. Уявлений образ ще не дає прогнозу результату.|Возможные образы себя могут направлять поведение и влиять на текущую самооценку. Воображаемый образ ещё не даёт прогноза результата.|Possible selves may guide behaviour and shape present self-evaluation. Imagining an outcome does not establish its probability.",
+    "target96": "reconciliation-15.14.html",
+    "section96": "2",
+    "review_date": "2027-01-01",
+    "review_reference": "Markus & Nurius (1986) · Possible Selves",
+    "review_url": "https://doi.org/10.1037/0003-066X.41.9.954",
+    "review_language": "en",
+    "review_availability": "indexed_only",
+    "title": "Markus & Nurius (1986) · Possible Selves|Markus & Nurius (1986) · Possible Selves|Markus & Nurius (1986) · Possible Selves"
   },
   {
     "id": "S201",
@@ -5209,8 +5263,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "reconciliation-15.14.html"
@@ -5218,7 +5272,16 @@
     "collection": "",
     "topics": [
       "peace"
-    ]
+    ],
+    "note96": "У моделі Снайдера надія охоплює рішучість досягти мети та вміння намітити шляхи до неї. Окремо перевірте, чи доступні потрібні ресурси.|В модели Снайдера надежда включает решимость достичь цели и умение наметить пути к ней. Отдельно проверьте доступность ресурсов.|Snyder’s model includes determination to pursue a goal and planning routes towards it. Check resource availability separately.",
+    "target96": "reconciliation-15.14.html",
+    "section96": "5",
+    "review_date": "2027-01-01",
+    "review_reference": "Snyder et al. (1991) · The Will and the Ways: Development and Validation of an Individual-Differences Measure of Hope",
+    "review_url": "https://pubmed.ncbi.nlm.nih.gov/2037968/",
+    "review_language": "en",
+    "review_availability": "opened",
+    "title": "Snyder et al. (1991) · The Will and the Ways: Development and Validation of an Individual-Differences Measure of Hope|Snyder et al. (1991) · The Will and the Ways: Development and Validation of an Individual-Differences Measure of Hope|Snyder et al. (1991) · The Will and the Ways: Development and Validation of an Individual-Differences Measure of Hope"
   },
   {
     "id": "S209",
@@ -5283,8 +5346,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "reconciliation-15.11.html"
@@ -5292,7 +5355,16 @@
     "collection": "",
     "topics": [
       "peace"
-    ]
+    ],
+    "note96": "Дослідники використовували самооцінку бажання помститися й уникати контакту. За відсутністю відповіді на лист неможливо відновити відповіді людини на таку анкету.|Исследователи использовали самооценку желания отомстить и избегать контакта. Молчание в ответ на письмо не позволяет восстановить ответы человека на анкету.|The research used self-reports of revenge and avoidance motives. Silence after receiving a letter cannot supply a person’s answers to those questions.",
+    "target96": "reconciliation-15.11.html",
+    "section96": "4",
+    "review_date": "2027-01-01",
+    "review_reference": "McCullough et al. (1998) · Interpersonal forgiving in close relationships II",
+    "review_url": "https://doi.org/10.1037/0022-3514.75.6.1586",
+    "review_language": "en",
+    "review_availability": "indexed_only",
+    "title": "McCullough et al. (1998) · Interpersonal forgiving in close relationships II|McCullough et al. (1998) · Interpersonal forgiving in close relationships II|McCullough et al. (1998) · Interpersonal forgiving in close relationships II"
   },
   {
     "id": "S212",
@@ -6017,8 +6089,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "reconciliation-15.14.html"
@@ -6026,7 +6098,16 @@
     "collection": "",
     "topics": [
       "peace"
-    ]
+    ],
+    "note96": "У дослідженнях за участю 691 людини зі США оцінки особистого майбутнього й майбутнього країни різнилися за емоційним забарвленням. Перенесення висновку на інші країни потребує перевірки.|В исследованиях с участием 691 человека из США представления о личном будущем и будущем страны различались по эмоциональной окраске. Для других стран вывод требует проверки.|In studies with 691 US-based participants, personal and national futures differed in emotional valence. Generalisation to other countries requires testing.",
+    "target96": "reconciliation-15.14.html",
+    "section96": "4",
+    "review_date": "2027-01-01",
+    "review_reference": "Shrikanth et al. (2018) · Staying Positive in a Dystopian Future: A Novel Dissociation Between Personal and Collective Cognition",
+    "review_url": "https://doi.org/10.1037/xge0000421",
+    "review_language": "en",
+    "review_availability": "indexed_only",
+    "title": "Shrikanth et al. (2018) · Staying Positive in a Dystopian Future: A Novel Dissociation Between Personal and Collective Cognition|Shrikanth et al. (2018) · Staying Positive in a Dystopian Future: A Novel Dissociation Between Personal and Collective Cognition|Shrikanth et al. (2018) · Staying Positive in a Dystopian Future: A Novel Dissociation Between Personal and Collective Cognition"
   },
   {
     "id": "S238",
@@ -6066,8 +6147,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "reconciliation-15.14.html"
@@ -6075,7 +6156,16 @@
     "collection": "",
     "topics": [
       "peace"
-    ]
+    ],
+    "note96": "Огляд описує частковий збіг нейронних систем, залучених до спогадів та уявлення майбутнього. Яскравість уявної сцени не є мірою точності прогнозу.|Обзор описывает частичное совпадение нейронных систем воспоминания и представления будущего. Яркость воображаемой сцены не измеряет точность прогноза.|The review describes overlap in neural systems involved in remembering and imagining future events. Vividness cannot measure forecast accuracy.",
+    "target96": "reconciliation-15.14.html",
+    "section96": "3",
+    "review_date": "2027-01-01",
+    "review_reference": "Schacter, Addis & Buckner (2007) · Remembering the Past to Imagine the Future: The Prospective Brain",
+    "review_url": "https://pubmed.ncbi.nlm.nih.gov/17700624/",
+    "review_language": "en",
+    "review_availability": "opened",
+    "title": "Schacter, Addis & Buckner (2007) · Remembering the Past to Imagine the Future: The Prospective Brain|Schacter, Addis & Buckner (2007) · Remembering the Past to Imagine the Future: The Prospective Brain|Schacter, Addis & Buckner (2007) · Remembering the Past to Imagine the Future: The Prospective Brain"
   },
   {
     "id": "S240",
@@ -6327,8 +6417,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "reconciliation-15.10.html"
@@ -6336,7 +6426,16 @@
     "collection": "",
     "topics": [
       "peace"
-    ]
+    ],
+    "note96": "Герман описує відновлення безпеки, розповідь про пережите й відновлення зв’язків. Ця модель не визначає строків і не вимагає публічного свідчення.|Герман описывает восстановление безопасности, рассказ о пережитом и восстановление связей. Эта модель не задаёт сроков и не требует публичных свидетельств.|Herman describes establishing safety, telling one’s story and reconnecting. This framework sets no timetable or requirement to testify publicly.",
+    "target96": "reconciliation-15.10.html",
+    "section96": "5",
+    "review_date": "2027-01-01",
+    "review_reference": "Herman · Recovery from Psychological Trauma",
+    "review_url": "https://doi.org/10.1046/j.1440-1819.1998.0520s5S145.x",
+    "review_language": "en",
+    "review_availability": "indexed_only",
+    "title": "Herman · Recovery from Psychological Trauma|Herman · Recovery from Psychological Trauma|Herman · Recovery from Psychological Trauma"
   },
   {
     "id": "S249",
@@ -6866,8 +6965,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "reconciliation-15.19.html"
@@ -6875,7 +6974,16 @@
     "collection": "",
     "topics": [
       "peace"
-    ]
+    ],
+    "note96": "Валленстін пропонує оцінювати гідність, безпеку й передбачуваність. Запитання в таблиці заняття показують, як можна застосувати ці критерії до звіту громади.|Валленстин предлагает оценивать достоинство, безопасность и предсказуемость. Вопросы в таблице показывают применение этих критериев к отчёту общины.|Wallensteen proposes dignity, safety and predictability as criteria. The lesson illustrates how to apply them to a community report.",
+    "target96": "reconciliation-15.19.html",
+    "section96": "2",
+    "review_date": "2027-01-01",
+    "review_reference": "Wallensteen (2015) · Peacebuilding, Victory, and Quality Peace",
+    "review_url": "https://academic.oup.com/book/26931/chapter-abstract/196044764",
+    "review_language": "en",
+    "review_availability": "opened",
+    "title": "Wallensteen (2015) · Peacebuilding, Victory, and Quality Peace|Wallensteen (2015) · Peacebuilding, Victory, and Quality Peace|Wallensteen (2015) · Peacebuilding, Victory, and Quality Peace"
   },
   {
     "id": "S268",
@@ -7437,8 +7545,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "reconciliation-15.15.html"
@@ -7446,7 +7554,16 @@
     "collection": "",
     "topics": [
       "peace"
-    ]
+    ],
+    "note96": "Гібсон проаналізував відповіді 3 700 жителів Південної Африки у 2001 році. Дані про зв’язок між поглядами на минуле та примиренням не визначають наслідків виступу для окремого свідка.|Гибсон проанализировал ответы 3 700 жителей Южной Африки в 2001 году. Связь взглядов на прошлое с примирением не определяет последствий выступления для отдельного свидетеля.|Gibson analysed responses from 3,700 South Africans in 2001. An association between views of the past and reconciliation cannot predict what testifying will mean for one person.",
+    "target96": "reconciliation-15.15.html",
+    "section96": "5",
+    "review_date": "2027-01-01",
+    "review_reference": "Gibson (2006) · Overcoming Apartheid: Can Truth Reconcile a Divided Nation?",
+    "review_url": "https://journals.sagepub.com/doi/10.1177/0002716205282895",
+    "review_language": "en",
+    "review_availability": "opened",
+    "title": "Gibson (2006) · Overcoming Apartheid: Can Truth Reconcile a Divided Nation?|Gibson (2006) · Overcoming Apartheid: Can Truth Reconcile a Divided Nation?|Gibson (2006) · Overcoming Apartheid: Can Truth Reconcile a Divided Nation?"
   },
   {
     "id": "S288",
@@ -7455,8 +7572,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "reconciliation-15.13.html"
@@ -7464,7 +7581,16 @@
     "collection": "",
     "topics": [
       "peace"
-    ]
+    ],
+    "note96": "Бар-Таль пропонує модель того, як спільні переконання впливають на тлумачення тривалого конфлікту. Щоб дізнатися позицію конкретної людини, потрібне її власне свідчення.|Бар-Таль предлагает модель влияния общих убеждений на понимание затяжного конфликта. Чтобы узнать позицию конкретного человека, нужны его собственные слова.|Bar-Tal models how shared beliefs shape interpretations of protracted conflict. An individual’s views require evidence from that person.",
+    "target96": "reconciliation-15.13.html",
+    "section96": "6",
+    "review_date": "2027-01-01",
+    "review_reference": "Bar-Tal (2007) · Sociopsychological Foundations of Intractable Conflicts",
+    "review_url": "https://doi.org/10.1177/0002764207302462",
+    "review_language": "en",
+    "review_availability": "indexed_only",
+    "title": "Bar-Tal (2007) · Sociopsychological Foundations of Intractable Conflicts|Bar-Tal (2007) · Sociopsychological Foundations of Intractable Conflicts|Bar-Tal (2007) · Sociopsychological Foundations of Intractable Conflicts"
   },
   {
     "id": "S289",
@@ -7520,8 +7646,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "reconciliation-15.15.html"
@@ -7529,7 +7655,16 @@
     "collection": "",
     "topics": [
       "peace"
-    ]
+    ],
+    "note96": "В опитуванні 1 200 жителів Руанди у свідків судів гачача були вищі показники психологічних труднощів. Порівняння груп залишає відкритим питання про відмінності, які існували до слухань.|В опросе 1 200 жителей Руанды у свидетелей судов гачача были выше показатели психологических трудностей. Сравнение групп оставляет открытым вопрос о различиях до слушаний.|Among 1,200 Rwandans surveyed, gacaca witnesses reported more psychological distress. The comparison leaves open how the groups differed before the hearings.",
+    "target96": "reconciliation-15.15.html",
+    "section96": "6",
+    "review_date": "2027-01-01",
+    "review_reference": "Brounéus (2010) · The Trauma of Truth Telling",
+    "review_url": "https://journals.sagepub.com/doi/pdf/10.1177/0022002709360322",
+    "review_language": "en",
+    "review_availability": "opened",
+    "title": "Brounéus (2010) · The Trauma of Truth Telling|Brounéus (2010) · The Trauma of Truth Telling|Brounéus (2010) · The Trauma of Truth Telling"
   },
   {
     "id": "S292",
@@ -7538,8 +7673,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "reconciliation-15.13.html",
@@ -7549,7 +7684,16 @@
     "collection": "",
     "topics": [
       "peace"
-    ]
+    ],
+    "note96": "Галтунг розрізняє відсутність прямого насильства й відсутність структурного насильства. Для оцінки доступу до послуг потрібні окремі дані.|Галтунг различает отсутствие прямого и отсутствие структурного насилия. Для оценки доступа к услугам нужны отдельные данные.|Galtung distinguishes the absence of direct violence from the absence of structural violence. Access to services requires separate evidence.",
+    "target96": "reconciliation-15.13.html",
+    "section96": "2",
+    "review_date": "2027-01-01",
+    "review_reference": "Galtung (1969) · Violence, Peace, and Peace Research",
+    "review_url": "https://doi.org/10.1177/002234336900600301",
+    "review_language": "en",
+    "review_availability": "indexed_only",
+    "title": "Galtung (1969) · Violence, Peace, and Peace Research|Galtung (1969) · Violence, Peace, and Peace Research|Galtung (1969) · Violence, Peace, and Peace Research"
   },
   {
     "id": "S293",
@@ -8035,8 +8179,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "reconciliation-15.19.html"
@@ -8044,7 +8188,16 @@
     "collection": "",
     "topics": [
       "peace"
-    ]
+    ],
+    "note96": "Фортна розглядає механізми миротворчості після міждержавних воєн. Порівнюючи випадки, врахуйте, за яких умов до країни направляли місію.|Фортна рассматривает механизмы миротворчества после межгосударственных войн. Сравнивая случаи, учитывайте условия направления миссии.|Fortna examines peacekeeping mechanisms after interstate wars. When comparing cases, account for the conditions under which missions were deployed.",
+    "target96": "reconciliation-15.19.html",
+    "section96": "4",
+    "review_date": "2027-01-01",
+    "review_reference": "Fortna · Interstate Peacekeeping: Causal Mechanisms and Empirical Effects",
+    "review_url": "https://doi.org/10.1353/wp.2005.0004",
+    "review_language": "en",
+    "review_availability": "indexed_only",
+    "title": "Fortna · Interstate Peacekeeping: Causal Mechanisms and Empirical Effects|Fortna · Interstate Peacekeeping: Causal Mechanisms and Empirical Effects|Fortna · Interstate Peacekeeping: Causal Mechanisms and Empirical Effects"
   },
   {
     "id": "S311",
@@ -8114,8 +8267,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "reconciliation-15.18.html"
@@ -8123,7 +8276,16 @@
     "collection": "",
     "topics": [
       "peace"
-    ]
+    ],
+    "note96": "У тому самому виданні 2010 року розділ Алейди Ассман займає сторінки 97–108. Зберігання фотографії в архіві й відбір її для виставки — окремі рішення.|В издании A Companion to Cultural Memory Studies (2010) глава Алейды Ассман занимает страницы 97–108. Хранение фотографии в архиве и отбор для выставки — отдельные решения.|Aleida Assmann’s chapter appears on pages 97–108 of A Companion to Cultural Memory Studies (2010). Archiving a photograph and selecting it for display are separate decisions.",
+    "target96": "reconciliation-15.18.html",
+    "section96": "3",
+    "review_date": "2027-01-01",
+    "review_reference": "Aleida Assmann (2010) · Canon and Archive · A Companion to Cultural Memory Studies · 97–108",
+    "review_url": "https://doi.org/10.1515/9783110207262.2.97",
+    "review_language": "en",
+    "review_availability": "indexed_only",
+    "title": "Aleida Assmann (2010) · Canon and Archive · A Companion to Cultural Memory Studies · 97–108|Aleida Assmann (2010) · Canon and Archive · A Companion to Cultural Memory Studies · 97–108|Aleida Assmann (2010) · Canon and Archive · A Companion to Cultural Memory Studies · 97–108"
   },
   {
     "id": "S314",
@@ -8320,8 +8482,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "reconciliation-15.4.html"
@@ -8329,7 +8491,16 @@
     "collection": "",
     "topics": [
       "peace"
-    ]
+    ],
+    "note96": "Сайкс і Матца описують, як людина може виправдовувати порушення вірністю групі. Щоб оцінити конкретний вчинок, з’ясуйте, що людина зробила та кому це зашкодило.|Сайкс и Матца описывают оправдание нарушения верностью группе. Для оценки поступка выясните, что человек сделал и кому причинил вред.|Sykes and Matza describe appeals to group loyalty to justify misconduct. To assess a particular act, identify what the person did and whom it harmed.",
+    "target96": "reconciliation-15.4.html",
+    "section96": "7",
+    "review_date": "2027-01-01",
+    "review_reference": "Sykes & Matza (1957) · Techniques of neutralization: A theory of delinquency",
+    "review_url": "https://doi.org/10.2307/2089195",
+    "review_language": "en",
+    "review_availability": "indexed_only",
+    "title": "Sykes & Matza (1957) · Techniques of neutralization: A theory of delinquency|Sykes & Matza (1957) · Techniques of neutralization: A theory of delinquency|Sykes & Matza (1957) · Techniques of neutralization: A theory of delinquency"
   },
   {
     "id": "S322",
@@ -8366,8 +8537,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "reconciliation-15.19.html"
@@ -8375,7 +8546,16 @@
     "collection": "",
     "topics": [
       "peace"
-    ]
+    ],
+    "note96": "Волтер досліджує громадянські війни 1940–1992 років. Вона розрізняє початок переговорів, компроміс і виконання домовленостей. Перенесення висновків на міждержавну війну потребує обґрунтування.|Уолтер изучает гражданские войны 1940–1992 годов. Она различает начало переговоров, компромисс и выполнение договорённостей. Перенос выводов на межгосударственную войну требует обоснования.|Walter studies civil wars from 1940 to 1992, separating the start of talks, compromise and implementation. Applying these findings to an interstate war requires justification.",
+    "target96": "reconciliation-15.19.html",
+    "section96": "5",
+    "review_date": "2027-01-01",
+    "review_reference": "Walter (2002) · Committing to Peace: The Successful Settlement of Civil Wars",
+    "review_url": "https://doi.org/10.2307/j.ctv1j13z61",
+    "review_language": "en",
+    "review_availability": "indexed_only",
+    "title": "Walter (2002) · Committing to Peace: The Successful Settlement of Civil Wars|Walter (2002) · Committing to Peace: The Successful Settlement of Civil Wars|Walter (2002) · Committing to Peace: The Successful Settlement of Civil Wars"
   },
   {
     "id": "S324",
@@ -8476,8 +8656,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "reconciliation-15.9.html"
@@ -8485,7 +8665,16 @@
     "collection": "",
     "topics": [
       "peace"
-    ]
+    ],
+    "note96": "Модель організаційної довіри розрізняє здібності, доброзичливість і доброчесність. Технічна вправність редактора сама по собі нічого не говорить про дотримання згоди.|Модель организационного доверия различает способности, доброжелательность и добросовестность. Техническое мастерство редактора само по себе ничего не говорит о соблюдении условий согласия.|The organisational trust model distinguishes ability, benevolence and integrity. Technical skill alone says little about whether an editor will honour consent.",
+    "target96": "reconciliation-15.9.html",
+    "section96": "2",
+    "review_date": "2027-01-01",
+    "review_reference": "Mayer, Davis & Schoorman (1995) · An integrative model of organizational trust",
+    "review_url": "https://doi.org/10.5465/amr.1995.9508080335",
+    "review_language": "en",
+    "review_availability": "indexed_only",
+    "title": "Mayer, Davis & Schoorman (1995) · An integrative model of organizational trust|Mayer, Davis & Schoorman (1995) · An integrative model of organizational trust|Mayer, Davis & Schoorman (1995) · An integrative model of organizational trust"
   },
   {
     "id": "S328",
@@ -8494,8 +8683,8 @@
     "type": "academic",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "previous_files": [],
     "files": [
       "reconciliation-15.9.html"
@@ -8503,7 +8692,16 @@
     "collection": "",
     "topics": [
       "peace"
-    ]
+    ],
+    "note96": "Теоретична модель допускає одночасні позитивні й негативні очікування. Уточнюйте, яку дію людина готова доручити, а яку хоче перевіряти особисто.|Теоретическая модель допускает одновременные положительные и отрицательные ожидания. Уточните, какое действие человек готов поручить, а какое хочет проверить лично.|The theoretical model allows positive and negative expectations to coexist. Ask which task a person would delegate and which they would check personally.",
+    "target96": "reconciliation-15.9.html",
+    "section96": "3",
+    "review_date": "2027-01-01",
+    "review_reference": "Lewicki, McAllister & Bies (1998) · Trust and distrust: New relationships and realities",
+    "review_url": "https://doi.org/10.5465/amr.1998.926620",
+    "review_language": "en",
+    "review_availability": "indexed_only",
+    "title": "Lewicki, McAllister & Bies (1998) · Trust and distrust: New relationships and realities|Lewicki, McAllister & Bies (1998) · Trust and distrust: New relationships and realities|Lewicki, McAllister & Bies (1998) · Trust and distrust: New relationships and realities"
   },
   {
     "id": "S329",
