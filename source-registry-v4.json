@@ -1526,13 +1526,23 @@
     "files": [
       "atlas-07.html"
     ],
-    "status": "not_checked_this_pass",
+    "status": "reviewed_2027-01-01",
     "type": "reference",
     "classification_basis": "URL pattern and local context; provisional",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
+    "claim_verification": "selected_finding_only",
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "title": "Національний музей Голодомору-геноциду|Національний музей Голодомору-геноциду|Національний музей Голодомору-геноциду",
+    "note104": "Музей досліджує Голодомор 1932–1933 років і зберігає пам’ять про жертв. Для цитати з конкретного документа знайдіть його назву, дату та архівний шифр.|Музей исследует Голодомор 1932–1933 годов и хранит память о жертвах. Для цитирования документа найдите его название, дату и архивный шифр.|The museum studies the Holodomor of 1932–1933 and commemorates its victims. For a document citation, locate its title, date and archival identifier.",
+    "targets104": [
+      "A09"
+    ],
+    "review_date": "2027-01-01",
+    "review_reference": "Національний музей Голодомору-геноциду",
+    "review_url": "https://holodomormuseum.org.ua/",
+    "review_language": "en",
+    "review_availability": "opened"
   },
   {
     "id": "S048",
@@ -15146,8 +15156,8 @@
     "type": "reference",
     "classification_basis": "Historical edition or archival collection",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "record_reviewed",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "files": [
       "atlas-documents-134.html",
       "document-library.html",
@@ -15160,7 +15170,17 @@
     "form": "Літописний переклад|Перевод летописи|Chronicle in translation",
     "locator": "1037 · У розповіді про Ярослава знайдіть згадку про читання вдень і вночі. Як літописець від опису звички князя переходить до похвали книгам?|1037 · Найдите упоминание о чтении Ярослава днём и ночью. Как летописец переходит от привычки князя к похвале книгам?|1037 · Locate the account of Yaroslav reading day and night. How does the chronicler move from describing a habit to praising books?",
     "locator_basis": "Фрагмент видання|Фрагмент издания|Published excerpt",
-    "locator_date": "2026-12-29"
+    "locator_date": "2026-12-29",
+    "title": "Літопис руський · 1037|Літопис руський · 1037|Літопис руський · 1037",
+    "note104": "Розповідь про книжну справу Ярослава вміщено під 1037 роком. Для датування рукопису й перекладу зверніться до опису видання.|Рассказ о книжном деле Ярослава помещён под 1037 годом. Для датировки рукописи и перевода обратитесь к описанию издания.|The account of Yaroslav’s work with books appears under 1037. Consult the edition description for the dates of the manuscript and translation.",
+    "targets104": [
+      "S548"
+    ],
+    "review_date": "2027-01-01",
+    "review_reference": "Літопис руський · 1037",
+    "review_url": "https://litopys.org.ua/litop/lit08.htm",
+    "review_language": "uk",
+    "review_availability": "indexed_only"
   },
   {
     "id": "S549",
@@ -15208,15 +15228,25 @@
     "type": "reference",
     "classification_basis": "Historical edition or archival collection",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "files": [
       "atlas-documents-134.html",
       "document-library.html",
       "sources-11.html"
     ],
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "title": "УІНП · Коронація Данила · 1253|УІНП · Коронація Данила · 1253|УІНП · Коронація Данила · 1253",
+    "note104": "УІНП називає Дорогичин і 1253 рік. Поряд із 7 жовтня вказано інший варіант — грудень. Для шкали часу достатньо року.|УИНП указывает Дорогичин и 1253 год. Наряду с 7 октября указан другой вариант — декабрь. Для шкалы времени достаточно года.|The institute places the coronation in Drohiczyn in 1253. It gives 7 October and mentions December as an alternative. Use year precision on the timeline.",
+    "targets104": [
+      "S549"
+    ],
+    "review_date": "2027-01-01",
+    "review_reference": "УІНП · Коронація Данила · 1253",
+    "review_url": "https://www.uinp.gov.ua/istorychnyy-kalendar/zhovten/7/1253-koronaciya-knyazya-danyla",
+    "review_language": "uk",
+    "review_availability": "opened"
   },
   {
     "id": "S551",
@@ -15225,8 +15255,8 @@
     "type": "reference",
     "classification_basis": "Historical edition or archival collection",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "record_reviewed",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "files": [
       "atlas-documents-134.html",
       "document-library.html",
@@ -15240,7 +15270,17 @@
     "locator": "В описі ЦДІАК за 5 квітня 1710 року згадано вступ і 16 пунктів. Знайдіть позначку «Копія» та шифр фонду 2236, опис 2, справа 10.|В описании ЦГИАК за 5 апреля 1710 года указаны введение и 16 пунктов. Найдите помету «Копія» и шифр фонда 2236, опись 2, дело 10.|The archive entry for 5 April 1710 lists a preamble and 16 points. Look for “Копія” (copy), fonds 2236, inventory 2, file 10.",
     "locator_basis": "Опис у каталозі|Описание в каталоге|Catalogue entry",
     "locator_date": "2026-12-29",
-    "locator_url": "https://cdiak.archives.gov.ua/v_do_Dnya_Konstytucii.php"
+    "locator_url": "https://cdiak.archives.gov.ua/v_do_Dnya_Konstytucii.php",
+    "title": "ЦДІАК · Ф. 2236 · Оп. 2 · Спр. 10|ЦДІАК · Ф. 2236 · Оп. 2 · Спр. 10|ЦДІАК · Ф. 2236 · Оп. 2 · Спр. 10",
+    "note104": "Порівняйте опис копії та скороченого викладу угоди 1710 року. Перед цитуванням звірте опис і номер справи, адже фонд містить кілька документів.|Сравните описания копии и краткого изложения соглашения 1710 года. Перед цитированием проверьте опись и номер дела, поскольку фонд содержит несколько документов.|Compare the catalogue descriptions of the copy and the abridged version of the 1710 agreement. Verify the inventory and file number before quoting.",
+    "targets104": [
+      "S551"
+    ],
+    "review_date": "2027-01-01",
+    "review_reference": "ЦДІАК · Ф. 2236 · Оп. 2 · Спр. 10",
+    "review_url": "https://cdiak.archives.gov.ua/v_do_Dnya_Konstytucii_2022.php",
+    "review_language": "uk",
+    "review_availability": "indexed_only"
   },
   {
     "id": "S552",
@@ -15249,8 +15289,8 @@
     "type": "reference",
     "classification_basis": "Historical edition or archival collection",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "record_reviewed",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "files": [
       "atlas-documents-134.html",
       "document-library.html",
@@ -15263,7 +15303,17 @@
     "form": "Цифрова копія видання|Цифровая копия издания|Digitised edition",
     "locator": "НБУВ · У полі «Опис документа» наведено місце видання, друкарню Є. Фішера, рік 1840 та обсяг 114 сторінок. Як ці дані допомагають відрізнити видання від передруку?|В поле «Опис документа» указаны место издания, типография Е. Фишера, 1840 год и объём в 114 страниц. Как отличить это издание от перепечатки?|The catalogue description lists the place, E. Fischer’s printing house, the year 1840 and 114 pages. How could these details help identify a reprint?",
     "locator_basis": "Опис у каталозі|Описание в каталоге|Catalogue entry",
-    "locator_date": "2026-12-29"
+    "locator_date": "2026-12-29",
+    "title": "НБУВ · Кобзарь · 1840|НБУВ · Кобзарь · 1840|НБУВ · Кобзарь · 1840",
+    "note104": "У каталозі першого видання зазначено Санкт-Петербург, друкарню Є. Фішера, 1840 рік, 114 сторінок і одну ілюстрацію. Зіставте ці ознаки з іншим виданням.|В каталоге первого издания указаны Санкт-Петербург, типография Е. Фишера, 1840 год, 114 страниц и одна иллюстрация. Сравните эти признаки с другим изданием.|The first edition record lists St Petersburg, E. Fischer’s printing house, 1840, 114 pages and one illustration. Compare these details with another edition.",
+    "targets104": [
+      "S552"
+    ],
+    "review_date": "2027-01-01",
+    "review_reference": "НБУВ · Кобзарь · 1840",
+    "review_url": "https://irbis-nbuv.gov.ua/dlib/item/0000038",
+    "review_language": "uk",
+    "review_availability": "opened"
   },
   {
     "id": "S553",
@@ -15272,8 +15322,8 @@
     "type": "reference",
     "classification_basis": "Historical edition or archival collection",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "record_reviewed",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "files": [
       "atlas-documents-134.html",
       "document-library.html",
@@ -15286,7 +15336,17 @@
     "form": "Архівна виставка · історичний контекст|Архивная выставка · исторический контекст|Archival exhibition · historical context",
     "locator": "Для порівняння знайдіть циркуляр від 8 травня 1905 року, фонд 1680, опис 1, справа 10, аркуш 18 зі зворотом. Це пізніший документ. Його формулювання не можна приписувати Валуєву 1863 року.|Для сравнения найдите циркуляр от 8 мая 1905 года, фонд 1680, опись 1, дело 10, лист 18 с оборотом. Это более поздний документ. Его формулировки нельзя приписывать Валуеву в 1863 году.|For comparison, locate the circular of 8 May 1905, fonds 1680, inventory 1, file 10, folio 18 recto and verso. Its wording cannot be attributed to Valuev in 1863.",
     "locator_basis": "Опис у каталозі|Описание в каталоге|Catalogue entry",
-    "locator_date": "2026-12-29"
+    "locator_date": "2026-12-29",
+    "title": "ЦДІАК · Ф. 1680 · Оп. 1 · Спр. 10|ЦДІАК · Ф. 1680 · Оп. 1 · Спр. 10|ЦДІАК · Ф. 1680 · Оп. 1 · Спр. 10",
+    "note104": "Знайдіть аркуш 18 і його зворот. Циркуляр від 8 травня 1905 року є пізнішим матеріалом для порівняння з обмеженнями 1863 року.|Найдите лист 18 и его оборот. Циркуляр от 8 мая 1905 года служит более поздним материалом для сравнения с ограничениями 1863 года.|Locate folio 18 and its reverse. The circular of 8 May 1905 provides a later comparison with the restrictions of 1863.",
+    "targets104": [
+      "S553"
+    ],
+    "review_date": "2027-01-01",
+    "review_reference": "ЦДІАК · Ф. 1680 · Оп. 1 · Спр. 10",
+    "review_url": "https://cdiak.archives.gov.ua/v_do_dnia_ukrainskoi_movy.php",
+    "review_language": "uk",
+    "review_availability": "indexed_only"
   },
   {
     "id": "S554",
@@ -15487,13 +15547,23 @@
     "type": "reference",
     "classification_basis": "Historical atlas",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "files": [
       "atlas-07.html"
     ],
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "title": "Укрдержархів · Пилип Орлик · 1710|Укрдержархів · Пилип Орлик · 1710|Укрдержархів · Пилип Орлик · 1710",
+    "note104": "Архівна виставка пов’язує обрання Пилипа Орлика гетьманом 5 квітня 1710 року з Бендерами. Для аналізу угоди визначте, яку редакцію ви читаєте.|Архивная выставка связывает избрание Филиппа Орлика гетманом 5 апреля 1710 года с Бендерами. Для анализа соглашения определите, какую редакцию вы читаете.|The exhibition connects Pylyp Orlyk’s election as hetman on 5 April 1710 with Bender. Identify which version of the agreement you are reading.",
+    "targets104": [
+      "A05"
+    ],
+    "review_date": "2027-01-01",
+    "review_reference": "Укрдержархів · Пилип Орлик · 1710",
+    "review_url": "https://old.archives.gov.ua/Sections/Orlyk_konst/index_p.php",
+    "review_language": "uk",
+    "review_availability": "indexed_only"
   },
   {
     "id": "S561",
@@ -15502,13 +15572,23 @@
     "type": "reference",
     "classification_basis": "Historical atlas",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "files": [
       "atlas-07.html"
     ],
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "title": "УІНП · Акт Злуки · 22.01.1919|УІНП · Акт Злуки · 22.01.1919|УІНП · Акт Злуки · 22.01.1919",
+    "note104": "22 січня 1919 року в Києві проголосили Акт Злуки УНР і ЗУНР. Окремо дослідіть, як передбачені зміни втілювали на практиці.|22 января 1919 года в Киеве провозгласили Акт объединения УНР и ЗУНР. Отдельно изучите, как осуществлялись намеченные изменения.|The union of the Ukrainian and Western Ukrainian people’s republics was proclaimed in Kyiv on 22 January 1919. Its implementation requires separate study.",
+    "targets104": [
+      "A08"
+    ],
+    "review_date": "2027-01-01",
+    "review_reference": "УІНП · Акт Злуки · 22.01.1919",
+    "review_url": "https://uinp.gov.ua/index.php/istorychnyy-kalendar/sichen/22/1919-progoloshennya-akta-zluky",
+    "review_language": "uk",
+    "review_availability": "opened"
   },
   {
     "id": "S562",
@@ -15517,13 +15597,23 @@
     "type": "reference",
     "classification_basis": "Historical atlas",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "files": [
       "atlas-07.html"
     ],
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "title": "Encyclopedia of Ukraine · Chyhyryn|Encyclopedia of Ukraine · Chyhyryn|Encyclopedia of Ukraine · Chyhyryn",
+    "note104": "У 1648 році Чигирин став резиденцією Богдана Хмельницького й центром Чигиринського полку. Визначте, яку з цих функцій показує карта.|В 1648 году Чигирин стал резиденцией Богдана Хмельницкого и центром Чигиринского полка. Определите, какую из этих функций показывает карта.|In 1648 Chyhyryn became Bohdan Khmelnytsky’s residence and the centre of the Chyhyryn regiment. Identify which role the map illustrates.",
+    "targets104": [
+      "A04"
+    ],
+    "review_date": "2027-01-01",
+    "review_reference": "Encyclopedia of Ukraine · Chyhyryn",
+    "review_url": "https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CC%5CH%5CChyhyryn.htm",
+    "review_language": "en",
+    "review_availability": "opened"
   },
   {
     "id": "S563",
@@ -15532,13 +15622,23 @@
     "type": "reference",
     "classification_basis": "Historical atlas",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "files": [
       "atlas-07.html"
     ],
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "title": "Encyclopedia of Ukraine · History of Ukraine|Encyclopedia of Ukraine · History of Ukraine|Encyclopedia of Ukraine · History of Ukraine",
+    "note104": "988 рік — традиційна дата хрещення Русі. Поширення християнства за межами Києва тривало довше. Для місцевої хронології потрібні регіональні джерела.|988 год — традиционная дата крещения Руси. Распространение христианства за пределами Киева заняло больше времени. Для местной хронологии нужны региональные источники.|988 is the conventional date of the Christianization of Rus. The spread of Christianity beyond Kyiv took longer. Local timelines require regional sources.",
+    "targets104": [
+      "A01"
+    ],
+    "review_date": "2027-01-01",
+    "review_reference": "Encyclopedia of Ukraine · History of Ukraine",
+    "review_url": "https://www.encyclopediaofukraine.com/pages%5CH%5CI%5CHistoryofUkraine.htm",
+    "review_language": "en",
+    "review_availability": "opened"
   },
   {
     "id": "S564",
@@ -15547,13 +15647,23 @@
     "type": "reference",
     "classification_basis": "Historical atlas",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "files": [
       "atlas-07.html"
     ],
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "title": "Encyclopedia of Ukraine · Kharkiv|Encyclopedia of Ukraine · Kharkiv|Encyclopedia of Ukraine · Kharkiv",
+    "note104": "Під час Голодомору Харків був столицею радянської України. Щоб дослідити географію голоду, зіставте документи з різних регіонів.|Во время Голодомора Харьков был столицей советской Украины. Для изучения географии голода сопоставьте документы из разных регионов.|Kharkiv was the capital of Soviet Ukraine during the Holodomor. Compare records from different regions to study the geographic extent of the famine.",
+    "targets104": [
+      "A09"
+    ],
+    "review_date": "2027-01-01",
+    "review_reference": "Encyclopedia of Ukraine · Kharkiv",
+    "review_url": "https://www.encyclopediaofukraine.com/pages%5CK%5CH%5CKharkiv.htm",
+    "review_language": "en",
+    "review_availability": "opened"
   },
   {
     "id": "S565",
@@ -15562,13 +15672,23 @@
     "type": "reference",
     "classification_basis": "Historical atlas",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "files": [
       "atlas-07.html"
     ],
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "title": "OpenStreetMap · Simferopol|OpenStreetMap · Simferopol|OpenStreetMap · Simferopol",
+    "note104": "Сімферополь · 44.95° N, 34.1° E. Координати вказують на район сучасного міста. Для локалізації історичної події потрібні додаткові свідчення.|Симферополь · 44.95° N, 34.1° E. Координаты указывают на район современного города. Для локализации исторического события нужны дополнительные сведения.|Simferopol · 44.95° N, 34.1° E. Coordinates locate the modern town or city. Pinpointing a historical event requires additional evidence.",
+    "targets104": [
+      "A13"
+    ],
+    "review_date": "2027-01-01",
+    "review_reference": "OpenStreetMap · Simferopol",
+    "review_url": "https://www.openstreetmap.org/#map=10/44.95/34.1",
+    "review_language": "en",
+    "review_availability": "indexed_only"
   },
   {
     "id": "S566",
@@ -15577,13 +15697,23 @@
     "type": "reference",
     "classification_basis": "Historical atlas",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "files": [
       "atlas-07.html"
     ],
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "title": "OpenStreetMap · Bender|OpenStreetMap · Bender|OpenStreetMap · Bender",
+    "note104": "Бендери · 46.83° N, 29.48° E. Координати вказують на район сучасного міста. Для локалізації історичної події потрібні додаткові свідчення.|Бендеры · 46.83° N, 29.48° E. Координаты указывают на район современного города. Для локализации исторического события нужны дополнительные сведения.|Bender · 46.83° N, 29.48° E. Coordinates locate the modern town or city. Pinpointing a historical event requires additional evidence.",
+    "targets104": [
+      "A05"
+    ],
+    "review_date": "2027-01-01",
+    "review_reference": "OpenStreetMap · Bender",
+    "review_url": "https://www.openstreetmap.org/#map=10/46.83/29.48",
+    "review_language": "en",
+    "review_availability": "indexed_only"
   },
   {
     "id": "S567",
@@ -15592,13 +15722,23 @@
     "type": "reference",
     "classification_basis": "Historical atlas",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "files": [
       "atlas-07.html"
     ],
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "title": "OpenStreetMap · Chyhyryn|OpenStreetMap · Chyhyryn|OpenStreetMap · Chyhyryn",
+    "note104": "Чигирин · 49.08° N, 32.67° E. Координати вказують на район сучасного міста. Для локалізації історичної події потрібні додаткові свідчення.|Чигирин · 49.08° N, 32.67° E. Координаты указывают на район современного города. Для локализации исторического события нужны дополнительные сведения.|Chyhyryn · 49.08° N, 32.67° E. Coordinates locate the modern town or city. Pinpointing a historical event requires additional evidence.",
+    "targets104": [
+      "A04"
+    ],
+    "review_date": "2027-01-01",
+    "review_reference": "OpenStreetMap · Chyhyryn",
+    "review_url": "https://www.openstreetmap.org/#map=10/49.08/32.67",
+    "review_language": "en",
+    "review_availability": "indexed_only"
   },
   {
     "id": "S568",
@@ -15607,13 +15747,23 @@
     "type": "reference",
     "classification_basis": "Historical atlas",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "files": [
       "atlas-07.html"
     ],
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "title": "OpenStreetMap · Kharkiv|OpenStreetMap · Kharkiv|OpenStreetMap · Kharkiv",
+    "note104": "Харків · 49.99° N, 36.23° E. Координати вказують на район сучасного міста. Для локалізації історичної події потрібні додаткові свідчення.|Харьков · 49.99° N, 36.23° E. Координаты указывают на район современного города. Для локализации исторического события нужны дополнительные сведения.|Kharkiv · 49.99° N, 36.23° E. Coordinates locate the modern town or city. Pinpointing a historical event requires additional evidence.",
+    "targets104": [
+      "A09"
+    ],
+    "review_date": "2027-01-01",
+    "review_reference": "OpenStreetMap · Kharkiv",
+    "review_url": "https://www.openstreetmap.org/#map=10/49.99/36.23",
+    "review_language": "en",
+    "review_availability": "indexed_only"
   },
   {
     "id": "S569",
@@ -15622,28 +15772,56 @@
     "type": "reference",
     "classification_basis": "Historical atlas",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "files": [
       "atlas-07.html"
     ],
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "title": "OpenStreetMap · Kyiv|OpenStreetMap · Kyiv|OpenStreetMap · Kyiv",
+    "note104": "Київ · 50.45° N, 30.52° E. Координати вказують на район сучасного міста. Для локалізації історичної події потрібні додаткові свідчення.|Киев · 50.45° N, 30.52° E. Координаты указывают на район современного города. Для локализации исторического события нужны дополнительные сведения.|Kyiv · 50.45° N, 30.52° E. Coordinates locate the modern town or city. Pinpointing a historical event requires additional evidence.",
+    "targets104": [
+      "A01",
+      "A02",
+      "A06",
+      "A07",
+      "A08",
+      "A10",
+      "A11",
+      "A12",
+      "A14"
+    ],
+    "review_date": "2027-01-01",
+    "review_reference": "OpenStreetMap · Kyiv",
+    "review_url": "https://www.openstreetmap.org/#map=10/50.45/30.52",
+    "review_language": "en",
+    "review_availability": "indexed_only"
   },
   {
     "id": "S570",
-    "url": "https://www.openstreetmap.org/#map=10/52.4/23.0",
+    "url": "https://www.openstreetmap.org/#map=10/52.40/22.66",
     "host": "www.openstreetmap.org",
     "type": "reference",
     "classification_basis": "Historical atlas",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "files": [
       "atlas-07.html"
     ],
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "title": "OpenStreetMap · Drohiczyn|OpenStreetMap · Drohiczyn|OpenStreetMap · Drohiczyn",
+    "note104": "Дорогичин · 52.40° N, 22.66° E. Координати вказують на район сучасного міста. Для локалізації історичної події потрібні додаткові свідчення.|Дорогичин · 52.40° N, 22.66° E. Координаты указывают на район современного города. Для локализации исторического события нужны дополнительные сведения.|Drohiczyn · 52.40° N, 22.66° E. Coordinates locate the modern town or city. Pinpointing a historical event requires additional evidence.",
+    "targets104": [
+      "A03"
+    ],
+    "review_date": "2027-01-01",
+    "review_reference": "OpenStreetMap · Drohiczyn",
+    "review_url": "https://www.openstreetmap.org/#map=10/52.40/22.66",
+    "review_language": "en",
+    "review_availability": "indexed_only"
   },
   {
     "id": "S571",
@@ -15652,13 +15830,23 @@
     "type": "reference",
     "classification_basis": "Historical atlas",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-01",
     "files": [
       "atlas-07.html"
     ],
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "title": "УІНП · 24.02.2022|УІНП · 24.02.2022|УІНП · 24.02.2022",
+    "note104": "УІНП розрізняє початок російської агресії 2014 року й повномасштабне вторгнення 24 лютого 2022 року. У підписі уточніть етап війни.|УИНП различает начало российской агрессии в 2014 году и полномасштабное вторжение 24 февраля 2022 года. Уточните этап войны в подписи.|The institute distinguishes the start of Russian aggression in 2014 from the full-scale invasion on 24 February 2022. Specify the phase of the war in the caption.",
+    "targets104": [
+      "A14"
+    ],
+    "review_date": "2027-01-01",
+    "review_reference": "УІНП · 24.02.2022",
+    "review_url": "https://www.uinp.gov.ua/istorychnyy-kalendar/lyutyy/24/2022-pochatok-povnomasshtabnogo-vtorgnennya-rf-v-ukrayinu",
+    "review_language": "uk",
+    "review_availability": "opened"
   },
   {
     "id": "S572",
