@@ -297,7 +297,7 @@
     "claim_verification": "selected_finding_only",
     "previous_files": [],
     "collection": "",
-    "note90": "Пункт 2 засуджує агресію РФ проти України. Пункти 3 і 4 вимагають негайно припинити застосування сили та негайно, повністю й безумовно вивести війська.|Пункт 2 осуждает агрессию РФ против Украины. Пункты 3 и 4 требуют немедленно прекратить применение силы и немедленно, полностью и безоговорочно вывести войска.|Paragraph 2 deplores Russian aggression against Ukraine. Paragraphs 3 and 4 demand an immediate end to the use of force and immediate, complete and unconditional withdrawal of troops.",
+    "note90": "У пункті 2 Генеральна Асамблея рішуче засуджує агресію РФ проти України. У пункті 3 вона вимагає негайно припинити застосування сили, а в пункті 4 — негайно, повністю й безумовно вивести всі російські війська з території України в її міжнародно визнаних кордонах.|В пункте 2 Генеральная Ассамблея решительно осуждает агрессию РФ против Украины. В пункте 3 она требует немедленно прекратить применение силы, а в пункте 4 — немедленно, полностью и безоговорочно вывести все российские войска с территории Украины в её международно признанных границах.|In paragraph 2, the General Assembly strongly deplores Russian aggression against Ukraine. Paragraph 3 demands an immediate end to the use of force. Paragraph 4 demands the immediate, complete and unconditional withdrawal of all Russian forces from Ukraine within its internationally recognised borders.",
     "target90": "W023",
     "review_reference": "A/RES/ES-11/1 · 02.03.2022 · §§ 2–4",
     "review_url": "https://documents.un.org/doc/undoc/gen/n22/293/36/pdf/n2229336.pdf",
@@ -897,7 +897,7 @@
     "target92": "S029",
     "doi92": "10.1016/j.tics.2018.06.001",
     "pmid92": "29908765",
-    "note92": "Сторінка 737 містить виправлення. Оригінал огляду має PMID 29678236. Не рахуйте ці записи як два незалежні дослідження.|На странице 737 опубликовано исправление. PMID исходного обзора — 29678236. Не считайте эти записи двумя независимыми исследованиями.|Page 737 contains a correction. The original review has PMID 29678236. Count these as one review.",
+    "note92": "Огляд має PMID 29678236. На сторінці 737 опубліковано виправлення до нього з окремим PMID 29908765. Обидва записи стосуються однієї роботи.|Обзор имеет PMID 29678236. На странице 737 опубликовано исправление к нему с отдельным PMID 29908765. Обе записи относятся к одной работе.|The review has PMID 29678236. Its correction on page 737 has a separate PMID, 29908765. The two records refer to one work.",
     "review_date": "2027-01-01",
     "review_reference": "Hirst et al. · 2018 · Erratum",
     "review_url": "https://pubmed.ncbi.nlm.nih.gov/29908765/",
@@ -2086,7 +2086,8 @@
     "collection": "",
     "review42": "Резюме від 16.12.2026, абзаци 1 і 5. За листопад ООН зафіксувала щонайменше 337 загиблих і 1 372 поранених цивільних. За січень–листопад — 3 305 і 18 654 відповідно. Листопад уже входить до суми.|Сводка от 16.12.2026, абзацы 1 и 5. За ноябрь ООН зафиксировала не менее 337 погибших и 1 372 раненых гражданских лиц. За январь–ноябрь — 3 305 и 18 654 соответственно. Ноябрь уже входит в сумму.|Summary dated 16 December 2026, paragraphs 1 and 5. The UN recorded at least 337 civilians killed and 1,372 injured in November. The January–November figures are 3,305 and 18,654 respectively. November is already included.",
     "review_date": "2026-12-30",
-    "review_url": "https://ukraine.ohchr.org/en/Protection-of-Civilians-in-Armed-Conflict-November-2026"
+    "review_url": "https://ukraine.ohchr.org/en/Protection-of-Civilians-in-Armed-Conflict-November-2026",
+    "title": "УВКПЛ · Захист цивільних · листопад 2026|УВКПЧ · Защита гражданских лиц · ноябрь 2026|OHCHR · Protection of Civilians · November 2026"
   },
   {
     "id": "S067",
@@ -3522,7 +3523,7 @@
     "previous_files": [],
     "collection": "",
     "title": "Україна · потреби відновлення|Украина · потребности восстановления|Ukraine · recovery needs",
-    "review55": "На дату оцінки потреби відбудови й відновлення на наступні десять років становили майже 588 млрд доларів США. Оцінки різних випусків охоплюють спільні потреби, тому їх не додають.|На дату оценки потребности реконструкции и восстановления на следующие десять лет составляли почти 588 млрд долларов США. Оценки разных выпусков пересекаются, поэтому их не складывают.|Estimated reconstruction and recovery needs over the next decade were nearly 588 billion US dollars at the assessment date. Successive estimates overlap and should not be added.",
+    "review55": "За оцінкою RDNA5 станом на 31 грудня 2025 року, потреби відбудови й відновлення на наступні десять років становили майже 588 млрд доларів США. Оцінки різних випусків частково перекриваються, тому їх не додають.|По оценке RDNA5 на 31 декабря 2025 года, потребности в реконструкции и восстановлении на следующие десять лет составляли почти 588 млрд долларов США. Оценки разных выпусков частично перекрываются, поэтому их не складывают.|As of 31 December 2025, RDNA5 estimated reconstruction and recovery needs over the next decade at nearly US$588 billion. Successive assessments overlap and should not be added.",
     "review_reference": "RDNA5 · 31.12.2025",
     "related55": "S120",
     "review_date": "2026-12-30",
@@ -4434,7 +4435,7 @@
       "academic/media-10-uk.html"
     ],
     "collection": "",
-    "note90": "Пункт 2 засуджує агресію РФ проти України. Пункти 3 і 4 вимагають негайно припинити застосування сили та негайно, повністю й безумовно вивести війська.|Пункт 2 осуждает агрессию РФ против Украины. Пункты 3 и 4 требуют немедленно прекратить применение силы и немедленно, полностью и безоговорочно вывести войска.|Paragraph 2 deplores Russian aggression against Ukraine. Paragraphs 3 and 4 demand an immediate end to the use of force and immediate, complete and unconditional withdrawal of troops.",
+    "note90": "У пункті 2 Генеральна Асамблея рішуче засуджує агресію РФ проти України. У пункті 3 вона вимагає негайно припинити застосування сили, а в пункті 4 — негайно, повністю й безумовно вивести всі російські війська з території України в її міжнародно визнаних кордонах.|В пункте 2 Генеральная Ассамблея решительно осуждает агрессию РФ против Украины. В пункте 3 она требует немедленно прекратить применение силы, а в пункте 4 — немедленно, полностью и безоговорочно вывести все российские войска с территории Украины в её международно признанных границах.|In paragraph 2, the General Assembly strongly deplores Russian aggression against Ukraine. Paragraph 3 demands an immediate end to the use of force. Paragraph 4 demands the immediate, complete and unconditional withdrawal of all Russian forces from Ukraine within its internationally recognised borders.",
     "target90": "W023",
     "review_reference": "A/RES/ES-11/1 · 02.03.2022 · §§ 2–4",
     "review_url": "https://documents.un.org/doc/undoc/gen/n22/293/36/pdf/n2229336.pdf",
@@ -4770,7 +4771,7 @@
       "war-justification-v4.html"
     ],
     "collection": "",
-    "note90": "Пункт 2 засуджує агресію РФ проти України. Пункти 3 і 4 вимагають негайно припинити застосування сили та негайно, повністю й безумовно вивести війська.|Пункт 2 осуждает агрессию РФ против Украины. Пункты 3 и 4 требуют немедленно прекратить применение силы и немедленно, полностью и безоговорочно вывести войска.|Paragraph 2 deplores Russian aggression against Ukraine. Paragraphs 3 and 4 demand an immediate end to the use of force and immediate, complete and unconditional withdrawal of troops.",
+    "note90": "У пункті 2 Генеральна Асамблея рішуче засуджує агресію РФ проти України. У пункті 3 вона вимагає негайно припинити застосування сили, а в пункті 4 — негайно, повністю й безумовно вивести всі російські війська з території України в її міжнародно визнаних кордонах.|В пункте 2 Генеральная Ассамблея решительно осуждает агрессию РФ против Украины. В пункте 3 она требует немедленно прекратить применение силы, а в пункте 4 — немедленно, полностью и безоговорочно вывести все российские войска с территории Украины в её международно признанных границах.|In paragraph 2, the General Assembly strongly deplores Russian aggression against Ukraine. Paragraph 3 demands an immediate end to the use of force. Paragraph 4 demands the immediate, complete and unconditional withdrawal of all Russian forces from Ukraine within its internationally recognised borders.",
     "target90": "W023",
     "review_reference": "A/RES/ES-11/1 · 02.03.2022 · §§ 2–4",
     "review_url": "https://documents.un.org/doc/undoc/gen/n22/293/36/pdf/n2229336.pdf",
@@ -4843,7 +4844,7 @@
       "reconciliation-15.20.html"
     ],
     "collection": "",
-    "note90": "Пункт 2 засуджує агресію РФ проти України. Пункти 3 і 4 вимагають негайно припинити застосування сили та негайно, повністю й безумовно вивести війська.|Пункт 2 осуждает агрессию РФ против Украины. Пункты 3 и 4 требуют немедленно прекратить применение силы и немедленно, полностью и безоговорочно вывести войска.|Paragraph 2 deplores Russian aggression against Ukraine. Paragraphs 3 and 4 demand an immediate end to the use of force and immediate, complete and unconditional withdrawal of troops.",
+    "note90": "У пункті 2 Генеральна Асамблея рішуче засуджує агресію РФ проти України. У пункті 3 вона вимагає негайно припинити застосування сили, а в пункті 4 — негайно, повністю й безумовно вивести всі російські війська з території України в її міжнародно визнаних кордонах.|В пункте 2 Генеральная Ассамблея решительно осуждает агрессию РФ против Украины. В пункте 3 она требует немедленно прекратить применение силы, а в пункте 4 — немедленно, полностью и безоговорочно вывести все российские войска с территории Украины в её международно признанных границах.|In paragraph 2, the General Assembly strongly deplores Russian aggression against Ukraine. Paragraph 3 demands an immediate end to the use of force. Paragraph 4 demands the immediate, complete and unconditional withdrawal of all Russian forces from Ukraine within its internationally recognised borders.",
     "target90": "W023",
     "review_reference": "A/RES/ES-11/1 · 02.03.2022 · §§ 2–4",
     "review_url": "https://documents.un.org/doc/undoc/gen/n22/293/36/pdf/n2229336.pdf",
@@ -5825,7 +5826,7 @@
     "topics": [
       "mind"
     ],
-    "note94": "48 студентів оцінювали описи двох досліджень про смертну кару. Вони прихильніше оцінювали сумісні з власною позицією результати. За іншої теми ефект слід перевірити окремо.|48 студентов оценивали описания двух исследований о смертной казни. Они благосклоннее оценивали результаты, совпадавшие с их позицией. Для другой темы эффект нужно проверить отдельно.|Forty-eight students evaluated two purported studies of capital punishment. They rated evidence consistent with their own views more favourably. Generalising to another issue requires further testing.",
+    "note94": "48 студентам дали оцінити два описи, представлені як дослідження стримувального ефекту смертної кари. Студенти прихильніше оцінювали результати, які узгоджувалися з їхньою позицією. Для іншої теми ефект слід перевірити окремо.|48 студентам предложили оценить два описания, представленные как исследования сдерживающего эффекта смертной казни. Студенты благосклоннее оценивали результаты, совпадавшие с их позицией. Для другой темы эффект нужно проверить отдельно.|Forty-eight students evaluated two purported studies of the deterrent effect of capital punishment. They rated evidence consistent with their views more favourably. Generalising to another issue requires further testing.",
     "target94": "cognition-149.html",
     "section94": "7",
     "review_date": "2027-01-01",
@@ -6188,7 +6189,7 @@
       "peace"
     ],
     "title": "Shnabel & Nadler (2008) · A needs-based model of reconciliation|Shnabel & Nadler (2008) · A needs-based model of reconciliation|Shnabel & Nadler (2008) · A needs-based model of reconciliation",
-    "note93": "Чотири дослідження міжособистісного примирення розрізняють потребу відновити контроль і потребу відновити моральну репутацію. Постраждала людина сама вирішує, чи вступати в контакт.|Четыре исследования межличностного примирения различают потребность вернуть контроль и потребность восстановить моральную репутацию. Пострадавший человек сам решает, вступать ли в контакт.|Four studies of interpersonal reconciliation distinguish restoring control from restoring moral reputation. The person harmed decides whether to engage.",
+    "note93": "У чотирьох дослідженнях міжособистісного примирення автори розрізняють потребу відновити контроль і потребу відновити моральну репутацію. Етична умова цієї вправи — постраждала людина сама вирішує, чи вступати в контакт.|В четырёх исследованиях межличностного примирения авторы различают потребность вернуть контроль и потребность восстановить моральную репутацию. Этическое условие упражнения — пострадавший человек сам решает, вступать ли в контакт.|Four studies of interpersonal reconciliation distinguish the need to regain control from the need to restore moral reputation. An ethical condition of this exercise is that the person harmed decides whether to engage.",
     "target93": "reconciliation-15.8.html",
     "section93": "7",
     "method93": "opened",
@@ -8300,7 +8301,8 @@
     "topics": [],
     "review42": "Анотація. В опитуванні у США про війну в Іраку реакція на опис втрат як вкладення залежала від початкового ставлення до війни. Перенесення результату на іншу країну потребує окремої перевірки.|Аннотация. В опросе в США о войне в Ираке реакция на описание потерь как вложения зависела от исходного отношения к войне. Перенос результата на другую страну требует отдельной проверки.|Abstract. In a US survey on the Iraq war, responses to framing losses as an investment varied with prior views of the war. Generalising to another country requires separate evidence.",
     "review_date": "2026-12-30",
-    "review_url": "https://journals.sagepub.com/doi/10.1177/0022002709339047"
+    "review_url": "https://journals.sagepub.com/doi/10.1177/0022002709339047",
+    "title": "Сприйняття втрат у війні в Іраку|Восприятие потерь в войне в Ираке|Perceptions of losses in the Iraq War"
   },
   {
     "id": "S291",
@@ -8609,7 +8611,8 @@
     ],
     "review42": "Рис. 2. У цій вибірці підтримку висловили 71 % за прямого запитання. Непряма оцінка становила 61 %. Це два способи вимірювання в одному дослідженні. За різницею неможливо назвати конкретних учасників.|Рис. 2. В этой выборке поддержку выразили 71 % при прямом вопросе. Косвенная оценка составила 61 %. Это два способа измерения в одном исследовании. По разнице нельзя назвать конкретных участников.|Figure 2. In this sample, 71% expressed support when asked directly. The list estimate was 61%. These are two measures in one study. The gap cannot identify individual respondents.",
     "review_date": "2026-12-30",
-    "review_url": "https://journals.sagepub.com/doi/full/10.1177/20531680221108328"
+    "review_url": "https://journals.sagepub.com/doi/full/10.1177/20531680221108328",
+    "title": "Прямі й непрямі оцінки підтримки війни|Прямые и косвенные оценки поддержки войны|Direct and indirect estimates of support for war"
   },
   {
     "id": "S302",
