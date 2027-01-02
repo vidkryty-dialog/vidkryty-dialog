@@ -15855,13 +15855,23 @@
     "type": "reference",
     "classification_basis": "Wikimedia Commons file description",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-02",
     "files": [
       "documentary-photo-catalog.html"
     ],
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "title": "Т. Шевченко · Кобзар · 1840|Т. Шевченко · Кобзар · 1840|Т. Шевченко · Кобзар · 1840",
+    "note105": "На Commons файл описано як фототипію позацензурного примірника. Рік 1840 стосується видання. Для ідентифікації примірника зіставте титульний аркуш із записом НБУВ S552.|На Commons файл описан как фототипия неподцензурного экземпляра. Год 1840 относится к изданию. Сверьте титульный лист с записью НБУВ S552.|Commons describes a facsimile of an uncensored copy. The year 1840 dates the edition. Compare the title page with library record S552.",
+    "targets105": [
+      "S572"
+    ],
+    "review_date": "2027-01-02",
+    "review_reference": "Т. Шевченко · Кобзар · 1840",
+    "review_url": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%BE%D0%B1%D0%B7%D0%B0%D1%80_%281840%29.djvu",
+    "review_language": "uk",
+    "review_availability": "opened"
   },
   {
     "id": "S573",
@@ -15894,13 +15904,23 @@
     "type": "reference",
     "classification_basis": "Wikimedia Commons file description",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-02",
     "files": [
       "documentary-photo-catalog.html"
     ],
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "title": "Акт Злуки · 22.01.1919|Акт Злуки · 22.01.1919|Акт Злуки · 22.01.1919",
+    "note105": "В описі стоїть дата документа 22 січня 1919 року. У метаданих оцифрування вказано 15 січня 2007 року. МЗС України зазначено як джерело зображення, автор невідомий.|В описании стоит дата документа 22 января 1919 года. В метаданных оцифровки указано 15 января 2007 года. МИД Украины указан как источник изображения, автор неизвестен.|The description dates the document to 22 January 1919. Digitization metadata gives 15 January 2007. Ukraine’s foreign ministry is listed as the image source. The author is unknown.",
+    "targets105": [
+      "S574"
+    ],
+    "review_date": "2027-01-02",
+    "review_reference": "Акт Злуки · 22.01.1919",
+    "review_url": "https://commons.wikimedia.org/wiki/File:Act_Zluky.jpg",
+    "review_language": "en",
+    "review_availability": "opened"
   },
   {
     "id": "S575",
@@ -15909,13 +15929,23 @@
     "type": "reference",
     "classification_basis": "Wikimedia Commons file description",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-02",
     "files": [
       "documentary-photo-catalog.html"
     ],
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "title": "Акт Злуки · Урочистості · 1919|Акт Злуки · Урочистості · 1919|Акт Злуки · Урочистості · 1919",
+    "note105": "Файл датовано 22 січня 1919 року. Англійська й українська частини назви по-різному описують дію. Для обережного підпису достатньо вказати урочистості з нагоди Злуки.|Файл датирован 22 января 1919 года. Английская и украинская части названия по-разному описывают действие. Для осторожной подписи достаточно указать торжества по случаю объединения.|The record gives 22 January 1919. The English and Ukrainian parts of the filename describe different actions. A cautious caption can identify the union ceremony.",
+    "targets105": [
+      "S575"
+    ],
+    "review_date": "2027-01-02",
+    "review_reference": "Акт Злуки · Урочистості · 1919",
+    "review_url": "https://commons.wikimedia.org/wiki/File:Signing_of_the_Act_Zluky_on_January_22_1919._%D0%A3%D1%80%D0%BE%D1%87%D0%B8%D1%81%D1%82%D0%B5_%D0%BE%D0%B3%D0%BE%D0%BB%D0%BE%D1%88%D0%B5%D0%BD%D0%BD%D1%8F_%D0%90%D0%BA%D1%82%D1%83_%D0%97%D0%BB%D1%83%D0%BA%D0%B8_22_%D1%81%D1%96%D1%87%D0%BD%D1%8F_1919.jpg",
+    "review_language": "en",
+    "review_availability": "opened"
   },
   {
     "id": "S576",
@@ -15948,13 +15978,23 @@
     "type": "reference",
     "classification_basis": "Wikimedia Commons file description",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-02",
     "files": [
       "documentary-photo-catalog.html"
     ],
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "title": "ДСНС України · Школа № 17 · Харків|ДСНС України · Школа № 17 · Харків|ДСНС України · Школа № 17 · Харків",
+    "note105": "В описі йдеться про обстріл 2 березня 2022 року. У полі дати зазначено 3 березня. Commons вказує ДСНС України та ліцензію CC BY 4.0.|В описании говорится об обстреле 2 марта 2022 года. В поле даты указано 3 марта. Commons указывает ГСЧС Украины и лицензию CC BY 4.0.|The description refers to shelling on 2 March 2022. The date field gives 3 March. Commons credits the State Emergency Service of Ukraine and lists CC BY 4.0.",
+    "targets105": [
+      "S577"
+    ],
+    "review_date": "2027-01-02",
+    "review_reference": "ДСНС України · Школа № 17 · Харків",
+    "review_url": "https://commons.wikimedia.org/wiki/File:17th_school_of_Kharkiv_after_shelling,_2_March_2022_(1).jpg",
+    "review_language": "en",
+    "review_availability": "opened"
   },
   {
     "id": "S578",
@@ -15963,13 +16003,23 @@
     "type": "reference",
     "classification_basis": "Wikimedia Commons file description",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-02",
     "files": [
       "documentary-photo-catalog.html"
     ],
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "title": "Kisnaak · 17.03.2022|Kisnaak · 17.03.2022|Kisnaak · 17.03.2022",
+    "note105": "На Commons автор Kisnaak зазначив власну роботу, Київську область і дату 17 березня 2022 року. Вказано CC BY-SA 4.0. Щоб установити час пошкодження школи, потрібне окреме свідчення.|На Commons автор Kisnaak указал собственную работу, Киевскую область и дату 17 марта 2022 года. Указана CC BY-SA 4.0. Чтобы установить время повреждения школы, нужно отдельное свидетельство.|Kisnaak identifies this as their own work in Kyiv region, dated 17 March 2022. Commons lists CC BY-SA 4.0. Dating the damage requires separate evidence.",
+    "targets105": [
+      "S578"
+    ],
+    "review_date": "2027-01-02",
+    "review_reference": "Kisnaak · 17.03.2022",
+    "review_url": "https://commons.wikimedia.org/wiki/File:A_destroyed_school_building_in_Kyiv_oblast_after_the_invasion_of_Russian_troops_p1.jpg",
+    "review_language": "en",
+    "review_availability": "opened"
   },
   {
     "id": "S579",
@@ -15978,13 +16028,23 @@
     "type": "reference",
     "classification_basis": "Wikimedia Commons file description",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-02",
     "files": [
       "documentary-photo-catalog.html"
     ],
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "title": "Харківська ОДА · Коротич · 26.01.2024|Харківська ОДА · Коротич · 26.01.2024|Харківська ОДА · Коротич · 26.01.2024",
+    "note105": "Харківська ОДА описує будівництво школи-укриття приблизно на 500 учнів. Це проєктна місткість. У картці Commons вказано CC BY 4.0.|Харьковская ОГА описывает строительство школы-укрытия примерно на 500 учеников. Это проектная вместимость. В карточке Commons указана CC BY 4.0.|Kharkiv Regional State Administration describes construction of a school shelter designed for about 500 pupils. The figure is planned capacity. Commons lists CC BY 4.0.",
+    "targets105": [
+      "S579"
+    ],
+    "review_date": "2027-01-02",
+    "review_reference": "Харківська ОДА · Коротич · 26.01.2024",
+    "review_url": "https://commons.wikimedia.org/wiki/File:Construction_of_an_underground_school-shelter_in_Kharkiv_Oblast%2C_2024-01-26.jpg",
+    "review_language": "en",
+    "review_availability": "opened"
   },
   {
     "id": "S580",
@@ -17942,8 +18002,8 @@
     "type": "reference",
     "classification_basis": "Supporting record for S125",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-02",
     "files": [
       "document-library.html",
       "sources-11.html"
@@ -17951,7 +18011,17 @@
     "previous_files": [],
     "collection": "",
     "topics": [],
-    "supports": "S125"
+    "supports": "S125",
+    "title": "УІНП · 24.08.1991|УІНП · 24.08.1991|УІНП · 24.08.1991",
+    "note105": "24 серпня Верховна Рада ухвалила Акт проголошення незалежності України. Референдум на підтвердження Акта призначили на 1 грудня 1991 року. Зіставте з протоколом у S558.|24 августа Верховная Рада приняла Акт провозглашения независимости Украины. Референдум о подтверждении Акта назначили на 1 декабря 1991 года. Сравните с протоколом в S558.|Parliament adopted the Act of Declaration of Independence on 24 August. A referendum to confirm it was scheduled for 1 December 1991. Compare the record in S558.",
+    "targets105": [
+      "S125"
+    ],
+    "review_date": "2027-01-02",
+    "review_reference": "УІНП · 24.08.1991",
+    "review_url": "https://www.uinp.gov.ua/istorychnyy-kalendar/serpen/24/1991-progoloshennya-derzhavnoyi-nezalezhnosti-ukrayiny",
+    "review_language": "uk",
+    "review_availability": "opened"
   },
   {
     "id": "S653",
@@ -17987,13 +18057,13 @@
   },
   {
     "id": "S654",
-    "url": "https://www.president.gov.ua/ua/documents/constitution/konstituciya-ukrayini-rozdil-i?authuser=1",
+    "url": "https://president.gov.ua/ua/documents/constitution/konstituciya-ukrayini-rozdil-i",
     "host": "www.president.gov.ua",
     "type": "reference",
     "classification_basis": "Supporting record for S126",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-02",
     "files": [
       "document-library.html",
       "sources-11.html"
@@ -18001,7 +18071,17 @@
     "previous_files": [],
     "collection": "",
     "topics": [],
-    "supports": "S126"
+    "supports": "S126",
+    "title": "Конституція України · Ст. 2|Конституція України · Ст. 2|Конституція України · Ст. 2",
+    "note105": "Стаття 2 містить три положення. Перше визначає територіальну дію суверенітету, друге — унітарний устрій, третє — цілісність і недоторканність території.|Статья 2 содержит три положения. Первое определяет территориальное действие суверенитета, второе — унитарное устройство, третье — целостность и неприкосновенность территории.|Article 2 addresses the territorial scope of sovereignty, the unitary form of the state and the integrity and inviolability of its territory, in that order.",
+    "targets105": [
+      "S126"
+    ],
+    "review_date": "2027-01-02",
+    "review_reference": "Конституція України · Ст. 2",
+    "review_url": "https://president.gov.ua/ua/documents/constitution/konstituciya-ukrayini-rozdil-i",
+    "review_language": "uk",
+    "review_availability": "indexed_only"
   },
   {
     "id": "S655",
@@ -18010,8 +18090,8 @@
     "type": "reference",
     "classification_basis": "Supporting record for S023",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-02",
     "files": [
       "document-library.html",
       "sources-11.html"
@@ -18019,7 +18099,17 @@
     "previous_files": [],
     "collection": "",
     "topics": [],
-    "supports": "S023"
+    "supports": "S023",
+    "title": "UN · A/HRC/52/62 · § 4|UN · A/HRC/52/62 · § 4|UN · A/HRC/52/62 · § 4",
+    "note105": "Комісія провела 610 інтерв’ю з 595 людьми. Різниця становить 15 інтерв’ю. Скільки людей опитали повторно, за цими двома числами визначити неможливо.|Комиссия провела 610 интервью с 595 людьми. Разница составляет 15 интервью. По этим двум числам нельзя определить, сколько человек опросили повторно.|The Commission conducted 610 interviews with 595 people. The difference is 15 interviews. The figures cannot tell us how many people were interviewed more than once.",
+    "targets105": [
+      "S023"
+    ],
+    "review_date": "2027-01-02",
+    "review_reference": "UN · A/HRC/52/62 · § 4",
+    "review_url": "https://documents.un.org/api/symbol/access?l=en&s=A%2FHRC%2F52%2F62&t=pdf#page=2",
+    "review_language": "en",
+    "review_availability": "opened"
   },
   {
     "id": "S656",
@@ -18028,8 +18118,8 @@
     "type": "reference",
     "classification_basis": "Supporting record for S505",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "indexed",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-02",
     "files": [
       "document-library.html",
       "sources-11.html"
@@ -18037,7 +18127,17 @@
     "previous_files": [],
     "collection": "",
     "topics": [],
-    "supports": "S505"
+    "supports": "S505",
+    "title": "UN · A/HRC/55/66 · § 4|UN · A/HRC/55/66 · § 4|UN · A/HRC/55/66 · § 4",
+    "note105": "За другий мандат комісія відвідала 34 населені пункти в дев’яти областях. За обидва мандати вказано 90. У першій доповіді S655 знайдіть число 56 і звірте одиницю обліку.|За второй мандат комиссия посетила 34 населённых пункта в девяти областях. За оба мандата указано 90. В первом докладе S655 найдите число 56 и сверьте единицу учёта.|During its second mandate the Commission visited 34 settlements in nine provinces. The total across both mandates was 90. Find 56 in the first report, S655, and compare the units.",
+    "targets105": [
+      "S505"
+    ],
+    "review_date": "2027-01-02",
+    "review_reference": "UN · A/HRC/55/66 · § 4",
+    "review_url": "https://documents.un.org/api/symbol/access?l=en&s=A%2FHRC%2F55%2F66&t=pdf#page=3",
+    "review_language": "en",
+    "review_availability": "opened"
   },
   {
     "id": "S657",
