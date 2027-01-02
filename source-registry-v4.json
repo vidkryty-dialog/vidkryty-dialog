@@ -60,30 +60,51 @@
     "url": "https://blogs.icrc.org/law-and-policy/2022/03/17/armed-conflict-in-ukraine-a-recap-of-basic-ihl-rules/",
     "host": "blogs.icrc.org",
     "files": [],
-    "status": "not_checked_this_pass",
+    "status": "archive_reviewed",
     "type": "reference",
     "classification_basis": "URL pattern and local context; provisional",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "previous_files": [
-      "civilian-protection.html"
+    "claim_verification": "selected_finding_only",
+    "previous_files": [],
+    "collection": "",
+    "title": "ICRC · Armed conflict in Ukraine · 17.03.2022|ICRC · Armed conflict in Ukraine · 17.03.2022|ICRC · Armed conflict in Ukraine · 17.03.2022",
+    "note107": "Огляд пояснює принципи розрізнення, пропорційності та запобіжних заходів. Для тексту статей Протоколу I відкрийте S344.|Обзор объясняет принципы различения, соразмерности и мер предосторожности. Текст статей Протокола I доступен в S344.|The overview explains distinction, proportionality and precautions. Consult S344 for the text of Protocol I.",
+    "related107": [
+      "S344"
     ],
-    "collection": ""
+    "kind107": "document",
+    "review_date": "2027-01-02",
+    "review_reference": "ICRC · Armed conflict in Ukraine · 17.03.2022",
+    "review_availability": "opened",
+    "archived_files": [
+      "civilian-protection.html"
+    ]
   },
   {
     "id": "S004",
     "url": "https://cbr.ru/",
     "host": "cbr.ru",
     "files": [],
-    "status": "not_checked_this_pass",
+    "status": "archive_reviewed",
     "type": "data",
     "classification_basis": "URL pattern and local context; provisional",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "previous_files": [
-      "war-economics-v4.html"
+    "claim_verification": "resource_scope_only",
+    "previous_files": [],
+    "collection": "",
+    "title": "Банк России|Банк России|Банк России",
+    "note107": "Загальна адреса установи. Для числових даних укажіть публікацію, період та одиниці виміру.|Общий адрес учреждения. Для числовых данных укажите публикацию, период и единицы измерения.|Institutional homepage. Identify the publication, time period and units when citing data.",
+    "related107": [
+      "S613",
+      "S637"
     ],
-    "collection": ""
+    "kind107": "portal",
+    "review_date": "2027-01-02",
+    "review_reference": "Банк России",
+    "review_availability": "indexed_only",
+    "archived_files": [
+      "war-economics-v4.html"
+    ]
   },
   {
     "id": "S005",
@@ -112,15 +133,26 @@
     "url": "https://commons.wikimedia.org/wiki/File:",
     "host": "commons.wikimedia.org",
     "files": [],
-    "status": "template",
+    "status": "archive_reviewed",
     "type": "template",
     "classification_basis": "URL pattern and local context; provisional",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "previous_files": [
-      "documentary-photo-catalog.html"
+    "claim_verification": "not_applicable",
+    "previous_files": [],
+    "collection": "",
+    "title": "Wikimedia Commons · File:|Wikimedia Commons · File:|Wikimedia Commons · File:",
+    "note107": "Префікс адреси без назви файлу. У фотокаталозі кожен матеріал має власну картку з описом.|Префикс адреса без имени файла. В фотокаталоге у каждого материала есть своя карточка с описанием.|Address prefix without a filename. Each item in the photo catalogue has its own description page.",
+    "related107": [
+      "S572",
+      "S575"
     ],
-    "collection": ""
+    "kind107": "template",
+    "review_date": "2027-01-02",
+    "review_reference": "Wikimedia Commons · File:",
+    "review_availability": "local",
+    "archived_files": [
+      "documentary-photo-catalog.html"
+    ]
   },
   {
     "id": "S007",
@@ -156,15 +188,23 @@
     "url": "https://data.worldbank.org/",
     "host": "data.worldbank.org",
     "files": [],
-    "status": "not_checked_this_pass",
+    "status": "archive_reviewed",
     "type": "data",
     "classification_basis": "URL pattern and local context; provisional",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "previous_files": [
+    "claim_verification": "resource_scope_only",
+    "previous_files": [],
+    "collection": "",
+    "title": "World Bank Open Data|World Bank Open Data|World Bank Open Data",
+    "note107": "Каталог містить багато показників. Для відтворення розрахунку потрібні код показника, країна, роки й дата отримання даних.|Каталог содержит множество показателей. Для воспроизведения расчёта нужны код показателя, страна, годы и дата получения данных.|The catalogue covers many indicators. Reproducing a calculation requires the indicator code, country, years and retrieval date.",
+    "related107": [],
+    "kind107": "portal",
+    "review_date": "2027-01-02",
+    "review_reference": "World Bank Open Data",
+    "review_availability": "opened",
+    "archived_files": [
       "war-economics-v4.html"
-    ],
-    "collection": ""
+    ]
   },
   {
     "id": "S009",
@@ -176,9 +216,7 @@
     "classification_basis": "URL pattern and local context; provisional",
     "availability": "opened",
     "claim_verification": "selected_finding_only",
-    "previous_files": [
-      "war-economics-v4.html"
-    ],
+    "previous_files": [],
     "collection": "",
     "title": "Інфляція в РФ|Инфляция в РФ|Inflation in Russia",
     "review55": "Світовий банк наводить річну зміну споживчих цін у відсотках. Для обчислення зміни купівельної спроможності потрібен також дохід за той самий період.|Всемирный банк приводит годовое изменение потребительских цен в процентах. Для расчёта изменения покупательной способности нужен также доход за тот же период.|The World Bank series reports annual consumer price inflation in percent. To calculate a change in purchasing power, also obtain income for the same period.",
@@ -187,7 +225,10 @@
     "review_date": "2026-12-30",
     "review_language": "en",
     "review_url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=RU",
-    "review_availability": "opened"
+    "review_availability": "opened",
+    "archived_files": [
+      "war-economics-v4.html"
+    ]
   },
   {
     "id": "S010",
@@ -473,15 +514,26 @@
     "url": "https://digitallibrary.un.org/record/4093395/files/A_HRC_52_CRP.4-EN.pdf",
     "host": "digitallibrary.un.org",
     "files": [],
-    "status": "not_checked_this_pass",
+    "status": "archive_reviewed",
     "type": "institutional",
     "classification_basis": "URL pattern and local context; provisional",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "previous_files": [
-      "inquiry-methods.html"
+    "claim_verification": "selected_finding_only",
+    "previous_files": [],
+    "collection": "",
+    "title": "UN · A/HRC/52/CRP.4|UN · A/HRC/52/CRP.4|UN · A/HRC/52/CRP.4",
+    "note107": "S596 відкриває сторінку 41 цього самого PDF. S018 веде до опису документа в бібліотеці ООН. Під час підрахунку джерел врахуйте документ один раз.|S596 открывает страницу 41 того же PDF. S018 ведёт к описанию в библиотеке ООН. При подсчёте источников учитывайте документ один раз.|S596 opens page 41 of this PDF. S018 links to the UN catalogue record. Count the document once.",
+    "related107": [
+      "S596",
+      "S018"
     ],
-    "collection": ""
+    "kind107": "document",
+    "review_date": "2027-01-02",
+    "review_reference": "UN · A/HRC/52/CRP.4",
+    "review_availability": "indexed_only",
+    "archived_files": [
+      "inquiry-methods.html"
+    ]
   },
   {
     "id": "S020",
@@ -1635,15 +1687,23 @@
     "url": "https://legal.un.org/ilc/texts/instruments/english/conventions/1_1_1969.pdf",
     "host": "legal.un.org",
     "files": [],
-    "status": "not_checked_this_pass",
+    "status": "archive_reviewed",
     "type": "legal",
     "classification_basis": "URL pattern and local context; provisional",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "previous_files": [
+    "claim_verification": "selected_finding_only",
+    "previous_files": [],
+    "collection": "",
+    "title": "UN · Vienna Convention on the Law of Treaties · 1969|UN · Vienna Convention on the Law of Treaties · 1969|UN · Vienna Convention on the Law of Treaties · 1969",
+    "note107": "Стаття 2 визначає термін «договір» для цілей Конвенції. Для застосування визначення перевірте сторони, форму й право, що регулює угоду.|Статья 2 определяет термин «договор» для целей Конвенции. Проверьте стороны, форму и право, регулирующее соглашение.|Article 2 defines “treaty” for the purposes of the Convention. Check the parties, form and governing law.",
+    "related107": [],
+    "kind107": "document",
+    "review_date": "2027-01-02",
+    "review_reference": "UN · Vienna Convention on the Law of Treaties · 1969",
+    "review_availability": "opened",
+    "archived_files": [
       "international-law-lab.html"
-    ],
-    "collection": ""
+    ]
   },
   {
     "id": "S051",
@@ -1722,15 +1782,23 @@
     "url": "https://population.un.org/wpp/",
     "host": "population.un.org",
     "files": [],
-    "status": "not_checked_this_pass",
+    "status": "archive_reviewed",
     "type": "data",
     "classification_basis": "URL pattern and local context; provisional",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "previous_files": [
+    "claim_verification": "resource_scope_only",
+    "previous_files": [],
+    "collection": "",
+    "title": "UN · World Population Prospects|UN · World Population Prospects|UN · World Population Prospects",
+    "note107": "Розрізняйте оцінки чисельності населення й прогнози. Для прогнозу запишіть редакцію набору даних і сценарій.|Различайте оценки численности населения и прогнозы. Для прогноза запишите редакцию набора данных и сценарий.|Distinguish population estimates from projections. Record the dataset revision and projection scenario.",
+    "related107": [],
+    "kind107": "portal",
+    "review_date": "2027-01-02",
+    "review_reference": "UN · World Population Prospects",
+    "review_availability": "indexed_only",
+    "archived_files": [
       "war-economics-v4.html"
-    ],
-    "collection": ""
+    ]
   },
   {
     "id": "S055",
@@ -1768,9 +1836,7 @@
     "classification_basis": "URL pattern and local context; provisional",
     "availability": "not_checked",
     "claim_verification": "selected_finding_only",
-    "previous_files": [
-      "institutions-148.html"
-    ],
+    "previous_files": [],
     "collection": "",
     "topics": [],
     "title": "Miller · 2009 · Reflections on Replicating Milgram|Miller · 2009 · Reflections on Replicating Milgram|Miller · 2009 · Reflections on Replicating Milgram",
@@ -1782,37 +1848,58 @@
     "review_reference": "Miller · 2009 · Reflections on Replicating Milgram",
     "review_url": "https://pubmed.ncbi.nlm.nih.gov/19209960/",
     "review_language": "en",
-    "review_availability": "indexed_only"
+    "review_availability": "indexed_only",
+    "archived_files": [
+      "institutions-148.html"
+    ]
   },
   {
     "id": "S057",
     "url": "https://rosstat.gov.ru/",
     "host": "rosstat.gov.ru",
     "files": [],
-    "status": "not_checked_this_pass",
+    "status": "archive_reviewed",
     "type": "data",
     "classification_basis": "URL pattern and local context; provisional",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "previous_files": [
+    "claim_verification": "resource_scope_only",
+    "previous_files": [],
+    "collection": "",
+    "title": "Росстат|Росстат|Росстат",
+    "note107": "Головна сторінка статистичного відомства. Для перевірки числа потрібні таблиця, дата випуску й методика обчислення.|Главная страница статистического ведомства. Для проверки числа нужны таблица, дата выпуска и методика расчёта.|Statistical agency homepage. A figure requires a specific table, release date and calculation method.",
+    "related107": [],
+    "kind107": "portal",
+    "review_date": "2027-01-02",
+    "review_reference": "Росстат",
+    "review_availability": "indexed_only",
+    "archived_files": [
       "war-economics-v4.html"
-    ],
-    "collection": ""
+    ]
   },
   {
     "id": "S058",
     "url": "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
     "host": "tile.openstreetmap.org",
     "files": [],
-    "status": "template",
+    "status": "archive_reviewed",
     "type": "template",
     "classification_basis": "URL pattern and local context; provisional",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "previous_files": [
-      "atlas-07.html"
+    "claim_verification": "not_applicable",
+    "previous_files": [],
+    "collection": "",
+    "title": "OpenStreetMap · XYZ|OpenStreetMap · XYZ|OpenStreetMap · XYZ",
+    "note107": "Шаблон запиту фрагмента карти. Поля z, x і y задають масштаб та індекси фрагмента. Для прикладу географічної прив’язки відкрийте S569.|Шаблон запроса фрагмента карты. Поля z, x и y задают масштаб и индексы фрагмента. Пример географической привязки есть в S569.|Map tile request template. The z, x and y fields specify zoom and tile indices. S569 gives an example of a location reference.",
+    "related107": [
+      "S569"
     ],
-    "collection": ""
+    "kind107": "template",
+    "review_date": "2027-01-02",
+    "review_reference": "OpenStreetMap · XYZ",
+    "review_availability": "local",
+    "archived_files": [
+      "atlas-07.html"
+    ]
   },
   {
     "id": "S059",
@@ -2416,61 +2503,98 @@
     "url": "https://unpkg.com/leaflet@1.9.4/dist/leaflet.css",
     "host": "unpkg.com",
     "files": [],
-    "status": "not_checked_this_pass",
+    "status": "archive_reviewed",
     "type": "technical",
     "classification_basis": "URL pattern and local context; provisional",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "previous_files": [
+    "claim_verification": "not_applicable",
+    "previous_files": [],
+    "collection": "",
+    "title": "Leaflet 1.9.4 · CSS|Leaflet 1.9.4 · CSS|Leaflet 1.9.4 · CSS",
+    "note107": "Файл стилів попередньої карти. У поточному атласі 10.6 ця адреса не використовується.|Файл стилей прежней карты. В текущем атласе 10.6 этот адрес не используется.|Stylesheet for the earlier map. Atlas 10.6 no longer uses this URL.",
+    "related107": [],
+    "kind107": "technical",
+    "review_date": "2027-01-02",
+    "review_reference": "Leaflet 1.9.4 · CSS",
+    "review_availability": "local",
+    "archived_files": [
       "atlas-07.html"
-    ],
-    "collection": ""
+    ]
   },
   {
     "id": "S084",
     "url": "https://unpkg.com/leaflet@1.9.4/dist/leaflet.js",
     "host": "unpkg.com",
     "files": [],
-    "status": "not_checked_this_pass",
+    "status": "archive_reviewed",
     "type": "technical",
     "classification_basis": "URL pattern and local context; provisional",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "previous_files": [
+    "claim_verification": "not_applicable",
+    "previous_files": [],
+    "collection": "",
+    "title": "Leaflet 1.9.4 · JavaScript|Leaflet 1.9.4 · JavaScript|Leaflet 1.9.4 · JavaScript",
+    "note107": "Сценарій попередньої карти. У коді атласу 10.6 немає підключення за цією адресою.|Сценарий прежней карты. В коде атласа 10.6 нет подключения по этому адресу.|Script for the earlier map. Atlas 10.6 no longer loads it from this URL.",
+    "related107": [],
+    "kind107": "technical",
+    "review_date": "2027-01-02",
+    "review_reference": "Leaflet 1.9.4 · JavaScript",
+    "review_availability": "local",
+    "archived_files": [
       "atlas-07.html"
-    ],
-    "collection": ""
+    ]
   },
   {
     "id": "S085",
     "url": "https://www.bofit.fi/en/",
     "host": "www.bofit.fi",
     "files": [],
-    "status": "not_checked_this_pass",
+    "status": "archive_reviewed",
     "type": "data",
     "classification_basis": "URL pattern and local context; provisional",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "previous_files": [
-      "war-economics-v4.html"
+    "claim_verification": "resource_scope_only",
+    "previous_files": [],
+    "collection": "",
+    "title": "BOFIT · Bank of Finland|BOFIT · Bank of Finland|BOFIT · Bank of Finland",
+    "note107": "Портал містить прогнози й огляди. Для зіставлення прогнозу з фактичним показником зафіксуйте дату випуску та горизонт прогнозу.|Портал содержит прогнозы и обзоры. Для сравнения прогноза с фактическим показателем укажите дату выпуска и горизонт прогноза.|The portal lists forecasts and monitoring reports. Record the publication date and forecast horizon before comparing a forecast with an observed value.",
+    "related107": [
+      "S425",
+      "S426"
     ],
-    "collection": ""
+    "kind107": "portal",
+    "review_date": "2027-01-02",
+    "review_reference": "BOFIT · Bank of Finland",
+    "review_availability": "opened",
+    "archived_files": [
+      "war-economics-v4.html"
+    ]
   },
   {
     "id": "S086",
     "url": "https://www.cambridge.org/core/books/cultural-memory-and-early-civilization/BCCB31EDCBF10BAF4F9B084B4BC6E5A7",
     "host": "www.cambridge.org",
     "files": [],
-    "status": "not_checked_this_pass",
+    "status": "archive_reviewed",
     "type": "academic",
     "classification_basis": "URL pattern and local context; provisional",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "previous_files": [
-      "identity-147.html"
-    ],
+    "claim_verification": "bibliography_only",
+    "previous_files": [],
     "collection": "",
-    "topics": []
+    "topics": [],
+    "title": "J. Assmann · Cultural Memory and Early Civilization|J. Assmann · Cultural Memory and Early Civilization|J. Assmann · Cultural Memory and Early Civilization",
+    "note107": "Звірено бібліографічний запис книги. S045 містить іншу працю автора про культурну пам’ять. Для цитування книги знайдіть потрібний розділ і сторінку.|Сверены библиографические данные книги. S045 содержит другую работу автора о культурной памяти. Для цитирования книги найдите главу и страницу.|Book record identified. S045 is a separate work by the same author on cultural memory. Locate the relevant chapter and page to cite the book.",
+    "related107": [
+      "S045"
+    ],
+    "kind107": "bibliography",
+    "review_date": "2027-01-02",
+    "review_reference": "J. Assmann · Cultural Memory and Early Civilization",
+    "review_availability": "opened",
+    "archived_files": [
+      "identity-147.html"
+    ]
   },
   {
     "id": "S087",
@@ -2653,9 +2777,7 @@
     "classification_basis": "URL pattern and local context; provisional",
     "availability": "not_checked",
     "claim_verification": "selected_finding_only",
-    "previous_files": [
-      "legal-concepts.html"
-    ],
+    "previous_files": [],
     "collection": "",
     "note91": "Діє презумпція невинуватості. Тягар доказування лежить на прокуророві. Для засудження Суд має переконатися у винуватості поза розумним сумнівом.|Действует презумпция невиновности. Бремя доказывания лежит на прокуроре. Для осуждения Суд должен убедиться в виновности вне разумных сомнений.|The accused is presumed innocent. The prosecutor bears the burden of proof. Conviction requires proof of guilt beyond reasonable doubt.",
     "target91": "4.5",
@@ -2665,7 +2787,10 @@
     "review_date": "2027-01-01",
     "review_language": "en",
     "review_availability": "opened",
-    "title": "МКС · Rome Statute · Art. 66|МУС · Rome Statute · Art. 66|ICC · Rome Statute · Art. 66"
+    "title": "МКС · Rome Statute · Art. 66|МУС · Rome Statute · Art. 66|ICC · Rome Statute · Art. 66",
+    "archived_files": [
+      "legal-concepts.html"
+    ]
   },
   {
     "id": "S094",
@@ -2765,9 +2890,7 @@
     "classification_basis": "URL pattern and local context; provisional",
     "availability": "not_checked",
     "claim_verification": "selected_finding_only",
-    "previous_files": [
-      "legal-concepts.html"
-    ],
+    "previous_files": [],
     "collection": "",
     "note91": "Стаття 59 обмежує обов’язкову силу рішення сторонами конкретної справи та предметом вирішеного спору. Для іншої справи окремо перевірте факти й правову підставу.|Статья 59 ограничивает обязательную силу решения сторонами конкретного дела и предметом разрешённого спора. Для другого дела отдельно проверьте факты и правовое основание.|Article 59 limits a decision’s binding force to the parties and the particular case decided. Check the facts and legal basis separately in another case.",
     "target91": "4.4",
@@ -2777,67 +2900,109 @@
     "review_date": "2027-01-01",
     "review_language": "en",
     "review_availability": "indexed_only",
-    "title": "Міжнародний суд ООН · Statute · Art. 59|Международный суд ООН · Statute · Art. 59|ICJ · Statute · Art. 59"
+    "title": "Міжнародний суд ООН · Statute · Art. 59|Международный суд ООН · Statute · Art. 59|ICJ · Statute · Art. 59",
+    "archived_files": [
+      "legal-concepts.html"
+    ]
   },
   {
     "id": "S098",
     "url": "https://www.icrc.org/en/document/FAQ-rules-of-war-ihl",
     "host": "www.icrc.org",
     "files": [],
-    "status": "not_checked_this_pass",
+    "status": "archive_reviewed",
     "type": "reference",
     "classification_basis": "URL pattern and local context; provisional",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "previous_files": [
-      "civilian-protection.html"
+    "claim_verification": "selected_finding_only",
+    "previous_files": [],
+    "collection": "",
+    "title": "ICRC · FAQ · Rules of war|ICRC · FAQ · Rules of war|ICRC · FAQ · Rules of war",
+    "note107": "МКЧХ пояснює захист цивільних під час бойових дій. S449 допоможе відокремити це питання від правомірності застосування сили.|МККК объясняет защиту гражданских лиц в ходе боевых действий. S449 поможет отделить этот вопрос от правомерности применения силы.|The ICRC explains civilian protection during hostilities. S449 distinguishes this issue from the lawfulness of resorting to force.",
+    "related107": [
+      "S449"
     ],
-    "collection": ""
+    "kind107": "document",
+    "review_date": "2027-01-02",
+    "review_reference": "ICRC · FAQ · Rules of war",
+    "review_availability": "opened",
+    "archived_files": [
+      "civilian-protection.html"
+    ]
   },
   {
     "id": "S099",
     "url": "https://www.ohchr.org/Documents/Countries/UA/ReportOnIlovaisk_EN.pdf",
     "host": "www.ohchr.org",
     "files": [],
-    "status": "not_checked_this_pass",
+    "status": "archive_reviewed",
     "type": "institutional",
     "classification_basis": "URL pattern and local context; provisional",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "previous_files": [
+    "claim_verification": "selected_finding_only",
+    "previous_files": [],
+    "collection": "",
+    "title": "OHCHR · Ilovaisk · August 2014|OHCHR · Ilovaisk · August 2014|OHCHR · Ilovaisk · August 2014",
+    "note107": "Доповідь стосується порушень у контексті подій під Іловайськом у серпні 2014 року. Для окремого епізоду уточніть місце, час і підстави висновку.|Доклад касается нарушений в контексте событий под Иловайском в августе 2014 года. Для отдельного эпизода уточните место, время и основания вывода.|The report concerns violations in the context of events around Ilovaisk in August 2014. Check location, time and evidence for each incident.",
+    "related107": [],
+    "kind107": "document",
+    "review_date": "2027-01-02",
+    "review_reference": "OHCHR · Ilovaisk · August 2014",
+    "review_availability": "indexed_only",
+    "archived_files": [
       "civilian-protection.html"
-    ],
-    "collection": ""
+    ]
   },
   {
     "id": "S100",
     "url": "https://www.ohchr.org/en/instruments-mechanisms/instruments/international-covenant-civil-and-political-rights",
     "host": "www.ohchr.org",
     "files": [],
-    "status": "not_checked_this_pass",
+    "status": "archive_reviewed",
     "type": "legal",
     "classification_basis": "URL pattern and local context; provisional",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "previous_files": [
-      "institutions-148.html"
+    "claim_verification": "selected_finding_only",
+    "previous_files": [],
+    "collection": "",
+    "title": "UN · ICCPR|UN · ICCPR|UN · ICCPR",
+    "note107": "Стаття 6 Пакту стосується права на життя. S472 дає змогу зіставити її зі статтями 4 та 7 того самого Пакту.|Статья 6 Пакта касается права на жизнь. В S472 её можно сопоставить со статьями 4 и 7 того же Пакта.|Article 6 of the Covenant concerns the right to life. S472 lets readers compare it with articles 4 and 7 of the same instrument.",
+    "related107": [
+      "S472"
     ],
-    "collection": ""
+    "kind107": "document",
+    "review_date": "2027-01-02",
+    "review_reference": "UN · ICCPR",
+    "review_availability": "indexed_only",
+    "archived_files": [
+      "institutions-148.html"
+    ]
   },
   {
     "id": "S101",
     "url": "https://www.ohchr.org/en/publications/policy-and-methodological-publications/berkeley-protocol-digital-open-source",
     "host": "www.ohchr.org",
     "files": [],
-    "status": "not_checked_this_pass",
+    "status": "archive_reviewed",
     "type": "reference",
     "classification_basis": "URL pattern and local context; provisional",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "previous_files": [
-      "digital-evidence-lab.html"
+    "claim_verification": "selected_finding_only",
+    "previous_files": [],
+    "collection": "",
+    "title": "OHCHR · Berkeley Protocol|OHCHR · Berkeley Protocol|OHCHR · Berkeley Protocol",
+    "note107": "Протокол описує збирання, аналіз і збереження цифрових матеріалів із відкритих джерел. S342 містить опис, S343 — текст протоколу.|Протокол описывает сбор, анализ и сохранение цифровых материалов из открытых источников. S342 содержит описание, S343 — текст протокола.|The protocol covers collection, analysis and preservation of digital open source material. S342 is the overview and S343 the protocol text.",
+    "related107": [
+      "S342",
+      "S343"
     ],
-    "collection": ""
+    "kind107": "document",
+    "review_date": "2027-01-02",
+    "review_reference": "OHCHR · Berkeley Protocol",
+    "review_availability": "indexed_only",
+    "archived_files": [
+      "digital-evidence-lab.html"
+    ]
   },
   {
     "id": "S102",
@@ -2996,15 +3161,26 @@
     "url": "https://www.sipri.org/databases/milex",
     "host": "www.sipri.org",
     "files": [],
-    "status": "not_checked_this_pass",
+    "status": "archive_reviewed",
     "type": "data",
     "classification_basis": "URL pattern and local context; provisional",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "previous_files": [
-      "war-economics-v4.html"
+    "claim_verification": "resource_scope_only",
+    "previous_files": [],
+    "collection": "",
+    "title": "SIPRI · Military Expenditure Database|SIPRI · Military Expenditure Database|SIPRI · Military Expenditure Database",
+    "note107": "Порівнюючи військові видатки, запишіть валюту, вид цін і період обліку. Бюджетний рік може відрізнятися від календарного.|Сравнивая военные расходы, укажите валюту, вид цен и период учёта. Бюджетный год может отличаться от календарного.|When comparing military spending, record currency, price basis and reporting period. Financial years may differ from calendar years.",
+    "related107": [
+      "S485",
+      "S487"
     ],
-    "collection": ""
+    "kind107": "portal",
+    "review_date": "2027-01-02",
+    "review_reference": "SIPRI · Military Expenditure Database",
+    "review_availability": "opened",
+    "archived_files": [
+      "war-economics-v4.html"
+    ]
   },
   {
     "id": "S113",
@@ -3109,15 +3285,25 @@
     "url": "https://www.un.org/en/about-us/un-charter",
     "host": "www.un.org",
     "files": [],
-    "status": "not_checked_this_pass",
+    "status": "archive_reviewed",
     "type": "legal",
     "classification_basis": "URL pattern and local context; provisional",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "previous_files": [
-      "atlas-documents-134.html"
+    "claim_verification": "selected_finding_only",
+    "previous_files": [],
+    "collection": "",
+    "title": "UN Charter|UN Charter|UN Charter",
+    "note107": "S116 веде до повного тексту Статуту. Зіставте положення статті 2 про мирне вирішення спорів і заборону погрози силою або її застосування.|S116 ведёт к полному тексту Устава. Сопоставьте положения статьи 2 о мирном разрешении споров и запрете угрозы силой или её применения.|S116 links to the full Charter. Compare the provisions of article 2 on peaceful settlement and the prohibition of the threat or use of force.",
+    "related107": [
+      "S116"
     ],
-    "collection": ""
+    "kind107": "document",
+    "review_date": "2027-01-02",
+    "review_reference": "UN Charter",
+    "review_availability": "indexed_only",
+    "archived_files": [
+      "atlas-documents-134.html"
+    ]
   },
   {
     "id": "S115",
@@ -3129,9 +3315,7 @@
     "classification_basis": "URL pattern and local context; provisional",
     "availability": "not_checked",
     "claim_verification": "selected_finding_only",
-    "previous_files": [
-      "international-law-lab.html"
-    ],
+    "previous_files": [],
     "collection": "",
     "note90": "Члени ООН поклали на Раду Безпеки головну відповідальність за підтримання міжнародного миру й безпеки.|Члены ООН возложили на Совет Безопасности главную ответственность за поддержание международного мира и безопасности.|UN members gave the Security Council primary responsibility for maintaining international peace and security.",
     "target90": "S116",
@@ -3140,7 +3324,10 @@
     "review_date": "2027-01-01",
     "review_language": "en",
     "review_availability": "opened",
-    "title": "Статут ООН · ст. 24(1)|Устав ООН · ст. 24(1)|UN Charter · Art. 24(1)"
+    "title": "Статут ООН · ст. 24(1)|Устав ООН · ст. 24(1)|UN Charter · Art. 24(1)",
+    "archived_files": [
+      "international-law-lab.html"
+    ]
   },
   {
     "id": "S116",
