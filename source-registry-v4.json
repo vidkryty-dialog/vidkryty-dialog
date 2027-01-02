@@ -92,13 +92,20 @@
     "files": [
       "minsk-143.html"
     ],
-    "status": "not_checked_this_pass",
+    "status": "reviewed_2027-01-02",
     "type": "institutional",
     "classification_basis": "URL pattern and local context; provisional",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
+    "claim_verification": "selected_finding_only",
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "title": "OSCE · A Peaceful Presence|OSCE · A Peaceful Presence|OSCE · A Peaceful Presence",
+    "note106": "Знайдіть у виданні про перші п’ять років місії розділ про обмеження пересування. Якщо патруль не мав доступу до місця, які висновки про подію залишаються відкритими?|Найдите в издании о первых пяти годах миссии раздел об ограничениях передвижения. Если патруль не имел доступа к месту, какие выводы о событии остаются открытыми?|Find the discussion of movement restrictions in the account of the mission’s first five years. If a patrol could not reach a site, what remains unknown about the event?",
+    "review_date": "2027-01-02",
+    "review_reference": "OSCE · A Peaceful Presence",
+    "review_url": "https://cdn.osce.org/sites/default/files/f/documents/4/6/491220_0.pdf",
+    "review_language": "en",
+    "review_availability": "opened"
   },
   {
     "id": "S006",
@@ -424,13 +431,20 @@
     "files": [
       "humanitarian-145.html"
     ],
-    "status": "not_checked_this_pass",
+    "status": "reviewed_2027-01-02",
     "type": "institutional",
     "classification_basis": "URL pattern and local context; provisional",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
+    "claim_verification": "selected_finding_only",
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "title": "UN · A/HRC/52/62|UN · A/HRC/52/62|UN · A/HRC/52/62",
+    "note106": "Для висновків Комісії ООН перевірте, кому вона приписує кожне описане порушення. Задокументовані випадки не дають повної статистики всіх порушень.|Для каждого описанного нарушения проверьте, кому его приписывает комиссия ООН. Задокументированные случаи не дают полной статистики всех нарушений.|Check whom the UN Commission identifies as responsible for each reported violation. The documented cases cannot provide a full count of all violations.",
+    "review_date": "2027-01-02",
+    "review_reference": "UN · A/HRC/52/62",
+    "review_url": "https://digitallibrary.un.org/record/4027584",
+    "review_language": "en",
+    "review_availability": "indexed_only"
   },
   {
     "id": "S018",
@@ -439,13 +453,20 @@
     "files": [
       "humanitarian-145.html"
     ],
-    "status": "not_checked_this_pass",
+    "status": "reviewed_2027-01-02",
     "type": "institutional",
     "classification_basis": "URL pattern and local context; provisional",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
+    "claim_verification": "selected_finding_only",
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "title": "UN · A/HRC/52/CRP.4 · PDF 7|UN · A/HRC/52/CRP.4 · PDF 7|UN · A/HRC/52/CRP.4 · PDF 7",
+    "note106": "На сторінці 7 розгорнутого викладу знайдіть критерій достатніх підстав для висновку. Порівняйте методику зі стислим звітом S017 тієї самої комісії.|На странице 7 подробного изложения найдите критерий достаточных оснований для вывода. Сравните методику с кратким докладом S017 той же комиссии.|On PDF page 7, locate the reasonable grounds standard. Compare the method with S017, the shorter report from the same commission.",
+    "review_date": "2027-01-02",
+    "review_reference": "UN · A/HRC/52/CRP.4 · PDF 7",
+    "review_url": "https://digitallibrary.un.org/record/4093395",
+    "review_language": "en",
+    "review_availability": "indexed_only"
   },
   {
     "id": "S019",
@@ -1681,13 +1702,20 @@
     "files": [
       "minsk-143.html"
     ],
-    "status": "not_checked_this_pass",
+    "status": "reviewed_2027-01-02",
     "type": "legal",
     "classification_basis": "URL pattern and local context; provisional",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
+    "claim_verification": "selected_finding_only",
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "title": "PACE · Doc. 13685 · Appendix 1|PACE · Doc. 13685 · Appendix 1|PACE · Doc. 13685 · Appendix 1",
+    "note106": "У додатку 1 наведено два тексти. Протокол від 5 вересня 2014 року містить 12 пунктів. У Меморандумі від 19 вересня знайдіть умови припинення вогню й зіставте їх зі звітами спостерігачів.|В приложении 1 приведены два текста. Протокол от 5 сентября 2014 года содержит 12 пунктов. В Меморандуме от 19 сентября найдите условия прекращения огня и сравните их с отчётами наблюдателей.|Appendix 1 contains two texts. The Protocol of 5 September 2014 lists 12 points. Find the ceasefire terms in the Memorandum of 19 September and compare them with monitoring reports.",
+    "review_date": "2027-01-02",
+    "review_reference": "PACE · Doc. 13685 · Appendix 1",
+    "review_url": "https://pace.coe.int/en/files/21456/html",
+    "review_language": "en",
+    "review_availability": "opened"
   },
   {
     "id": "S054",
@@ -1793,13 +1821,20 @@
     "files": [
       "war-context-141.html"
     ],
-    "status": "not_checked_this_pass",
+    "status": "reviewed_2027-01-02",
     "type": "legal",
     "classification_basis": "URL pattern and local context; provisional",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
+    "claim_verification": "selected_finding_only",
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "title": "UNTS · I-52241 · Budapest|UNTS · I-52241 · Budapest|UNTS · I-52241 · Budapest",
+    "note106": "У Будапешті меморандум підписали 5 грудня 1994 року. Україна зареєструвала його в ООН 2 жовтня 2014 року. Зіставте обидві дати в записі № 52241.|В Будапеште меморандум подписали 5 декабря 1994 года. Украина зарегистрировала его в ООН 2 октября 2014 года. Сравните обе даты в записи № 52241.|The memorandum was signed in Budapest on 5 December 1994. Ukraine registered it with the UN on 2 October 2014. Compare the two dates in record 52241.",
+    "review_date": "2027-01-02",
+    "review_reference": "UNTS · I-52241 · Budapest",
+    "review_url": "https://treaties.un.org/Pages/showDetails.aspx?objid=0800000280401fbb",
+    "review_language": "en",
+    "review_availability": "opened"
   },
   {
     "id": "S060",
@@ -1808,13 +1843,20 @@
     "files": [
       "war-2014-142.html"
     ],
-    "status": "not_checked_this_pass",
+    "status": "reviewed_2027-01-02",
     "type": "institutional",
     "classification_basis": "URL pattern and local context; provisional",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
+    "claim_verification": "selected_finding_only",
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "title": "OHCHR · Eighth report · 15.12.2014|OHCHR · Eighth report · 15.12.2014|OHCHR · Eighth report · 15.12.2014",
+    "note106": "Восьму доповідь оприлюднено 15 грудня 2014 року. Вона охоплює 1–30 листопада. Які події грудня потребували б іншого джерела?|Восьмой доклад опубликован 15 декабря 2014 года. Он охватывает 1–30 ноября. Какие события декабря потребовали бы другого источника?|The eighth report was published on 15 December 2014 and covers 1–30 November. Which events in December would require another source?",
+    "review_date": "2027-01-02",
+    "review_reference": "OHCHR · Eighth report · 15.12.2014",
+    "review_url": "https://ukraine.ohchr.org/en/8-periodic-report-EN",
+    "review_language": "en",
+    "review_availability": "opened"
   },
   {
     "id": "S061",
@@ -2072,13 +2114,20 @@
     "files": [
       "war-2014-142.html"
     ],
-    "status": "not_checked_this_pass",
+    "status": "reviewed_2027-01-02",
     "type": "institutional",
     "classification_basis": "URL pattern and local context; provisional",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
+    "claim_verification": "selected_finding_only",
     "previous_files": [],
-    "collection": ""
+    "collection": "",
+    "title": "OHCHR · A/HRC/27/75 · PDF 4|OHCHR · A/HRC/27/75 · PDF 4|OHCHR · A/HRC/27/75 · PDF 4",
+    "note106": "На сторінці 4 описано захоплення громадських будівель і приміщень правоохоронних органів озброєними групами з середини квітня 2014 року. Зіставте час і місце кожного епізоду.|На странице 4 описан захват общественных зданий и помещений правоохранительных органов вооружёнными группами с середины апреля 2014 года. Сопоставьте время и место каждого эпизода.|Page 4 describes armed groups seizing public buildings and police facilities from mid-April 2014. Compare the time and place of each incident.",
+    "review_date": "2027-01-02",
+    "review_reference": "OHCHR · A/HRC/27/75 · PDF 4",
+    "review_url": "https://ukraine.ohchr.org/sites/default/files/2024-03/A-HRC-27-75_en.pdf",
+    "review_language": "en",
+    "review_availability": "opened"
   },
   {
     "id": "S072",
@@ -9510,14 +9559,21 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-02",
     "previous_files": [],
     "files": [
       "digital-evidence-lab.html",
       "evidence-lab-v4.html"
     ],
-    "collection": ""
+    "collection": "",
+    "title": "OHCHR & UC Berkeley · Berkeley Protocol|OHCHR & UC Berkeley · Berkeley Protocol|OHCHR & UC Berkeley · Berkeley Protocol",
+    "note106": "Розділіть збирання, збереження й аналіз цифрового матеріалу. У вправі зафіксуйте адресу, час отримання та зміни в робочій копії.|Разделите сбор, сохранение и анализ цифрового материала. В упражнении запишите адрес, время получения и изменения в рабочей копии.|Separate collection, preservation and analysis of digital material. In the exercise, record the URL, time of retrieval and edits to the working copy.",
+    "review_date": "2027-01-02",
+    "review_reference": "OHCHR & UC Berkeley · Berkeley Protocol",
+    "review_url": "https://humanrights.berkeley.edu/publications/berkeley-protocol-on-digital-open-source-investigations/",
+    "review_language": "en",
+    "review_availability": "opened"
   },
   {
     "id": "S343",
@@ -10924,13 +10980,20 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-02",
     "previous_files": [],
     "files": [
       "visual-data-lab.html"
     ],
-    "collection": ""
+    "collection": "",
+    "title": "ONS · Bar charts|ONS · Bar charts|ONS · Bar charts",
+    "note106": "Вісь значень стовпчикової діаграми має починатися з нуля. Для невеликих відмінностей спробуйте точкову діаграму. Порівняйте, що передають довжина стовпчика й положення точки.|Ось значений столбчатой диаграммы должна начинаться с нуля. Для небольших различий попробуйте точечную диаграмму. Сравните, что передают длина столбца и положение точки.|Start the value axis of a bar chart at zero. Try a dot plot for small differences. Compare what bar length and dot position convey.",
+    "review_date": "2027-01-02",
+    "review_reference": "ONS · Bar charts",
+    "review_url": "https://service-manual.ons.gov.uk/data-visualisation/chart-types/bar-charts",
+    "review_language": "en",
+    "review_availability": "opened"
   },
   {
     "id": "S397",
@@ -11455,14 +11518,21 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-02",
     "previous_files": [],
     "files": [
       "digital-evidence-lab.html",
       "evidence-lab-v4.html"
     ],
-    "collection": ""
+    "collection": "",
+    "title": "Verification Handbook · 4|Verification Handbook · 4|Verification Handbook · 4",
+    "note106": "Знайдіть ранню публікацію зображення. Окремо перевірте автора, місце й дату зйомки. Найдавніша знайдена копія може бути передруком.|Найдите раннюю публикацию изображения. Отдельно проверьте автора, место и дату съёмки. Самая ранняя найденная копия может оказаться перепечаткой.|Locate an early publication of the image. Check creator, location and capture date separately. The earliest copy you find may itself be a repost.",
+    "review_date": "2027-01-02",
+    "review_reference": "Verification Handbook · 4",
+    "review_url": "https://verificationhandbook.com/book_ua/chapter4.php",
+    "review_language": "uk",
+    "review_availability": "opened"
   },
   {
     "id": "S417",
@@ -11583,13 +11653,20 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-02",
     "previous_files": [],
     "files": [
       "visual-lab-133.html"
     ],
-    "collection": ""
+    "collection": "",
+    "title": "US National Archives · Analyze a Written Document|US National Archives · Analyze a Written Document|US National Archives · Analyze a Written Document",
+    "note106": "Сформулюйте припущення про мету автора. Підкріпіть його фрагментом документа й назвіть інше джерело, за яким можна перевірити припущення.|Сформулируйте предположение о цели автора. Подкрепите его фрагментом документа и назовите другой источник для проверки предположения.|Propose a reason the author wrote the document. Cite a passage supporting your interpretation and identify another source that could test it.",
+    "review_date": "2027-01-02",
+    "review_reference": "US National Archives · Analyze a Written Document",
+    "review_url": "https://www.archives.gov/education/lessons/worksheets/analyze-a-written-document-intermediate",
+    "review_language": "en",
+    "review_availability": "opened"
   },
   {
     "id": "S422",
@@ -12628,13 +12705,20 @@
     "type": "other",
     "classification_basis": "Local catalogue or URL pattern",
     "availability": "not_checked",
-    "claim_verification": "not_checked",
-    "status": "not_checked_this_pass",
+    "claim_verification": "selected_finding_only",
+    "status": "reviewed_2027-01-02",
     "previous_files": [],
     "files": [
       "visual-lab-133.html"
     ],
-    "collection": ""
+    "collection": "",
+    "title": "Library of Congress · Primary Source Analysis Tool|Library of Congress · Primary Source Analysis Tool|Library of Congress · Primary Source Analysis Tool",
+    "note106": "Розділіть нотатки на спостереження, тлумачення й запитання. Для одного запитання вкажіть наступний крок перевірки.|Разделите записи на наблюдения, толкования и вопросы. Для одного вопроса укажите следующий шаг проверки.|Separate observations, interpretations and questions. Choose one question and specify the next step in your investigation.",
+    "review_date": "2027-01-02",
+    "review_reference": "Library of Congress · Primary Source Analysis Tool",
+    "review_url": "https://www.loc.gov/static/programs/teachers/getting-started-with-primary-sources/documents/Primary_Source_Analysis_Tool.pdf",
+    "review_language": "en",
+    "review_availability": "opened"
   },
   {
     "id": "S460",
