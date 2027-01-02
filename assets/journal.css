@@ -1,0 +1,13 @@
+header a{color:white}header .rail{background:#426574;height:8px}#fill{background:#98e1c6}
+.stats{display:flex;flex-wrap:wrap;gap:12px 30px;margin:22px 0 12px}
+.stats strong{display:block;font-size:1.45rem;line-height:1.25;color:#b4eedb}
+.stats span{font-size:.87rem}.menu{margin:0 8px 14px;font-weight:650}
+article{border-top:1px solid var(--line);padding:14px 0;margin-top:10px}
+h3{font-size:1.06rem;line-height:1.35;margin:.55em 0}
+article p{white-space:pre-wrap}article button,#pin{font-size:.9rem;padding:6px 10px}
+input{font:inherit;max-width:100%}input[type=checkbox]{width:1.1em;height:1.1em;vertical-align:middle;margin-right:.5em}
+#problem:not(:empty),#file{color:#693511;background:#ffefce;padding:14px}
+#response,#status{font-weight:650}#upload{font-size:.9rem;min-height:44px}
+#start a{display:block;padding-top:7px}#memo{margin-top:12px}
+.links>*{max-width:100%}#review{border-left:5px solid #c48232}
+@media(max-width:480px){.stats{gap:8px 16px}.stats strong{font-size:1.12rem}.stats span{font-size:.8rem}.menu{gap:2px 12px}.links{font-size:.93rem}}
